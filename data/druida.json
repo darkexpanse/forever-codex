@@ -7,80 +7,352 @@
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
   "leveo": {
     "pve": {
-      "titulo": "Feral gato — leveo rápido",
-      "puntos_final": "0 / 38 / 13",
-      "idea": "Todo a feral para matar en gato y moverte rápido entre bichos; el final en Restauración abarata los cambios de forma y da regeneración.",
+      "titulo": "Feral gato — leveo rápido (Maxroll)",
+      "puntos_final": "7 / 34 / 10",
+      "idea": "Furor primero para cambiar de forma gratis, luego velocidad (Feral Swiftness) y Feral Charge a 20 con la forma de gato. Shifting Power a 40.",
+      "fuente": "Maxroll (3 nov) vía Timesaver, árboles comprobados el 13 nov",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Ferocity 5/5 → Furor 5/5",
-          "por_que": "Ferocity abarata todo lo que usas. Furor te devuelve recurso al cambiar de forma.",
-          "nota": "Ferocity es el primer punto en Ruse Cruize y Epiccarry."
+          "talentos": "Furor 1→5 · Feral Swiftness 1→2 · Feral Instinct 1→3",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Furor",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Feral Swiftness",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Feral Instinct",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Feral Swiftness 2/2 → Sharpened Claws → Savage Fury 2/2 → Feral Instinct 3/3",
-          "por_que": "Feral Swiftness da +30 % de velocidad en gato: es el talento que más tiempo te ahorra. Llega con la Forma de gato (20).",
+          "talentos": "Feral Charge 1 · Sharpened Claws 1→2 · Shredding Attacks 1→2 · Predatory Discipline 1 · Predatory Strikes 1→3 · Blood Frenzy 1",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Feral Charge",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-22",
+              "talento": "Sharpened Claws",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "23-24",
+              "talento": "Shredding Attacks",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Predatory Discipline",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Predatory Strikes",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Blood Frenzy",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Thick Hide 3/3 → Brutal Impact 2/2 → Predatory Strikes 3/3 → Leader of the Pack 1/1",
-          "por_que": "Más armadura para cuando tiras de oso; más daño en gato; Leader of the Pack para grupos.",
-          "nota": "Orden dentro del tramo propuesto por Codex a partir de la build final de Rankedboost."
+          "talentos": "Leader of the Pack 1 · Natural Instinct 1→2 · Blood Frenzy 2 · Shredding Attacks 3 · Rend and Tear 1→5",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Leader of the Pack",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Natural Instinct",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33",
+              "talento": "Blood Frenzy",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Shredding Attacks",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "35-39",
+              "talento": "Rend and Tear",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Primal Bite 1/1 (31 pt) → completar Feral hasta 38",
-          "por_que": "A 40 tienes forma de oso temible y montura; Primal Bite es el gran golpe de amenaza del oso.",
-          "nota": "Sin verificar en juego: Forever está en lanzamiento y las builds de 40+ son teoría."
+          "talentos": "Shifting Power 1 · Heart of the Wild 1→5 · Naturalist 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Shifting Power",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Heart of the Wild",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Naturalist",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Naturalist 5/5 → Natural Shapeshifter 3/3 (Restauración)",
-          "por_que": "Más daño físico y cambios de forma más baratos.",
+          "talentos": "Naturalist 5 · Genesis 1→5 · Nature's Majesty 1→2 · Savage Fury 1→2 · Ferocity 1",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Naturalist",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-55",
+              "talento": "Genesis",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "56-57",
+              "talento": "Nature's Majesty",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "58-59",
+              "talento": "Savage Fury",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "60",
+              "talento": "Ferocity",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (build 1.60.1.71139, 21 nov) · Ruse Cruize (Mobalytics) · Epiccarry"
+      ]
     },
     "pvp": {
-      "titulo": "Feral de mundo abierto — sobrevivir y cazar",
-      "puntos_final": "≈ 0 / 38 / 13, con otro orden",
-      "idea": "Los mismos talentos casi, pero adelantando lo que gana peleas: carga, stun largo y cambios de forma baratos para romper raíces y polimorfias.",
+      "titulo": "Restauración — PvP de mundo con amigos y BG (Maxroll)",
+      "puntos_final": "11 / 0 / 40",
+      "idea": "Kargoz pone a resto por delante en PvP de druida: curas instantáneas, Swiftmend, Nature's Swiftness y Wild Growth (que desde el 10 nov también es instantáneo con Nature's Swiftness). Para ir solo a cazar, usa el leveo feral de la otra pestaña.",
+      "fuente": "Maxroll (3 nov) vía Timesaver · Kargoz",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Ferocity 5/5 → Furor 5/5",
-          "por_que": "Igual que en PvE: sin recurso no hay pelea.",
+          "talentos": "Heart of the Wild 1→5 · Naturalist 1→5",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Heart of the Wild",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-19",
+              "talento": "Naturalist",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Feral Swiftness 2/2 → Feral Charge 1/1 → Brutal Impact 2/2 → Feral Instinct 3/3",
-          "por_que": "Feral Charge te pega al que huye e interrumpe en oso; Brutal Impact alarga Bash. Con eso ganas la mayoría de 1 contra 1 de tu nivel.",
-          "nota": "Cambio respecto al PvE: Brutal Impact entra 10 niveles antes."
+          "talentos": "Bloom 1 · Gift of Nature 1→4 · Swiftmend 1 · Improved Rejuvenation 1→3 · Gift of Nature 5",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Bloom",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-24",
+              "talento": "Gift of Nature",
+              "rango": "1→4",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Swiftmend",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Improved Rejuvenation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Gift of Nature",
+              "rango": "5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Thick Hide 3/3 → Natural Shapeshifter 3/3 (Restauración) → Predatory Strikes",
-          "por_que": "Natural Shapeshifter adelantado: cambiar de forma cuesta menos maná y es tu forma de romper raíces y polimorfias.",
-          "nota": "Basado en la build de resto PvP de Rankedboost, que lleva Feral Charge, Brutal Impact y Natural Shapeshifter por lo mismo."
+          "talentos": "Living Spirit 1→3 · Nature's Swiftness 1 · Reflection 1→3 · Improved Regrowth 1→3",
+          "detalle": [
+            {
+              "niveles": "30-32",
+              "talento": "Living Spirit",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "33",
+              "talento": "Nature's Swiftness",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "34-36",
+              "talento": "Reflection",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "37-39",
+              "talento": "Improved Regrowth",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Primal Bite 1/1 → Heart of the Wild",
-          "por_que": "Más vida y aguante en oso para cuando te saltan dos.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Wild Growth 1 · Genesis 1→5 · Nature's Majesty 1→2 · Moonglow 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Wild Growth",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Genesis",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-47",
+              "talento": "Nature's Majesty",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "48-49",
+              "talento": "Moonglow",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Naturalist 5/5 y el resto de Feral",
+          "talentos": "Moonglow 3 · Nature's Splendor 1 · Improved Regrowth 4→5 · Improved Tranquility 1→2 · Tranquil Spirit 1→5",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Moonglow",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "51",
+              "talento": "Nature's Splendor",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-53",
+              "talento": "Improved Regrowth",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "54-55",
+              "talento": "Improved Tranquility",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "56-60",
+              "talento": "Tranquil Spirit",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "A 60 decide: feral híbrido (cazar) o resto PvP (sobrevivir y curar)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Restoration PvP y Feral Hybrid) · Kargoz (Mobalytics, 13 oct)"
+      ]
     }
   },
   "pve60": [
@@ -277,6 +549,20 @@
       "autor": "Skill Capped",
       "fecha": "2026-11",
       "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

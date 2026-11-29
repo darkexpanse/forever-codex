@@ -7,80 +7,370 @@
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
   "leveo": {
     "pve": {
-      "titulo": "Bestias — la mascota hace el trabajo",
+      "titulo": "Bestias — la mascota hace el trabajo (Maxroll)",
       "puntos_final": "33 / 18 / 0",
-      "idea": "Mascota fuerte, halcones desde 25 y Bestial Wrath a 40. Lo que sobra va a Puntería para tu daño.",
+      "idea": "Deadly Aspects primero, Summon Hawk a 25, Intimidation a 30 y Bestial Wrath a 40; el resto a Puntería.",
+      "fuente": "Maxroll vía Timesaver. Cruzado con Kami Labs (orden de Mobalytics, 31/20/0): mismos talentos por tramo salvo pequeñas diferencias de orden.",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Deadly Aspects 5/5 → Endurance Training / Improved Revive Pet",
-          "por_que": "Icy Veins: Deadly Aspects es el mejor primer talento del cazador.",
-          "nota": "Method: hasta el 10 no tienes mascota, así que kitea."
+          "talentos": "Deadly Aspects 1→5 · Improved Revive Pet 1→2 · Focused Fire 1→2 · Endurance Training 1",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Deadly Aspects",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Improved Revive Pet",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-18",
+              "talento": "Focused Fire",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "19",
+              "talento": "Endurance Training",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Unleashed Fury 5/5 → Summon Hawk (25) → Ferocity",
-          "por_que": "Más daño de la mascota y halcones extra. Mantén dos halcones y la mascota activos.",
-          "nota": "Summon Hawk e Intimidation se aprenden como talentos (25 y 30)."
+          "talentos": "Bestial Swiftness 1 · Pathfinding 1→2 · Unleashed Fury 1→2 · Summon Hawk 1 · Unleashed Fury 3→5 · Ferocity 1",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Bestial Swiftness",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-22",
+              "talento": "Pathfinding",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "23-24",
+              "talento": "Unleashed Fury",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Summon Hawk",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Unleashed Fury",
+              "rango": "3→5",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Ferocity",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Intimidation (30) → Ferocity 5/5 → Frenzy 5/5 → Pathfinding 2/2",
-          "por_que": "Pathfinding acelera los viajes entre misiones; Frenzy encadena críticos de la mascota.",
-          "nota": "Method: el 2.º punto de Improved Revive Pet puede ir a Ferocity, pero recomienda dejarlo por supervivencia."
+          "talentos": "Intimidation 1 · Bestial Discipline 1→2 · Ferocity 2→5 · Frenzy 1→3",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Intimidation",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Bestial Discipline",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33-36",
+              "talento": "Ferocity",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "37-39",
+              "talento": "Frenzy",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Bestial Wrath (31 pt) → Trueshot Aura",
-          "por_que": "Bestial Wrath es tu ráfaga.",
+          "talentos": "Bestial Wrath 1 · Hawk Eye 1→3 · Lethal Attacks 1→2 · Careful Aim 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Bestial Wrath",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-43",
+              "talento": "Hawk Eye",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "44-45",
+              "talento": "Lethal Attacks",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Careful Aim",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Careful Aim 5/5 → Efficiency 3/5 → Improved Stings 2/3",
-          "por_que": "Careful Aim convierte Intelecto en poder de ataque; Efficiency abarata los disparos.",
-          "nota": "Build final de Rankedboost (Beast Mastery Leveling)."
+          "talentos": "Careful Aim 5 · Rapid Killing 1→2 · Efficiency 1→3 · Trueshot Aura 1 · Frenzy 4→5 · Lethal Attacks 3 · Lethal Attacks 4",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Careful Aim",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-52",
+              "talento": "Rapid Killing",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "53-55",
+              "talento": "Efficiency",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "56",
+              "talento": "Trueshot Aura",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "57-58",
+              "talento": "Frenzy",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "59",
+              "talento": "Lethal Attacks",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "60",
+              "talento": "Lethal Attacks",
+              "rango": "4",
+              "codex": true
+            }
+          ],
+          "por_que": "",
+          "nota": "Maxroll solo lista 50 puntos: el del nivel 60 (marcado ✱) es propuesta de Codex."
         }
-      ],
-      "fuente": "Rankedboost (21 nov) · Method (Celz, Honolulu) · Icy Veins"
+      ]
     },
     "pvp": {
-      "titulo": "Bestias + trampas de mundo abierto",
-      "puntos_final": "31 / 3 / 17",
-      "idea": "La misma base de Bestias, pero el final va a Supervivencia: trampas que enraízan a todos 5 s, Deterrence y más alcance.",
+      "titulo": "Supervivencia — PvP de mundo (Icy Veins)",
+      "puntos_final": "0 / 17 / 34",
+      "idea": "Cuerpo a cuerpo con Lone Wolf: Predator's Edge, Expose Prey y Lacerating Strikes para la ráfaga; Clever Traps, Survivalist's Discipline y Lightning Reflexes para controlar y esquivar. Conquest Capped pone Supervivencia o Puntería como mejor spec de PvP de mundo.",
+      "fuente": "Icy Veins (4 nov) vía Timesaver · Conquest Capped",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Deadly Aspects 5/5 → Endurance Training",
-          "por_que": "Epiccarry: en PvP, Endurance Training primero para que la mascota aguante cuando le pegan jugadores.",
+          "talentos": "Lethal Attacks 1→5 · Improved Tracking 1→5",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Lethal Attacks",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-19",
+              "talento": "Improved Tracking",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Unleashed Fury → Summon Hawk (25) → Ferocity",
-          "por_que": "Igual que el PvE.",
+          "talentos": "Savage Strikes 1→2 · Survivalist 1→3 · Surefooted 1→3 · Clever Traps 1→2",
+          "detalle": [
+            {
+              "niveles": "20-21",
+              "talento": "Savage Strikes",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "22-24",
+              "talento": "Survivalist",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Surefooted",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28-29",
+              "talento": "Clever Traps",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Intimidation (30) → Frenzy → Hawk Eye 3/3 (Puntería)",
-          "por_que": "Hawk Eye da +6 metros de alcance: en mundo abierto es la diferencia entre kitear y morir.",
-          "nota": "Cambio respecto al PvE: Hawk Eye en vez de Pathfinding."
+          "talentos": "Predator's Edge 1→5 · Strider Kick 1 · Expose Prey 1→2 · Survivalist's Discipline 1→2",
+          "detalle": [
+            {
+              "niveles": "30-34",
+              "talento": "Predator's Edge",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "35",
+              "talento": "Strider Kick",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "36-37",
+              "talento": "Expose Prey",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "38-39",
+              "talento": "Survivalist's Discipline",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Bestial Wrath (40) → Survival Tactics → Clever Traps",
-          "por_que": "Las trampas fallan mucho menos.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Lightning Reflexes 1→5 · Lacerating Strikes 1 · Resourcefulness 1 · Survival Tactics 1→2 · Careful Aim 1",
+          "detalle": [
+            {
+              "niveles": "40-44",
+              "talento": "Lightning Reflexes",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "45",
+              "talento": "Lacerating Strikes",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "46",
+              "talento": "Resourcefulness",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "47-48",
+              "talento": "Survival Tactics",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "49",
+              "talento": "Careful Aim",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Entrapment → Deterrence (Supervivencia hasta 17)",
-          "por_que": "Cada trampa enraíza a todos 5 s: tu defensa contra cuerpo a cuerpo. Deterrence, otro botón defensivo.",
-          "nota": "Build final de Icy Veins (PvP / World / Leveling)."
+          "talentos": "Careful Aim 2→5 · Lone Wolf 1 · Improved Stings 1→3 · Efficiency 1 · Mortal Shots 1→2",
+          "detalle": [
+            {
+              "niveles": "50-53",
+              "talento": "Careful Aim",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "54",
+              "talento": "Lone Wolf",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "55-57",
+              "talento": "Improved Stings",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "58",
+              "talento": "Efficiency",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Mortal Shots",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         }
-      ],
-      "fuente": "Icy Veins (BM PvP/World/Leveling, 31 oct) · Epiccarry"
+      ]
     }
   },
   "pve60": [
@@ -321,6 +611,20 @@
       "autor": "Games.gg",
       "fecha": "2026-11",
       "url": "https://games.gg/world-of-warcraft/guides/wow-forever-hunter-pets-best-pets-for-leveling-and-how-to-feed-them/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

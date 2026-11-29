@@ -7,80 +7,80 @@
   "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
   "leveo": {
     "pve": {
-      "titulo": "Escarcha — congelar grupos",
-      "puntos_final": "10 / 0 / 41",
-      "idea": "Frenos y congelaciones para matar grupos enteros con menos paradas a beber. Los 10 de Arcano dan Arcane Concentration (lanzamientos gratis).",
+      "titulo": "Escarcha — leveo (orden de Mobalytics)",
+      "puntos_final": "12 / 0 / 39",
+      "idea": "Improved Frostbolt y Precision primero; Ice Lance, Ice Shards y Shatter a 20-29; Fingers of Frost, Cold Snap y Winter's Chill a 30-39; Ice Barrier a 40 y Arcane Concentration al final.",
+      "fuente": "Kami Labs (12 nov), orden de la guía de mago de Mobalytics. Timesaver tiene la build de Maxroll (18/0/33) pero sin orden por niveles.",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Frostbite 3/3 → Permafrost 3/3 → Winter's Chill (empezar)",
-          "por_que": "Frostbite congela al azar con tus frenos; Permafrost hace que los frenos duren más.",
-          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+          "talentos": "Improved Frostbolt ×5 · Precision ×3 · Frostbite ×2",
+          "por_que": "",
+          "nota": "Puntos por tramo exactos; el orden dentro del tramo no está publicado en texto (lo tiene la calculadora de Kami Labs)."
         },
         {
           "niveles": "20-29",
-          "talentos": "Improved Blizzard 3/3 → Winter's Chill 3/5 → Ice Barrier (cuando llegue)",
-          "por_que": "Blizzard que frena: la base de juntar bichos y matarlos en grupo.",
-          "nota": "Improved Blizzard fue nerfeado: frena menos que en la beta."
+          "talentos": "Ice Lance ×1 · Ice Shards ×5 · Ice Block ×1 · Shatter ×3",
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Ice Barrier → completar Escarcha",
-          "por_que": "Ice Barrier es un escudo que te deja aguantar los grupos grandes.",
+          "talentos": "Fingers of Frost ×2 · Cold Snap ×1 · Improved Cone of Cold ×2 · Winter's Chill ×5",
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Talento de 31 puntos de Escarcha → completar hasta 41",
+          "talentos": "Escarcha: Ice Barrier ×1 · Improved Cone of Cold ×1 · Frostbite ×1 · Frost Channeling ×3 · Improved Blizzard ×3 — Arcano: Improved Channeling ×1",
           "por_que": "",
           "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Arcane Concentration 5/5 (Arcano)",
-          "por_que": "Lanzamientos gratis al azar: menos maná gastado.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Arcano: Improved Channeling ×4 · Missile Barrage ×1 · Arcane Subtlety ×2 · Arcane Concentration ×4",
+          "por_que": "",
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Frost Leveling, 21 nov)"
+      ]
     },
     "pvp": {
-      "titulo": "Escarcha de mundo abierto — controlar y reventar",
-      "puntos_final": "17 / 0 / 34",
-      "idea": "Congelar, silenciar y meter golpes fuertes mientras el otro no se puede mover. Ice Barrier y Frost Warding para aguantar.",
+      "titulo": "Escarcha — PvP de mundo (mismo orden)",
+      "puntos_final": "12 / 0 / 39",
+      "idea": "El leveo de Escarcha ya trae Ice Lance, Shatter, Ice Block y Cold Snap antes de 30: es justo lo que pide el PvP. A 60 pasa a la build Escarcha PvP (17/0/34, con Improved Counterspell y Frost Warding) de la pestaña PvP en BG.",
+      "fuente": "Kami Labs · Rankedboost (Frost PvP) · Kargoz",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Frostbite 3/3 → Permafrost",
-          "por_que": "Las congelaciones al azar ganan peleas a nivel bajo.",
-          "nota": ""
+          "talentos": "Improved Frostbolt ×5 · Precision ×3 · Frostbite ×2",
+          "por_que": "",
+          "nota": "Puntos por tramo exactos; el orden dentro del tramo no está publicado en texto (lo tiene la calculadora de Kami Labs)."
         },
         {
           "niveles": "20-29",
-          "talentos": "Shatter 3/3 → Frost Warding 2/2",
-          "por_que": "Shatter: mucho más crítico contra objetivos congelados. Ahí está tu ráfaga.",
-          "nota": "Cambio respecto al PvE: Shatter en vez de Improved Blizzard."
+          "talentos": "Ice Lance ×1 · Ice Shards ×5 · Ice Block ×1 · Shatter ×3",
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Ice Barrier → Improved Counterspell 2/2 (Arcano)",
-          "por_que": "Improved Counterspell silencia: cortas la cura y el escape del rival.",
+          "talentos": "Fingers of Frost ×2 · Cold Snap ×1 · Improved Cone of Cold ×2 · Winter's Chill ×5",
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Completar Escarcha hasta 34",
+          "talentos": "Escarcha: Ice Barrier ×1 · Improved Cone of Cold ×1 · Frostbite ×1 · Frost Channeling ×3 · Improved Blizzard ×3 — Arcano: Improved Channeling ×1",
           "por_que": "",
-          "nota": "Sin verificar en juego."
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Completar Arcano hasta 17",
+          "talentos": "Arcano: Improved Channeling ×4 · Missile Barrage ×1 · Arcane Subtlety ×2 · Arcane Concentration ×4",
           "por_que": "",
-          "nota": "Build final de Rankedboost (Frost PvP)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Frost PvP) · Kargoz"
+      ]
     }
   },
   "pve60": [
@@ -215,6 +215,13 @@
       "autor": "Leprestore",
       "fecha": "2026-10-30",
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Frost Mage Levelling Build (10-60)",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/build-mage-givre-leveling-wow-forever/",
       "tipo": "guia"
     }
   ],

@@ -7,80 +7,352 @@
   "nombres_talentos": "Árboles en orden Aflicción / Demonología / Destrucción. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
-      "titulo": "Aflicción con abisario — sin parar nunca",
-      "puntos_final": "33 / 18 / 0",
-      "idea": "El abisario tanquea, tú pones DoTs y drenas. Mantienes vivo al demonio y tu maná arriba, y te curas con los drenajes.",
+      "titulo": "Aflicción con drenajes — leveo (Maxroll)",
+      "puntos_final": "39 / 12 / 0",
+      "idea": "Improved Corruption y Suppression primero, Unholy Power para el demonio, Improved Drains y Fel Concentration; Siphon Life a 40.",
+      "fuente": "Maxroll (3 nov) vía Timesaver",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Corruption 5/5 → Improved Voidwalker 3/3 (Demonología)",
-          "por_que": "Corruption instantánea y un abisario más duro.",
-          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+          "talentos": "Improved Corruption 1→5 · Suppression 1→4 · Unholy Power 1",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Improved Corruption",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-18",
+              "talento": "Suppression",
+              "rango": "1→4",
+              "codex": false
+            },
+            {
+              "niveles": "19",
+              "talento": "Unholy Power",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Fel Concentration 3/3 → Soul Siphon 3/3 → Malevolence 2/5",
-          "por_que": "Que no te corten los drenajes y que curen más.",
+          "talentos": "Unholy Power 2→5 · Demonic Energies 1→2 · Improved Life Tap 1→2 · Improved Drains 1→2",
+          "detalle": [
+            {
+              "niveles": "20-23",
+              "talento": "Unholy Power",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "24-25",
+              "talento": "Demonic Energies",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "26-27",
+              "talento": "Improved Life Tap",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "28-29",
+              "talento": "Improved Drains",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Shadow Mastery 5/5 → Soul Harvest 2/2",
-          "por_que": "Más daño de Sombras.",
-          "nota": ""
+          "talentos": "Improved Drains 3 · Fel Concentration 1→3 · Pandemic 1→3 · Soul Siphon 1→3",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Improved Drains",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "31-33",
+              "talento": "Fel Concentration",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "34-36",
+              "talento": "Pandemic",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "37-39",
+              "talento": "Soul Siphon",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Soul Siphon cambió el 10 nov: ahora solo cuenta Corruption, Siphon Life y Bane of Agony."
         },
         {
           "niveles": "40-49",
-          "talentos": "Wrack (31 pt) → Fel Domination → Master Summoner 2/2",
-          "por_que": "Fel Domination y Master Summoner: invocar demonio rápido si muere.",
-          "nota": "Sin verificar en juego (40+). Misión de 40: montura Felsteed."
+          "talentos": "Siphon Life 1 · Malevolence 1→5 · Improved Bane of Agony 1→2 · Nightfall 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Siphon Life",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Malevolence",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-47",
+              "talento": "Improved Bane of Agony",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "48-49",
+              "talento": "Nightfall",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Completar Aflicción hasta 33 y Demonología hasta 18",
+          "talentos": "Suppression 5 · Fel Vitality 1→3 · Shadow Mastery 1→5 · Master Summoner 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Suppression",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-53",
+              "talento": "Fel Vitality",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "54-58",
+              "talento": "Shadow Mastery",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Master Summoner",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Sin verificar en juego."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Affliction Leveling, 21 nov)"
+      ]
     },
     "pvp": {
-      "titulo": "Soul Link / Siphon Life de mundo abierto",
-      "puntos_final": "Híbrido Aflicción/Demonología (sin build cerrada)",
-      "idea": "Soul Link reparte el daño que recibes con tu demonio, y Siphon Life te cura sin parar. Haces que el rival gaste todos sus cooldowns.",
+      "titulo": "Destrucción — PvP de mundo (Maxroll)",
+      "puntos_final": "10 / 7 / 34",
+      "idea": "Ráfaga de fuego: Shadowburn a 20, Conflagrate a 25, Incinerate a 55 y Molten Skin (menos daño recibido) a 60. Kargoz prefiere el híbrido Soul Link / Siphon Life, pero aún no hay orden publicado para él.",
+      "fuente": "Maxroll (3 nov) vía Timesaver · Kargoz",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Corruption 5/5 → Improved Voidwalker",
-          "por_que": "Igual que el PvE.",
+          "talentos": "Bane 1→5 · Aftermath 1→5",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Bane",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-19",
+              "talento": "Aftermath",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Fel Concentration 3/3 → Siphon Life",
-          "por_que": "Siphon Life te cura mientras pega.",
+          "talentos": "Shadowburn 1 · Cataclysm 1→3 · Ruin 1 · Conflagrate 1 · Unholy Power 1→4",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Shadowburn",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-23",
+              "talento": "Cataclysm",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "24",
+              "talento": "Ruin",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Conflagrate",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-29",
+              "talento": "Unholy Power",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Amplify Curse → Curse of Exhaustion",
-          "por_que": "Curse of Exhaustion frena: nadie se te escapa ni te alcanza.",
+          "talentos": "Unholy Power 5 · Demonic Energies 1→2 · Suppression 1→3 · Improved Life Tap 1→2 · Improved Drains 1→2",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Unholy Power",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Demonic Energies",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33-35",
+              "talento": "Suppression",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "36-37",
+              "talento": "Improved Life Tap",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "38-39",
+              "talento": "Improved Drains",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Hacia Soul Link (Demonología) y Pandemic",
-          "por_que": "Soul Link es el corazón de la build.",
-          "nota": "Sin verificar: falta una build de 60 publicada con puntos exactos."
+          "talentos": "Improved Drains 3 · Agonizing Flames 1→3 · Ruin 2 · Bane of Havoc 1 · Fire and Brimstone 1→3 · Ruin 3",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Improved Drains",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "41-43",
+              "talento": "Agonizing Flames",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "44",
+              "talento": "Ruin",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "45",
+              "talento": "Bane of Havoc",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "46-48",
+              "talento": "Fire and Brimstone",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "49",
+              "talento": "Ruin",
+              "rango": "3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Demonic Brand y completar",
+          "talentos": "Shadow and Flame 1→5 · Incinerate 1 · Ruin 4→5 · Suppression 4→5 · Molten Skin 1",
+          "detalle": [
+            {
+              "niveles": "50-54",
+              "talento": "Shadow and Flame",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "55",
+              "talento": "Incinerate",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "56-57",
+              "talento": "Ruin",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "58-59",
+              "talento": "Suppression",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "60",
+              "talento": "Molten Skin",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Talentos clave de Kargoz; los puntos exactos se añadirán cuando se publiquen."
+          "nota": ""
         }
-      ],
-      "fuente": "Kargoz (Mobalytics, 13 oct) · Leprestore"
+      ]
     }
   },
   "pve60": [
@@ -208,6 +480,20 @@
       "autor": "Rankedboost",
       "fecha": "2026-11",
       "url": "https://rankedboost.com/world-of-warcraft/forever/leveling/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

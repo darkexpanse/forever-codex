@@ -88,6 +88,12 @@ ul.tips li{margin:4px 0}
 pre.macro{background:#0b0a09;border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:13px ui-monospace,monospace;white-space:pre-wrap;color:#e8dcc4;margin:6px 0}
 .copy{float:right;background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:6px;font:12px system-ui;padding:2px 8px;cursor:pointer}
 .tab.gen{font-style:italic}
+.det{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.det li{display:grid;grid-template-columns:62px 1fr auto;gap:10px;align-items:baseline;padding:3px 6px;border-radius:5px}
+.det li:nth-child(odd){background:#ffffff08}
+.det .dl{color:var(--c,var(--gold2));font:600 13px ui-monospace,monospace}
+.det .dt{color:var(--ink);font-weight:600}
+.det .dr{color:var(--muted);font:13px ui-monospace,monospace}
 footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px system-ui,sans-serif;border-top:1px solid var(--line)}
 @media (max-width:600px){h1{font-size:1.6rem}.tab{padding:8px 12px;font-size:1rem}td.lv{white-space:normal}}
 </style>
@@ -217,7 +223,7 @@ function pintar(){
       <button aria-pressed="${state.modo==="pve"}" onclick="ir(null,null,'pve')">Leveo PvE</button>
       <button aria-pressed="${state.modo==="pvp"}" onclick="ir(null,null,'pvp')">Leveo PvP de mundo</button></div>
     <h3>${esc(L.titulo)} <span class="pill">${esc(L.puntos_final)}</span></h3>
-    <p class="small">${esc(L.idea)}</p>`+tabla(["Nivel","Talentos, en orden"],L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td><div class="t">${tx(t.talentos)}</div>${t.por_que?`<div class="why">${tx(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`))+
+    <p class="small">${esc(L.idea)}</p>`+tabla(["Nivel","Talentos, en orden"],L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td>${t.detalle?`<ul class="det">${t.detalle.map(d=>`<li><span class="dl">${esc(d.niveles)}</span><span class="dt">${tx(d.talento)}</span><span class="dr">${esc(d.rango)}${d.codex?" ✱":""}</span></li>`).join("")}</ul>`:`<div class="t">${tx(t.talentos)}</div>`}${t.por_que?`<div class="why">${tx(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`))+
     `<p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}). ${esc(c.nombres_talentos)}</p>`;
   }else if(s==="pve60"){
     h+=`<h3>Builds de nivel 60 por especialización</h3><div class="grid">${c.pve60.map(tarjeta).join("")}</div>`;

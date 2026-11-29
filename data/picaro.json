@@ -7,80 +7,436 @@
   "nombres_talentos": "Árboles en orden Asesinato / Combate / Sutileza. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
-      "titulo": "Combate — matar, esquivar y seguir",
-      "puntos_final": "14 / 37 / 0",
-      "idea": "Matar más rápido, esquivar más golpes y volver antes a la siguiente pelea.",
+      "titulo": "Combate — leveo (Method)",
+      "puntos_final": "16 / 35 / 0",
+      "idea": "Remorseless Attacks, Precision y Riposte pronto; Blade Flurry a 32, Hack and Slash a 36-40 y Adrenaline Rush a 42.",
+      "fuente": "Method (3 nov) vía Timesaver, árboles comprobados el 13 nov",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Remorseless Attacks 2/2 → Lightning Reflexes 5/5 → Endurance (empezar)",
-          "por_que": "Remorseless Attacks da crítico tras matar; Lightning Reflexes, esquiva.",
-          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+          "talentos": "Remorseless Attacks 1→2 · Efficient Strikes 1→2 · Coup de Grace 1→3 · Deflection 1→3",
+          "detalle": [
+            {
+              "niveles": "10-11",
+              "talento": "Remorseless Attacks",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "12-13",
+              "talento": "Efficient Strikes",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "14-16",
+              "talento": "Coup de Grace",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Deflection",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Flash of Steel 5/5 → Endurance 2/2",
-          "por_que": "Más daño y Sprint/Evasion más a menudo.",
-          "nota": "Misión de 20: venenos. No te la saltes."
+          "talentos": "Precision 1→2 · Riposte 1 · Precision 3 · Endurance 1→2 · Lightning Reflexes 1 · Flawless Execution 1 · Aggression 1→2",
+          "detalle": [
+            {
+              "niveles": "20-21",
+              "talento": "Precision",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "22",
+              "talento": "Riposte",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "23",
+              "talento": "Precision",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "24-25",
+              "talento": "Endurance",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "26",
+              "talento": "Lightning Reflexes",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "27",
+              "talento": "Flawless Execution",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "28-29",
+              "talento": "Aggression",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Completar Combate (talentos de daño con arma)",
+          "talentos": "Aggression 3 · Weapon Expertise 1 · Blade Flurry 1 · Weapon Expertise 2 · Dual Wield Specialization 1→2 · Hack and Slash 1→4",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Aggression",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "31",
+              "talento": "Weapon Expertise",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "32",
+              "talento": "Blade Flurry",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "33",
+              "talento": "Weapon Expertise",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "34-35",
+              "talento": "Dual Wield Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "36-39",
+              "talento": "Hack and Slash",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Adrenaline Rush (31 pt) → completar Combate hasta 37",
-          "por_que": "Adrenaline Rush es tu ráfaga y tu botón de salir de un mal pull.",
+          "talentos": "Hack and Slash 5 · Flash of Steel 1 · Adrenaline Rush 1 · Malice 1→3 · Improved Slice and Dice 1→3 · Ruthlessness 1",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Hack and Slash",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "41",
+              "talento": "Flash of Steel",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "42",
+              "talento": "Adrenaline Rush",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "43-45",
+              "talento": "Malice",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "46-48",
+              "talento": "Improved Slice and Dice",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "49",
+              "talento": "Ruthlessness",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Vigor 2/2 (Asesinato) y completar Asesinato hasta 14",
-          "por_que": "Más energía máxima.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Ruthlessness 2 · Malice 4→5 · Lethality 1→2 · Ruthlessness 3 · Cold Blood 1 · Flash of Steel 2→5",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Ruthlessness",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "51-52",
+              "talento": "Malice",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "53-54",
+              "talento": "Lethality",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "55",
+              "talento": "Ruthlessness",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "56",
+              "talento": "Cold Blood",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "57-60",
+              "talento": "Flash of Steel",
+              "rango": "2→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Combat Leveling, 24 nov)"
+      ]
     },
     "pvp": {
-      "titulo": "Sutileza de mundo abierto — abrir y controlar",
-      "puntos_final": "5 / 17 / 29",
-      "idea": "Abres desde sigilo con más puntos de combo y controlas toda la pelea; Vanish y Blind antes para reiniciar.",
+      "titulo": "Sutileza — PvP de mundo (Method)",
+      "puntos_final": "9 / 21 / 21",
+      "idea": "Opportunity e Improved Ambush para abrir fuerte, Camouflage e Initiative (más puntos de combo al abrir), Premeditation y Ghostly Strike, y Elusiveness (Vanish y Blind antes) a 32.",
+      "fuente": "Method (3 nov) vía Timesaver",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Malice 5/5 (Asesinato) → Improved Kick 2/2 (Combate)",
-          "por_que": "Malice: más crítico. Improved Kick silencia un momento: cortas curas y escapes.",
+          "talentos": "Remorseless Attacks 1→2 · Efficient Strikes 1→2 · Opportunity 1→5 · Improved Ambush 1",
+          "detalle": [
+            {
+              "niveles": "10-11",
+              "talento": "Remorseless Attacks",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "12-13",
+              "talento": "Efficient Strikes",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "14-18",
+              "talento": "Opportunity",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "19",
+              "talento": "Improved Ambush",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Initiative 3/3 → Heightened Senses 2/2",
-          "por_que": "Initiative añade puntos de combo a Ambush, Garrote y Cheap Shot: abres y ya puedes Kidney Shot.",
-          "nota": "Cambio respecto al PvE: a Sutileza desde el 20."
+          "talentos": "Improved Ambush 2→3 · Camouflage 1→2 · Initiative 1→3 · Premeditation 1 · Serrated Blades 1 · Ghostly Strike 1",
+          "detalle": [
+            {
+              "niveles": "20-21",
+              "talento": "Improved Ambush",
+              "rango": "2→3",
+              "codex": false
+            },
+            {
+              "niveles": "22-23",
+              "talento": "Camouflage",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "24-26",
+              "talento": "Initiative",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "27",
+              "talento": "Premeditation",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Serrated Blades",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Ghostly Strike",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Elusiveness 2/2 → Dirty Deeds 2/2",
-          "por_que": "Elusiveness reduce la reutilización de Vanish y Blind. Blind llega a 34.",
+          "talentos": "Serrated Blades 2→3 · Elusiveness 1→2 · Hemorrhage 1 · Coup de Grace 1→3 · Precision 1→2",
+          "detalle": [
+            {
+              "niveles": "30-31",
+              "talento": "Serrated Blades",
+              "rango": "2→3",
+              "codex": false
+            },
+            {
+              "niveles": "32-33",
+              "talento": "Elusiveness",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Hemorrhage",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "35-37",
+              "talento": "Coup de Grace",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "38-39",
+              "talento": "Precision",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Completar Sutileza hasta 29",
+          "talentos": "Precision 3 · Deflection 1→3 · Riposte 1 · Composure 1→2 · Endurance 1 · Flawless Execution 1 · Weapon Expertise 1",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Precision",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "41-43",
+              "talento": "Deflection",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "44",
+              "talento": "Riposte",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "45-46",
+              "talento": "Composure",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "47",
+              "talento": "Endurance",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "48",
+              "talento": "Flawless Execution",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "49",
+              "talento": "Weapon Expertise",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Sin verificar en juego."
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Completar Combate hasta 17",
+          "talentos": "Weapon Expertise 2 · Aggression 1→2 · Blade Flurry 1 · Malice 1→5 · Ruthlessness 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Weapon Expertise",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "51-52",
+              "talento": "Aggression",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "53",
+              "talento": "Blade Flurry",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "54-58",
+              "talento": "Malice",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Ruthlessness",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Build final de Rankedboost (Subtlety PvP)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Subtlety PvP) · Kargoz · Leprestore"
+      ]
     }
   },
   "pve60": [
@@ -200,6 +556,20 @@
       "autor": "Leprestore",
       "fecha": "2026-10-30",
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

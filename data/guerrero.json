@@ -7,80 +7,364 @@
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
-      "titulo": "Armas a dos manos — leveo en solitario",
-      "puntos_final": "31 / 20 / 0",
-      "idea": "Peleas cortas y poco tiempo muerto: arma a dos manos, sangrados y críticos que dan ira.",
+      "titulo": "Armas — leveo (Method)",
+      "puntos_final": "34 / 15 / 2",
+      "idea": "Rend y Overpower mejorados, Improved Tactical Mastery pronto, Deep Wounds y arma a dos manos; Mortal Strike a 40.",
+      "fuente": "Method (4 nov) vía Timesaver, árboles comprobados el 13 nov",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Heroic Strike 3/3 → Improved Rend 3/3 → Deep Wounds (empezar)",
-          "por_que": "Más daño con lo que usas desde el principio.",
-          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+          "talentos": "Improved Rend 1→3 · Deflection 1→2 · Improved Overpower 1→2 · Improved Tactical Mastery 1→3",
+          "detalle": [
+            {
+              "niveles": "10-12",
+              "talento": "Improved Rend",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "13-14",
+              "talento": "Deflection",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Improved Overpower",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Improved Tactical Mastery",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Deep Wounds 3/3 → Improved Overpower 2/2 → Weaponmaster 5/5",
-          "por_que": "Weaponmaster premia el arma a dos manos. Victory Rush (20) te cura entre peleas.",
+          "talentos": "Anger Management 1 · Deep Wounds 1→3 · Improved Charge 1 · Two-Handed Weapon Specialization 1→3 · Spearing Strike 1 · Improved Charge 2",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Anger Management",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-23",
+              "talento": "Deep Wounds",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "24",
+              "talento": "Improved Charge",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Two-Handed Weapon Specialization",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Spearing Strike",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Improved Charge",
+              "rango": "2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Blood Craze 3/3 → Lingering Rage 2/5 → Cruelty 5/5 (Furia)",
-          "por_que": "Blood Craze te regenera vida tras los críticos que recibes.",
-          "nota": "Misión de 30: Actitud rabiosa y el Whirlwind Axe."
+          "talentos": "Sweeping Strikes 1 · Bloodthrill 1→2 · Weaponmaster 1→2 · Improved Slam 1→2 · Weaponmaster 3→5",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Sweeping Strikes",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Bloodthrill",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33-34",
+              "talento": "Weaponmaster",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "35-36",
+              "talento": "Improved Slam",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "37-39",
+              "talento": "Weaponmaster",
+              "rango": "3→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Mortal Strike (31 pt) → Unbridled Wrath 5/5 (Furia)",
-          "por_que": "Mortal Strike es tu golpe principal desde aquí.",
+          "talentos": "Mortal Strike 1 · Cruelty 1→5 · Lingering Rage 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Mortal Strike",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Cruelty",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Lingering Rage",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Enrage 5/5 (Furia) hasta completar 20 en Furia",
-          "por_que": "Más daño tras recibir críticos.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Lingering Rage 5 · Enrage 1→5 · Deflection 3→5 · Improved Bloodrage 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Lingering Rage",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-55",
+              "talento": "Enrage",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "56-58",
+              "talento": "Deflection",
+              "rango": "3→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Improved Bloodrage",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Arms Leveling, 21 nov)"
+      ]
     },
     "pvp": {
-      "titulo": "Armas de mundo abierto — pegarse y no soltar",
-      "puntos_final": "31 / 20 / 0",
-      "idea": "Misma rama, pero priorizando lo que fija al rival: Improved Hamstring puede enraizar, y el cambio de actitud sin perder ira te da Intercept y Pummel a tiempo.",
+      "titulo": "Armas — PvP de mundo (mismo orden)",
+      "puntos_final": "34 / 15 / 2",
+      "idea": "El leveo de Method ya es el de PvP: Improved Tactical Mastery a 17-19 para cambiar de actitud sin perder ira, Sweeping Strikes a 30 y Mortal Strike a 40. A 60 pasa a la build Armas PvP (Improved Hamstring 3/3) de la pestaña PvP en BG.",
+      "fuente": "Method vía Timesaver · Rankedboost (Arms PvP)",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Rend 3/3 → Deep Wounds 3/3",
-          "por_que": "Sangrados que siguen pegando mientras el otro huye.",
+          "talentos": "Improved Rend 1→3 · Deflection 1→2 · Improved Overpower 1→2 · Improved Tactical Mastery 1→3",
+          "detalle": [
+            {
+              "niveles": "10-12",
+              "talento": "Improved Rend",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "13-14",
+              "talento": "Deflection",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Improved Overpower",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Improved Tactical Mastery",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Improved Overpower 2/2 → Improved Tactical Mastery 3/3",
-          "por_que": "Cambiar de actitud sin perder ira es la clave del PvP de guerrero.",
-          "nota": "Cambio respecto al PvE: Tactical Mastery en vez de Weaponmaster."
+          "talentos": "Anger Management 1 · Deep Wounds 1→3 · Improved Charge 1 · Two-Handed Weapon Specialization 1→3 · Spearing Strike 1 · Improved Charge 2",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Anger Management",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-23",
+              "talento": "Deep Wounds",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "24",
+              "talento": "Improved Charge",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Two-Handed Weapon Specialization",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Spearing Strike",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Improved Charge",
+              "rango": "2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Improved Hamstring 3/3 → Improved Slam 2/2 → Bloodthrill 2/2",
-          "por_que": "Improved Hamstring puede dejar al objetivo enraizado: ya no se te escapa.",
+          "talentos": "Sweeping Strikes 1 · Bloodthrill 1→2 · Weaponmaster 1→2 · Improved Slam 1→2 · Weaponmaster 3→5",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Sweeping Strikes",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Bloodthrill",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33-34",
+              "talento": "Weaponmaster",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "35-36",
+              "talento": "Improved Slam",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "37-39",
+              "talento": "Weaponmaster",
+              "rango": "3→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Mortal Strike → Lingering Rage 5/5",
-          "por_que": "Mortal Strike reduce la curación y las vendas del objetivo.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Mortal Strike 1 · Cruelty 1→5 · Lingering Rage 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Mortal Strike",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Cruelty",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Lingering Rage",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Furious Precision y completar Furia hasta 20",
+          "talentos": "Lingering Rage 5 · Enrage 1→5 · Deflection 3→5 · Improved Bloodrage 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Lingering Rage",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-55",
+              "talento": "Enrage",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "56-58",
+              "talento": "Deflection",
+              "rango": "3→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Improved Bloodrage",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Build final de Rankedboost (Arms PvP)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Arms PvP) · Kargoz"
+      ]
     }
   },
   "pve60": [
@@ -219,6 +503,20 @@
       "autor": "Leprestore",
       "fecha": "2026-10-30",
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

@@ -7,80 +7,370 @@
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague y Fear Ward (20), Divine Spirit (30) y Shadow Word: Death (32) de base.",
   "leveo": {
     "pve": {
-      "titulo": "Sombras — leveo cómodo y sin parar a beber",
+      "titulo": "Sombras — leveo (Maxroll)",
       "puntos_final": "17 / 0 / 34",
-      "idea": "Varita hasta 20, luego DoTs, y a 40 Forma de las Sombras. El objetivo es no parar entre bichos: Spirit Tap y Meditation te devuelven maná.",
+      "idea": "Shadow Focus y Spirit Tap para no parar a beber; Mind Flay a 20, Vampiric Embrace a 25 y Shadowform a 40.",
+      "fuente": "Maxroll (4 nov) vía Timesaver, árboles comprobados el 13 nov",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Wand Specialization (10-11) → Spirit Tap 5/5 (12-16) → Twilight Focus 3/3",
-          "por_que": "La varita es tu daño hasta los 20 y Spirit Tap regenera maná tras cada muerte. Twilight Focus evita que te retrasen el lanzamiento cuando te pegan.",
-          "nota": "Si vas en grupo, Silent Resolve en vez de Twilight Focus (menos amenaza)."
-        },
-        {
-          "niveles": "20-29",
-          "talentos": "Blackout 5/5 → Improved Mind Blast 5/5",
-          "por_que": "Blackout aturde al azar con tus hechizos de Sombras; Improved Mind Blast lo tienes más a menudo.",
+          "talentos": "Shadow Focus 1→3 · Spirit Tap 1→5 · Improved Shadow Word: Pain 1→2",
+          "detalle": [
+            {
+              "niveles": "10-12",
+              "talento": "Shadow Focus",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "13-17",
+              "talento": "Spirit Tap",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "18-19",
+              "talento": "Improved Shadow Word: Pain",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
+          "niveles": "20-29",
+          "talentos": "Mind Flay 1 · Improved Mind Flay 1→2 · Shadow Reach 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→3 · Dark Inspiration 1",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Mind Flay",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-22",
+              "talento": "Improved Mind Flay",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "23-24",
+              "talento": "Shadow Reach",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Vampiric Embrace",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Shadow Weaving",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Dark Inspiration",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Vampiric Embrace (25) cura menos al grupo desde el 16 nov; en solitario no cambia."
+        },
+        {
           "niveles": "30-39",
-          "talentos": "Darkness 5/5 → Shadow Weaving 3/3 → Vampiric Embrace",
-          "por_que": "Más daño de Sombras y vida gratis.",
-          "nota": "Vampiric Embrace cura menos al grupo desde el 16 nov, pero en solitario no cambia."
+          "talentos": "Dark Inspiration 2 · Devouring Contagion 1→2 · Dark Inspiration 3 · Silence 1 · Darkness 1→5",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Dark Inspiration",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Devouring Contagion",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33",
+              "talento": "Dark Inspiration",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Silence",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "35-39",
+              "talento": "Darkness",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Shadowform → Devouring Contagion 2/2",
-          "por_que": "Forma de las Sombras es el gran salto de poder: dejas de vivir de la varita.",
+          "talentos": "Shadowform 1 · Wand Specialization 1→2 · Twin Disciplines 1→5 · Mental Strength 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Shadowform",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-42",
+              "talento": "Wand Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "43-47",
+              "talento": "Twin Disciplines",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "48-49",
+              "talento": "Mental Strength",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Meditation 3/3 (Disciplina) y completar Disciplina hasta 17",
-          "por_que": "Regeneras maná lanzando hechizos.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Mental Strength 3 · Inner Focus 1 · Meditation 1→3 · Mental Agility 1→3 · Dark Inspiration 4→5 · Shadow Focus 4",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Mental Strength",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "51",
+              "talento": "Inner Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-54",
+              "talento": "Meditation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "55-57",
+              "talento": "Mental Agility",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "58-59",
+              "talento": "Dark Inspiration",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "60",
+              "talento": "Shadow Focus",
+              "rango": "4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Shadow Leveling, 21 nov) · Icy Veins (Discipline Priest Leveling, 16 oct) · Mobalytics"
+      ]
     },
     "pvp": {
-      "titulo": "Disciplina de mundo abierto — aguantar y ganar",
-      "puntos_final": "33 / 0 / 18",
-      "idea": "Escudos, Penance y aturdimientos de Blackout. Ganas por desgaste: el otro se queda sin recursos antes que tú.",
+      "titulo": "Disciplina — PvP y curar (Maxroll)",
+      "puntos_final": "36 / 15 / 0",
+      "idea": "Escudos, Penance (30), Renewed Hope y Divine Aegis; Power Infusion a 40. Aguantas cualquier pelea larga y curas mazmorras sin cambiar de talentos.",
+      "fuente": "Maxroll (4 nov) vía Timesaver",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Wand Specialization → Spirit Tap 5/5 → Silent Resolve 3/3",
-          "por_que": "Silent Resolve hace que te interrumpan menos los lanzamientos contra jugadores.",
-          "nota": "Igual que el PvE hasta aquí, salvo Silent Resolve."
+          "talentos": "Wand Specialization 1→2 · Twin Disciplines 1→3 · Holy Precision 1 · Twin Disciplines 4→5 · Mental Strength 1→2",
+          "detalle": [
+            {
+              "niveles": "10-11",
+              "talento": "Wand Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "12-14",
+              "talento": "Twin Disciplines",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "15",
+              "talento": "Holy Precision",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "16-17",
+              "talento": "Twin Disciplines",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "18-19",
+              "talento": "Mental Strength",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin Spirit Tap: subes más lento en solitario que con Sombras, a cambio de aguantar más."
         },
         {
           "niveles": "20-29",
-          "talentos": "Blackout 5/5 → Improved Mind Blast 5/5",
-          "por_que": "Los stuns de Blackout ganan peleas de nivel bajo.",
+          "talentos": "Inner Focus 1 · Meditation 1→3 · Improved Power Word: Shield 1→3 · Soul Warding 1 · Mental Agility 1→2",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Inner Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-23",
+              "talento": "Meditation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "24-26",
+              "talento": "Improved Power Word: Shield",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "27",
+              "talento": "Soul Warding",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "28-29",
+              "talento": "Mental Agility",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Penance (30) → Renewed Hope (31) → Divine Aegis (35) → Martyrdom 2/2 → Improved Psychic Scream 2/2",
-          "por_que": "Penance cura o pega instantáneo; Renewed Hope abarata y adelanta los escudos; Martyrdom reduce el control sobre ti; Psychic Scream más corto de reutilización.",
-          "nota": "Hitos de Icy Veins. Cambio respecto al PvE: aquí ya vas a Disciplina."
+          "talentos": "Penance 1 · Renewed Hope 1→5 · Divine Aegis 1→3 · Mental Agility 3",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Penance",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31-35",
+              "talento": "Renewed Hope",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "36-38",
+              "talento": "Divine Aegis",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "39",
+              "talento": "Mental Agility",
+              "rango": "3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Power Infusion (40) → Shadow Reach",
-          "por_que": "Power Infusion es tu ráfaga para ganar el 1 contra 1.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Power Infusion 1 · Holy Specialization 1→5 · Divine Fury 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Power Infusion",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-45",
+              "talento": "Holy Specialization",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Divine Fury",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Completar Disciplina hasta 33 y Sombras hasta 18",
+          "talentos": "Divine Fury 5 · Twilight Focus 1→3 · Power in Light 1→5 · Improved Renew 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Divine Fury",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51-53",
+              "talento": "Twilight Focus",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "54-58",
+              "talento": "Power in Light",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Improved Renew",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Build final de Rankedboost (Discipline PvP)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Discipline PvP) · Icy Veins (hitos) · Leprestore"
+      ]
     }
   },
   "pve60": [
@@ -276,6 +566,20 @@
       "autor": "Leprestore",
       "fecha": "2026-10-30",
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
     }
   ],

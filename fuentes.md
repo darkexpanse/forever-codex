@@ -31,6 +31,9 @@ Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top
 - Method: https://www.method.gg/wow-forever/
 - Skill Capped (PvP): https://www.skill-capped.com/wowarticles/forever/guides/
 - Rankedboost (builds con versión del juego): https://rankedboost.com/world-of-warcraft/forever/
+- Timesaver (orden de talentos 10-60 punto a punto): https://timesaver.gg/tools/wow-forever/talent-calculator/
+- Kami Labs (27 builds de leveo con orden): https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/
+- Maxroll (guías de leveo de Forever que usa Timesaver)
 
 ## Comunidad (para lo exótico; marcar «sin confirmar»)
 - Reddit: r/classicwow y los subreddits de Forever

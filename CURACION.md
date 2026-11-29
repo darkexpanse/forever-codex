@@ -39,6 +39,13 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - `data/glosario.json` tiene los nombres en castellano (`en`, `es`, `verificado`). En cada revisión completa, comprueba contra es.wowhead.com (sección Forever o Classic) los que estén en `verificado: false`, márcalos `true` o corrígelos, y añade los talentos y hechizos nuevos que aparezcan en la guía.
 - Para añadir una clase: crea `data/<clase>.json` con el mismo esquema y añádela a `meta.json → clases`.
 
+## Orden de leveo punto a punto
+
+- `leveo.pve` y `leveo.pvp` de cada clase llevan `tramos` con `detalle` (nivel o rango de niveles, talento, rango acumulado). Fuente principal: la calculadora de Timesaver (https://timesaver.gg/tools/wow-forever/talent-calculator/<clase>/<spec>), que publica el orden 10-60 de Maxroll, Method e Icy Veins comprobado contra los árboles del juego. Cruza con Kami Labs (orden de Mobalytics) y con Method.
+- Si una fuente cambia el orden, regenera los `detalle` completos (51 puntos, 10 por tramo y 11 en 50-60) y comprueba que el reparto final por árbol coincide con `puntos_final`.
+- Lo que añada Codex (por ejemplo, un punto que la fuente no lista) va con `"codex": true` y se explica en la `nota` del tramo.
+- Mago: Timesaver no publica orden por niveles; se usa el reparto por tramos de Kami Labs. Sustitúyelo por el orden punto a punto en cuanto alguna fuente lo publique.
+
 ## Secciones que hay que mantener vivas
 
 - **Enfrentamientos:** ahora son una síntesis de Codex. Sustitúyelos por lo que publiquen creadores de PvP y guías (Skill Capped, Kargoz, streamers de PvP de mundo) en cuanto haya material de nivel 60.

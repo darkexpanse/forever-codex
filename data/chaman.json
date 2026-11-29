@@ -7,80 +7,364 @@
   "nombres_talentos": "Árboles en orden Elemental / Mejora / Restauración. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
-      "titulo": "Mejora — cuerpo a cuerpo sin parar",
-      "puntos_final": "0 / 43 / 8",
-      "idea": "Stormstrike te regenera maná mientras lanzas y se reinicia cuando esquivas o detienes. Anticipation, Spirit Weapons y Toughness sostienen el juego a melé.",
+      "titulo": "Mejora — leveo (Maxroll)",
+      "puntos_final": "18 / 25 / 8",
+      "idea": "Thundering Strikes y Mental Dexterity primero, Stormstrike a 25, Flurry y Improved Stormstrike, y luego daño elemental (Concussion, Elemental Devastation).",
+      "fuente": "Maxroll (4 nov) vía Timesaver",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Toughness → Anticipation (Mejora)",
-          "por_que": "Aguantar más a melé desde el principio.",
-          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost. Misión de 10: tótem de fuego."
+          "talentos": "Thundering Strikes 1→5 · Mental Dexterity 1→3 · Improved Lightning Shield 1→2",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Thundering Strikes",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-17",
+              "talento": "Mental Dexterity",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "18-19",
+              "talento": "Improved Lightning Shield",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Spirit Weapons → Mindfulness 3/3",
+          "talentos": "Elemental Weapons 1→3 · Shamanistic Focus 1 · Anticipation 1 · Stormstrike 1 · Improved Ghost Wolf 1→2 · Flurry 1→2",
+          "detalle": [
+            {
+              "niveles": "20-22",
+              "talento": "Elemental Weapons",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "23",
+              "talento": "Shamanistic Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "24",
+              "talento": "Anticipation",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Stormstrike",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-27",
+              "talento": "Improved Ghost Wolf",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "28-29",
+              "talento": "Flurry",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Misión de 20: tótem de agua."
+          "nota": "El 10 nov Stormstrike pasó a 100 % de daño de arma y 8 s de reutilización, y Mental Dexterity a 33/66/100 %."
         },
         {
           "niveles": "30-39",
-          "talentos": "Hacia Stormstrike → Improved Stormstrike 2/2",
-          "por_que": "Stormstrike es tu golpe principal y tu fuente de maná.",
-          "nota": "Misión de 30: tótem de aire y el arma Rage of the Storm."
-        },
-        {
-          "niveles": "40-49",
-          "talentos": "Rage of the Farseer (talento final de Mejora)",
-          "por_que": "",
-          "nota": "Sin verificar en juego (40+)."
-        },
-        {
-          "niveles": "50-60",
-          "talentos": "Completar Mejora hasta 43 y Restauración hasta 8",
-          "por_que": "",
-          "nota": "Sin verificar en juego."
-        }
-      ],
-      "fuente": "Rankedboost (Enhancement Leveling, 21 nov)"
-    },
-    "pvp": {
-      "titulo": "Elemental de mundo abierto — rayos y raíces",
-      "puntos_final": "31 / 20 / 0",
-      "idea": "Más alcance, lanzamientos que no te cortan y Earthbound: el tótem de Earthbind enraíza a los que están cerca.",
-      "tramos": [
-        {
-          "niveles": "10-19",
-          "talentos": "Talentos de daño de Elemental",
-          "por_que": "Ráfaga a distancia desde el principio.",
-          "nota": "Sin orden publicado: sigue la build final de Rankedboost (Elemental PvP)."
-        },
-        {
-          "niveles": "20-29",
-          "talentos": "Elemental Warding → Earthbound",
-          "por_que": "Earthbound: tu Earthbind Totem enraíza. Nadie te alcanza.",
-          "nota": "Cambio respecto al PvE: a distancia en vez de melé."
-        },
-        {
-          "niveles": "30-39",
-          "talentos": "Toughness 3/5 (Mejora) → alcance y protección de lanzamientos",
+          "talentos": "Improved Stormstrike 1→2 · Mental Quickness 1→2 · Spirit Weapons 1 · Concussion 1→5",
+          "detalle": [
+            {
+              "niveles": "30-31",
+              "talento": "Improved Stormstrike",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "32-33",
+              "talento": "Mental Quickness",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Spirit Weapons",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "35-39",
+              "talento": "Concussion",
+              "rango": "1→5",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Lightning Mastery (31 pt)",
-          "por_que": "Lanzamientos de rayo más rápidos.",
-          "nota": "Sin verificar en juego."
+          "talentos": "Elemental Devastation 1→3 · Call of Flame 1→3 · Elemental Focus 1 · Convection 1→3",
+          "detalle": [
+            {
+              "niveles": "40-42",
+              "talento": "Elemental Devastation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "43-45",
+              "talento": "Call of Flame",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "46",
+              "talento": "Elemental Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "47-49",
+              "talento": "Convection",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
         },
         {
           "niveles": "50-60",
-          "talentos": "Completar Mejora hasta 20",
+          "talentos": "Trial by Fire 1→2 · Earthbound 1 · Tidal Focus 1→5 · Mindfulness 1→3",
+          "detalle": [
+            {
+              "niveles": "50-51",
+              "talento": "Trial by Fire",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "52",
+              "talento": "Earthbound",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "53-57",
+              "talento": "Tidal Focus",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "58-60",
+              "talento": "Mindfulness",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Build final de Rankedboost (Elemental PvP)."
+          "nota": ""
         }
-      ],
-      "fuente": "Rankedboost (Elemental PvP) · Leprestore"
+      ]
+    },
+    "pvp": {
+      "titulo": "Elemental — PvP de mundo (Maxroll)",
+      "puntos_final": "33 / 7 / 11",
+      "idea": "Ráfaga a distancia: Concussion, Call of Flame, Eye of the Storm, Earthbound a 39 (tu Earthbind Totem enraíza), Lightning Overload y Lightning Mastery a 51.",
+      "fuente": "Maxroll (4 nov) vía Timesaver",
+      "tramos": [
+        {
+          "niveles": "10-19",
+          "talentos": "Tidal Focus 1→5 · Mindfulness 1→3 · Improved Healing Wave 1→2",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Tidal Focus",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-17",
+              "talento": "Mindfulness",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "18-19",
+              "talento": "Improved Healing Wave",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Water Shield 1 · Concussion 1→5 · Elemental Alacrity 1→3 · Call of Flame 1",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Water Shield",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-25",
+              "talento": "Concussion",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Elemental Alacrity",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Call of Flame",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Call of Flame 2 · Elemental Focus 1 · Call of Flame 3 · Convection 1→3 · Eye of the Storm 1→3 · Earthbound 1",
+          "detalle": [
+            {
+              "niveles": "30",
+              "talento": "Call of Flame",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "31",
+              "talento": "Elemental Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "32",
+              "talento": "Call of Flame",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "33-35",
+              "talento": "Convection",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "36-38",
+              "talento": "Eye of the Storm",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "39",
+              "talento": "Earthbound",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Convection 4 · Call of Thunder 1 · Lightning Overload 1→3 · Convection 5 · Elemental Fury 1→4",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Convection",
+              "rango": "4",
+              "codex": false
+            },
+            {
+              "niveles": "41",
+              "talento": "Call of Thunder",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "42-44",
+              "talento": "Lightning Overload",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "45",
+              "talento": "Convection",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "46-49",
+              "talento": "Elemental Fury",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Elemental Fury 5 · Lightning Mastery 1 · Trial by Fire 1→2 · Thundering Strikes 1→5 · Ancestral Knowledge 1→2",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Elemental Fury",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "51",
+              "talento": "Lightning Mastery",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-53",
+              "talento": "Trial by Fire",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "54-58",
+              "talento": "Thundering Strikes",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Ancestral Knowledge",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": ""
+        }
+      ]
     }
   },
   "pve60": [
@@ -202,6 +486,20 @@
       "fecha": "2026-11-13",
       "url": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
       "tipo": "oficial"
+    },
+    {
+      "titulo": "Talent calculator con orden de leveo punto a punto (Maxroll, Method, Icy Veins)",
+      "autor": "Timesaver",
+      "fecha": "2026-11-13",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "27 builds de leveo 10-60 con orden",
+      "autor": "Kami Labs",
+      "fecha": "2026-11-12",
+      "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
