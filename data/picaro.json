@@ -11,11 +11,36 @@
       "puntos_final": "14 / 37 / 0",
       "idea": "Matar más rápido, esquivar más golpes y volver antes a la siguiente pelea.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Remorseless Attacks 2/2 → Lightning Reflexes 5/5 → Endurance (empezar)", "por_que": "Remorseless Attacks da crítico tras matar; Lightning Reflexes, esquiva.", "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."},
-        {"niveles": "20-29", "talentos": "Flash of Steel 5/5 → Endurance 2/2", "por_que": "Más daño y Sprint/Evasion más a menudo.", "nota": "Misión de 20: venenos. No te la saltes."},
-        {"niveles": "30-39", "talentos": "Completar Combate (talentos de daño con arma)", "por_que": "", "nota": ""},
-        {"niveles": "40-49", "talentos": "Adrenaline Rush (31 pt) → completar Combate hasta 37", "por_que": "Adrenaline Rush es tu ráfaga y tu botón de salir de un mal pull.", "nota": "Sin verificar en juego (40+)."},
-        {"niveles": "50-60", "talentos": "Vigor 2/2 (Asesinato) y completar Asesinato hasta 14", "por_que": "Más energía máxima.", "nota": "Sin verificar en juego."}
+        {
+          "niveles": "10-19",
+          "talentos": "Remorseless Attacks 2/2 → Lightning Reflexes 5/5 → Endurance (empezar)",
+          "por_que": "Remorseless Attacks da crítico tras matar; Lightning Reflexes, esquiva.",
+          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Flash of Steel 5/5 → Endurance 2/2",
+          "por_que": "Más daño y Sprint/Evasion más a menudo.",
+          "nota": "Misión de 20: venenos. No te la saltes."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Completar Combate (talentos de daño con arma)",
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Adrenaline Rush (31 pt) → completar Combate hasta 37",
+          "por_que": "Adrenaline Rush es tu ráfaga y tu botón de salir de un mal pull.",
+          "nota": "Sin verificar en juego (40+)."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Vigor 2/2 (Asesinato) y completar Asesinato hasta 14",
+          "por_que": "Más energía máxima.",
+          "nota": "Sin verificar en juego."
+        }
       ],
       "fuente": "Rankedboost (Combat Leveling, 24 nov)"
     },
@@ -24,31 +49,88 @@
       "puntos_final": "5 / 17 / 29",
       "idea": "Abres desde sigilo con más puntos de combo y controlas toda la pelea; Vanish y Blind antes para reiniciar.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Malice 5/5 (Asesinato) → Improved Kick 2/2 (Combate)", "por_que": "Malice: más crítico. Improved Kick silencia un momento: cortas curas y escapes.", "nota": ""},
-        {"niveles": "20-29", "talentos": "Initiative 3/3 → Heightened Senses 2/2", "por_que": "Initiative añade puntos de combo a Ambush, Garrote y Cheap Shot: abres y ya puedes Kidney Shot.", "nota": "Cambio respecto al PvE: a Sutileza desde el 20."},
-        {"niveles": "30-39", "talentos": "Elusiveness 2/2 → Dirty Deeds 2/2", "por_que": "Elusiveness reduce la reutilización de Vanish y Blind. Blind llega a 34.", "nota": ""},
-        {"niveles": "40-49", "talentos": "Completar Sutileza hasta 29", "por_que": "", "nota": "Sin verificar en juego."},
-        {"niveles": "50-60", "talentos": "Completar Combate hasta 17", "por_que": "", "nota": "Build final de Rankedboost (Subtlety PvP)."}
+        {
+          "niveles": "10-19",
+          "talentos": "Malice 5/5 (Asesinato) → Improved Kick 2/2 (Combate)",
+          "por_que": "Malice: más crítico. Improved Kick silencia un momento: cortas curas y escapes.",
+          "nota": ""
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Initiative 3/3 → Heightened Senses 2/2",
+          "por_que": "Initiative añade puntos de combo a Ambush, Garrote y Cheap Shot: abres y ya puedes Kidney Shot.",
+          "nota": "Cambio respecto al PvE: a Sutileza desde el 20."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Elusiveness 2/2 → Dirty Deeds 2/2",
+          "por_que": "Elusiveness reduce la reutilización de Vanish y Blind. Blind llega a 34.",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Completar Sutileza hasta 29",
+          "por_que": "",
+          "nota": "Sin verificar en juego."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar Combate hasta 17",
+          "por_que": "",
+          "nota": "Build final de Rankedboost (Subtlety PvP)."
+        }
       ],
       "fuente": "Rankedboost (Subtlety PvP) · Kargoz · Leprestore"
     }
   },
   "pve60": [
-    {"spec": "Asesinato", "rol": "DPS cuerpo a cuerpo (venenos)", "puntos": "36 / 13 / 2", "clave": "Mutilate, Endurance 1/2, Opportunity 2/5, Malice, Vile Poisons, Seal Fate", "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos.", "fuente": "Rankedboost"},
-    {"spec": "Combate", "rol": "DPS cuerpo a cuerpo (armas)", "puntos": "16 / 35 / 0", "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2", "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto.", "fuente": "Rankedboost"}
+    {
+      "spec": "Asesinato",
+      "rol": "DPS cuerpo a cuerpo (venenos)",
+      "puntos": "36 / 13 / 2",
+      "clave": "Mutilate, Endurance 1/2, Opportunity 2/5, Malice, Vile Poisons, Seal Fate",
+      "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Combate",
+      "rol": "DPS cuerpo a cuerpo (armas)",
+      "puntos": "16 / 35 / 0",
+      "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2",
+      "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto.",
+      "fuente": "Rankedboost"
+    }
   ],
   "pvp_bg": {
     "resumen": "Kargoz: Sutileza > Asesinato > Combate. Asesinato es la incógnita según cómo quede a 60.",
     "builds": [
-      {"nombre": "Sutileza PvP", "puntos": "5 / 17 / 29", "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2", "por_que": "Abrir desde sigilo y controlar el duelo.", "fuente": "Rankedboost"},
-      {"nombre": "Sutileza (Kargoz)", "puntos": "Sutileza", "clave": "Cheap Shot, Kidney Shot, Gouge, Blind, Improved Sap, Preparation, Ghostly Strike, Hemorrhage", "por_que": "El kit de control más completo para PvP organizado.", "fuente": "Kargoz (Mobalytics, 13 oct)"}
+      {
+        "nombre": "Sutileza PvP",
+        "puntos": "5 / 17 / 29",
+        "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
+        "por_que": "Abrir desde sigilo y controlar el duelo.",
+        "fuente": "Rankedboost"
+      },
+      {
+        "nombre": "Sutileza (Kargoz)",
+        "puntos": "Sutileza",
+        "clave": "Cheap Shot, Kidney Shot, Gouge, Blind, Improved Sap, Preparation, Ghostly Strike, Hemorrhage",
+        "por_que": "El kit de control más completo para PvP organizado.",
+        "fuente": "Kargoz (Mobalytics, 13 oct)"
+      }
     ],
     "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades (un equipo puede preferir otro sanador). Debilidades: sin temple ni Cloak of Shadows, sufre contra magia sostenida, DoTs y daño en área."
   },
   "pvp_mundo": {
     "resumen": "A en mundo abierto: abres desde sigilo, te vas con Vanish y sacas partido del terreno y la información.",
     "builds": [
-      {"nombre": "Sutileza PvP", "puntos": "5 / 17 / 29", "clave": "La build Sutileza PvP", "por_que": "Eliges cada pelea y sales de las malas.", "fuente": "Rankedboost · Leprestore"}
+      {
+        "nombre": "Sutileza PvP",
+        "puntos": "5 / 17 / 29",
+        "clave": "La build Sutileza PvP",
+        "por_que": "Eliges cada pelea y sales de las malas.",
+        "fuente": "Rankedboost · Leprestore"
+      }
     ],
     "consejos": [
       "No abras sin tener Vanish listo.",
@@ -57,9 +139,18 @@
     ]
   },
   "instructor": [
-    {"nivel": "20", "que": "Misión de clase: venenos (la cadena acaba en una zona élite de nivel 24)."},
-    {"nivel": "23", "que": "Cadena de espía que termina con el Ruby-Adorned Blade."},
-    {"nivel": "34", "que": "Blind."}
+    {
+      "nivel": "20",
+      "que": "Misión de clase: venenos (la cadena acaba en una zona élite de nivel 24)."
+    },
+    {
+      "nivel": "23",
+      "que": "Cadena de espía que termina con el Ruby-Adorned Blade."
+    },
+    {
+      "nivel": "34",
+      "que": "Blind."
+    }
   ],
   "equipo": {
     "stats": "Agilidad, Golpe y crítico. Asesinato: Golpe para que entren los venenos.",
@@ -67,13 +158,111 @@
     "notas": "Equipo de 60 aún oculto en el juego."
   },
   "exoticos": [
-    {"nombre": "Ruby-Adorned Blade", "que": "Arma de la cadena de espía del pícaro.", "como": "Misión de clase de nivel 23.", "confianza": "Confirmado", "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/"},
-    {"nombre": "Imbue Ice Knife (con mago)", "que": "Dagas con probabilidad de congelar al golpear.", "como": "Origen no publicado todavía.", "confianza": "Sin confirmar", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"}
+    {
+      "nombre": "Ruby-Adorned Blade",
+      "que": "Arma de la cadena de espía del pícaro.",
+      "como": "Misión de clase de nivel 23.",
+      "confianza": "Confirmado",
+      "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/"
+    },
+    {
+      "nombre": "Imbue Ice Knife (con mago)",
+      "que": "Dagas con probabilidad de congelar al golpear.",
+      "como": "Origen no publicado todavía.",
+      "confianza": "Sin confirmar",
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+    }
   ],
   "fuentes": [
-    {"titulo": "Rogue builds (4 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-24", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/", "tipo": "guia"},
-    {"titulo": "Class Quests Guide", "autor": "Conquest Capped", "fecha": "2026-11-10", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/", "tipo": "guia"},
-    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
-    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
-  ]
+    {
+      "titulo": "Rogue builds (4 builds, build 1.60.1.71139)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-24",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Class Quests Guide",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-10",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Deep Dive",
+      "autor": "Kargoz (Mobalytics)",
+      "fecha": "2026-10-13",
+      "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "PvP tier list",
+      "autor": "Leprestore",
+      "fecha": "2026-10-30",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    }
+  ],
+  "enfrentamientos": {
+    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "huida": "Vanish, Sprint, Evasion, Blind, Gouge",
+    "vs": [
+      {
+        "contra": "Druida",
+        "plan": "Sap si está en forma de viaje parado; abre con Cheap Shot y no le dejes cambiar de forma (Kick a sus curas)."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Abre cuando no tenga escudo. Kidney Shot y Kick a la cura; guarda Vanish para su Psychic Scream."
+      },
+      {
+        "contra": "Cazador",
+        "plan": "Rastrea su trampa antes de abrir y aléjate de la mascota. Si te ve antes, vete."
+      },
+      {
+        "contra": "Guerrero",
+        "plan": "Fácil si eres tú quien abre: Cheap Shot, Kidney Shot y Evasion si se te echa encima."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Abre cuando no tenga Ice Barrier. Kick a su Frostbolt o a su Polymorph, y Blind cuando haga Blink para que no vuelva a la carga."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Los DoTs te sacan del sigilo: no abras si te puede ver venir. Ve a por él, no a por la mascota."
+      },
+      {
+        "contra": "Paladín",
+        "plan": "No gastes los stuns en él si está solo: no vas a matarlo. Ve a por su compañero."
+      },
+      {
+        "contra": "Chamán",
+        "plan": "Kick a sus curas y Purge no te afecta mucho; pégate y que no tenga distancia."
+      },
+      {
+        "contra": "Pícaro",
+        "plan": "Gana quien ve primero al otro: Perception humana y detectar lo cambian todo."
+      }
+    ]
+  },
+  "macros": {
+    "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
+    "lista": [
+      {
+        "nombre": "Abrir según sigilo",
+        "texto": "#showtooltip\n/cast [stealth] Cheap Shot; Sinister Strike",
+        "para": "Una tecla para abrir y seguir."
+      },
+      {
+        "nombre": "Kick al foco",
+        "texto": "#showtooltip Kick\n/cast [@focus,exists,harm] Kick; Kick",
+        "para": "Cortar al sanador sin cambiar de objetivo."
+      },
+      {
+        "nombre": "Blind al foco",
+        "texto": "#showtooltip Blind\n/cast [@focus,exists,harm] Blind; Blind",
+        "para": "Cegar al segundo enemigo y seguir con el primero."
+      }
+    ]
+  }
 }

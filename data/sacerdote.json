@@ -5,18 +5,42 @@
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "razas": "Cada raza tiene 2 hechizos raciales exclusivos de sacerdote, como en Classic. Gnomo puede ser sacerdote por primera vez y Warcraft Tavern lo ve sorprendentemente fuerte.",
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague y Fear Ward (20), Divine Spirit (30) y Shadow Word: Death (32) de base.",
-
   "leveo": {
     "pve": {
       "titulo": "Sombras — leveo cómodo y sin parar a beber",
       "puntos_final": "17 / 0 / 34",
       "idea": "Varita hasta 20, luego DoTs, y a 40 Forma de las Sombras. El objetivo es no parar entre bichos: Spirit Tap y Meditation te devuelven maná.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Wand Specialization (10-11) → Spirit Tap 5/5 (12-16) → Twilight Focus 3/3", "por_que": "La varita es tu daño hasta los 20 y Spirit Tap regenera maná tras cada muerte. Twilight Focus evita que te retrasen el lanzamiento cuando te pegan.", "nota": "Si vas en grupo, Silent Resolve en vez de Twilight Focus (menos amenaza)."},
-        {"niveles": "20-29", "talentos": "Blackout 5/5 → Improved Mind Blast 5/5", "por_que": "Blackout aturde al azar con tus hechizos de Sombras; Improved Mind Blast lo tienes más a menudo.", "nota": ""},
-        {"niveles": "30-39", "talentos": "Darkness 5/5 → Shadow Weaving 3/3 → Vampiric Embrace", "por_que": "Más daño de Sombras y vida gratis.", "nota": "Vampiric Embrace cura menos al grupo desde el 16 nov, pero en solitario no cambia."},
-        {"niveles": "40-49", "talentos": "Shadowform → Devouring Contagion 2/2", "por_que": "Forma de las Sombras es el gran salto de poder: dejas de vivir de la varita.", "nota": "Sin verificar en juego (40+)."},
-        {"niveles": "50-60", "talentos": "Meditation 3/3 (Disciplina) y completar Disciplina hasta 17", "por_que": "Regeneras maná lanzando hechizos.", "nota": "Sin verificar en juego."}
+        {
+          "niveles": "10-19",
+          "talentos": "Wand Specialization (10-11) → Spirit Tap 5/5 (12-16) → Twilight Focus 3/3",
+          "por_que": "La varita es tu daño hasta los 20 y Spirit Tap regenera maná tras cada muerte. Twilight Focus evita que te retrasen el lanzamiento cuando te pegan.",
+          "nota": "Si vas en grupo, Silent Resolve en vez de Twilight Focus (menos amenaza)."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Blackout 5/5 → Improved Mind Blast 5/5",
+          "por_que": "Blackout aturde al azar con tus hechizos de Sombras; Improved Mind Blast lo tienes más a menudo.",
+          "nota": ""
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Darkness 5/5 → Shadow Weaving 3/3 → Vampiric Embrace",
+          "por_que": "Más daño de Sombras y vida gratis.",
+          "nota": "Vampiric Embrace cura menos al grupo desde el 16 nov, pero en solitario no cambia."
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Shadowform → Devouring Contagion 2/2",
+          "por_que": "Forma de las Sombras es el gran salto de poder: dejas de vivir de la varita.",
+          "nota": "Sin verificar en juego (40+)."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Meditation 3/3 (Disciplina) y completar Disciplina hasta 17",
+          "por_que": "Regeneras maná lanzando hechizos.",
+          "nota": "Sin verificar en juego."
+        }
       ],
       "fuente": "Rankedboost (Shadow Leveling, 21 nov) · Icy Veins (Discipline Priest Leveling, 16 oct) · Mobalytics"
     },
@@ -25,37 +49,113 @@
       "puntos_final": "33 / 0 / 18",
       "idea": "Escudos, Penance y aturdimientos de Blackout. Ganas por desgaste: el otro se queda sin recursos antes que tú.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Wand Specialization → Spirit Tap 5/5 → Silent Resolve 3/3", "por_que": "Silent Resolve hace que te interrumpan menos los lanzamientos contra jugadores.", "nota": "Igual que el PvE hasta aquí, salvo Silent Resolve."},
-        {"niveles": "20-29", "talentos": "Blackout 5/5 → Improved Mind Blast 5/5", "por_que": "Los stuns de Blackout ganan peleas de nivel bajo.", "nota": ""},
-        {"niveles": "30-39", "talentos": "Penance (30) → Renewed Hope (31) → Divine Aegis (35) → Martyrdom 2/2 → Improved Psychic Scream 2/2", "por_que": "Penance cura o pega instantáneo; Renewed Hope abarata y adelanta los escudos; Martyrdom reduce el control sobre ti; Psychic Scream más corto de reutilización.", "nota": "Hitos de Icy Veins. Cambio respecto al PvE: aquí ya vas a Disciplina."},
-        {"niveles": "40-49", "talentos": "Power Infusion (40) → Shadow Reach", "por_que": "Power Infusion es tu ráfaga para ganar el 1 contra 1.", "nota": "Sin verificar en juego."},
-        {"niveles": "50-60", "talentos": "Completar Disciplina hasta 33 y Sombras hasta 18", "por_que": "", "nota": "Build final de Rankedboost (Discipline PvP)."}
+        {
+          "niveles": "10-19",
+          "talentos": "Wand Specialization → Spirit Tap 5/5 → Silent Resolve 3/3",
+          "por_que": "Silent Resolve hace que te interrumpan menos los lanzamientos contra jugadores.",
+          "nota": "Igual que el PvE hasta aquí, salvo Silent Resolve."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Blackout 5/5 → Improved Mind Blast 5/5",
+          "por_que": "Los stuns de Blackout ganan peleas de nivel bajo.",
+          "nota": ""
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Penance (30) → Renewed Hope (31) → Divine Aegis (35) → Martyrdom 2/2 → Improved Psychic Scream 2/2",
+          "por_que": "Penance cura o pega instantáneo; Renewed Hope abarata y adelanta los escudos; Martyrdom reduce el control sobre ti; Psychic Scream más corto de reutilización.",
+          "nota": "Hitos de Icy Veins. Cambio respecto al PvE: aquí ya vas a Disciplina."
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Power Infusion (40) → Shadow Reach",
+          "por_que": "Power Infusion es tu ráfaga para ganar el 1 contra 1.",
+          "nota": "Sin verificar en juego."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar Disciplina hasta 33 y Sombras hasta 18",
+          "por_que": "",
+          "nota": "Build final de Rankedboost (Discipline PvP)."
+        }
       ],
       "fuente": "Rankedboost (Discipline PvP) · Icy Veins (hitos) · Leprestore"
     }
   },
-
   "pve60": [
-    {"spec": "Disciplina", "rol": "Sanador (escudos)", "puntos": "31 / 20 / 0", "clave": "Power Infusion, Renewed Hope 5/5, Improved Power Word: Shield 3/3, Divine Aegis 3/3, Soul Warding, Holy Reach", "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros.", "fuente": "Rankedboost"},
-    {"spec": "Sagrado", "rol": "Sanador (reactivo)", "puntos": "18 / 33 / 0", "clave": "Spiritual Guidance 5/5, Spiritual Healing 3/3, Divine Fury 5/5, Improved Healing 3/3, Litany of Light 2/2, Prayer of Mending, Inner Focus, Spirit of Redemption", "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength.", "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34)"},
-    {"spec": "Sombras", "rol": "DPS a distancia", "puntos": "15 / 3 / 33", "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2", "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar.", "fuente": "Rankedboost"},
-    {"spec": "Smite (Disciplina de daño)", "rol": "DPS / híbrido experimental", "puntos": "variable", "clave": "Power in Light, Holy Precision, Penance", "por_que": "Forever añade talentos que hacen viable el sacerdote de Smite, algo que nunca cuajó en Classic.", "fuente": "Mobalytics (<Progress>)", "aviso": "Exótico: build sin consenso todavía."}
+    {
+      "spec": "Disciplina",
+      "rol": "Sanador (escudos)",
+      "puntos": "31 / 20 / 0",
+      "clave": "Power Infusion, Renewed Hope 5/5, Improved Power Word: Shield 3/3, Divine Aegis 3/3, Soul Warding, Holy Reach",
+      "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Sagrado",
+      "rol": "Sanador (reactivo)",
+      "puntos": "18 / 33 / 0",
+      "clave": "Spiritual Guidance 5/5, Spiritual Healing 3/3, Divine Fury 5/5, Improved Healing 3/3, Litany of Light 2/2, Prayer of Mending, Inner Focus, Spirit of Redemption",
+      "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength.",
+      "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34)"
+    },
+    {
+      "spec": "Sombras",
+      "rol": "DPS a distancia",
+      "puntos": "15 / 3 / 33",
+      "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
+      "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Smite (Disciplina de daño)",
+      "rol": "DPS / híbrido experimental",
+      "puntos": "variable",
+      "clave": "Power in Light, Holy Precision, Penance",
+      "por_que": "Forever añade talentos que hacen viable el sacerdote de Smite, algo que nunca cuajó en Classic.",
+      "fuente": "Mobalytics (<Progress>)",
+      "aviso": "Exótico: build sin consenso todavía."
+    }
   ],
-
   "pvp_bg": {
     "resumen": "En BGs el sacerdote es sanador: Kargoz pone Sagrado/Disciplina híbrido por delante (Prayer of Mending salta hasta 5 veces); Leprestore pone a Disciplina en tier S para premades y duelos.",
     "builds": [
-      {"nombre": "Disciplina PvP", "puntos": "33 / 0 / 18", "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2", "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.", "fuente": "Rankedboost"},
-      {"nombre": "Sagrado/Disciplina (Kargoz)", "puntos": "Sagrado > Disciplina > Sombras", "clave": "Prayer of Mending, Inner Focus, Meditation, Power Word: Shield, Psychic Scream, Dispel Magic, Mana Burn", "por_que": "Mucha curación bajo presión sostenida y utilidad ofensiva (disipar, quemar maná). Mind Vision para explorar en Garganta y Arathi.", "fuente": "Kargoz (Mobalytics, 13 oct)"}
+      {
+        "nombre": "Disciplina PvP",
+        "puntos": "33 / 0 / 18",
+        "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2",
+        "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.",
+        "fuente": "Rankedboost"
+      },
+      {
+        "nombre": "Sagrado/Disciplina (Kargoz)",
+        "puntos": "Sagrado > Disciplina > Sombras",
+        "clave": "Prayer of Mending, Inner Focus, Meditation, Power Word: Shield, Psychic Scream, Dispel Magic, Mana Burn",
+        "por_que": "Mucha curación bajo presión sostenida y utilidad ofensiva (disipar, quemar maná). Mind Vision para explorar en Garganta y Arathi.",
+        "fuente": "Kargoz (Mobalytics, 13 oct)"
+      }
     ],
     "tiers": "Leprestore (19 oct): Disciplina S en duelos y premades, B en mundo. Debilidades: sin Pain Suppression ni Mass Dispel, y sin temple contra ráfagas de guerrero y pícaro: el posicionamiento lo es todo."
   },
-
   "pvp_mundo": {
     "resumen": "Disciplina es B en mundo abierto: gana duelos largos pero le cuesta escapar. Sombras es la alternativa si quieres matar rápido; Disciplina, si quieres no morir.",
     "builds": [
-      {"nombre": "Disciplina de desgaste", "puntos": "33 / 0 / 18", "clave": "La build Disciplina PvP", "por_que": "Escudo, Penance y Psychic Scream; ganas cuando el otro se queda sin recursos.", "fuente": "Rankedboost · Leprestore"},
-      {"nombre": "Sombras de ráfaga", "puntos": "15 / 3 / 33", "clave": "Shadowform, Blackout, Vampiric Embrace", "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos.", "fuente": "Rankedboost (Shadow DPS)", "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo."}
+      {
+        "nombre": "Disciplina de desgaste",
+        "puntos": "33 / 0 / 18",
+        "clave": "La build Disciplina PvP",
+        "por_que": "Escudo, Penance y Psychic Scream; ganas cuando el otro se queda sin recursos.",
+        "fuente": "Rankedboost · Leprestore"
+      },
+      {
+        "nombre": "Sombras de ráfaga",
+        "puntos": "15 / 3 / 33",
+        "clave": "Shadowform, Blackout, Vampiric Embrace",
+        "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos.",
+        "fuente": "Rankedboost (Shadow DPS)",
+        "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo."
+      }
     ],
     "consejos": [
       "Escudo antes de que empiece la pelea, no durante.",
@@ -63,37 +163,182 @@
       "Contra pícaros y guerreros, posición: con la espalda a una pared no te rodean."
     ]
   },
-
   "instructor": [
-    {"nivel": "1-19", "que": "Compra Smite, Shadow Word: Pain, Power Word: Shield y Renew en cada rango. Fabrica o compra Lesser Magic Wand y Greater Magic Wand: la varita es tu daño hasta Penance y Forma de las Sombras."},
-    {"nivel": "10 y 20", "que": "Misiones de clase: un hechizo racial en cada una (p. ej. Divine Grace del humano, Elune's Grace del elfo de la noche). No te las saltes."},
-    {"nivel": "20", "que": "Fear Ward y Devouring Plague, ahora para todos los sacerdotes."},
-    {"nivel": "30", "que": "Divine Spirit, ya de base."},
-    {"nivel": "32", "que": "Shadow Word: Death, nuevo de base: remata por debajo del 20 % de vida."},
-    {"nivel": "30", "que": "Penance (talento de Disciplina)."},
-    {"nivel": "40", "que": "Shadowform o Power Infusion según la rama."}
+    {
+      "nivel": "1-19",
+      "que": "Compra Smite, Shadow Word: Pain, Power Word: Shield y Renew en cada rango. Fabrica o compra Lesser Magic Wand y Greater Magic Wand: la varita es tu daño hasta Penance y Forma de las Sombras."
+    },
+    {
+      "nivel": "10 y 20",
+      "que": "Misiones de clase: un hechizo racial en cada una (p. ej. Divine Grace del humano, Elune's Grace del elfo de la noche). No te las saltes."
+    },
+    {
+      "nivel": "20",
+      "que": "Fear Ward y Devouring Plague, ahora para todos los sacerdotes."
+    },
+    {
+      "nivel": "30",
+      "que": "Divine Spirit, ya de base."
+    },
+    {
+      "nivel": "32",
+      "que": "Shadow Word: Death, nuevo de base: remata por debajo del 20 % de vida."
+    },
+    {
+      "nivel": "30",
+      "que": "Penance (talento de Disciplina)."
+    },
+    {
+      "nivel": "40",
+      "que": "Shadowform o Power Infusion según la rama."
+    }
   ],
-
   "equipo": {
     "stats": "Sanador: Poder de sanación > maná/5 > Intelecto > Espíritu > Crítico. Leveo: la celeridad pierde valor porque no acelera los DoTs ni los HoTs en Forever y te deja sin maná.",
     "profesiones": "Sastrería + Encantamiento (equipo fuerte y varitas tempranas; Yumytv espera recetas de 60 tipo Truefaith Vestments) · Herboristería + Alquimia (oro) · Ingeniería + Minería (PvP y gnomos).",
     "notas": "Equipo de 60 aún oculto en el juego."
   },
-
   "exoticos": [
-    {"nombre": "Smite Priest", "que": "Build de daño sagrado que Forever hace posible con Power in Light y Holy Precision.", "como": "Talentos de Disciplina/Sagrado.", "confianza": "Teoría de guías, sin consenso", "fuente": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress"},
-    {"nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)", "que": "Objeto reutilizable con bonus de experiencia acumulable.", "como": "Misión oculta desde nivel 14 (This Must Be The Place).", "confianza": "Confirmado", "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/"}
+    {
+      "nombre": "Smite Priest",
+      "que": "Build de daño sagrado que Forever hace posible con Power in Light y Holy Precision.",
+      "como": "Talentos de Disciplina/Sagrado.",
+      "confianza": "Teoría de guías, sin consenso",
+      "fuente": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress"
+    },
+    {
+      "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
+      "que": "Objeto reutilizable con bonus de experiencia acumulable.",
+      "como": "Misión oculta desde nivel 14 (This Must Be The Place).",
+      "confianza": "Confirmado",
+      "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/"
+    }
   ],
-
   "fuentes": [
-    {"titulo": "Priest builds (5 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-21", "url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/", "tipo": "guia"},
-    {"titulo": "Discipline Priest Leveling", "autor": "Icy Veins", "fecha": "2026-10-16", "url": "https://www.icy-veins.com/wow-forever/discipline-priest-leveling", "tipo": "guia"},
-    {"titulo": "Holy Priest Spec, Builds and Talents", "autor": "Rainy (Icy Veins)", "fecha": "2026-10-31", "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-spec-builds-talents", "tipo": "creador"},
-    {"titulo": "Holy Priest Guide (18/33/0)", "autor": "Warcraft Tavern", "fecha": "2026-11", "url": "https://www.warcrafttavern.com/forever/guides/holy-priest/", "tipo": "guia"},
-    {"titulo": "Priest Leveling Guide 1-60", "autor": "Yumytv (Mobalytics)", "fecha": "2026-11-02", "url": "https://mobalytics.gg/wow-forever/profile/yumytv/classes/priest-leveling-guide-level-1-60-talents-rotations-races-and-more", "tipo": "creador"},
-    {"titulo": "Priest Leveling Guide 1-60", "autor": "Toleduck (Mobalytics)", "fecha": "2026-11", "url": "https://mobalytics.gg/wow-forever/classes/toleduck-priest-leveling-guide", "tipo": "creador"},
-    {"titulo": "Discipline Priest (<Progress>)", "autor": "Mobalytics", "fecha": "2026-11", "url": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress", "tipo": "creador"},
-    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
-    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
-  ]
+    {
+      "titulo": "Priest builds (5 builds, build 1.60.1.71139)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-21",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Discipline Priest Leveling",
+      "autor": "Icy Veins",
+      "fecha": "2026-10-16",
+      "url": "https://www.icy-veins.com/wow-forever/discipline-priest-leveling",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Priest Spec, Builds and Talents",
+      "autor": "Rainy (Icy Veins)",
+      "fecha": "2026-10-31",
+      "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-spec-builds-talents",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Holy Priest Guide (18/33/0)",
+      "autor": "Warcraft Tavern",
+      "fecha": "2026-11",
+      "url": "https://www.warcrafttavern.com/forever/guides/holy-priest/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Priest Leveling Guide 1-60",
+      "autor": "Yumytv (Mobalytics)",
+      "fecha": "2026-11-02",
+      "url": "https://mobalytics.gg/wow-forever/profile/yumytv/classes/priest-leveling-guide-level-1-60-talents-rotations-races-and-more",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Priest Leveling Guide 1-60",
+      "autor": "Toleduck (Mobalytics)",
+      "fecha": "2026-11",
+      "url": "https://mobalytics.gg/wow-forever/classes/toleduck-priest-leveling-guide",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Discipline Priest (<Progress>)",
+      "autor": "Mobalytics",
+      "fecha": "2026-11",
+      "url": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "PvP Deep Dive",
+      "autor": "Kargoz (Mobalytics)",
+      "fecha": "2026-10-13",
+      "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "PvP tier list",
+      "autor": "Leprestore",
+      "fecha": "2026-10-30",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    }
+  ],
+  "enfrentamientos": {
+    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "huida": "Psychic Scream, Power Word: Shield, Shadow Word: Death",
+    "vs": [
+      {
+        "contra": "Cazador",
+        "plan": "Escudo antes de que empiece y Psychic Scream a la mascota y a él si se acerca. Disipa sus trampas en ti con Dispel Magic si puedes."
+      },
+      {
+        "contra": "Druida",
+        "plan": "Desgaste: DoTs y Mana Burn si va resto. Contra feral, Psychic Scream cuando entre a melé."
+      },
+      {
+        "contra": "Guerrero",
+        "plan": "Escudo y Psychic Scream en cuanto llegue; no te quedes a su alcance. Sin sanador, pierde el desgaste."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Disipa su Ice Barrier y sus frenos; Mana Burn le hace mucho daño. Es un duelo de quién gasta mejor los cooldowns."
+      },
+      {
+        "contra": "Pícaro",
+        "plan": "Tu peor enfrentamiento: escudo siempre puesto antes de que abra y Psychic Scream tras su primer stun. Con espalda a la pared."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Disipa sus DoTs y Fear; él es fuerte en peleas largas, así que ráfaga temprana."
+      },
+      {
+        "contra": "Paladín",
+        "plan": "Mana Burn y disipar sus bendiciones; no lo vas a matar rápido."
+      },
+      {
+        "contra": "Chamán",
+        "plan": "Él te purga los escudos: no gastes tu mejor escudo al principio. Disipa sus tótems rompiéndolos."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Gana quien disipa mejor y quien guarda Psychic Scream."
+      }
+    ]
+  },
+  "macros": {
+    "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
+    "lista": [
+      {
+        "nombre": "Escudo al mouseover",
+        "texto": "#showtooltip\n/cast [@mouseover,help,nodead][] Power Word: Shield",
+        "para": "Escudar a un aliado sin cambiar de objetivo (sintaxis usada en guías de Forever)."
+      },
+      {
+        "nombre": "Disipar al mouseover",
+        "texto": "#showtooltip\n/cast [@mouseover,exists,nodead][] Dispel Magic",
+        "para": "Quitar buffs al enemigo o curar control de un aliado sin cambiar de objetivo."
+      },
+      {
+        "nombre": "Parar lanzamiento y Psychic Scream",
+        "texto": "#showtooltip\n/stopcasting\n/cast Psychic Scream",
+        "para": "Cortar lo que estés lanzando y meter el miedo a tiempo."
+      }
+    ]
+  }
 }

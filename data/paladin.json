@@ -214,5 +214,62 @@
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
       "tipo": "guia"
     }
-  ]
+  ],
+  "enfrentamientos": {
+    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "huida": "Divine Shield, Blessing of Freedom, Lay on Hands, Hammer of Justice",
+    "vs": [
+      {
+        "contra": "Druida",
+        "plan": "No lo vas a atrapar: Hammer of Justice cuando esté a melé y cúrate; si se va, déjalo."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Duelo de desgaste; él tiene Mana Burn. Cleanse sus DoTs y guarda Hammer de Justice para su cura."
+      },
+      {
+        "contra": "Cazador",
+        "plan": "Blessing of Freedom contra sus frenos y trampas, y acércate. Si te kitea, vete."
+      },
+      {
+        "contra": "Guerrero",
+        "plan": "Su Mortal Strike te corta la cura: Hammer of Justice y Blessing of Protection en su ráfaga."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Blessing of Freedom contra sus raíces y acércate; Hammer of Justice cuando estés pegado."
+      },
+      {
+        "contra": "Pícaro",
+        "plan": "Aguanta sus stuns y cúrate; Blessing of Protection en su ráfaga física."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Pelea larga: Cleanse a sus DoTs entre golpes y Blessing of Freedom contra Curse of Exhaustion. Ninguno muere rápido."
+      },
+      {
+        "contra": "Chamán",
+        "plan": "Él te purga las bendiciones; Hammer of Justice a su cura."
+      },
+      {
+        "contra": "Paladín",
+        "plan": "Nadie muere: en mundo, mejor que cada uno siga su camino."
+      }
+    ]
+  },
+  "macros": {
+    "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
+    "lista": [
+      {
+        "nombre": "Blessing of Freedom al mouseover",
+        "texto": "#showtooltip\n/cast [@mouseover,help,nodead][] Blessing of Freedom",
+        "para": "Liberar a un compañero sin cambiar de objetivo."
+      },
+      {
+        "nombre": "Hammer of Justice al foco",
+        "texto": "#showtooltip Hammer of Justice\n/cast [@focus,exists,harm] Hammer of Justice; Hammer of Justice",
+        "para": "Aturdir al sanador enemigo."
+      }
+    ]
+  }
 }

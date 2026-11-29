@@ -11,11 +11,36 @@
       "puntos_final": "33 / 18 / 0",
       "idea": "El abisario tanquea, tú pones DoTs y drenas. Mantienes vivo al demonio y tu maná arriba, y te curas con los drenajes.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Improved Corruption 5/5 → Improved Voidwalker 3/3 (Demonología)", "por_que": "Corruption instantánea y un abisario más duro.", "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."},
-        {"niveles": "20-29", "talentos": "Fel Concentration 3/3 → Soul Siphon 3/3 → Malevolence 2/5", "por_que": "Que no te corten los drenajes y que curen más.", "nota": ""},
-        {"niveles": "30-39", "talentos": "Shadow Mastery 5/5 → Soul Harvest 2/2", "por_que": "Más daño de Sombras.", "nota": ""},
-        {"niveles": "40-49", "talentos": "Wrack (31 pt) → Fel Domination → Master Summoner 2/2", "por_que": "Fel Domination y Master Summoner: invocar demonio rápido si muere.", "nota": "Sin verificar en juego (40+). Misión de 40: montura Felsteed."},
-        {"niveles": "50-60", "talentos": "Completar Aflicción hasta 33 y Demonología hasta 18", "por_que": "", "nota": "Sin verificar en juego."}
+        {
+          "niveles": "10-19",
+          "talentos": "Improved Corruption 5/5 → Improved Voidwalker 3/3 (Demonología)",
+          "por_que": "Corruption instantánea y un abisario más duro.",
+          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Fel Concentration 3/3 → Soul Siphon 3/3 → Malevolence 2/5",
+          "por_que": "Que no te corten los drenajes y que curen más.",
+          "nota": ""
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Shadow Mastery 5/5 → Soul Harvest 2/2",
+          "por_que": "Más daño de Sombras.",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Wrack (31 pt) → Fel Domination → Master Summoner 2/2",
+          "por_que": "Fel Domination y Master Summoner: invocar demonio rápido si muere.",
+          "nota": "Sin verificar en juego (40+). Misión de 40: montura Felsteed."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar Aflicción hasta 33 y Demonología hasta 18",
+          "por_que": "",
+          "nota": "Sin verificar en juego."
+        }
       ],
       "fuente": "Rankedboost (Affliction Leveling, 21 nov)"
     },
@@ -24,32 +49,96 @@
       "puntos_final": "Híbrido Aflicción/Demonología (sin build cerrada)",
       "idea": "Soul Link reparte el daño que recibes con tu demonio, y Siphon Life te cura sin parar. Haces que el rival gaste todos sus cooldowns.",
       "tramos": [
-        {"niveles": "10-19", "talentos": "Improved Corruption 5/5 → Improved Voidwalker", "por_que": "Igual que el PvE.", "nota": ""},
-        {"niveles": "20-29", "talentos": "Fel Concentration 3/3 → Siphon Life", "por_que": "Siphon Life te cura mientras pega.", "nota": ""},
-        {"niveles": "30-39", "talentos": "Amplify Curse → Curse of Exhaustion", "por_que": "Curse of Exhaustion frena: nadie se te escapa ni te alcanza.", "nota": ""},
-        {"niveles": "40-49", "talentos": "Hacia Soul Link (Demonología) y Pandemic", "por_que": "Soul Link es el corazón de la build.", "nota": "Sin verificar: falta una build de 60 publicada con puntos exactos."},
-        {"niveles": "50-60", "talentos": "Demonic Brand y completar", "por_que": "", "nota": "Talentos clave de Kargoz; los puntos exactos se añadirán cuando se publiquen."}
+        {
+          "niveles": "10-19",
+          "talentos": "Improved Corruption 5/5 → Improved Voidwalker",
+          "por_que": "Igual que el PvE.",
+          "nota": ""
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Fel Concentration 3/3 → Siphon Life",
+          "por_que": "Siphon Life te cura mientras pega.",
+          "nota": ""
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Amplify Curse → Curse of Exhaustion",
+          "por_que": "Curse of Exhaustion frena: nadie se te escapa ni te alcanza.",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Hacia Soul Link (Demonología) y Pandemic",
+          "por_que": "Soul Link es el corazón de la build.",
+          "nota": "Sin verificar: falta una build de 60 publicada con puntos exactos."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Demonic Brand y completar",
+          "por_que": "",
+          "nota": "Talentos clave de Kargoz; los puntos exactos se añadirán cuando se publiquen."
+        }
       ],
       "fuente": "Kargoz (Mobalytics, 13 oct) · Leprestore"
     }
   },
   "pve60": [
-    {"spec": "Aflicción", "rol": "DPS a distancia (DoTs)", "puntos": "35 / 11 / 5", "clave": "Wrack, Demonic Sacrifice, Improved Shadow Bolt 5/5, Pandemic 3/3, Malevolence 5/5, Suppression 5/5, Improved Corruption 5/5, Soul Siphon 3/3, Shadow Mastery 5/5", "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas.", "fuente": "Rankedboost"},
-    {"spec": "Demonología", "rol": "DPS a distancia con súcubo", "puntos": "2 / 31 / 18", "clave": "Demonic Pact, Agonizing Flames 3/3, Unholy Power 5/5, Master Demonologist 5/5, Demonic Knowledge 3/3, Decimation 2/2, Ruin 5/5, Improved Shadow Bolt 5/5, Bane 5/5", "por_que": "Shadow Bolt con la súcubo pegando al lado; muchos bonus dependen de que el demonio siga fuera.", "fuente": "Rankedboost"},
-    {"spec": "Destrucción", "rol": "DPS a distancia (fuego)", "puntos": "7 / 11 / 33", "clave": "Incinerate, Demonic Sacrifice, Suppression 5/5, Shadow and Flame 5/5, Aftermath 5/5, Fire and Brimstone 3/3, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3, Bane 5/5", "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible.", "fuente": "Rankedboost"}
+    {
+      "spec": "Aflicción",
+      "rol": "DPS a distancia (DoTs)",
+      "puntos": "35 / 11 / 5",
+      "clave": "Wrack, Demonic Sacrifice, Improved Shadow Bolt 5/5, Pandemic 3/3, Malevolence 5/5, Suppression 5/5, Improved Corruption 5/5, Soul Siphon 3/3, Shadow Mastery 5/5",
+      "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Demonología",
+      "rol": "DPS a distancia con súcubo",
+      "puntos": "2 / 31 / 18",
+      "clave": "Demonic Pact, Agonizing Flames 3/3, Unholy Power 5/5, Master Demonologist 5/5, Demonic Knowledge 3/3, Decimation 2/2, Ruin 5/5, Improved Shadow Bolt 5/5, Bane 5/5",
+      "por_que": "Shadow Bolt con la súcubo pegando al lado; muchos bonus dependen de que el demonio siga fuera.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Destrucción",
+      "rol": "DPS a distancia (fuego)",
+      "puntos": "7 / 11 / 33",
+      "clave": "Incinerate, Demonic Sacrifice, Suppression 5/5, Shadow and Flame 5/5, Aftermath 5/5, Fire and Brimstone 3/3, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3, Bane 5/5",
+      "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible.",
+      "fuente": "Rankedboost"
+    }
   ],
   "pvp_bg": {
     "resumen": "Kargoz: Demonología híbrida > Aflicción / Destrucción. Leprestore: Soul Link S en duelos y A en premades.",
     "builds": [
-      {"nombre": "Soul Link / Siphon Life (Kargoz)", "puntos": "Híbrido Aflicción/Demonología", "clave": "Soul Link, Siphon Life, Fel Concentration, Amplify Curse, Curse of Exhaustion, Pandemic, Drain Life, Demonic Brand", "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte.", "fuente": "Kargoz (Mobalytics, 13 oct)"},
-      {"nombre": "Destrucción PvP", "puntos": "0 / 13 / 38", "clave": "Shadow and Flame 5/5, Improved Sayaad 3/3, Molten Skin 5/5, Intensity 3/3, Pyroclasm 2/2, Aftermath 5/5, Ruin 5/5, Agonizing Flames 3/3, Fire and Brimstone 3/3, Bane 5/5", "por_que": "Sobrevivir y controlar: menos daño recibido, frenos y probabilidad de aturdir, y la súcubo más tiempo fuera.", "fuente": "Rankedboost"}
+      {
+        "nombre": "Soul Link / Siphon Life (Kargoz)",
+        "puntos": "Híbrido Aflicción/Demonología",
+        "clave": "Soul Link, Siphon Life, Fel Concentration, Amplify Curse, Curse of Exhaustion, Pandemic, Drain Life, Demonic Brand",
+        "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte.",
+        "fuente": "Kargoz (Mobalytics, 13 oct)"
+      },
+      {
+        "nombre": "Destrucción PvP",
+        "puntos": "0 / 13 / 38",
+        "clave": "Shadow and Flame 5/5, Improved Sayaad 3/3, Molten Skin 5/5, Intensity 3/3, Pyroclasm 2/2, Aftermath 5/5, Ruin 5/5, Agonizing Flames 3/3, Fire and Brimstone 3/3, Bane 5/5",
+        "por_que": "Sobrevivir y controlar: menos daño recibido, frenos y probabilidad de aturdir, y la súcubo más tiempo fuera.",
+        "fuente": "Rankedboost"
+      }
     ],
     "tiers": "Leprestore (beta 30): Soul Link S en duelos, A en premades, B en mundo. Debilidades: depende del demonio y sufre contra ráfagas coordinadas e interrupciones."
   },
   "pvp_mundo": {
     "resumen": "B en mundo abierto: muy fuerte una vez empieza la pelea, pero sufre si pierde el demonio o se queda sin maná y vida.",
     "builds": [
-      {"nombre": "Soul Link / Siphon Life", "puntos": "Híbrido", "clave": "Soul Link, Siphon Life, Curse of Exhaustion", "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.", "fuente": "Kargoz · Leprestore"}
+      {
+        "nombre": "Soul Link / Siphon Life",
+        "puntos": "Híbrido",
+        "clave": "Soul Link, Siphon Life, Curse of Exhaustion",
+        "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
+        "fuente": "Kargoz · Leprestore"
+      }
     ],
     "consejos": [
       "Nunca vayas sin demonio: es la mitad de tu vida con Soul Link.",
@@ -58,9 +147,18 @@
     ]
   },
   "instructor": [
-    {"nivel": "1-30", "que": "Misiones de demonios: diablillo, abisario, súcubo y manáfago. Nunca te las saltes."},
-    {"nivel": "40", "que": "Misión de montura: Felsteed."},
-    {"nivel": "60", "que": "Inferno, Ritual of Doom y montura épica Dreadsteed."}
+    {
+      "nivel": "1-30",
+      "que": "Misiones de demonios: diablillo, abisario, súcubo y manáfago. Nunca te las saltes."
+    },
+    {
+      "nivel": "40",
+      "que": "Misión de montura: Felsteed."
+    },
+    {
+      "nivel": "60",
+      "que": "Inferno, Ritual of Doom y montura épica Dreadsteed."
+    }
   ],
   "equipo": {
     "stats": "Poder con hechizos > Golpe con hechizos > Aguante (Soul Link y Life Tap) > Intelecto.",
@@ -68,13 +166,106 @@
     "notas": "Equipo de 60 aún oculto en el juego."
   },
   "exoticos": [
-    {"nombre": "Staff of Soran'ruk", "que": "Bastón de una misión aparte de las de demonios.", "como": "Misión de brujo (fuera de la cadena principal).", "confianza": "Confirmado", "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/"}
+    {
+      "nombre": "Staff of Soran'ruk",
+      "que": "Bastón de una misión aparte de las de demonios.",
+      "como": "Misión de brujo (fuera de la cadena principal).",
+      "confianza": "Confirmado",
+      "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/"
+    }
   ],
   "fuentes": [
-    {"titulo": "Warlock builds (5 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-21", "url": "https://rankedboost.com/world-of-warcraft/forever/build/warlock/", "tipo": "guia"},
-    {"titulo": "Class Quests Guide", "autor": "Conquest Capped", "fecha": "2026-11-10", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/", "tipo": "guia"},
-    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
-    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"},
-    {"titulo": "Leveling Guide (rutas y clases más rápidas)", "autor": "Rankedboost", "fecha": "2026-11", "url": "https://rankedboost.com/world-of-warcraft/forever/leveling/", "tipo": "guia"}
-  ]
+    {
+      "titulo": "Warlock builds (5 builds, build 1.60.1.71139)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-21",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/warlock/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Class Quests Guide",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-10",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Deep Dive",
+      "autor": "Kargoz (Mobalytics)",
+      "fecha": "2026-10-13",
+      "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "PvP tier list",
+      "autor": "Leprestore",
+      "fecha": "2026-10-30",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Leveling Guide (rutas y clases más rápidas)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/leveling/",
+      "tipo": "guia"
+    }
+  ],
+  "enfrentamientos": {
+    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "huida": "Death Coil, Fear, Howl of Terror, Curse of Exhaustion",
+    "vs": [
+      {
+        "contra": "Druida",
+        "plan": "Curse of Exhaustion y DoTs: no le dejes cambiar de forma tranquilo. Death Coil cuando entre en gato."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Te disipa: mete los DoTs más baratos primero como cebo. En pelea larga ganas tú."
+      },
+      {
+        "contra": "Cazador",
+        "plan": "Fear a la mascota no; Fear a él y DoTs. Es de tus mejores enfrentamientos: débil contra magia sostenida."
+      },
+      {
+        "contra": "Guerrero",
+        "plan": "Curse of Exhaustion, Fear y DoTs: no te alcanza."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Él gana la ráfaga; tú, el desgaste. Fear y Death Coil para alargar la pelea."
+      },
+      {
+        "contra": "Pícaro",
+        "plan": "Ten DoTs puestos en él en cuanto lo veas: lo sacas del sigilo. Death Coil tras su stun."
+      },
+      {
+        "contra": "Paladín",
+        "plan": "Pelea larga y DoTs; no se va a morir rápido pero tú tampoco."
+      },
+      {
+        "contra": "Chamán",
+        "plan": "Grounding Totem se come tu Fear: rómpelo antes."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Gana quien protege mejor a su demonio."
+      }
+    ]
+  },
+  "macros": {
+    "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
+    "lista": [
+      {
+        "nombre": "Fear al foco",
+        "texto": "#showtooltip Fear\n/cast [@focus,exists,harm] Fear; Fear",
+        "para": "Mantener al segundo enemigo con miedo mientras pegas al primero."
+      },
+      {
+        "nombre": "Atacar con el demonio",
+        "texto": "#showtooltip\n/petattack\n/cast Corruption",
+        "para": "Que el demonio entre con tu primer DoT."
+      }
+    ]
+  }
 }

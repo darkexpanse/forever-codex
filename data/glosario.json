@@ -1,0 +1,290 @@
+{
+  "nota": "Nombres en castellano. Los marcados como verificados están comprobados; el resto es la traducción habitual del cliente en castellano, pendiente de comprobar contra es.wowhead en la próxima revisión.",
+  "lista": [
+    {
+      "en": "Thrill of Adventure",
+      "es": "Emoción de la aventura",
+      "verificado": true
+    },
+    {
+      "en": "Well Rested",
+      "es": "Bien descansado",
+      "verificado": true
+    },
+    {
+      "en": "Talented",
+      "es": "Talentoso",
+      "verificado": true
+    },
+    {
+      "en": "Ferocity",
+      "es": "Ferocidad",
+      "verificado": false
+    },
+    {
+      "en": "Furor",
+      "es": "Furor",
+      "verificado": false
+    },
+    {
+      "en": "Feral Swiftness",
+      "es": "Presteza feral",
+      "verificado": false
+    },
+    {
+      "en": "Feral Instinct",
+      "es": "Instinto feral",
+      "verificado": false
+    },
+    {
+      "en": "Feral Charge",
+      "es": "Carga feral",
+      "verificado": false
+    },
+    {
+      "en": "Sharpened Claws",
+      "es": "Garras afiladas",
+      "verificado": false
+    },
+    {
+      "en": "Savage Fury",
+      "es": "Furia salvaje",
+      "verificado": false
+    },
+    {
+      "en": "Lacerate",
+      "es": "Lacerar",
+      "verificado": false
+    },
+    {
+      "en": "Predatory Discipline",
+      "es": "Disciplina depredadora",
+      "verificado": false
+    },
+    {
+      "en": "Predatory Strikes",
+      "es": "Golpes depredadores",
+      "verificado": false
+    },
+    {
+      "en": "Brutal Impact",
+      "es": "Impacto brutal",
+      "verificado": false
+    },
+    {
+      "en": "Leader of the Pack",
+      "es": "Líder de la manada",
+      "verificado": false
+    },
+    {
+      "en": "Primal Bite",
+      "es": "Mordisco primigenio",
+      "verificado": false
+    },
+    {
+      "en": "Mortal Strike",
+      "es": "Golpe mortal",
+      "verificado": false
+    },
+    {
+      "en": "Shadowform",
+      "es": "Forma de las Sombras",
+      "verificado": false
+    },
+    {
+      "en": "Bestial Wrath",
+      "es": "Cólera de las bestias",
+      "verificado": false
+    },
+    {
+      "en": "Feign Death",
+      "es": "Fingir muerte",
+      "verificado": false
+    },
+    {
+      "en": "Psychic Scream",
+      "es": "Alarido psíquico",
+      "verificado": false
+    },
+    {
+      "en": "Power Word: Shield",
+      "es": "Palabra de poder: escudo",
+      "verificado": false
+    },
+    {
+      "en": "Frost Nova",
+      "es": "Nova de Escarcha",
+      "verificado": false
+    },
+    {
+      "en": "Blink",
+      "es": "Traslación",
+      "verificado": false
+    },
+    {
+      "en": "Polymorph",
+      "es": "Polimorfia",
+      "verificado": false
+    },
+    {
+      "en": "Counterspell",
+      "es": "Contrahechizo",
+      "verificado": false
+    },
+    {
+      "en": "Ice Block",
+      "es": "Bloque de hielo",
+      "verificado": false
+    },
+    {
+      "en": "Vanish",
+      "es": "Esfumarse",
+      "verificado": false
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "verificado": false
+    },
+    {
+      "en": "Kidney Shot",
+      "es": "Golpe en los riñones",
+      "verificado": false
+    },
+    {
+      "en": "Cheap Shot",
+      "es": "Golpe bajo",
+      "verificado": false
+    },
+    {
+      "en": "Death Coil",
+      "es": "Espiral de la muerte",
+      "verificado": false
+    },
+    {
+      "en": "Divine Shield",
+      "es": "Escudo divino",
+      "verificado": false
+    },
+    {
+      "en": "Hammer of Justice",
+      "es": "Martillo de justicia",
+      "verificado": false
+    },
+    {
+      "en": "Blessing of Freedom",
+      "es": "Bendición de libertad",
+      "verificado": false
+    },
+    {
+      "en": "Blessing of Protection",
+      "es": "Bendición de protección",
+      "verificado": false
+    },
+    {
+      "en": "Purge",
+      "es": "Purgar",
+      "verificado": false
+    },
+    {
+      "en": "Hamstring",
+      "es": "Seccionar",
+      "verificado": false
+    },
+    {
+      "en": "Intercept",
+      "es": "Interceptar",
+      "verificado": false
+    },
+    {
+      "en": "Soul Link",
+      "es": "Vínculo de alma",
+      "verificado": false
+    },
+    {
+      "en": "Siphon Life",
+      "es": "Succionar vida",
+      "verificado": false
+    },
+    {
+      "en": "Curse of Exhaustion",
+      "es": "Maldición de agotamiento",
+      "verificado": false
+    },
+    {
+      "en": "Penance",
+      "es": "Penitencia",
+      "verificado": false
+    },
+    {
+      "en": "Power Infusion",
+      "es": "Infusión de poder",
+      "verificado": false
+    },
+    {
+      "en": "Pounce",
+      "es": "Abalanzarse",
+      "verificado": false
+    },
+    {
+      "en": "Bash",
+      "es": "Azote",
+      "verificado": false
+    },
+    {
+      "en": "Entangling Roots",
+      "es": "Raíces enredadoras",
+      "verificado": false
+    },
+    {
+      "en": "Travel Form",
+      "es": "Forma de viaje",
+      "verificado": false
+    },
+    {
+      "en": "Scatter Shot",
+      "es": "Disparo de dispersión",
+      "verificado": false
+    },
+    {
+      "en": "Freezing Trap",
+      "es": "Trampa congelante",
+      "verificado": false
+    },
+    {
+      "en": "Wing Clip",
+      "es": "Cortar alas",
+      "verificado": false
+    },
+    {
+      "en": "Deterrence",
+      "es": "Disuasión",
+      "verificado": false
+    },
+    {
+      "en": "Intimidation",
+      "es": "Intimidación",
+      "verificado": false
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasión",
+      "verificado": false
+    },
+    {
+      "en": "Spirit Tap",
+      "es": "Golpe de espíritu",
+      "verificado": false
+    },
+    {
+      "en": "Shatter",
+      "es": "Hacerse añicos",
+      "verificado": false
+    },
+    {
+      "en": "Ice Barrier",
+      "es": "Barrera de hielo",
+      "verificado": false
+    }
+  ]
+}

@@ -77,5 +77,6 @@
     "brujo",
     "paladin",
     "chaman"
-  ]
+  ],
+  "general": true
 }

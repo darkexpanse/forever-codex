@@ -34,4 +34,15 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 
 - `data/meta.json`: aviso de parche, lista de hotfixes y clases activas.
 - `data/<clase>.json`: `leveo.pve` y `leveo.pvp` (tramos de 10 niveles), `pve60`, `pvp_bg`, `pvp_mundo`, `instructor`, `equipo`, `exoticos` y `fuentes`.
+- Cada clase lleva además `enfrentamientos` (huida y plan contra las otras 8), `macros` y, el cazador, `mascotas` (por raza y para después).
+- `data/general.json` es la pestaña General: `consumibles` (con capas), `raciales`, `legado`, `zonas`, `honor`, `doble_espec` y `fuentes`.
+- `data/glosario.json` tiene los nombres en castellano (`en`, `es`, `verificado`). En cada revisión completa, comprueba contra es.wowhead.com (sección Forever o Classic) los que estén en `verificado: false`, márcalos `true` o corrígelos, y añade los talentos y hechizos nuevos que aparezcan en la guía.
 - Para añadir una clase: crea `data/<clase>.json` con el mismo esquema y añádela a `meta.json → clases`.
+
+## Secciones que hay que mantener vivas
+
+- **Enfrentamientos:** ahora son una síntesis de Codex. Sustitúyelos por lo que publiquen creadores de PvP y guías (Skill Capped, Kargoz, streamers de PvP de mundo) en cuanto haya material de nivel 60.
+- **Zonas calientes:** añade las zonas nuevas que la comunidad señale como puntos de campeo.
+- **Mascotas:** confirma los tiempos de aparición y las velocidades de ataque que vengan de la beta.
+- **Consumibles:** comprueba si los cachivaches de ingeniería funcionan en el mundo de Forever.
+- **Raciales:** aplica cualquier ajuste nuevo de Blizzard.

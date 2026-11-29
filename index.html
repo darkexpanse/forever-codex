@@ -75,6 +75,19 @@ ul.tips li{margin:4px 0}
 .tag.guia{background:#1d2b38;color:#9ccaf2}
 .tag.oficial{background:#3a2a12;color:#f2c879}
 .tag.comunidad{background:#1f3320;color:#a9dc94}
+.search{margin-top:12px;position:relative;max-width:520px}
+.search input{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:9px 12px;border-radius:999px;font:15px system-ui,sans-serif}
+.search input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.results{position:absolute;z-index:5;left:0;right:0;top:44px;background:var(--panel2);border:1px solid var(--line);border-radius:var(--r);max-height:60vh;overflow:auto;font:14px system-ui,sans-serif;box-shadow:0 8px 30px #000a}
+.results a{display:block;padding:8px 12px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.results a:hover,.results a:focus{background:var(--panel)}
+.results small{color:var(--muted)}
+.results mark{background:#5a4620;color:#fff}
+.es{color:var(--muted);font-size:.85em;font-style:italic}
+.es.v{color:#a9dc94}
+pre.macro{background:#0b0a09;border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:13px ui-monospace,monospace;white-space:pre-wrap;color:#e8dcc4;margin:6px 0}
+.copy{float:right;background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:6px;font:12px system-ui;padding:2px 8px;cursor:pointer}
+.tab.gen{font-style:italic}
 footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px system-ui,sans-serif;border-top:1px solid var(--line)}
 @media (max-width:600px){h1{font-size:1.6rem}.tab{padding:8px 12px;font-size:1rem}td.lv{white-space:normal}}
 </style>
@@ -84,6 +97,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   <h1>Forever Codex <span>WoW: Forever</span></h1>
   <p class="sub" id="subtitulo"></p>
   <p class="meta-line" id="metaline"></p>
+  <div class="search"><input id="q" type="search" placeholder="Buscar talento, objeto, mascota, zona… (p. ej. Feral Charge, Broken Tooth)" autocomplete="off" aria-label="Buscar en la guía"><div class="results" id="res" hidden></div></div>
 </header>
 <main>
   <section id="banner" class="banner" aria-live="polite"></section>
@@ -93,36 +107,50 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 </main>
 <footer>
   Hecho condensando guías, creadores de contenido y comunidad. Cada dato lleva su fuente; lo marcado «sin verificar» es teoría hasta que se pruebe en el juego.
-  Se revisa solo cada día por si hay parche y a fondo cada 3 días. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
+  Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano en verde están verificados; en gris, pendientes de verificar. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>
-const SECCIONES=[
-  ["leveo","Leveo 1-60"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],
-  ["pvp_mundo","PvP de mundo"],["instructor","Instructor y equipo"],
-  ["exoticos","Exóticos"],["fuentes","Fuentes"]
+const SEC_CLASE=[
+  ["leveo","Leveo 1-60"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],["pvp_mundo","PvP de mundo"],
+  ["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
+  ["instructor","Instructor y equipo"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
-const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve"};
+const SEC_GEN=[
+  ["consumibles","Consumibles y gadgets"],["raciales","Raciales"],["legado","Legado"],
+  ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["fuentes","Fuentes"]
+];
+const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve",glos:[]};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
-
+const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>k!=="mascotas"||state.clases[id]?.mascotas);
+let glosRe=null,glosMap={};
+function tx(t){ // escapa y añade el nombre en castellano tras cada talento conocido
+  let h=esc(t); if(!glosRe) return h;
+  return h.replace(glosRe,m=>{const g=glosMap[m];return g&&g.es!==m?`${m} <span class="es${g.verificado?" v":""}" title="${g.verificado?"Nombre en castellano verificado":"Traducción habitual, pendiente de verificar"}">(${esc(g.es)})</span>`:m});
+}
 async function cargar(){
-  const meta=await (await fetch("data/meta.json",{cache:"no-cache"})).json();
-  state.meta=meta;
-  await Promise.all(meta.clases.map(async id=>{
-    state.clases[id]=await (await fetch(`data/${id}.json`,{cache:"no-cache"})).json();
-  }));
-  leerHash();
-  pintarCabecera();pintarTabs();pintar();
+  const j=u=>fetch(u,{cache:"no-cache"}).then(r=>r.json());
+  const meta=await j("data/meta.json"); state.meta=meta;
+  const ids=[...(meta.general?["general"]:[]),...meta.clases];
+  state.orden=ids;
+  await Promise.all(ids.map(async id=>{state.clases[id]=await j(`data/${id}.json`)}));
+  try{const g=await j("data/glosario.json");state.glos=g.lista;
+    g.lista.forEach(x=>glosMap[x.en]=x);
+    const keys=g.lista.map(x=>x.en).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+    glosRe=new RegExp(`\\b(${keys.join("|")})\\b`,"g");}catch(e){}
+  leerHash();pintarCabecera();pintarTabs();pintar();
 }
 function leerHash(){
   const [c,s,m]=location.hash.slice(1).split("/");
   state.clase=state.clases[c]?c:state.meta.clases[0];
-  state.sec=SECCIONES.some(x=>x[0]===s)?s:"leveo";
+  const secs=secsDe(state.clase);
+  state.sec=secs.some(x=>x[0]===s)?s:secs[0][0];
   state.modo=m==="pvp"?"pvp":"pve";
 }
 function ir(c,s,m){
+  if(c&&c!==state.clase&&!s){const secs=secsDe(c);s=secs.some(x=>x[0]===state.sec)?state.sec:secs[0][0];}
   state.clase=c??state.clase;state.sec=s??state.sec;state.modo=m??state.modo;
   history.replaceState(null,"",`#${state.clase}/${state.sec}${state.sec==="leveo"?"/"+state.modo:""}`);
   pintarTabs();pintar();
@@ -142,21 +170,46 @@ function pintarCabecera(){
 function pintarTabs(){
   const c=state.clases[state.clase];
   document.documentElement.style.setProperty("--c",c.color);
-  $("#tabs").innerHTML=state.meta.clases.map(id=>{const k=state.clases[id];
-    return `<button class="tab" role="tab" style="--c:${k.color}" aria-selected="${id===state.clase}" onclick="ir('${id}')">${esc(k.nombre)}</button>`}).join("");
-  $("#subtabs").innerHTML=SECCIONES.map(([id,n])=>`<button class="stab" role="tab" aria-selected="${id===state.sec}" onclick="ir(null,'${id}')">${n}</button>`).join("");
+  $("#tabs").innerHTML=state.orden.map(id=>{const k=state.clases[id];
+    return `<button class="tab${id==="general"?" gen":""}" role="tab" style="--c:${k.color}" aria-selected="${id===state.clase}" onclick="ir('${id}')">${esc(k.nombre)}</button>`}).join("");
+  $("#subtabs").innerHTML=secsDe(state.clase).map(([id,n])=>`<button class="stab" role="tab" aria-selected="${id===state.sec}" onclick="ir(null,'${id}')">${n}</button>`).join("");
 }
 const fuenteSpan=f=>f?`<div class="src">Fuente: ${esc(f)}</div>`:"";
 function tarjeta(b){
   return `<article class="card"><h4>${esc(b.spec||b.nombre)}</h4>${b.rol?`<div class="rol">${esc(b.rol)}</div>`:""}
   <div class="pts">${esc(b.puntos)}</div>
-  <div class="k"><b>Talentos clave</b>${esc(b.clave)}</div>
-  <div class="y"><b>Por qué</b>${esc(b.por_que)}</div>
+  <div class="k"><b>Talentos clave</b>${tx(b.clave)}</div>
+  <div class="y"><b>Por qué</b>${tx(b.por_que)}</div>
   ${b.aviso?`<div class="warn">${esc(b.aviso)}</div>`:""}${fuenteSpan(b.fuente)}</article>`;
 }
+const tabla=(cab,filas)=>`<table><thead><tr>${cab.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${filas.join("")}</tbody></table>`;
+function listaFuentes(fs){
+  const orden={oficial:0,creador:1,guia:2,comunidad:3};
+  return `<h3>De dónde sale esto</h3><p class="small">Oficial y creadores primero, luego guías y comunidad. Lo que solo viene de Reddit o foros se marca «sin confirmar».</p>
+    <ul class="src-list">${[...fs].sort((a,b)=>orden[a.tipo]-orden[b.tipo]).map(f=>`<li><span class="tag ${f.tipo}">${f.tipo}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a> — ${esc(f.autor)} · <span class="small">${fmtFecha(f.fecha)}</span></li>`).join("")}</ul>`;
+}
+function pintarGeneral(c,s){
+  let h=`<p class="intro">${esc(c.resumen)}</p>`;
+  if(s==="consumibles"){const C=c.consumibles;
+    h+=`<h3>Qué llevar en la mochila</h3><p>${esc(C.intro)}</p>`+tabla(["Objeto","Qué hace","Truco","De dónde"],C.items.map(i=>`<tr><td class="t">${esc(i.nombre)}</td><td>${esc(i.que)}</td><td class="small">${esc(i.truco)}</td><td class="small">${esc(i.tipo)}</td></tr>`))+
+    `<h3>Capas (layering) y PvP de mundo</h3><ul class="tips">${C.capas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="small">Fuente: ${esc(C.fuente)}</p>`;}
+  else if(s==="raciales"){const R=c.raciales;
+    const fila=r=>`<tr><td class="lv">${esc(r.raza)}</td><td><div class="t">Activas: ${tx(r.activas)}</div><div class="why">Pasivas: ${tx(r.pasivas)}</div><div class="note">${esc(r.pvp)}</div></td></tr>`;
+    h+=`<h3>Raciales</h3><p>${esc(R.intro)}</p><h3>Alianza</h3>`+tabla(["Raza","Raciales y valor en PvP"],R.alianza.map(fila))+`<h3>Horda</h3>`+tabla(["Raza","Raciales y valor en PvP"],R.horda.map(fila))+`<p class="small">Fuente: ${esc(R.fuente)}</p>`;}
+  else if(s==="legado"){const L=c.legado;
+    h+=`<h3>Talentos de legado</h3><p>${esc(L.intro)}</p><div class="grid">${L.builds.map(b=>`<article class="card"><h4>${esc(b.objetivo)}</h4><div class="rol">Árbol: ${esc(b.arbol)} · 16 puntos</div><div class="k"><b>Reparto</b>${tx(b.reparto)}</div>${b.nota?`<div class="y"><b>Por qué</b>${esc(b.nota)}</div>`:""}</article>`).join("")}</div><p class="small">Fuente: ${esc(L.fuente)}</p>`;}
+  else if(s==="zonas"){const Z=c.zonas;
+    h+=`<h3>Zonas calientes de PvP de mundo</h3><p>${esc(Z.intro)}</p>`+tabla(["Nivel","Zona","Quién caza a quién"],Z.lista.map(z=>`<tr><td class="lv">${esc(z.niveles)}</td><td><div class="t">${esc(z.zona)}</div>${z.nota?`<div class="why">${esc(z.nota)}</div>`:""}</td><td>${esc(z.quien)}</td></tr>`))+`<p class="small">Fuente: ${esc(Z.fuente)}</p>`;}
+  else if(s==="honor"){const H=c.honor;
+    h+=`<h3>Honor, rangos y campos de batalla</h3><ul class="tips">${H.puntos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="small">Fuente: ${esc(H.fuente)}</p>`;}
+  else if(s==="doble_espec"){const D=c.doble_espec;
+    h+=`<h3>Doble especialización</h3><p>${esc(D.intro)}</p>`+tabla(["Clase","Espec 1","Espec 2"],D.lista.map(d=>`<tr><td class="lv">${esc(d.clase)}</td><td>${esc(d.uno)}</td><td>${esc(d.dos)}</td></tr>`))+`<p class="small">Fuente: ${esc(D.fuente)}</p>`;}
+  else if(s==="fuentes"){h+=listaFuentes(c.fuentes);}
+  return h;
+}
 function pintar(){
-  const c=state.clases[state.clase], v=$("#view");
-  const s=state.sec;
+  const c=state.clases[state.clase], v=$("#view"), s=state.sec;
+  if(state.clase==="general"){v.innerHTML=pintarGeneral(c,s);return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
   if(s==="leveo"){
     const L=c.leveo[state.modo], otro=c.leveo[state.modo==="pve"?"pvp":"pve"];
@@ -164,41 +217,70 @@ function pintar(){
       <button aria-pressed="${state.modo==="pve"}" onclick="ir(null,null,'pve')">Leveo PvE</button>
       <button aria-pressed="${state.modo==="pvp"}" onclick="ir(null,null,'pvp')">Leveo PvP de mundo</button></div>
     <h3>${esc(L.titulo)} <span class="pill">${esc(L.puntos_final)}</span></h3>
-    <p class="small">${esc(L.idea)}</p>
-    <table><thead><tr><th>Nivel</th><th>Talentos, en orden</th></tr></thead><tbody>
-    ${L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td><div class="t">${esc(t.talentos)}</div>${t.por_que?`<div class="why">${esc(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`).join("")}
-    </tbody></table>
-    <p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}). ${esc(c.nombres_talentos)}</p>`;
+    <p class="small">${esc(L.idea)}</p>`+tabla(["Nivel","Talentos, en orden"],L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td><div class="t">${tx(t.talentos)}</div>${t.por_que?`<div class="why">${tx(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`))+
+    `<p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}). ${esc(c.nombres_talentos)}</p>`;
   }else if(s==="pve60"){
     h+=`<h3>Builds de nivel 60 por especialización</h3><div class="grid">${c.pve60.map(tarjeta).join("")}</div>`;
-  }else if(s==="pvp_bg"){
-    const P=c.pvp_bg;
-    h+=`<h3>Campos de batalla</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div>
-    <div class="box"><b>Tier y debilidades:</b> ${esc(P.tiers)}</div>`;
-  }else if(s==="pvp_mundo"){
-    const P=c.pvp_mundo;
+  }else if(s==="pvp_bg"){const P=c.pvp_bg;
+    h+=`<h3>Campos de batalla</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div><div class="box"><b>Tier y debilidades:</b> ${esc(P.tiers)}</div>`;
+  }else if(s==="pvp_mundo"){const P=c.pvp_mundo;
     h+=`<h3>PvP de mundo abierto</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div>
-    <h3>Cómo ganar fuera</h3><ul class="tips">${P.consejos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    <h3>Cómo ganar fuera</h3><ul class="tips">${P.consejos.map(x=>`<li>${tx(x)}</li>`).join("")}</ul>
+    <p class="small">Más en la pestaña <a href="#general/consumibles" onclick="ir('general','consumibles');return false">General</a>: consumibles, raciales, zonas calientes y legado de PvP.</p>`;
+  }else if(s==="enfrentamientos"){const E=c.enfrentamientos;
+    h+=`<h3>Cómo ganar a cada clase</h3><div class="box"><b>Tus botones de huida:</b> ${tx(E.huida)}</div>`+
+    tabla(["Contra","Plan"],E.vs.map(e=>`<tr><td class="lv">${esc(e.contra)}</td><td>${tx(e.plan)}</td></tr>`))+`<p class="small">${esc(E.fuente)}</p>`;
+  }else if(s==="macros"){const M=c.macros;
+    h+=`<h3>Macros de PvP</h3><p class="small">${esc(M.nota)}</p><div class="grid">${M.lista.map((m,i)=>`<article class="card"><h4>${esc(m.nombre)}</h4><button class="copy" onclick="copiar(${i})">Copiar</button><pre class="macro" id="mac${i}">${esc(m.texto)}</pre><div class="y">${esc(m.para)}</div></article>`).join("")}</div>`;
+  }else if(s==="mascotas"){const P=c.mascotas;
+    h+=`<h3>Mascotas guapas y fáciles por raza</h3><p>${esc(P.intro)}</p>`+
+    tabla(["Raza / zona de inicio","Mascota","Por qué"],P.por_raza.map(p=>`<tr><td class="lv">${esc(p.raza)}</td><td><div class="t">${esc(p.mascota)}</div><div class="why">${esc(p.familia)} · nivel ${esc(p.nivel)} · ${esc(p.donde)}</div></td><td>${esc(p.por_que)}</td></tr>`))+
+    `<h3>Para después</h3>`+tabla(["Mascota","Dónde","Por qué"],P.despues.map(p=>`<tr><td class="lv">${esc(p.mascota)}</td><td><div class="t">${esc(p.donde)}</div><div class="why">${esc(p.familia)} · nivel ${esc(p.nivel)}</div></td><td>${esc(p.por_que)}</td></tr>`))+
+    `<div class="box"><b>PvP:</b> ${esc(P.pvp)}</div><p class="small">Fuente: ${esc(P.fuente)}</p>`;
   }else if(s==="instructor"){
-    h+=`<h3>Qué aprender y cuándo</h3><table><thead><tr><th>Nivel</th><th>Qué</th></tr></thead><tbody>
-    ${c.instructor.map(i=>`<tr><td class="lv">${esc(i.nivel)}</td><td>${esc(i.que)}</td></tr>`).join("")}</tbody></table>
-    <h3>Equipo, stats y profesiones</h3>
-    <div class="box"><b>Stats:</b> ${esc(c.equipo.stats)}</div>
-    <div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div>
-    <div class="box"><b>Razas:</b> ${esc(c.razas)}</div>
-    <div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
+    h+=`<h3>Qué aprender y cuándo</h3>`+tabla(["Nivel","Qué"],c.instructor.map(i=>`<tr><td class="lv">${esc(i.nivel)}</td><td>${tx(i.que)}</td></tr>`))+
+    `<h3>Equipo, stats y profesiones</h3><div class="box"><b>Stats:</b> ${esc(c.equipo.stats)}</div><div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div><div class="box"><b>Razas:</b> ${esc(c.razas)}</div><div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
   }else if(s==="exoticos"){
     h+=`<h3>Builds exóticas y objetos que merecen el desvío</h3><div class="grid">${c.exoticos.map(e=>`<article class="card"><h4>${esc(e.nombre)}</h4>
       <div class="k"><b>Qué hace</b>${esc(e.que)}</div><div class="y"><b>Cómo</b>${esc(e.como)}</div>
       <span class="conf ${/^confirmado/i.test(e.confianza)?"ok":"mid"}">${esc(e.confianza)}</span>
       <div class="src"><a href="${esc(e.fuente)}" target="_blank" rel="noopener">${esc(host(e.fuente))}</a></div></article>`).join("")}</div>`;
-  }else if(s==="fuentes"){
-    const orden={oficial:0,creador:1,guia:2,comunidad:3};
-    h+=`<h3>De dónde sale esta clase</h3><p class="small">Creadores primero, luego guías y comunidad. Lo que solo viene de Reddit o foros se marca «sin confirmar».</p>
-    <ul class="src-list">${[...c.fuentes].sort((a,b)=>orden[a.tipo]-orden[b.tipo]).map(f=>`<li><span class="tag ${f.tipo}">${f.tipo}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a> — ${esc(f.autor)} · <span class="small">${fmtFecha(f.fecha)}</span></li>`).join("")}</ul>`;
-  }
+  }else if(s==="fuentes"){h+=listaFuentes(c.fuentes);}
   v.innerHTML=h;
 }
+function copiar(i){const t=$("#mac"+i).textContent;navigator.clipboard?.writeText(t).then(()=>{const b=document.querySelectorAll(".copy")[i];b.textContent="¡Copiado!";setTimeout(()=>b.textContent="Copiar",1200)})}
+// ---------- buscador ----------
+let indice=null;
+function construirIndice(){
+  indice=[];
+  const recorrer=(o,cid,sec,ruta)=>{
+    if(typeof o==="string"){if(o.length>2) indice.push({cid,sec,txt:o,ruta});return;}
+    if(Array.isArray(o)){o.forEach(x=>recorrer(x,cid,sec,ruta));return;}
+    if(o&&typeof o==="object") for(const [k,v] of Object.entries(o)){ if(["url","fuente","color","id","tipo","fecha"].includes(k)&&typeof v==="string") continue; recorrer(v,cid,sec,ruta);}
+  };
+  for(const id of state.orden){const c=state.clases[id];
+    const secs=secsDe(id).map(x=>x[0]);
+    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"||k==="razas"?"instructor":null); if(sec) recorrer(v,id,sec);}
+  }
+}
+function buscar(q){
+  const r=$("#res"); q=q.trim();
+  if(q.length<2){r.hidden=true;return;}
+  if(!indice) construirIndice();
+  const ql=q.toLowerCase(), hits=[], visto=new Set();
+  const glo=state.glos.filter(g=>g.es.toLowerCase().includes(ql)).map(g=>g.en.toLowerCase());
+  for(const it of indice){const tl=it.txt.toLowerCase();
+    if(tl.includes(ql)||glo.some(g=>tl.includes(g))){const key=it.cid+it.sec+it.txt; if(visto.has(key)) continue; visto.add(key); hits.push(it); if(hits.length>40) break;}}
+  const secNombre=(cid,sec)=>(secsDe(cid).find(x=>x[0]===sec)||[,sec])[1];
+  r.innerHTML=hits.length?hits.map(it=>{const i=it.txt.toLowerCase().indexOf(ql);const ini=Math.max(0,i-50);
+    let frag=esc(it.txt.slice(ini,ini+150)); if(i>=0) frag=frag.replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"ig"),m=>`<mark>${m}</mark>`);
+    return `<a href="#${it.cid}/${it.sec}" onclick="ir('${it.cid}','${it.sec}');$('#res').hidden=true;return false"><b>${esc(state.clases[it.cid].nombre)}</b> · <small>${esc(secNombre(it.cid,it.sec))}</small><br>${ini>0?"…":""}${frag}…</a>`}).join("")
+    :`<a><small>Nada encontrado para «${esc(q)}».</small></a>`;
+  r.hidden=false;
+}
+$("#q").addEventListener("input",e=>buscar(e.target.value));
+$("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){e.target.value="";$("#res").hidden=true}});
+document.addEventListener("click",e=>{if(!e.target.closest(".search")) $("#res").hidden=true});
 window.addEventListener("hashchange",()=>{leerHash();pintarTabs();pintar();});
 cargar().catch(e=>{$("#view").innerHTML=`<p>No se pudieron cargar los datos (${esc(e.message)}). Si abres el archivo en local, usa un servidor: <code>python3 -m http.server</code>.</p>`});
 </script>

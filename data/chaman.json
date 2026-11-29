@@ -203,5 +203,62 @@
       "url": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
       "tipo": "oficial"
     }
-  ]
+  ],
+  "enfrentamientos": {
+    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "huida": "Frost Shock, Earthbind Totem, Grounding Totem, Ghost Wolf",
+    "vs": [
+      {
+        "contra": "Druida",
+        "plan": "Purge a sus curas en el tiempo y Earthbind; Grounding Totem contra sus raíces."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Purge su escudo antes de tu ráfaga: es tu mejor enfrentamiento."
+      },
+      {
+        "contra": "Cazador",
+        "plan": "Grounding Totem contra sus disparos de control y Purge a sus aspectos. Acércate en Ghost Wolf."
+      },
+      {
+        "contra": "Guerrero",
+        "plan": "Earthbind y Frost Shock: no le dejes llegar. Si llega, Ghost Wolf no te salva; cúrate."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Grounding Totem para su Polymorph y Purge a su Ice Barrier."
+      },
+      {
+        "contra": "Pícaro",
+        "plan": "Aguanta sus stuns y Earthbind cuando se vaya; te curas bien a melé."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Grounding Totem contra su Fear y Purge si lleva buffs."
+      },
+      {
+        "contra": "Paladín",
+        "plan": "Purge a sus bendiciones; pelea larga."
+      },
+      {
+        "contra": "Chamán",
+        "plan": "Gana quien purga primero y quien rompe antes los tótems del otro."
+      }
+    ]
+  },
+  "macros": {
+    "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
+    "lista": [
+      {
+        "nombre": "Purge al foco",
+        "texto": "#showtooltip Purge\n/cast [@focus,exists,harm] Purge; Purge",
+        "para": "Quitar el escudo al sanador sin cambiar de objetivo."
+      },
+      {
+        "nombre": "Cortar lanzamiento con Earth Shock",
+        "texto": "#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock",
+        "para": "Interrumpir aunque estés lanzando."
+      }
+    ]
+  }
 }
