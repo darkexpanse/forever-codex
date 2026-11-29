@@ -1,0 +1,207 @@
+{
+  "id": "chaman",
+  "nombre": "Chamán",
+  "color": "#0070dd",
+  "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
+  "razas": "Novedad de Forever: rediseño de los tótems. Las guías aún no destacan una raza concreta.",
+  "nombres_talentos": "Árboles en orden Elemental / Mejora / Restauración. Talentos con su nombre en inglés, que es como los publican las guías.",
+  "leveo": {
+    "pve": {
+      "titulo": "Mejora — cuerpo a cuerpo sin parar",
+      "puntos_final": "0 / 43 / 8",
+      "idea": "Stormstrike te regenera maná mientras lanzas y se reinicia cuando esquivas o detienes. Anticipation, Spirit Weapons y Toughness sostienen el juego a melé.",
+      "tramos": [
+        {
+          "niveles": "10-19",
+          "talentos": "Toughness → Anticipation (Mejora)",
+          "por_que": "Aguantar más a melé desde el principio.",
+          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost. Misión de 10: tótem de fuego."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Spirit Weapons → Mindfulness 3/3",
+          "por_que": "",
+          "nota": "Misión de 20: tótem de agua."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Hacia Stormstrike → Improved Stormstrike 2/2",
+          "por_que": "Stormstrike es tu golpe principal y tu fuente de maná.",
+          "nota": "Misión de 30: tótem de aire y el arma Rage of the Storm."
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Rage of the Farseer (talento final de Mejora)",
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+)."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar Mejora hasta 43 y Restauración hasta 8",
+          "por_que": "",
+          "nota": "Sin verificar en juego."
+        }
+      ],
+      "fuente": "Rankedboost (Enhancement Leveling, 21 nov)"
+    },
+    "pvp": {
+      "titulo": "Elemental de mundo abierto — rayos y raíces",
+      "puntos_final": "31 / 20 / 0",
+      "idea": "Más alcance, lanzamientos que no te cortan y Earthbound: el tótem de Earthbind enraíza a los que están cerca.",
+      "tramos": [
+        {
+          "niveles": "10-19",
+          "talentos": "Talentos de daño de Elemental",
+          "por_que": "Ráfaga a distancia desde el principio.",
+          "nota": "Sin orden publicado: sigue la build final de Rankedboost (Elemental PvP)."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Elemental Warding → Earthbound",
+          "por_que": "Earthbound: tu Earthbind Totem enraíza. Nadie te alcanza.",
+          "nota": "Cambio respecto al PvE: a distancia en vez de melé."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Toughness 3/5 (Mejora) → alcance y protección de lanzamientos",
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Lightning Mastery (31 pt)",
+          "por_que": "Lanzamientos de rayo más rápidos.",
+          "nota": "Sin verificar en juego."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar Mejora hasta 20",
+          "por_que": "",
+          "nota": "Build final de Rankedboost (Elemental PvP)."
+        }
+      ],
+      "fuente": "Rankedboost (Elemental PvP) · Leprestore"
+    }
+  },
+  "pve60": [
+    {
+      "spec": "Elemental",
+      "rol": "DPS a distancia (rayos)",
+      "puntos": "35 / 5 / 11",
+      "clave": "Lightning Mastery, Water Shield, Thundering Strikes 5/5",
+      "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Mejora",
+      "rol": "DPS cuerpo a cuerpo",
+      "puntos": "8 / 33 / 10",
+      "clave": "Rage of the Farseer, Totemic Focus 5/5, Elemental Devastation 3/3",
+      "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Restauración",
+      "rol": "Sanador",
+      "puntos": "0 / 10 / 41",
+      "clave": "Riptide, Thundering Strikes 5/5, Purification 5/5, Healing Way 3/3",
+      "por_que": "Healing Wave y curas críticas más fuertes; Riptide y Restorative Totems para curar al grupo.",
+      "fuente": "Rankedboost"
+    }
+  ],
+  "pvp_bg": {
+    "resumen": "Leprestore: Elemental/Restauración tier A en premades por curación directa, Purge y tótems. Kargoz no analiza el chamán en su guía.",
+    "builds": [
+      {
+        "nombre": "Elemental PvP",
+        "puntos": "31 / 20 / 0",
+        "clave": "Lightning Mastery, Toughness 3/5, Earthbound, Elemental Warding",
+        "por_que": "Más alcance, lanzamientos protegidos y raíces con Earthbind Totem.",
+        "fuente": "Rankedboost"
+      }
+    ],
+    "tiers": "Leprestore (beta 30): Elemental B en duelos y mundo, Elemental/Restauración A en premades."
+  },
+  "pvp_mundo": {
+    "resumen": "B en mundo abierto: fuerte una vez empieza la pelea, con ráfaga, Purge y autocuración.",
+    "builds": [
+      {
+        "nombre": "Elemental PvP",
+        "puntos": "31 / 20 / 0",
+        "clave": "La build Elemental PvP",
+        "por_que": "Raíces de tótem y ráfaga de rayos.",
+        "fuente": "Rankedboost · Leprestore"
+      }
+    ],
+    "consejos": [
+      "Purge al escudo o al buff gordo del rival antes de la ráfaga.",
+      "Earthbind Totem entre tú y el que viene a melé.",
+      "Te curas bien: alarga la pelea si el otro no tiene cura."
+    ]
+  },
+  "instructor": [
+    {
+      "nivel": "4, 10, 20, 30",
+      "que": "Misiones de tótem: tierra, fuego, agua y aire. Imprescindibles: sin ellas no tienes los tótems."
+    },
+    {
+      "nivel": "30",
+      "que": "Arma de misión: Rage of the Storm."
+    },
+    {
+      "nivel": "60",
+      "que": "Misión The Darkreaver Menace."
+    }
+  ],
+  "equipo": {
+    "stats": "Elemental: Poder con hechizos, crítico y Golpe. Mejora: Agilidad, Fuerza, crítico y algo de poder con hechizos. Resto: Poder de sanación y maná/5.",
+    "profesiones": "Peletería o Herrería (malla) + recolección; Alquimia para pociones.",
+    "notas": "Equipo de 60 aún oculto en el juego. Hotfix del 13 nov: el Blessed Band of Light se puede cambiar por el Channeler's Ring, que ahora da poder con hechizos."
+  },
+  "exoticos": [
+    {
+      "nombre": "Channeler's Ring",
+      "que": "Desde el 13 nov da poder con hechizos en vez de Espíritu; puedes cambiar tu Blessed Band of Light por él.",
+      "como": "Canje del anillo (ver hotfix del 13 nov).",
+      "confianza": "Confirmado",
+      "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Shaman builds (5 builds, build 1.60.1.71139)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-21",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/shaman/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Shaman Leveling Guide 1-60 (en el índice de leveo de Mobalytics)",
+      "autor": "Tiqqle (Mobalytics)",
+      "fecha": "2026-11-13",
+      "url": "https://mobalytics.gg/wow-forever/leveling-guides",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Class Quests Guide",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-10",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP tier list",
+      "autor": "Leprestore",
+      "fecha": "2026-10-30",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Hotfixes 13 nov (Channeler's Ring)",
+      "autor": "PatchBot / Blizzard",
+      "fecha": "2026-11-13",
+      "url": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
+      "tipo": "oficial"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "mago",
+  "nombre": "Mago",
+  "color": "#3fc7eb",
+  "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
+  "razas": "Las guías aún no destacan una raza concreta para mago en Forever.",
+  "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
+  "leveo": {
+    "pve": {
+      "titulo": "Escarcha — congelar grupos",
+      "puntos_final": "10 / 0 / 41",
+      "idea": "Frenos y congelaciones para matar grupos enteros con menos paradas a beber. Los 10 de Arcano dan Arcane Concentration (lanzamientos gratis).",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Frostbite 3/3 → Permafrost 3/3 → Winter's Chill (empezar)", "por_que": "Frostbite congela al azar con tus frenos; Permafrost hace que los frenos duren más.", "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."},
+        {"niveles": "20-29", "talentos": "Improved Blizzard 3/3 → Winter's Chill 3/5 → Ice Barrier (cuando llegue)", "por_que": "Blizzard que frena: la base de juntar bichos y matarlos en grupo.", "nota": "Improved Blizzard fue nerfeado: frena menos que en la beta."},
+        {"niveles": "30-39", "talentos": "Ice Barrier → completar Escarcha", "por_que": "Ice Barrier es un escudo que te deja aguantar los grupos grandes.", "nota": ""},
+        {"niveles": "40-49", "talentos": "Talento de 31 puntos de Escarcha → completar hasta 41", "por_que": "", "nota": "Sin verificar en juego (40+)."},
+        {"niveles": "50-60", "talentos": "Arcane Concentration 5/5 (Arcano)", "por_que": "Lanzamientos gratis al azar: menos maná gastado.", "nota": "Sin verificar en juego."}
+      ],
+      "fuente": "Rankedboost (Frost Leveling, 21 nov)"
+    },
+    "pvp": {
+      "titulo": "Escarcha de mundo abierto — controlar y reventar",
+      "puntos_final": "17 / 0 / 34",
+      "idea": "Congelar, silenciar y meter golpes fuertes mientras el otro no se puede mover. Ice Barrier y Frost Warding para aguantar.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Frostbite 3/3 → Permafrost", "por_que": "Las congelaciones al azar ganan peleas a nivel bajo.", "nota": ""},
+        {"niveles": "20-29", "talentos": "Shatter 3/3 → Frost Warding 2/2", "por_que": "Shatter: mucho más crítico contra objetivos congelados. Ahí está tu ráfaga.", "nota": "Cambio respecto al PvE: Shatter en vez de Improved Blizzard."},
+        {"niveles": "30-39", "talentos": "Ice Barrier → Improved Counterspell 2/2 (Arcano)", "por_que": "Improved Counterspell silencia: cortas la cura y el escape del rival.", "nota": ""},
+        {"niveles": "40-49", "talentos": "Completar Escarcha hasta 34", "por_que": "", "nota": "Sin verificar en juego."},
+        {"niveles": "50-60", "talentos": "Completar Arcano hasta 17", "por_que": "", "nota": "Build final de Rankedboost (Frost PvP)."}
+      ],
+      "fuente": "Rankedboost (Frost PvP) · Kargoz"
+    }
+  },
+  "pve60": [
+    {"spec": "Arcano", "rol": "DPS a distancia", "puntos": "32 / 16 / 3", "clave": "Arcane Power, Heating Up, Precision 3/3", "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga.", "fuente": "Rankedboost"},
+    {"spec": "Fuego", "rol": "DPS a distancia", "puntos": "16 / 32 / 3", "clave": "Combustion, Arcane Meditation 1/3, Precision 3/3", "por_que": "Fireball y críticos que dejan daño en el tiempo, devuelven maná y aceleran Pyroblast. Combustion para la ráfaga.", "fuente": "Rankedboost"},
+    {"spec": "Escarcha", "rol": "DPS a distancia (poca amenaza)", "puntos": "19 / 0 / 32", "clave": "Winter's Chill 5/5, Arcane Meditation 3/3, Frost Channeling 3/3, Ice Shards 5/5, Shatter 3/3", "por_que": "Frostbolt repetible, poca amenaza y buen gasto de maná.", "fuente": "Rankedboost"}
+  ],
+  "pvp_bg": {
+    "resumen": "Kargoz: Escarcha > Fuego > Arcano, y Escarcha entre sus candidatos a tier S. Versátil en Garganta y Arathi.",
+    "builds": [
+      {"nombre": "Escarcha PvP", "puntos": "17 / 0 / 34", "clave": "Ice Barrier, Improved Counterspell 2/2, Frostbite 3/3, Shatter 3/3, Frost Warding 2/2", "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos.", "fuente": "Rankedboost"},
+      {"nombre": "Escarcha (Kargoz)", "puntos": "Escarcha", "clave": "Ice Lance, Frost Nova, Frostbite, Shatter, Fingers of Frost, Ice Block, Cold Snap, Ice Barrier", "por_que": "Control, defensas y la nueva ráfaga instantánea de Ice Lance.", "fuente": "Kargoz (Mobalytics, 13 oct)"}
+    ],
+    "tiers": "Leprestore (beta 30): Escarcha A en duelos, premades y mundo. Avisa de que las builds de escarcha guardadas de antes no son fiables."
+  },
+  "pvp_mundo": {
+    "resumen": "A en mundo abierto: frenos, raíces y línea de visión van muy bien con el terreno. Sufre más si es el otro quien empieza la pelea.",
+    "builds": [
+      {"nombre": "Escarcha PvP", "puntos": "17 / 0 / 34", "clave": "La build Escarcha PvP", "por_que": "Controla la distancia y decide tú cuándo empieza la pelea.", "fuente": "Rankedboost · Leprestore"}
+    ],
+    "consejos": [
+      "Abre tú: el mago que empieza la pelea casi siempre la gana.",
+      "Frost Nova, das un paso atrás y Ice Lance mientras están congelados (Shatter).",
+      "Usa columnas y esquinas para cortar la línea de visión a cazadores y otros magos."
+    ]
+  },
+  "instructor": [
+    {"nivel": "10, 15, 26", "que": "Misiones de clase con túnicas y equipo. Ningún hechizo de leveo depende de ellas."},
+    {"nivel": "30", "que": "Misión de clase: eliges entre tres varitas (Mage's Wand)."},
+    {"nivel": "Siempre", "que": "Conjura comida y agua cada pocos niveles: es tu forma de no gastar oro en beber."}
+  ],
+  "equipo": {
+    "stats": "Golpe con hechizos > Poder con hechizos > Crítico > Intelecto.",
+    "profesiones": "Sastrería + Encantamiento (equipo de tela y varitas). Ingeniería para PvP.",
+    "notas": "Equipo de 60 aún oculto en el juego."
+  },
+  "exoticos": [
+    {"nombre": "Cold Flame Saber (solo mago)", "que": "Arma de nivel 21, velocidad 2 s: los golpes cuerpo a cuerpo hacen 98 de daño de Fuego extra contra objetivos congelados. Apunta a un mago de escarcha cuerpo a cuerpo con Fingers of Frost.", "como": "Blade of Silverlaine (Baron Silverlaine, Castillo de Colmillo Oscuro) + Scroll of the Saber, que se descifra con la habilidad de comprensión del mago.", "confianza": "Confirmado", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"},
+    {"nombre": "Imbue Ice Knife", "que": "Pergamino que da a las dagas probabilidad de congelar al golpear: congelar a melé.", "como": "Origen no publicado todavía.", "confianza": "Sin confirmar", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"}
+  ],
+  "fuentes": [
+    {"titulo": "Mage builds (5 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-21", "url": "https://rankedboost.com/world-of-warcraft/forever/build/mage/", "tipo": "guia"},
+    {"titulo": "Class Quests Guide", "autor": "Conquest Capped", "fecha": "2026-11-10", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/", "tipo": "guia"},
+    {"titulo": "Biggest secrets players have discovered", "autor": "Mobalytics", "fecha": "2026-09-25", "url": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered", "tipo": "guia"},
+    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
+    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
+  ]
+}

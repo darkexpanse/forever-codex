@@ -1,0 +1,82 @@
+{
+  "id": "guerrero",
+  "nombre": "Guerrero",
+  "color": "#c69b6d",
+  "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
+  "razas": "Novedad de Forever: Victory Rush a nivel 20, golpe instantáneo cada 30 s tras matar algo que cura el 10 % de tu vida máxima. Las guías no destacan aún una raza por encima de las demás.",
+  "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
+  "leveo": {
+    "pve": {
+      "titulo": "Armas a dos manos — leveo en solitario",
+      "puntos_final": "31 / 20 / 0",
+      "idea": "Peleas cortas y poco tiempo muerto: arma a dos manos, sangrados y críticos que dan ira.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Improved Heroic Strike 3/3 → Improved Rend 3/3 → Deep Wounds (empezar)", "por_que": "Más daño con lo que usas desde el principio.", "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."},
+        {"niveles": "20-29", "talentos": "Deep Wounds 3/3 → Improved Overpower 2/2 → Weaponmaster 5/5", "por_que": "Weaponmaster premia el arma a dos manos. Victory Rush (20) te cura entre peleas.", "nota": ""},
+        {"niveles": "30-39", "talentos": "Blood Craze 3/3 → Lingering Rage 2/5 → Cruelty 5/5 (Furia)", "por_que": "Blood Craze te regenera vida tras los críticos que recibes.", "nota": "Misión de 30: Actitud rabiosa y el Whirlwind Axe."},
+        {"niveles": "40-49", "talentos": "Mortal Strike (31 pt) → Unbridled Wrath 5/5 (Furia)", "por_que": "Mortal Strike es tu golpe principal desde aquí.", "nota": "Sin verificar en juego (40+)."},
+        {"niveles": "50-60", "talentos": "Enrage 5/5 (Furia) hasta completar 20 en Furia", "por_que": "Más daño tras recibir críticos.", "nota": "Sin verificar en juego."}
+      ],
+      "fuente": "Rankedboost (Arms Leveling, 21 nov)"
+    },
+    "pvp": {
+      "titulo": "Armas de mundo abierto — pegarse y no soltar",
+      "puntos_final": "31 / 20 / 0",
+      "idea": "Misma rama, pero priorizando lo que fija al rival: Improved Hamstring puede enraizar, y el cambio de actitud sin perder ira te da Intercept y Pummel a tiempo.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Improved Rend 3/3 → Deep Wounds 3/3", "por_que": "Sangrados que siguen pegando mientras el otro huye.", "nota": ""},
+        {"niveles": "20-29", "talentos": "Improved Overpower 2/2 → Improved Tactical Mastery 3/3", "por_que": "Cambiar de actitud sin perder ira es la clave del PvP de guerrero.", "nota": "Cambio respecto al PvE: Tactical Mastery en vez de Weaponmaster."},
+        {"niveles": "30-39", "talentos": "Improved Hamstring 3/3 → Improved Slam 2/2 → Bloodthrill 2/2", "por_que": "Improved Hamstring puede dejar al objetivo enraizado: ya no se te escapa.", "nota": ""},
+        {"niveles": "40-49", "talentos": "Mortal Strike → Lingering Rage 5/5", "por_que": "Mortal Strike reduce la curación y las vendas del objetivo.", "nota": "Sin verificar en juego."},
+        {"niveles": "50-60", "talentos": "Furious Precision y completar Furia hasta 20", "por_que": "", "nota": "Build final de Rankedboost (Arms PvP)."}
+      ],
+      "fuente": "Rankedboost (Arms PvP) · Kargoz"
+    }
+  },
+  "pve60": [
+    {"spec": "Furia", "rol": "DPS cuerpo a cuerpo (dos armas)", "puntos": "18 / 33 / 0", "clave": "Bloodthirst, Spearing Strike, Furious Precision 3/3, Dual Wield Specialization 5/5, Improved Whirlwind 2/2, Flurry 3/3, Improved Berserker Rage 2/2, Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5, Deep Wounds 3/3", "por_que": "Mucho crítico: los críticos aceleran golpes con Flurry y sangran con Deep Wounds.", "fuente": "Rankedboost"},
+    {"spec": "Armas", "rol": "DPS cuerpo a cuerpo (dos manos)", "puntos": "32 / 17 / 2", "clave": "Mortal Strike, Reckless Swings, Improved Bloodrage 2/2, Bloodthrill 2/2, Spearing Strike, Improved Execute 1/2, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Two-Handed Weapon Specialization 3/3, Improved Slam 2/2", "por_que": "Rend siempre puesto y Overpower cuando salte; Sweeping Strikes para grupos de dos.", "fuente": "Rankedboost"},
+    {"spec": "Protección", "rol": "Tanque", "puntos": "13 / 0 / 38", "clave": "Shield Slam, Anger Management, Shield Specialization 5/5, Bastion 5/5, Deflection 5/5, Improved Revenge 3/3, Iron Will 5/5, Master of Defense 2/2, Defiance 3/3, Improved Shield Wall 2/2, Focused Rage 3/3", "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza.", "fuente": "Rankedboost"}
+  ],
+  "pvp_bg": {
+    "resumen": "Kargoz: Armas > Protección > Furia. Armas sigue siendo de lo más ofensivo, sobre todo con un sanador pegado.",
+    "builds": [
+      {"nombre": "Armas PvP", "puntos": "31 / 20 / 0", "clave": "Mortal Strike, Furious Precision, Improved Hamstring 3/3, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Improved Slam 2/2, Bloodthrill 2/2, Improved Tactical Mastery 3/3, Lingering Rage 5/5", "por_que": "Cortar curación y frenar. Abre con paciencia y comprométete cuando el objetivo esté fijado.", "fuente": "Rankedboost"},
+      {"nombre": "Armas/Protección (Kargoz)", "puntos": "Armas > Protección", "clave": "Mortal Strike, Sweeping Strikes, Spearing Strike, Improved Hamstring, Sword Specialization, Shield Specialization, Master of Defense, Last Stand, Shield Wall", "por_que": "Más aguante para cuando el sanador no llega.", "fuente": "Kargoz (Mobalytics, 13 oct)"}
+    ],
+    "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento."
+  },
+  "pvp_mundo": {
+    "resumen": "B con apoyo, C en solitario. Con un sanador o alguien que disipe es una picadora; solo, cualquier clase que kitee te gana.",
+    "builds": [
+      {"nombre": "Armas PvP", "puntos": "31 / 20 / 0", "clave": "La build Armas PvP", "por_que": "Improved Hamstring y Tactical Mastery para no soltar al objetivo.", "fuente": "Rankedboost · Leprestore"}
+    ],
+    "consejos": [
+      "Ve en pareja con un sanador o con alguien que disipe: ahí pasas de C a B.",
+      "Contra magos, cazadores y druidas, guarda Intercept para después de su primer freno.",
+      "Victory Rush tras cada muerte: vida gratis en peleas encadenadas."
+    ]
+  },
+  "instructor": [
+    {"nivel": "10", "que": "Misión de clase: Actitud defensiva."},
+    {"nivel": "20", "que": "Victory Rush (nuevo en Forever)."},
+    {"nivel": "30", "que": "Misión de clase: Actitud rabiosa y el Whirlwind Axe."},
+    {"nivel": "40", "que": "Mortal Strike (talento de Armas) y montura."}
+  ],
+  "equipo": {
+    "stats": "Armas y Furia: Golpe, Fuerza y crítico. Protección: Defensa, bloqueo y Aguante.",
+    "profesiones": "Minería + Herrería o Ingeniería (las guías aún no publican recetas clave de Forever para guerrero).",
+    "notas": "Equipo de 60 aún oculto en el juego."
+  },
+  "exoticos": [
+    {"nombre": "First Mate Band (+ Band of the Better Half)", "que": "Anillo de Mr. Smite (Minas de la Muerte): al golpear, probabilidad de enfadarte y ganar +50 de Fuerza durante 10 s. Con su pareja (nivel 60, origen desconocido) suman 44 de Fuerza, hasta 94 con el efecto.", "como": "Minas de la Muerte, nivel ~17; el anillo de pareja quizá venga de una banda o mazmorra de 60.", "confianza": "Confirmado el anillo; la pareja, sin confirmar", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"},
+    {"nombre": "Cold Flame Saber + mago de escarcha", "que": "Arma de nivel 21: los golpes hacen 98 de daño de Fuego extra contra objetivos congelados.", "como": "Blade of Silverlaine (Castillo de Colmillo Oscuro) + Scroll of the Saber, que solo descifra un mago.", "confianza": "Especulativo para guerrero", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"}
+  ],
+  "fuentes": [
+    {"titulo": "Warrior builds (5 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-21", "url": "https://rankedboost.com/world-of-warcraft/forever/build/warrior/", "tipo": "guia"},
+    {"titulo": "Class Deep Dives — Priest and Warrior", "autor": "Blizzard", "fecha": "2026-10", "url": "https://news.blizzard.com/en-us/article/24301514", "tipo": "oficial"},
+    {"titulo": "Class Quests Guide", "autor": "Conquest Capped", "fecha": "2026-11-10", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/", "tipo": "guia"},
+    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
+    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
+  ]
+}

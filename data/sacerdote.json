@@ -4,7 +4,7 @@
   "color": "#e8e8e8",
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "razas": "Cada raza tiene 2 hechizos raciales exclusivos de sacerdote, como en Classic. Gnomo puede ser sacerdote por primera vez y Warcraft Tavern lo ve sorprendentemente fuerte.",
-  "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague, Fear Ward y Shadow Word: Death de base.",
+  "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague y Fear Ward (20), Divine Spirit (30) y Shadow Word: Death (32) de base.",
 
   "leveo": {
     "pve": {
@@ -66,7 +66,10 @@
 
   "instructor": [
     {"nivel": "1-19", "que": "Compra Smite, Shadow Word: Pain, Power Word: Shield y Renew en cada rango. Fabrica o compra Lesser Magic Wand y Greater Magic Wand: la varita es tu daño hasta Penance y Forma de las Sombras."},
-    {"nivel": "Base", "que": "Devouring Plague, Fear Ward y Shadow Word: Death vienen de base en Forever. Shadow Word: Death remata por debajo del 20 % de vida."},
+    {"nivel": "10 y 20", "que": "Misiones de clase: un hechizo racial en cada una (p. ej. Divine Grace del humano, Elune's Grace del elfo de la noche). No te las saltes."},
+    {"nivel": "20", "que": "Fear Ward y Devouring Plague, ahora para todos los sacerdotes."},
+    {"nivel": "30", "que": "Divine Spirit, ya de base."},
+    {"nivel": "32", "que": "Shadow Word: Death, nuevo de base: remata por debajo del 20 % de vida."},
     {"nivel": "30", "que": "Penance (talento de Disciplina)."},
     {"nivel": "40", "que": "Shadowform o Power Infusion según la rama."}
   ],

@@ -11,7 +11,7 @@ Guía condensada de **WoW: Forever**, por clase y del nivel 1 al 60:
 
 Web: https://darkexpanse.github.io/forever-codex/
 
-Clases por ahora: druida, sacerdote y cazador.
+Clases: las 9 (druida, sacerdote, cazador, guerrero, mago, pícaro, brujo, paladín y chamán).
 
 Se actualiza sola con una tarea programada: comprueba a diario si hay parche y hace una revisión completa cada 3 días. El criterio de curación está en [CURACION.md](CURACION.md) y las fuentes vigiladas, en [fuentes.md](fuentes.md).
 

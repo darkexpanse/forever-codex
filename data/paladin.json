@@ -1,0 +1,218 @@
+{
+  "id": "paladin",
+  "nombre": "Paladín",
+  "color": "#f48cba",
+  "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
+  "razas": "Novedad de Forever: hay paladines en la Horda (por ejemplo, no-muertos). Las guías aún no destacan una raza concreta.",
+  "nombres_talentos": "Árboles en orden Sagrado / Protección / Reprensión. Talentos con su nombre en inglés, que es como los publican las guías.",
+  "leveo": {
+    "pve": {
+      "titulo": "Reprensión — misiones sin bajones de maná",
+      "puntos_final": "14 / 5 / 32",
+      "idea": "Hechizos instantáneos más baratos y maná devuelto con Judgement: menos tiempo muerto. Pursuit of Justice acelera los viajes.",
+      "tramos": [
+        {
+          "niveles": "10-19",
+          "talentos": "Benediction 5/5 → Improved Seals (empezar)",
+          "por_que": "Instantáneos más baratos.",
+          "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost. Misión de 12: Redemption."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Improved Seals 3/5 → Pursuit of Justice 2/2 → Sanctified Judgement 3/3",
+          "por_que": "Pursuit of Justice: más velocidad. Sanctified Judgement: maná de vuelta.",
+          "nota": "Misión de 20: arma."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Champion of the Light 4/5 → Holy Conduit 2/2",
+          "por_que": "Más daño con los críticos.",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Unsealed Wrath (31 pt)",
+          "por_que": "",
+          "nota": "Sin verificar en juego (40+). Misión de 40: Summon Warhorse."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Divine Intellect 5/5 (Sagrado), completar Sagrado hasta 14 y Protección hasta 5",
+          "por_que": "Más maná.",
+          "nota": "Sin verificar en juego."
+        }
+      ],
+      "fuente": "Rankedboost (Retribution Leveling, 21 nov)"
+    },
+    "pvp": {
+      "titulo": "Reprensión de mundo abierto — aturdir y aguantar",
+      "puntos_final": "≈ 14 / 5 / 32, con otro orden",
+      "idea": "La misma base, pero antes lo que gana peleas: Hammer of Justice más a menudo y velocidad para alcanzar o huir.",
+      "tramos": [
+        {
+          "niveles": "10-19",
+          "talentos": "Benediction 5/5 → Improved Hammer of Justice (Protección)",
+          "por_que": "Más aturdimientos: tu mejor herramienta en el 1 contra 1.",
+          "nota": "Basado en la build de Sagrado PvP de Rankedboost, que lleva Improved Hammer of Justice 3/3."
+        },
+        {
+          "niveles": "20-29",
+          "talentos": "Pursuit of Justice 2/2 → Improved Seals → Sanctified Judgement",
+          "por_que": "Velocidad antes: te deja elegir pelea.",
+          "nota": "Cambio respecto al PvE: Pursuit of Justice lo primero del tramo."
+        },
+        {
+          "niveles": "30-39",
+          "talentos": "Champion of the Light → Holy Conduit",
+          "por_que": "",
+          "nota": ""
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Unsealed Wrath",
+          "por_que": "",
+          "nota": "Sin verificar en juego."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Completar como el PvE",
+          "por_que": "",
+          "nota": "A 60, para PvP serio, Sagrado es mejor apuesta (ver PvP en BG)."
+        }
+      ],
+      "fuente": "Rankedboost (Ret Leveling y Holy PvP) · Leprestore"
+    }
+  },
+  "pve60": [
+    {
+      "spec": "Sagrado",
+      "rol": "Sanador",
+      "puntos": "31 / 20 / 0",
+      "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
+      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Protección",
+      "rol": "Tanque",
+      "puntos": "0 / 44 / 7",
+      "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
+      "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia.",
+      "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Reprensión",
+      "rol": "DPS cuerpo a cuerpo (dos manos)",
+      "puntos": "12 / 8 / 31",
+      "clave": "Unsealed Wrath, Holy Conduit 2/2, Precision 3/3, Conviction 3/3, Vengeance 3/3, Champion of the Light 5/5, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Improved Seals 5/5",
+      "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño.",
+      "fuente": "Rankedboost"
+    }
+  ],
+  "pvp_bg": {
+    "resumen": "Kargoz: Sagrado > Reprensión > Protección. Uno de los kits defensivos más completos del juego, pero sin disipar ofensivo ni control ofensivo.",
+    "builds": [
+      {
+        "nombre": "Sagrado PvP",
+        "puntos": "24 / 27 / 0",
+        "clave": "Stoicism 2/2, Holy Shock, Illumination 5/5, Spiritual Focus 5/5, Improved Hammer of Justice 3/3, Divine Precision 2/2",
+        "por_que": "Seguir curando bajo presión: silencios y stuns más cortos sobre ti, lanzamientos protegidos, y el stun y Blessing of Protection vuelven antes.",
+        "fuente": "Rankedboost"
+      },
+      {
+        "nombre": "Sagrado (Kargoz)",
+        "puntos": "Sagrado",
+        "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
+        "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
+        "fuente": "Kargoz (Mobalytics, 13 oct)"
+      }
+    ],
+    "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo."
+  },
+  "pvp_mundo": {
+    "resumen": "C en mundo abierto, tanto Sagrado como Reprensión: cuesta mucho matarte, pero también te cuesta matar. Brilla protegiendo a un amigo.",
+    "builds": [
+      {
+        "nombre": "Sagrado PvP (con pareja)",
+        "puntos": "24 / 27 / 0",
+        "clave": "La build Sagrado PvP",
+        "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
+        "fuente": "Rankedboost · Leprestore"
+      }
+    ],
+    "consejos": [
+      "Ve con un DPS: el paladín solo gana pocas peleas por daño.",
+      "Blessing of Freedom sobre tu compañero contra magos y cazadores.",
+      "Guarda Divine Shield para cuando vayan a matarte, no al primer golpe."
+    ]
+  },
+  "instructor": [
+    {
+      "nivel": "12",
+      "que": "Misión de clase: Redemption (resucitar)."
+    },
+    {
+      "nivel": "20",
+      "que": "Misión de clase: arma de nivel 20."
+    },
+    {
+      "nivel": "40",
+      "que": "Misión de montura: Summon Warhorse."
+    },
+    {
+      "nivel": "60",
+      "que": "Montura épica: Summon Charger."
+    }
+  ],
+  "equipo": {
+    "stats": "Sagrado: Poder de sanación, Intelecto y crítico (las curas críticas devuelven maná). Reprensión: Fuerza, crítico y Golpe. Protección: Defensa, bloqueo y Aguante.",
+    "profesiones": "Minería + Herrería, o Herboristería + Alquimia para pociones.",
+    "notas": "Equipo de 60 aún oculto en el juego."
+  },
+  "exoticos": [
+    {
+      "nombre": "Shockadin (Sagrado de daño)",
+      "que": "Build de daño sagrado con Holy Shock que circula en guías de Forever.",
+      "como": "Talentos de Sagrado.",
+      "confianza": "Sin confirmar: sin consenso en guías serias",
+      "fuente": "https://epiccarry.com/blogs/tag/wow-forever-hunter-leveling-build/"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Paladin builds (5 builds, build 1.60.1.71139)",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-21",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/paladin/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Paladin Leveling Guide 1-60 (en el índice de leveo de Mobalytics)",
+      "autor": "Yumytv (Mobalytics)",
+      "fecha": "2026-10-29",
+      "url": "https://mobalytics.gg/wow-forever/leveling-guides",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Class Quests Guide",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-10",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Deep Dive",
+      "autor": "Kargoz (Mobalytics)",
+      "fecha": "2026-10-13",
+      "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "PvP tier list",
+      "autor": "Leprestore",
+      "fecha": "2026-10-30",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/",
+      "tipo": "guia"
+    }
+  ]
+}

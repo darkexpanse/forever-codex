@@ -1,0 +1,79 @@
+{
+  "id": "picaro",
+  "nombre": "Pícaro",
+  "color": "#fff468",
+  "resumen": "Combate es el leveo (matar rápido, esquivar y volver a la siguiente pelea). Asesinato y Combate son DPS de banda. Sutileza es la reina del PvP: Kargoz dice que tiene el kit de control más completo para aislar objetivos y preparar muertes.",
+  "razas": "Las guías aún no destacan una raza concreta para pícaro en Forever.",
+  "nombres_talentos": "Árboles en orden Asesinato / Combate / Sutileza. Talentos con su nombre en inglés, que es como los publican las guías.",
+  "leveo": {
+    "pve": {
+      "titulo": "Combate — matar, esquivar y seguir",
+      "puntos_final": "14 / 37 / 0",
+      "idea": "Matar más rápido, esquivar más golpes y volver antes a la siguiente pelea.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Remorseless Attacks 2/2 → Lightning Reflexes 5/5 → Endurance (empezar)", "por_que": "Remorseless Attacks da crítico tras matar; Lightning Reflexes, esquiva.", "nota": "Orden propuesto por Codex a partir de la build final de Rankedboost."},
+        {"niveles": "20-29", "talentos": "Flash of Steel 5/5 → Endurance 2/2", "por_que": "Más daño y Sprint/Evasion más a menudo.", "nota": "Misión de 20: venenos. No te la saltes."},
+        {"niveles": "30-39", "talentos": "Completar Combate (talentos de daño con arma)", "por_que": "", "nota": ""},
+        {"niveles": "40-49", "talentos": "Adrenaline Rush (31 pt) → completar Combate hasta 37", "por_que": "Adrenaline Rush es tu ráfaga y tu botón de salir de un mal pull.", "nota": "Sin verificar en juego (40+)."},
+        {"niveles": "50-60", "talentos": "Vigor 2/2 (Asesinato) y completar Asesinato hasta 14", "por_que": "Más energía máxima.", "nota": "Sin verificar en juego."}
+      ],
+      "fuente": "Rankedboost (Combat Leveling, 24 nov)"
+    },
+    "pvp": {
+      "titulo": "Sutileza de mundo abierto — abrir y controlar",
+      "puntos_final": "5 / 17 / 29",
+      "idea": "Abres desde sigilo con más puntos de combo y controlas toda la pelea; Vanish y Blind antes para reiniciar.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Malice 5/5 (Asesinato) → Improved Kick 2/2 (Combate)", "por_que": "Malice: más crítico. Improved Kick silencia un momento: cortas curas y escapes.", "nota": ""},
+        {"niveles": "20-29", "talentos": "Initiative 3/3 → Heightened Senses 2/2", "por_que": "Initiative añade puntos de combo a Ambush, Garrote y Cheap Shot: abres y ya puedes Kidney Shot.", "nota": "Cambio respecto al PvE: a Sutileza desde el 20."},
+        {"niveles": "30-39", "talentos": "Elusiveness 2/2 → Dirty Deeds 2/2", "por_que": "Elusiveness reduce la reutilización de Vanish y Blind. Blind llega a 34.", "nota": ""},
+        {"niveles": "40-49", "talentos": "Completar Sutileza hasta 29", "por_que": "", "nota": "Sin verificar en juego."},
+        {"niveles": "50-60", "talentos": "Completar Combate hasta 17", "por_que": "", "nota": "Build final de Rankedboost (Subtlety PvP)."}
+      ],
+      "fuente": "Rankedboost (Subtlety PvP) · Kargoz · Leprestore"
+    }
+  },
+  "pve60": [
+    {"spec": "Asesinato", "rol": "DPS cuerpo a cuerpo (venenos)", "puntos": "36 / 13 / 2", "clave": "Mutilate, Endurance 1/2, Opportunity 2/5, Malice, Vile Poisons, Seal Fate", "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos.", "fuente": "Rankedboost"},
+    {"spec": "Combate", "rol": "DPS cuerpo a cuerpo (armas)", "puntos": "16 / 35 / 0", "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2", "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto.", "fuente": "Rankedboost"}
+  ],
+  "pvp_bg": {
+    "resumen": "Kargoz: Sutileza > Asesinato > Combate. Asesinato es la incógnita según cómo quede a 60.",
+    "builds": [
+      {"nombre": "Sutileza PvP", "puntos": "5 / 17 / 29", "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2", "por_que": "Abrir desde sigilo y controlar el duelo.", "fuente": "Rankedboost"},
+      {"nombre": "Sutileza (Kargoz)", "puntos": "Sutileza", "clave": "Cheap Shot, Kidney Shot, Gouge, Blind, Improved Sap, Preparation, Ghostly Strike, Hemorrhage", "por_que": "El kit de control más completo para PvP organizado.", "fuente": "Kargoz (Mobalytics, 13 oct)"}
+    ],
+    "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades (un equipo puede preferir otro sanador). Debilidades: sin temple ni Cloak of Shadows, sufre contra magia sostenida, DoTs y daño en área."
+  },
+  "pvp_mundo": {
+    "resumen": "A en mundo abierto: abres desde sigilo, te vas con Vanish y sacas partido del terreno y la información.",
+    "builds": [
+      {"nombre": "Sutileza PvP", "puntos": "5 / 17 / 29", "clave": "La build Sutileza PvP", "por_que": "Eliges cada pelea y sales de las malas.", "fuente": "Rankedboost · Leprestore"}
+    ],
+    "consejos": [
+      "No abras sin tener Vanish listo.",
+      "Contra brujos y sacerdotes de sombras, ojo a los DoTs: te sacan del sigilo y te desgastan.",
+      "Sap al segundo enemigo antes de abrir al primero."
+    ]
+  },
+  "instructor": [
+    {"nivel": "20", "que": "Misión de clase: venenos (la cadena acaba en una zona élite de nivel 24)."},
+    {"nivel": "23", "que": "Cadena de espía que termina con el Ruby-Adorned Blade."},
+    {"nivel": "34", "que": "Blind."}
+  ],
+  "equipo": {
+    "stats": "Agilidad, Golpe y crítico. Asesinato: Golpe para que entren los venenos.",
+    "profesiones": "Peletería + Desuello, o Ingeniería para PvP. Venenos como profesión de clase.",
+    "notas": "Equipo de 60 aún oculto en el juego."
+  },
+  "exoticos": [
+    {"nombre": "Ruby-Adorned Blade", "que": "Arma de la cadena de espía del pícaro.", "como": "Misión de clase de nivel 23.", "confianza": "Confirmado", "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/"},
+    {"nombre": "Imbue Ice Knife (con mago)", "que": "Dagas con probabilidad de congelar al golpear.", "como": "Origen no publicado todavía.", "confianza": "Sin confirmar", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"}
+  ],
+  "fuentes": [
+    {"titulo": "Rogue builds (4 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-24", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/", "tipo": "guia"},
+    {"titulo": "Class Quests Guide", "autor": "Conquest Capped", "fecha": "2026-11-10", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/", "tipo": "guia"},
+    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
+    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
+  ]
+}
