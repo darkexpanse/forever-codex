@@ -626,6 +626,20 @@
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Hunter First Pet: Level 10 Taming Quest by Race",
+      "autor": "U4N",
+      "fecha": "2026-11",
+      "url": "https://www.u4n.com/news/wow-forever-hunter-first-pet.html",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Hunter Pet Tier List (18 familias)",
+      "autor": "Playhub",
+      "fecha": "2026-11",
+      "url": "https://playhub.com/blog/wow-forever/hunter-pet-tier-list-654453",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -795,6 +809,68 @@
       }
     ],
     "pvp": "Para PvP: felino rápido (Broken Tooth, Ta'shkal) para interrumpir lanzadores; cocodrilo (Dismember: -25 % de curación 6 s, nerfeado) contra sanadores; araña (Web, inmoviliza) y murciélago o ave rapaz para control. No uses Web e Intimidation a la vez: espácialos.",
-    "fuente": "Skycoach (tier list de mascotas) · Warcraft Tavern (Best Hunter Pets) · Games.gg · Playhub · Leprestore"
+    "fuente": "Skycoach (tier list de mascotas) · Warcraft Tavern (Best Hunter Pets) · Games.gg · Playhub · Leprestore · U4N (primera mascota por raza) · Icy Veins · Playhub · Mobalytics",
+    "plan_b_intro": "Si no encuentras al raro (otro cazador lo ha domado o tarda en aparecer), no esperes. En Forever las mascotas escalan con tu equipo y tu crítico, así que una común de la familia adecuada rinde casi igual. Lo que importa es la familia, no que sea rara.",
+    "plan_b_nivel10": [
+      {
+        "raza": "Humano (Elwynn)",
+        "mascota": "Young Forest Bear",
+        "familia": "Oso",
+        "nota": "Aguanta mucho; a nivel 12 de mascota aprende Swipe, el mejor golpe en área para subir."
+      },
+      {
+        "raza": "Enano y gnomo (Dun Morogh)",
+        "mascota": "Crag Boar",
+        "familia": "Jabalí",
+        "nota": "Charge: se pega al bicho al instante."
+      },
+      {
+        "raza": "Elfo de la noche (Teldrassil)",
+        "mascota": "Young Thistle Boar",
+        "familia": "Jabalí",
+        "nota": "Igual que el enano."
+      },
+      {
+        "raza": "Orco y trol (Durotar)",
+        "mascota": "Mottled Boar",
+        "familia": "Jabalí",
+        "nota": ""
+      },
+      {
+        "raza": "Tauren (Mulgore)",
+        "mascota": "Battleboar",
+        "familia": "Jabalí",
+        "nota": ""
+      },
+      {
+        "raza": "Skyborne (Isla Zephras)",
+        "mascota": "Windsong Crawler",
+        "familia": "—",
+        "nota": "Está junto al agua y la puedes domar en cuanto acabas la misión. La isla tiene 16 bestias domables, y cualquier cazador de las dos facciones puede ir a domarlas."
+      },
+      {
+        "raza": "No-muerto (Tirisfal)",
+        "mascota": "Un lobo o un murciélago de la zona",
+        "familia": "Lobo o murciélago",
+        "nota": "Las guías no detallan el no-muerto. Cualquier bestia de tu nivel en Tirisfal sirve hasta que consigas a Coldrasp (12). Sin confirmar en Forever."
+      }
+    ],
+    "plan_b_tramos": [
+      {
+        "niveles": "10-19",
+        "pve": "Jabalí (Charge) para empezar; oso en cuanto puedas, porque Swipe en área es lo mejor para subir.",
+        "pvp": "Jabalí: Charge para pegarse al que huye. Evita las mascotas frágiles."
+      },
+      {
+        "niveles": "20-39",
+        "pve": "Felino si quieres daño, oso si sueles tirar grupos. Cualquier felino rápido de tu nivel vale.",
+        "pvp": "Felino rápido (interrumpe lanzamientos), araña (Web: inmoviliza) o ave rapaz (Mine!: desarma)."
+      },
+      {
+        "niveles": "40-60",
+        "pve": "Felino para daño, o lobo (Furious Howl sube el ataque del grupo, 1,2 s).",
+        "pvp": "Contra sanadores, cocodrilo (Dismember: -25 % de curación 6 s, nerfeado); para control, araña o murciélago; contra placas, serpiente alada (Lightning Breath ignora la armadura)."
+      }
+    ]
   }
 }

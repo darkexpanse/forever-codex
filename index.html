@@ -241,6 +241,8 @@ function pintar(){
   }else if(s==="mascotas"){const P=c.mascotas;
     h+=`<h3>Mascotas guapas y fáciles por raza</h3><p>${esc(P.intro)}</p>`+
     tabla(["Raza / zona de inicio","Mascota","Por qué"],P.por_raza.map(p=>`<tr><td class="lv">${esc(p.raza)}</td><td><div class="t">${esc(p.mascota)}</div><div class="why">${esc(p.familia)} · nivel ${esc(p.nivel)} · ${esc(p.donde)}</div></td><td>${esc(p.por_que)}</td></tr>`))+
+    (P.plan_b_nivel10?`<h3>Plan B: si no encuentras al raro</h3><p>${esc(P.plan_b_intro)}</p><h3 style="font-size:1.1rem">A nivel 10, la común que tienes al lado</h3>`+tabla(["Raza / zona","Mascota","Por qué"],P.plan_b_nivel10.map(p=>`<tr><td class="lv">${esc(p.raza)}</td><td><div class="t">${esc(p.mascota)}</div><div class="why">${esc(p.familia)}</div></td><td>${esc(p.nota)}</td></tr>`))+
+    `<h3 style="font-size:1.1rem">Qué familia buscar según nivel</h3>`+tabla(["Nivel","PvE","PvP"],P.plan_b_tramos.map(p=>`<tr><td class="lv">${esc(p.niveles)}</td><td>${esc(p.pve)}</td><td>${esc(p.pvp)}</td></tr>`)):"")+
     `<h3>Para después</h3>`+tabla(["Mascota","Dónde","Por qué"],P.despues.map(p=>`<tr><td class="lv">${esc(p.mascota)}</td><td><div class="t">${esc(p.donde)}</div><div class="why">${esc(p.familia)} · nivel ${esc(p.nivel)}</div></td><td>${esc(p.por_que)}</td></tr>`))+
     `<div class="box"><b>PvP:</b> ${esc(P.pvp)}</div><p class="small">Fuente: ${esc(P.fuente)}</p>`;
   }else if(s==="instructor"){
