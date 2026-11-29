@@ -871,6 +871,28 @@
         "pve": "Felino para daño, o lobo (Furious Howl sube el ataque del grupo, 1,2 s).",
         "pvp": "Contra sanadores, cocodrilo (Dismember: -25 % de curación 6 s, nerfeado); para control, araña o murciélago; contra placas, serpiente alada (Lightning Breath ignora la armadura)."
       }
-    ]
+    ],
+    "mundo_intro": "En PvP de mundo vas solo o casi, así que buscas una mascota que aguante a que le peguen jugadores y que te dé control para kitear o rematar. Lleva Endurance Training de los primeros talentos (Epiccarry lo pone primero en PvP) para que no caiga en el primer intercambio.",
+    "mundo": [
+      {
+        "niveles": "10-19",
+        "mascota": "Jabalí común de tu zona (o Nightscreech si eres elfo de la noche)",
+        "por_que": "Charge le hace pegarse al enemigo al instante, aguanta bien y come casi de todo. Nightscreech (ave rapaz, Teldrassil, 10) desarma con Mine!: contra guerreros, pícaros y paladines de tu nivel gana peleas solo.",
+        "plan_b": "Cualquier jabalí; el oso de Elwynn si eres humano."
+      },
+      {
+        "niveles": "20-36",
+        "mascota": "Felino rápido (The Rake en Mulgore, Humar en Los Baldíos o el Starving Mountain Lion de Trabalomas, de 1,2 s)",
+        "por_que": "Cuanto más rápido pega, más corta los lanzamientos de magos, brujos y sacerdotes: es lo que más te hace ganar a los lanzadores en el mundo.",
+        "plan_b": "Cualquier felino o araña de tu nivel (Web inmoviliza para kitear)."
+      },
+      {
+        "niveles": "37-60",
+        "mascota": "Broken Tooth (Tierras Inhóspitas, 37) y a 57+ Ta'shkal",
+        "por_que": "1,0 s y 0,85 s de ataque: los lanzadores casi no pueden terminar un hechizo. Es la mascota de PvP de mundo por excelencia.",
+        "plan_b": "Si otro cazador lo campea (aparece cada 7-8 h): araña para control, cocodrilo contra sanadores o serpiente alada contra armaduras de placas."
+      }
+    ],
+    "mundo_consejo": "Contra guerreros y pícaros, mascota que desarme o inmovilice; contra lanzadores, la más rápida que tengas. Si llevas dos en el establo, puedes cambiar según a quién te encuentres."
   }
 }
