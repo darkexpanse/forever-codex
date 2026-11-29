@@ -1,0 +1,105 @@
+{
+  "id": "cazador",
+  "nombre": "Cazador",
+  "color": "#aad372",
+  "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería, de lo más fuerte en daño; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
+  "razas": "Alianza: humano (2 % de crítico, quita aturdimientos, detecta sigilo) o elfo de la noche (+10 % crítico 15 s, Fusión de las sombras). También enano y Skyborne. Horda: orco (Blood Fury, crítico pasivo, aturdimientos más cortos).",
+  "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
+
+  "leveo": {
+    "pve": {
+      "titulo": "Bestias — la mascota hace el trabajo",
+      "puntos_final": "33 / 18 / 0",
+      "idea": "Mascota fuerte, halcones desde 25 y Bestial Wrath a 40. Lo que sobra va a Puntería para tu daño.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Deadly Aspects 5/5 → Endurance Training / Improved Revive Pet", "por_que": "Icy Veins: Deadly Aspects es el mejor primer talento del cazador.", "nota": "Method: hasta el 10 no tienes mascota, así que kitea."},
+        {"niveles": "20-29", "talentos": "Unleashed Fury 5/5 → Summon Hawk (25) → Ferocity", "por_que": "Más daño de la mascota y halcones extra. Mantén dos halcones y la mascota activos.", "nota": "Summon Hawk e Intimidation se aprenden como talentos (25 y 30)."},
+        {"niveles": "30-39", "talentos": "Intimidation (30) → Ferocity 5/5 → Frenzy 5/5 → Pathfinding 2/2", "por_que": "Pathfinding acelera los viajes entre misiones; Frenzy encadena críticos de la mascota.", "nota": "Method: el 2.º punto de Improved Revive Pet puede ir a Ferocity, pero recomienda dejarlo por supervivencia."},
+        {"niveles": "40-49", "talentos": "Bestial Wrath (31 pt) → Trueshot Aura", "por_que": "Bestial Wrath es tu ráfaga.", "nota": "Sin verificar en juego (40+)."},
+        {"niveles": "50-60", "talentos": "Careful Aim 5/5 → Efficiency 3/5 → Improved Stings 2/3", "por_que": "Careful Aim convierte Intelecto en poder de ataque; Efficiency abarata los disparos.", "nota": "Build final de Rankedboost (Beast Mastery Leveling)."}
+      ],
+      "fuente": "Rankedboost (21 nov) · Method (Celz, Honolulu) · Icy Veins"
+    },
+    "pvp": {
+      "titulo": "Bestias + trampas de mundo abierto",
+      "puntos_final": "31 / 3 / 17",
+      "idea": "La misma base de Bestias, pero el final va a Supervivencia: trampas que enraízan a todos 5 s, Deterrence y más alcance.",
+      "tramos": [
+        {"niveles": "10-19", "talentos": "Deadly Aspects 5/5 → Endurance Training", "por_que": "Epiccarry: en PvP, Endurance Training primero para que la mascota aguante cuando le pegan jugadores.", "nota": ""},
+        {"niveles": "20-29", "talentos": "Unleashed Fury → Summon Hawk (25) → Ferocity", "por_que": "Igual que el PvE.", "nota": ""},
+        {"niveles": "30-39", "talentos": "Intimidation (30) → Frenzy → Hawk Eye 3/3 (Puntería)", "por_que": "Hawk Eye da +6 metros de alcance: en mundo abierto es la diferencia entre kitear y morir.", "nota": "Cambio respecto al PvE: Hawk Eye en vez de Pathfinding."},
+        {"niveles": "40-49", "talentos": "Bestial Wrath (40) → Survival Tactics → Clever Traps", "por_que": "Las trampas fallan mucho menos.", "nota": "Sin verificar en juego."},
+        {"niveles": "50-60", "talentos": "Entrapment → Deterrence (Supervivencia hasta 17)", "por_que": "Cada trampa enraíza a todos 5 s: tu defensa contra cuerpo a cuerpo. Deterrence, otro botón defensivo.", "nota": "Build final de Icy Veins (PvP / World / Leveling)."}
+      ],
+      "fuente": "Icy Veins (BM PvP/World/Leveling, 31 oct) · Epiccarry"
+    }
+  },
+
+  "pve60": [
+    {"spec": "Bestias", "rol": "DPS a distancia con mascota", "puntos": "31 / 20 / 0", "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)", "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.", "fuente": "Icy Veins (31 oct) · Rankedboost"},
+    {"spec": "Puntería", "rol": "DPS a distancia sin mascota", "puntos": "5 / 41 / 5 (Rankedboost) · 5 / 46 / 0 (Warcraft Tavern)", "clave": "Sniper Shot, Lone Wolf, Barrage 3/3, Lethal Attacks 5/5, Improved Arcane Shot 5/5, Careful Aim 5/5, Mortal Shots 5/5, Improved Tracking 5/5", "por_que": "Sin mascota, Lone Wolf sube todo tu daño. Sniper Shot es el talento final nuevo de Forever. De lo más fuerte en daño ahora mismo.", "fuente": "Rankedboost · Warcraft Tavern"},
+    {"spec": "Supervivencia cuerpo a cuerpo", "rol": "DPS cuerpo a cuerpo sin mascota", "puntos": "5 / 13 / 33", "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5", "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.", "fuente": "Rankedboost · Icy Veins"}
+  ],
+
+  "pvp_bg": {
+    "resumen": "Kargoz: Puntería/Supervivencia híbrido es el candidato a dominar el PvP de Forever. Las trampas ya se ponen en combate, y eso cambia cómo se defienden nodos y pasos estrechos.",
+    "builds": [
+      {"nombre": "Supervivencia PvP (control)", "puntos": "0 / 21 / 30", "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot", "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s.", "fuente": "Rankedboost · Kargoz"},
+      {"nombre": "Bestias + Supervivencia", "puntos": "31 / 3 / 17", "clave": "Bestial Wrath, Entrapment, Clever Traps, Deterrence, Hawk Eye", "por_que": "Más daño de la mascota con las trampas de raíz. Leprestore pone al cazador Bestias/híbrido en tier S de premades.", "fuente": "Icy Veins · Leprestore"}
+    ],
+    "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras)."
+  },
+
+  "pvp_mundo": {
+    "resumen": "Tier S en mundo abierto: alcance, trampas, mascota y rastreo para ver venir al enemigo y retirarte cuando quieras.",
+    "builds": [
+      {"nombre": "Bestias + trampas", "puntos": "31 / 3 / 17", "clave": "La build PvP/World de Icy Veins", "por_que": "Pierdes algo de daño a cambio de control, supervivencia y alcance.", "fuente": "Icy Veins"},
+      {"nombre": "Supervivencia de control", "puntos": "0 / 21 / 30", "clave": "La build PvP de Rankedboost", "por_que": "Para cazar a cuerpo a cuerpo: nunca te alcanzan.", "fuente": "Rankedboost"}
+    ],
+    "consejos": [
+      "Auto Shot necesita 0,5 s quieto para empezar: para, dispara y vuelve a moverte.",
+      "Puedes tener una trampa de fuego y una de hielo a la vez.",
+      "Feign Death para salir de combate, pero se puede esquivar o fallar.",
+      "Eagle Eye y el rastreo para ver venir al enemigo antes de que te vea."
+    ]
+  },
+
+  "instructor": [
+    {"nivel": "8", "que": "Concussive Shot (frenar para kitear)."},
+    {"nivel": "10", "que": "Aspect of the Hawk, Call Pet (primera mascota), y para la mascota Growl, Great Stamina y Natural Armor."},
+    {"nivel": "12", "que": "Mend Pet."},
+    {"nivel": "18", "que": "Multi-Shot."},
+    {"nivel": "20", "que": "Aimed Shot, Aspect of the Cheetah y Freezing Trap."},
+    {"nivel": "24", "que": "Track Hidden."},
+    {"nivel": "26", "que": "Rapid Fire, tu primer cooldown de verdad."},
+    {"nivel": "28", "que": "Frost Trap."},
+    {"nivel": "30", "que": "Feign Death, e Intimidation (talento). Dash para la mascota con Wild Taming."},
+    {"nivel": "Saltar", "que": "Raptor Strike pierde casi todo su valor tras el 10, y Arcane Shot tras el 25 salvo contra un solo objetivo más de 12 s."}
+  ],
+
+  "equipo": {
+    "stats": "Puntería y Bestias: Agilidad e Intelecto (Careful Aim convierte Intelecto en poder de ataque). Supervivencia cuerpo a cuerpo: crítico cuerpo a cuerpo y arma de mano izquierda.",
+    "profesiones": "Peletería (equipo azul desde nivel 10) + Desuello (alimenta la peletería y la mascota pega al siguiente mientras desuellas). Secundarias: cocina, primeros auxilios o pesca.",
+    "notas": "Equipo de 60 aún oculto en el juego."
+  },
+
+  "exoticos": [
+    {"nombre": "Quilboar Blaster", "que": "Arma a distancia nueva de misión: 18,57 DPS, velocidad 2,80, +4 Agilidad y +4 Espíritu.", "como": "Recompensa de misión, tramo 20-30.", "confianza": "Confirmado", "fuente": "https://buyboost.com/news/wow-forever/forever-quest-weapons"},
+    {"nombre": "Cold Flame Saber (para supervivencia cuerpo a cuerpo)", "que": "Arma de nivel 21, velocidad 2 s: los golpes cuerpo a cuerpo hacen 98 de daño de Fuego extra contra objetivos congelados.", "como": "Blade of Silverlaine (Castillo de Colmillo Oscuro) + Scroll of the Saber, que solo descifra un mago.", "confianza": "Especulativo para cazador: el artículo lo apunta como combo con un mago de escarcha", "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"},
+    {"nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)", "que": "Objeto reutilizable con bonus de experiencia acumulable.", "como": "Misión oculta desde nivel 14 (This Must Be The Place).", "confianza": "Confirmado", "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/"}
+  ],
+
+  "fuentes": [
+    {"titulo": "Hunter builds (5 builds, build 1.60.1.71139)", "autor": "Rankedboost", "fecha": "2026-11-21", "url": "https://rankedboost.com/world-of-warcraft/forever/build/hunter/", "tipo": "guia"},
+    {"titulo": "Beast Mastery Hunter Spec, Builds and Talents", "autor": "Icy Veins", "fecha": "2026-10-31", "url": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-spec-builds-talents", "tipo": "guia"},
+    {"titulo": "Survival Hunter Spec, Builds and Talents", "autor": "Icy Veins", "fecha": "2026-10", "url": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-spec-builds-talents", "tipo": "guia"},
+    {"titulo": "Hunter Leveling Guide & Talents", "autor": "Celz (Method, Honolulu)", "fecha": "2026-10-21", "url": "https://www.method.gg/wow-forever/wow-forever-hunter-leveling-guide-and-talents", "tipo": "creador"},
+    {"titulo": "Marksmanship Hunter Guide (5/46/0)", "autor": "Warcraft Tavern", "fecha": "2026-11", "url": "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/", "tipo": "guia"},
+    {"titulo": "Hunter Leveling Guide 1-60", "autor": "Sanctum (Mobalytics)", "fecha": "2026-11-04", "url": "https://mobalytics.gg/wow-forever/classes/hunter-leveling-guide-sanctum", "tipo": "creador"},
+    {"titulo": "Beast Mastery 1-60", "autor": "Ludideo (Mobalytics)", "fecha": "2026-11", "url": "https://mobalytics.gg/wow-forever/classes/beast-mastery-hunter-guide-ludideo", "tipo": "creador"},
+    {"titulo": "Marksmanship Hunter PvP Guide", "autor": "Feor (Mobalytics)", "fecha": "2026-10-21", "url": "https://mobalytics.gg/wow-forever/profile/feor/classes/marksmanship-hunter-pvp-guide", "tipo": "creador"},
+    {"titulo": "Hunter Builds: Leveling, Raids and PvP", "autor": "Epiccarry", "fecha": "2026-11", "url": "https://epiccarry.com/blogs/?p=44339", "tipo": "guia"},
+    {"titulo": "PvP Deep Dive", "autor": "Kargoz (Mobalytics)", "fecha": "2026-10-13", "url": "https://mobalytics.gg/wow-forever/profile/kargoz/guides/which-class-is-right-for-you-pvp-deep-dive", "tipo": "creador"},
+    {"titulo": "PvP tier list", "autor": "Leprestore", "fecha": "2026-10-30", "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-best-pvp-class-tier-list/", "tipo": "guia"}
+  ]
+}

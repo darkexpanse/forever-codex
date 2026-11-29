@@ -1,0 +1,37 @@
+# Cómo se cura Forever Codex
+
+Este archivo es el manual que sigue la tarea programada cada vez que actualiza la guía. Si cambias el criterio, cámbialo aquí.
+
+## Objetivo
+
+Condensar mucha información buena en tablas claras. Cada dato tiene que llevar quién lo dice y cuándo. Ser útil importa más que ser exhaustivo.
+
+## Orden de búsqueda en cada pasada
+
+1. **Oficial.** Primero los hotfixes y parches de Blizzard (news.blizzard.com, foros oficiales EU/US, posts de Kaivax). Qué cambió y desde qué fecha.
+2. **Creadores de contenido.** Streamers, youtubers, jugadores de guilds top de raid y gente de PvP conocida. Busca sus guías escritas, sus vídeos y sus builds publicadas. La lista viva está en `fuentes.md`: amplíala con quien citen las guías serias o con quien la comunidad trate como referencia, y quita a quien deje de publicar o se quede desfasado.
+3. **Guías serias.** Icy Veins, Warcraft Tavern, Wowhead, Mobalytics, Method, Skill Capped y Rankedboost (para builds con número de versión del juego).
+4. **Comunidad, para lo exótico.** Reddit (r/classicwow y los subreddits de Forever), foros oficiales, Discords de clase y comentarios de Wowhead. Objetos raros, builds poco vistas, interacciones o bugs útiles.
+
+## Reglas de calidad
+
+- **Cruzar fuentes.** Una build sale como recomendada si la respaldan al menos dos fuentes serias, o un creador de referencia más una guía. Si solo la usa una persona, va como alternativa con su nombre.
+- **Etiquetar la confianza.** «Confirmado» (oficial, o probado y reportado por varias fuentes), «sin verificar» (teoría de guías, sobre todo a nivel 40+ mientras nadie haya llegado) y «sin confirmar» (solo Reddit o foros).
+- **Fecha.** Cada dato lleva la fecha de su fuente. Lo que tenga más de dos parches encima se marca como posiblemente desfasado.
+- **Conflictos a la vista.** Si dos fuentes buenas no coinciden, se ponen las dos opciones con lo que gana y lo que pierde cada una.
+- **Condensar.** Una línea de «por qué» por talento o build, y nada de copiar párrafos de las guías.
+- **Respetar el contenido ajeno.** Se parafrasea y se enlaza; nunca se copian textos ni imágenes.
+- **Agnóstica.** Nada de personajes concretos ni datos personales.
+
+## Qué hacer si hay parche o hotfix
+
+1. Poner `data/meta.json → aviso` en `"nivel": "alerta"`, con título, resumen y en `afecta` las clases tocadas.
+2. Añadir el hotfix arriba de `hotfixes`, con su impacto en una línea.
+3. Revisar las secciones afectadas de cada clase, actualizar builds y marcar los cambios en `aviso` de la tarjeta afectada.
+4. Cuando ya no haya nada pendiente de revisar, volver a `"nivel": "info"`.
+
+## Estructura de datos
+
+- `data/meta.json`: aviso de parche, lista de hotfixes y clases activas.
+- `data/<clase>.json`: `leveo.pve` y `leveo.pvp` (tramos de 10 niveles), `pve60`, `pvp_bg`, `pvp_mundo`, `instructor`, `equipo`, `exoticos` y `fuentes`.
+- Para añadir una clase: crea `data/<clase>.json` con el mismo esquema y añádela a `meta.json → clases`.

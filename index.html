@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever Codex — WoW: Forever</title>
+<meta name="description" content="Guía condensada de WoW: Forever: talentos de leveo PvE y PvP de mundo, builds de nivel 60, PvP y objetos exóticos por clase.">
+<style>
+:root{
+  --bg:#0f0d0b; --panel:#1a1714; --panel2:#221e1a; --line:#3a332b;
+  --ink:#ece4d6; --muted:#a89d8c; --gold:#d8b25e; --gold2:#f0d48c;
+  --ok:#7fb069; --warn:#e0a03a; --bad:#d9534f; --accent:var(--gold);
+  --r:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+a{color:var(--gold2)}
+header{padding:28px 20px 12px;max-width:1100px;margin:0 auto}
+h1{margin:0;font-size:2.1rem;letter-spacing:.04em;color:var(--gold2);font-weight:normal}
+h1 span{color:var(--muted);font-size:1rem;letter-spacing:0;margin-left:.5rem}
+.sub{color:var(--muted);margin:.2rem 0 0}
+.meta-line{color:var(--muted);font-size:.85rem;margin-top:.4rem;font-family:system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:0 20px 60px}
+.banner{border:1px solid var(--line);border-left:6px solid var(--ok);background:var(--panel);border-radius:var(--r);padding:16px 18px;margin:14px 0 22px}
+.banner.alerta{border-left-color:var(--bad);background:#2a1514}
+.banner.aviso{border-left-color:var(--warn)}
+.banner h2{margin:0 0 4px;font-size:1.35rem;font-weight:normal}
+.banner.alerta h2{font-size:1.8rem;color:#ffb3a8}
+.banner p{margin:.2rem 0}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--gold2);font-family:system-ui,sans-serif;font-size:.9rem}
+.hf{font-family:system-ui,sans-serif;font-size:.88rem;border-top:1px solid var(--line);padding:8px 0}
+.hf b{color:var(--gold2)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:0}
+.tab{background:none;border:1px solid transparent;border-bottom:none;color:var(--muted);padding:10px 18px;font:inherit;font-size:1.1rem;cursor:pointer;border-radius:var(--r) var(--r) 0 0}
+.tab[aria-selected=true]{background:var(--panel);border-color:var(--line);color:var(--c,var(--gold2));margin-bottom:-1px}
+.tab:hover{color:var(--ink)}
+.subtabs{display:flex;gap:4px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-top:none;padding:10px;border-radius:0 0 var(--r) var(--r)}
+.stab{background:var(--panel2);border:1px solid var(--line);color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer;font:14px system-ui,sans-serif}
+.stab[aria-selected=true]{color:#111;background:var(--c,var(--gold));border-color:transparent;font-weight:600}
+.view{padding:22px 2px}
+.intro{color:var(--ink);font-size:1.05rem;border-left:3px solid var(--c,var(--gold));padding-left:12px;margin:0 0 6px}
+.small{color:var(--muted);font-size:.85rem;font-family:system-ui,sans-serif}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:14px 0 6px}
+.toggle button{background:var(--panel);border:none;color:var(--muted);padding:8px 16px;font:14px system-ui,sans-serif;cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--c,var(--gold));color:#111;font-weight:600}
+h3{font-weight:normal;color:var(--gold2);margin:18px 0 6px;font-size:1.3rem}
+.pill{display:inline-block;font:12px system-ui,sans-serif;padding:2px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.92rem;margin:8px 0}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+td.lv{white-space:nowrap;color:var(--c,var(--gold2));font-weight:700}
+td .t{color:var(--ink);font-weight:600}
+td .why{color:var(--muted);margin-top:3px}
+td .note{color:var(--warn);margin-top:3px;font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;font-family:system-ui,sans-serif;font-size:.92rem}
+.card h4{margin:0 0 2px;font:1.15rem Georgia,serif;color:var(--ink)}
+.card .rol{color:var(--muted);font-size:.82rem}
+.card .pts{font:700 1.05rem ui-monospace,monospace;color:var(--c,var(--gold2));margin:8px 0}
+.card .k{margin:6px 0}
+.card .k b,.card .y b{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;display:block}
+.card .src{color:var(--muted);font-size:.8rem;margin-top:8px}
+.card .warn{background:#2c2312;border:1px solid #5a4620;color:#f2c879;padding:6px 8px;border-radius:6px;margin-top:8px;font-size:.84rem}
+.conf{font-size:.75rem;padding:2px 7px;border-radius:999px;display:inline-block;margin-top:6px}
+.conf.ok{background:#1f3320;color:#a9dc94}
+.conf.mid{background:#33290f;color:#f2c879}
+ul.tips{font-family:system-ui,sans-serif;font-size:.95rem;padding-left:20px}
+ul.tips li{margin:4px 0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-family:system-ui,sans-serif;font-size:.93rem;margin:10px 0}
+.box b{color:var(--gold2)}
+.src-list li{margin:6px 0;font-family:system-ui,sans-serif;font-size:.92rem}
+.tag{font-size:.72rem;padding:1px 6px;border-radius:4px;margin-right:6px;text-transform:uppercase;letter-spacing:.05em}
+.tag.creador{background:#2b2140;color:#c9b2ff}
+.tag.guia{background:#1d2b38;color:#9ccaf2}
+.tag.oficial{background:#3a2a12;color:#f2c879}
+.tag.comunidad{background:#1f3320;color:#a9dc94}
+footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px system-ui,sans-serif;border-top:1px solid var(--line)}
+@media (max-width:600px){h1{font-size:1.6rem}.tab{padding:8px 12px;font-size:1rem}td.lv{white-space:normal}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Forever Codex <span>WoW: Forever</span></h1>
+  <p class="sub" id="subtitulo"></p>
+  <p class="meta-line" id="metaline"></p>
+</header>
+<main>
+  <section id="banner" class="banner" aria-live="polite"></section>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <nav class="subtabs" id="subtabs" role="tablist"></nav>
+  <section class="view" id="view"></section>
+</main>
+<footer>
+  Hecho condensando guías, creadores de contenido y comunidad. Cada dato lleva su fuente; lo marcado «sin verificar» es teoría hasta que se pruebe en el juego.
+  Se revisa solo cada día por si hay parche y a fondo cada 3 días. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
+</footer>
+<script>
+const SECCIONES=[
+  ["leveo","Leveo 1-60"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],
+  ["pvp_mundo","PvP de mundo"],["instructor","Instructor y equipo"],
+  ["exoticos","Exóticos"],["fuentes","Fuentes"]
+];
+const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
+
+async function cargar(){
+  const meta=await (await fetch("data/meta.json",{cache:"no-cache"})).json();
+  state.meta=meta;
+  await Promise.all(meta.clases.map(async id=>{
+    state.clases[id]=await (await fetch(`data/${id}.json`,{cache:"no-cache"})).json();
+  }));
+  leerHash();
+  pintarCabecera();pintarTabs();pintar();
+}
+function leerHash(){
+  const [c,s,m]=location.hash.slice(1).split("/");
+  state.clase=state.clases[c]?c:state.meta.clases[0];
+  state.sec=SECCIONES.some(x=>x[0]===s)?s:"leveo";
+  state.modo=m==="pvp"?"pvp":"pve";
+}
+function ir(c,s,m){
+  state.clase=c??state.clase;state.sec=s??state.sec;state.modo=m??state.modo;
+  history.replaceState(null,"",`#${state.clase}/${state.sec}${state.sec==="leveo"?"/"+state.modo:""}`);
+  pintarTabs();pintar();
+}
+function pintarCabecera(){
+  const m=state.meta;
+  $("#subtitulo").textContent=m.subtitulo;
+  $("#metaline").textContent=`Versión del juego ${m.version_juego} · Actualizado ${fmtFecha(m.actualizado)}`;
+  const a=m.aviso, b=$("#banner");
+  b.className="banner "+(a.nivel==="alerta"?"alerta":a.nivel==="aviso"?"aviso":"");
+  b.innerHTML=`<h2>${a.nivel==="alerta"?"⚠ ":""}${esc(a.titulo)}</h2><p>${esc(a.texto)}</p>
+  ${a.afecta?.length?`<p><b>Afecta a:</b> ${a.afecta.map(esc).join(", ")}</p>`:""}
+  <details><summary>Últimos hotfixes de clase (${m.hotfixes.length})</summary>
+  ${m.hotfixes.map(h=>`<div class="hf"><b>${fmtFecha(h.fecha)} · ${esc(h.clase)}</b> — ${esc(h.cambio)}<br><span class="small">${esc(h.impacto)} · <a href="${esc(h.fuente)}" target="_blank" rel="noopener">${esc(host(h.fuente))}</a></span></div>`).join("")}
+  </details>`;
+}
+function pintarTabs(){
+  const c=state.clases[state.clase];
+  document.documentElement.style.setProperty("--c",c.color);
+  $("#tabs").innerHTML=state.meta.clases.map(id=>{const k=state.clases[id];
+    return `<button class="tab" role="tab" style="--c:${k.color}" aria-selected="${id===state.clase}" onclick="ir('${id}')">${esc(k.nombre)}</button>`}).join("");
+  $("#subtabs").innerHTML=SECCIONES.map(([id,n])=>`<button class="stab" role="tab" aria-selected="${id===state.sec}" onclick="ir(null,'${id}')">${n}</button>`).join("");
+}
+const fuenteSpan=f=>f?`<div class="src">Fuente: ${esc(f)}</div>`:"";
+function tarjeta(b){
+  return `<article class="card"><h4>${esc(b.spec||b.nombre)}</h4>${b.rol?`<div class="rol">${esc(b.rol)}</div>`:""}
+  <div class="pts">${esc(b.puntos)}</div>
+  <div class="k"><b>Talentos clave</b>${esc(b.clave)}</div>
+  <div class="y"><b>Por qué</b>${esc(b.por_que)}</div>
+  ${b.aviso?`<div class="warn">${esc(b.aviso)}</div>`:""}${fuenteSpan(b.fuente)}</article>`;
+}
+function pintar(){
+  const c=state.clases[state.clase], v=$("#view");
+  const s=state.sec;
+  let h=`<p class="intro">${esc(c.resumen)}</p>`;
+  if(s==="leveo"){
+    const L=c.leveo[state.modo], otro=c.leveo[state.modo==="pve"?"pvp":"pve"];
+    h+=`<div class="toggle" role="group" aria-label="Tipo de leveo">
+      <button aria-pressed="${state.modo==="pve"}" onclick="ir(null,null,'pve')">Leveo PvE</button>
+      <button aria-pressed="${state.modo==="pvp"}" onclick="ir(null,null,'pvp')">Leveo PvP de mundo</button></div>
+    <h3>${esc(L.titulo)} <span class="pill">${esc(L.puntos_final)}</span></h3>
+    <p class="small">${esc(L.idea)}</p>
+    <table><thead><tr><th>Nivel</th><th>Talentos, en orden</th></tr></thead><tbody>
+    ${L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td><div class="t">${esc(t.talentos)}</div>${t.por_que?`<div class="why">${esc(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`).join("")}
+    </tbody></table>
+    <p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}). ${esc(c.nombres_talentos)}</p>`;
+  }else if(s==="pve60"){
+    h+=`<h3>Builds de nivel 60 por especialización</h3><div class="grid">${c.pve60.map(tarjeta).join("")}</div>`;
+  }else if(s==="pvp_bg"){
+    const P=c.pvp_bg;
+    h+=`<h3>Campos de batalla</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div>
+    <div class="box"><b>Tier y debilidades:</b> ${esc(P.tiers)}</div>`;
+  }else if(s==="pvp_mundo"){
+    const P=c.pvp_mundo;
+    h+=`<h3>PvP de mundo abierto</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div>
+    <h3>Cómo ganar fuera</h3><ul class="tips">${P.consejos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+  }else if(s==="instructor"){
+    h+=`<h3>Qué aprender y cuándo</h3><table><thead><tr><th>Nivel</th><th>Qué</th></tr></thead><tbody>
+    ${c.instructor.map(i=>`<tr><td class="lv">${esc(i.nivel)}</td><td>${esc(i.que)}</td></tr>`).join("")}</tbody></table>
+    <h3>Equipo, stats y profesiones</h3>
+    <div class="box"><b>Stats:</b> ${esc(c.equipo.stats)}</div>
+    <div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div>
+    <div class="box"><b>Razas:</b> ${esc(c.razas)}</div>
+    <div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
+  }else if(s==="exoticos"){
+    h+=`<h3>Builds exóticas y objetos que merecen el desvío</h3><div class="grid">${c.exoticos.map(e=>`<article class="card"><h4>${esc(e.nombre)}</h4>
+      <div class="k"><b>Qué hace</b>${esc(e.que)}</div><div class="y"><b>Cómo</b>${esc(e.como)}</div>
+      <span class="conf ${/^confirmado/i.test(e.confianza)?"ok":"mid"}">${esc(e.confianza)}</span>
+      <div class="src"><a href="${esc(e.fuente)}" target="_blank" rel="noopener">${esc(host(e.fuente))}</a></div></article>`).join("")}</div>`;
+  }else if(s==="fuentes"){
+    const orden={oficial:0,creador:1,guia:2,comunidad:3};
+    h+=`<h3>De dónde sale esta clase</h3><p class="small">Creadores primero, luego guías y comunidad. Lo que solo viene de Reddit o foros se marca «sin confirmar».</p>
+    <ul class="src-list">${[...c.fuentes].sort((a,b)=>orden[a.tipo]-orden[b.tipo]).map(f=>`<li><span class="tag ${f.tipo}">${f.tipo}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a> — ${esc(f.autor)} · <span class="small">${fmtFecha(f.fecha)}</span></li>`).join("")}</ul>`;
+  }
+  v.innerHTML=h;
+}
+window.addEventListener("hashchange",()=>{leerHash();pintarTabs();pintar();});
+cargar().catch(e=>{$("#view").innerHTML=`<p>No se pudieron cargar los datos (${esc(e.message)}). Si abres el archivo en local, usa un servidor: <code>python3 -m http.server</code>.</p>`});
+</script>
+</body>
+</html>

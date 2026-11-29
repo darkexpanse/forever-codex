@@ -1,0 +1,23 @@
+{
+  "titulo": "Forever Codex",
+  "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
+  "actualizado": "2026-11-29",
+  "version_juego": "1.60.1 (build 71139)",
+  "aviso": {
+    "nivel": "info",
+    "titulo": "Sin parche grande desde el lanzamiento (4 nov 2026)",
+    "texto": "Solo hotfixes. Ninguno obliga a rehacer las builds de druida, sacerdote o cazador de esta guía. Último bloque revisado: hotfixes del 9 al 25 de noviembre.",
+    "afecta": []
+  },
+  "hotfixes": [
+    {"fecha": "2026-11-25", "clase": "Druida", "cambio": "Rehecha parte del árbol de Equilibrio (Starlight Wrath, Moon and Stars, Dreamstate sustituye a Moonfury, Moonkin Form +10 % daño). Improved Starfire baja a 2 puntos y resetea talentos a quien tuviera 3 o más.", "impacto": "Solo Equilibrio. Las builds de feral y resto no cambian.", "fuente": "https://news.blizzard.com/en-us/article/24315281"},
+    {"fecha": "2026-11-16", "clase": "Sacerdote", "cambio": "Vampiric Embrace cura según el 10 % del daño de Sombras (antes 20 %), pero el sacerdote recibe un 100 % más de esa curación.", "impacto": "Blizzard dice que en solitario no cambia nada; baja la curación al grupo.", "fuente": "https://www.warcrafttavern.com/forever/news/fishing-rack-adjustments-wow-forever-hotfixes-for-november-16/"},
+    {"fecha": "2026-11-16", "clase": "Druida", "cambio": "Arreglado que los rangos de Wild Growth no entraban en reutilización; Genesis ya aumenta el sangrado de Pounce.", "impacto": "Corrección de bugs.", "fuente": "https://www.warcrafttavern.com/forever/news/fishing-rack-adjustments-wow-forever-hotfixes-for-november-16/"},
+    {"fecha": "2026-11-13", "clase": "Todas", "cambio": "Restaurados los rendimientos decrecientes de aturdimientos contra criaturas y desde criaturas. Wild Growth: coeficiente de curación 6,6 % (antes 3,3 %).", "impacto": "Los stuns en cadena contra bichos ya no funcionan; resto druida cura más con Wild Growth.", "fuente": "https://us.forums.blizzard.com/en/wow/t/2403040/10"},
+    {"fecha": "2026-11-13", "clase": "Sacerdote", "cambio": "La ventaja de legado The Quick and the Dead ya reduce el coste de Divine Spirit.", "impacto": "Menor.", "fuente": "https://www.warcrafttavern.com/forever/news/more-fishing-tournament-winners-wow-forever-hotfixes-for-november-13/"},
+    {"fecha": "2026-11-11", "clase": "Druida / Cazador", "cambio": "Rend and Tear funciona con el sangrado de Pounce. Volley ya no activa procs ni sigue canalizando al moverte.", "impacto": "Pequeña mejora para feral; Volley pierde un truco.", "fuente": "https://us.forums.blizzard.com/en/wow/p/30774771"},
+    {"fecha": "2026-11-10", "clase": "Druida", "cambio": "Nature's Swiftness también hace instantáneo Wild Growth; arreglado Omen of Clarity tras cambiar de especialización. +50 % de experiencia por matar bichos en mazmorras.", "impacto": "Buff a resto PvP (Wild Growth instantáneo de emergencia). Mazmorras más rentables para subir.", "fuente": "https://us.forums.blizzard.com/en/wow/p/30774771"},
+    {"fecha": "2026-11-09", "clase": "Druida / Cazador", "cambio": "Arreglos de Feral Charge (gato), Natural Instinct con Lacerate y Pounce, y familias de mascotas de Vulgara y Shrieklings of Zephras.", "impacto": "Corrección de bugs.", "fuente": "https://us.forums.blizzard.com/en/wow/p/30831545"}
+  ],
+  "clases": ["druida", "sacerdote", "cazador"]
+}
