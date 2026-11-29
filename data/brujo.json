@@ -169,25 +169,37 @@
       ]
     },
     "pvp": {
-      "titulo": "Destrucción — PvP de mundo (Maxroll)",
-      "puntos_final": "10 / 7 / 34",
-      "idea": "Ráfaga de fuego: Shadowburn a 20, Conflagrate a 25, Incinerate a 55 y Molten Skin (menos daño recibido) a 60. Kargoz prefiere el híbrido Soul Link / Siphon Life, pero aún no hay orden publicado para él.",
-      "fuente": "Maxroll (3 nov) vía Timesaver · Kargoz",
+      "titulo": "Demonología con Soul Link — PvP de mundo (Kargoz)",
+      "puntos_final": "20 / 31 / 0",
+      "idea": "Kargoz y Conquest Capped coinciden: el brujo de PvP de mundo es Soul Link. Tu demonio absorbe el 30 % del daño que recibes, Demonic Brand lo convierte en daño de verdad y Curse of Exhaustion (56) frena a quien te persiga. Icy Veins pone Soul Link a 30, casi igual.",
+      "fuente": "Kargoz (Mobalytics, 21 oct) · Icy Veins (Demonology Leveling, 17 oct) · Conquest Capped",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Bane 1→5 · Aftermath 1→5",
+          "talentos": "Improved Corruption 1 · Unholy Power 1→5 · Demonic Energies 1→2 · Improved Voidwalker 1→2",
           "detalle": [
             {
-              "niveles": "10-14",
-              "talento": "Bane",
+              "niveles": "10",
+              "talento": "Improved Corruption",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "11-15",
+              "talento": "Unholy Power",
               "rango": "1→5",
               "codex": false
             },
             {
-              "niveles": "15-19",
-              "talento": "Aftermath",
-              "rango": "1→5",
+              "niveles": "16-17",
+              "talento": "Demonic Energies",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "18-19",
+              "talento": "Improved Voidwalker",
+              "rango": "1→2",
               "codex": false
             }
           ],
@@ -196,36 +208,36 @@
         },
         {
           "niveles": "20-29",
-          "talentos": "Shadowburn 1 · Cataclysm 1→3 · Ruin 1 · Conflagrate 1 · Unholy Power 1→4",
+          "talentos": "Improved Voidwalker 3 · Master Summoner 1→2 · Improved Sayaad 1→3 · Demonic Brand 1→3 · Fel Domination 1",
           "detalle": [
             {
               "niveles": "20",
-              "talento": "Shadowburn",
-              "rango": "1",
+              "talento": "Improved Voidwalker",
+              "rango": "3",
               "codex": false
             },
             {
-              "niveles": "21-23",
-              "talento": "Cataclysm",
+              "niveles": "21-22",
+              "talento": "Master Summoner",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "23-25",
+              "talento": "Improved Sayaad",
               "rango": "1→3",
               "codex": false
             },
             {
-              "niveles": "24",
-              "talento": "Ruin",
-              "rango": "1",
+              "niveles": "26-28",
+              "talento": "Demonic Brand",
+              "rango": "1→3",
               "codex": false
             },
             {
-              "niveles": "25",
-              "talento": "Conflagrate",
+              "niveles": "29",
+              "talento": "Fel Domination",
               "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "26-29",
-              "talento": "Unholy Power",
-              "rango": "1→4",
               "codex": false
             }
           ],
@@ -234,35 +246,73 @@
         },
         {
           "niveles": "30-39",
-          "talentos": "Unholy Power 5 · Demonic Energies 1→2 · Suppression 1→3 · Improved Life Tap 1→2 · Improved Drains 1→2",
+          "talentos": "Demonic Sacrifice 1 · Soul Link 1 · Demonic Knowledge 1→3 · Fel Vitality 1 · Master Demonologist 1→4",
           "detalle": [
             {
               "niveles": "30",
-              "talento": "Unholy Power",
+              "talento": "Demonic Sacrifice",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "31",
+              "talento": "Soul Link",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "32-34",
+              "talento": "Demonic Knowledge",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "35",
+              "talento": "Fel Vitality",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "36-39",
+              "talento": "Master Demonologist",
+              "rango": "1→4",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Soul Link a 31 (Icy Veins lo pone a 30). Vuelve a ponerlo cada vez que cambies de demonio."
+        },
+        {
+          "niveles": "40-49",
+          "talentos": "Master Demonologist 5 · Demonic Pact 1 · Improved Corruption 2→5 · Grim Reach 1→2 · Suppression 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Master Demonologist",
               "rango": "5",
               "codex": false
             },
             {
-              "niveles": "31-32",
-              "talento": "Demonic Energies",
+              "niveles": "41",
+              "talento": "Demonic Pact",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "42-45",
+              "talento": "Improved Corruption",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "46-47",
+              "talento": "Grim Reach",
               "rango": "1→2",
               "codex": false
             },
             {
-              "niveles": "33-35",
+              "niveles": "48-49",
               "talento": "Suppression",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "36-37",
-              "talento": "Improved Life Tap",
-              "rango": "1→2",
-              "codex": false
-            },
-            {
-              "niveles": "38-39",
-              "talento": "Improved Drains",
               "rango": "1→2",
               "codex": false
             }
@@ -271,86 +321,60 @@
           "nota": ""
         },
         {
-          "niveles": "40-49",
-          "talentos": "Improved Drains 3 · Agonizing Flames 1→3 · Ruin 2 · Bane of Havoc 1 · Fire and Brimstone 1→3 · Ruin 3",
-          "detalle": [
-            {
-              "niveles": "40",
-              "talento": "Improved Drains",
-              "rango": "3",
-              "codex": false
-            },
-            {
-              "niveles": "41-43",
-              "talento": "Agonizing Flames",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "44",
-              "talento": "Ruin",
-              "rango": "2",
-              "codex": false
-            },
-            {
-              "niveles": "45",
-              "talento": "Bane of Havoc",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "46-48",
-              "talento": "Fire and Brimstone",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "49",
-              "talento": "Ruin",
-              "rango": "3",
-              "codex": false
-            }
-          ],
-          "por_que": "",
-          "nota": "Sin verificar en juego (40+)."
-        },
-        {
           "niveles": "50-60",
-          "talentos": "Shadow and Flame 1→5 · Incinerate 1 · Ruin 4→5 · Suppression 4→5 · Molten Skin 1",
+          "talentos": "Suppression 3 · Fel Concentration 1→3 · Amplify Curse 1 · Improved Bane of Agony 1 · Curse of Exhaustion 1 · Nightfall 1→2 · Improved Bane of Agony 2 · Suppression 4",
           "detalle": [
             {
-              "niveles": "50-54",
-              "talento": "Shadow and Flame",
-              "rango": "1→5",
+              "niveles": "50",
+              "talento": "Suppression",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "51-53",
+              "talento": "Fel Concentration",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "54",
+              "talento": "Amplify Curse",
+              "rango": "1",
               "codex": false
             },
             {
               "niveles": "55",
-              "talento": "Incinerate",
+              "talento": "Improved Bane of Agony",
               "rango": "1",
               "codex": false
             },
             {
-              "niveles": "56-57",
-              "talento": "Ruin",
-              "rango": "4→5",
+              "niveles": "56",
+              "talento": "Curse of Exhaustion",
+              "rango": "1",
               "codex": false
             },
             {
-              "niveles": "58-59",
-              "talento": "Suppression",
-              "rango": "4→5",
+              "niveles": "57-58",
+              "talento": "Nightfall",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "59",
+              "talento": "Improved Bane of Agony",
+              "rango": "2",
               "codex": false
             },
             {
               "niveles": "60",
-              "talento": "Molten Skin",
-              "rango": "1",
-              "codex": false
+              "talento": "Suppression",
+              "rango": "4",
+              "codex": true
             }
           ],
           "por_que": "",
-          "nota": ""
+          "nota": "Kargoz deja el punto 60 libre; ✱ = Suppression 4/5, propuesta de Codex."
         }
       ]
     }
@@ -406,7 +430,7 @@
     "builds": [
       {
         "nombre": "Soul Link / Siphon Life",
-        "puntos": "Híbrido",
+        "puntos": "20 / 31 / 0 (Kargoz)",
         "clave": "Soul Link, Siphon Life, Curse of Exhaustion",
         "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
         "fuente": "Kargoz · Leprestore"
@@ -494,6 +518,20 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "1-60 Demonology Warlock Leveling Guide",
+      "autor": "Kargoz (Mobalytics)",
+      "fecha": "2026-10-21",
+      "url": "https://mobalytics.gg/wow-forever/profile/kargoz/classes/1-60-demonology-warlock-leveling-guide-talents-rotation-wands-tips-and-tricks",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Demonology Warlock Leveling",
+      "autor": "Icy Veins",
+      "fecha": "2026-10-17",
+      "url": "https://www.icy-veins.com/wow-forever/demonology-warlock-leveling",
       "tipo": "guia"
     }
   ],

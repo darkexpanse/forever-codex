@@ -3,26 +3,105 @@
   "nombre": "General",
   "color": "#d8b25e",
   "resumen": "Lo que sirve a todas las clases: qué llevar en la mochila para el PvP de mundo, raciales, talentos de legado, zonas calientes por nivel, honor y rangos, y qué doble especialización coger a 40.",
-
   "consumibles": {
     "intro": "Todas las pociones comparten 2 minutos de reutilización. Desde nivel 48, lleva siempre: poción de acción libre, poción de rapidez, poción de curación superior y piedra de salud superior. Por debajo del 48, las curas que permita tu nivel.",
     "items": [
-      {"nombre": "Poción de acción libre (Free Action Potion)", "que": "30 s inmune a aturdimientos y frenos.", "truco": "Bébela ANTES de la pelea, no cuando ya estás aturdido.", "tipo": "Alquimia"},
-      {"nombre": "Living Action Potion", "que": "Quita aturdimientos y frenos y da 5 s de inmunidad.", "truco": "Esta sí se usa estando aturdido.", "tipo": "Alquimia"},
-      {"nombre": "Limited Invulnerability Potion", "que": "6 s inmune a ataques físicos.", "truco": "Contra guerreros y pícaros en su ráfaga.", "tipo": "Alquimia"},
-      {"nombre": "Poción de rapidez (Swiftness Potion)", "que": "+50 % de velocidad 15 s.", "truco": "Para huir, perseguir o llegar primero a un punto.", "tipo": "Alquimia"},
-      {"nombre": "Lesser Invisibility Potion", "que": "Desapareces de la vista.", "truco": "Para salir de un campeo.", "tipo": "Alquimia"},
-      {"nombre": "Skull of Impending Doom", "que": "Mano izquierda: +60 % de velocidad 10 s cada 5 min.", "truco": "Recompensa de misión: el mejor botón de huida que no es de clase.", "tipo": "Misión"},
-      {"nombre": "Nifty Stopwatch", "que": "Abalorio: +40 % de velocidad 10 s.", "truco": "", "tipo": "Abalorio"},
-      {"nombre": "Insignia Mayor de la Alianza / la Horda", "que": "Quita frenos y pérdidas de control cada 5 min.", "truco": "Requiere rango 2 de PvP.", "tipo": "Honor"},
-      {"nombre": "Tidal Charm", "que": "Aturdimiento a distancia de 3 s, 15 min de reutilización.", "truco": "", "tipo": "Abalorio"},
-      {"nombre": "Casco y botas cohete goblin", "que": "El casco carga y aturde 30 s; las botas, acelerón.", "truco": "", "tipo": "Ingeniería"},
-      {"nombre": "Stealthman 52", "que": "Sigilo fuera de combate hasta 1 min.", "truco": "", "tipo": "Ingeniería"},
-      {"nombre": "Gnomish Poultryizer", "que": "Convierte al objetivo en pollo 15 s.", "truco": "Nivel 60.", "tipo": "Ingeniería"},
-      {"nombre": "SAF-T Copper Bomb", "que": "Bomba de aturdimiento de 1 s, sin ingeniería.", "truco": "", "tipo": "Cualquiera"},
-      {"nombre": "SAF-T Nitro Boosts", "que": "Cinturón de velocidad, más flojo que la versión de ingeniería.", "truco": "Nivel 55.", "tipo": "Cualquiera"},
-      {"nombre": "Venda de paño rúnico pesado", "que": "Cura 2000 en 8 s.", "truco": "Cuando ya te has escapado.", "tipo": "Primeros auxilios"},
-      {"nombre": "Pociones de combate y Estandarte de batalla", "que": "Recompensas de rango 5 y rango 7 de PvP que se usan como consumibles.", "truco": "", "tipo": "Honor"}
+      {
+        "nombre": "Poción de acción libre (Free Action Potion)",
+        "que": "30 s inmune a aturdimientos y frenos.",
+        "truco": "Bébela ANTES de la pelea, no cuando ya estás aturdido.",
+        "tipo": "Alquimia"
+      },
+      {
+        "nombre": "Living Action Potion",
+        "que": "Quita aturdimientos y frenos y da 5 s de inmunidad.",
+        "truco": "Esta sí se usa estando aturdido.",
+        "tipo": "Alquimia"
+      },
+      {
+        "nombre": "Limited Invulnerability Potion",
+        "que": "6 s inmune a ataques físicos.",
+        "truco": "Contra guerreros y pícaros en su ráfaga.",
+        "tipo": "Alquimia"
+      },
+      {
+        "nombre": "Poción de rapidez (Swiftness Potion)",
+        "que": "+50 % de velocidad 15 s.",
+        "truco": "Para huir, perseguir o llegar primero a un punto.",
+        "tipo": "Alquimia"
+      },
+      {
+        "nombre": "Lesser Invisibility Potion",
+        "que": "Desapareces de la vista.",
+        "truco": "Para salir de un campeo.",
+        "tipo": "Alquimia"
+      },
+      {
+        "nombre": "Skull of Impending Doom",
+        "que": "Mano izquierda: +60 % de velocidad 10 s cada 5 min.",
+        "truco": "Recompensa de misión: el mejor botón de huida que no es de clase.",
+        "tipo": "Misión"
+      },
+      {
+        "nombre": "Nifty Stopwatch",
+        "que": "Abalorio: +40 % de velocidad 10 s.",
+        "truco": "",
+        "tipo": "Abalorio"
+      },
+      {
+        "nombre": "Insignia Mayor de la Alianza / la Horda",
+        "que": "Quita frenos y pérdidas de control cada 5 min.",
+        "truco": "Requiere rango 2 de PvP.",
+        "tipo": "Honor"
+      },
+      {
+        "nombre": "Tidal Charm",
+        "que": "Aturdimiento a distancia de 3 s, 15 min de reutilización.",
+        "truco": "",
+        "tipo": "Abalorio"
+      },
+      {
+        "nombre": "Casco y botas cohete goblin",
+        "que": "El casco carga y aturde 30 s; las botas, acelerón.",
+        "truco": "",
+        "tipo": "Ingeniería"
+      },
+      {
+        "nombre": "Stealthman 52",
+        "que": "Sigilo fuera de combate hasta 1 min.",
+        "truco": "",
+        "tipo": "Ingeniería"
+      },
+      {
+        "nombre": "Gnomish Poultryizer",
+        "que": "Convierte al objetivo en pollo 15 s.",
+        "truco": "Nivel 60.",
+        "tipo": "Ingeniería"
+      },
+      {
+        "nombre": "SAF-T Copper Bomb",
+        "que": "Bomba de aturdimiento de 1 s, sin ingeniería.",
+        "truco": "",
+        "tipo": "Cualquiera"
+      },
+      {
+        "nombre": "SAF-T Nitro Boosts",
+        "que": "Cinturón de velocidad, más flojo que la versión de ingeniería.",
+        "truco": "Nivel 55.",
+        "tipo": "Cualquiera"
+      },
+      {
+        "nombre": "Venda de paño rúnico pesado",
+        "que": "Cura 2000 en 8 s.",
+        "truco": "Cuando ya te has escapado.",
+        "tipo": "Primeros auxilios"
+      },
+      {
+        "nombre": "Pociones de combate y Estandarte de batalla",
+        "que": "Recompensas de rango 5 y rango 7 de PvP que se usan como consumibles.",
+        "truco": "",
+        "tipo": "Honor"
+      }
     ],
     "capas": [
       "Las zonas llenas se dividen en capas, cada una con sus propios jugadores.",
@@ -33,61 +112,212 @@
     ],
     "fuente": "Conquest Capped (19 nov) · Rankedboost (10 nov)"
   },
-
   "raciales": {
     "intro": "En Forever cada raza tiene 2 raciales activas y 2 pasivas. Las «de arma» se han quitado y ahora dan crítico. Hubo ajustes el 26 de octubre (por ejemplo, los humanos tienen menos crítico y más Espíritu, y los tauren corren un 60 % más con Plainsrunning pero no montados).",
     "alianza": [
-      {"raza": "Humano", "activas": "Will to Survive (trinket de PvP gratis: quita aturdimientos) · Perception (ves sigilo)", "pasivas": "Ruthless (más daño) · The Human Spirit (más Espíritu)", "pvp": "S para PvP: un trinket gratis y detectas pícaros y druidas."},
-      {"raza": "Enano", "activas": "Stoneform (inmune a sangrados, venenos y enfermedades, y menos daño físico 8 s) · Find Treasure", "pasivas": "Artisan's Precision (golpe) · Big Game Hunter", "pvp": "Stoneform rompe a pícaros y cazadores."},
-      {"raza": "Elfo de la noche", "activas": "Elune's Light (ráfaga) · Shadowmeld (sigilo, quita amenaza)", "pasivas": "Quickness (más supervivencia y movilidad) · Wisp Spirit", "pvp": "Shadowmeld para cortar peleas y emboscar."},
-      {"raza": "Gnomo", "activas": "Escape Artist (inmunidad breve a raíces y frenos) · Eureka! (siguientes 3 hechizos más baratos y +10 %)", "pasivas": "Expansive Mind (más recurso máximo) · Engineering Specialization", "pvp": "Eureka! está en tier S de Mobalytics; el gnomo pícaro es de lo mejor en PvP."},
-      {"raza": "Skyborne (High Order)", "activas": "Walk on Air (caída lenta) · Read Ley Line (maná)", "pasivas": "Wind Blessed · Elemental Insight", "pvp": "Más PvE que PvP; Read Ley Line ya no se acumula con Innervate."}
+      {
+        "raza": "Humano",
+        "activas": "Will to Survive (trinket de PvP gratis: quita aturdimientos) · Perception (ves sigilo)",
+        "pasivas": "Ruthless (más daño) · The Human Spirit (más Espíritu)",
+        "pvp": "S para PvP: un trinket gratis y detectas pícaros y druidas."
+      },
+      {
+        "raza": "Enano",
+        "activas": "Stoneform (inmune a sangrados, venenos y enfermedades, y menos daño físico 8 s) · Find Treasure",
+        "pasivas": "Artisan's Precision (golpe) · Big Game Hunter",
+        "pvp": "Stoneform rompe a pícaros y cazadores."
+      },
+      {
+        "raza": "Elfo de la noche",
+        "activas": "Elune's Light (ráfaga) · Shadowmeld (sigilo, quita amenaza)",
+        "pasivas": "Quickness (más supervivencia y movilidad) · Wisp Spirit",
+        "pvp": "Shadowmeld para cortar peleas y emboscar."
+      },
+      {
+        "raza": "Gnomo",
+        "activas": "Escape Artist (inmunidad breve a raíces y frenos) · Eureka! (siguientes 3 hechizos más baratos y +10 %)",
+        "pasivas": "Expansive Mind (más recurso máximo) · Engineering Specialization",
+        "pvp": "Eureka! está en tier S de Mobalytics; el gnomo pícaro es de lo mejor en PvP."
+      },
+      {
+        "raza": "Skyborne (High Order)",
+        "activas": "Walk on Air (caída lenta) · Read Ley Line (maná)",
+        "pasivas": "Wind Blessed · Elemental Insight",
+        "pvp": "Más PvE que PvP; Read Ley Line ya no se acumula con Innervate."
+      }
     ],
     "horda": [
-      {"raza": "Orco", "activas": "Blood Fury (ráfaga) · Shatter Curse (quita maldiciones)", "pasivas": "Command (más daño de mascotas de cazador y brujo) · Hardiness (aturdimientos más cortos)", "pvp": "S: Hardiness es la mejor pasiva de PvP."},
-      {"raza": "No-muerto", "activas": "Will of the Forsaken (rompe miedo y encantamientos) · Cannibalize", "pasivas": "Underwater Breathing · Touch of the Grave", "pvp": "Will of the Forsaken anula a brujos y sacerdotes."},
-      {"raza": "Tauren", "activas": "War Stomp (aturdimiento en área) · Plainsrunning (velocidad, no montado)", "pasivas": "Cultivation · Endurance (más vida)", "pvp": "War Stomp sigue siendo muy bueno en todo."},
-      {"raza": "Trol", "activas": "Berserking (ráfaga) · Rapid Regeneration", "pasivas": "Beast Slaying · Regeneration", "pvp": "Berserking en tier S de Mobalytics."},
-      {"raza": "Skyborne (Windshaper)", "activas": "Walk on Air · Skysight (velocidad a pie y montado)", "pasivas": "Wind Blessed · Elemental Insight", "pvp": "Skysight sirve para huir y perseguir."}
+      {
+        "raza": "Orco",
+        "activas": "Blood Fury (ráfaga) · Shatter Curse (quita maldiciones)",
+        "pasivas": "Command (más daño de mascotas de cazador y brujo) · Hardiness (aturdimientos más cortos)",
+        "pvp": "S: Hardiness es la mejor pasiva de PvP."
+      },
+      {
+        "raza": "No-muerto",
+        "activas": "Will of the Forsaken (rompe miedo y encantamientos) · Cannibalize",
+        "pasivas": "Underwater Breathing · Touch of the Grave",
+        "pvp": "Will of the Forsaken anula a brujos y sacerdotes."
+      },
+      {
+        "raza": "Tauren",
+        "activas": "War Stomp (aturdimiento en área) · Plainsrunning (velocidad, no montado)",
+        "pasivas": "Cultivation · Endurance (más vida)",
+        "pvp": "War Stomp sigue siendo muy bueno en todo."
+      },
+      {
+        "raza": "Trol",
+        "activas": "Berserking (ráfaga) · Rapid Regeneration",
+        "pasivas": "Beast Slaying · Regeneration",
+        "pvp": "Berserking en tier S de Mobalytics."
+      },
+      {
+        "raza": "Skyborne (Windshaper)",
+        "activas": "Walk on Air · Skysight (velocidad a pie y montado)",
+        "pasivas": "Wind Blessed · Elemental Insight",
+        "pvp": "Skysight sirve para huir y perseguir."
+      }
     ],
     "fuente": "Warcraft Tavern (Racial Abilities) · Mobalytics (tier de raciales) · Conquest Capped"
   },
-
   "legado": {
     "intro": "Sistema de cuenta: completas retos de legado, ganas puntos y los gastas en tres árboles. Se abre con tu primer punto (normalmente a nivel 25). Cada personaje puede gastar 16 puntos; el nivel 2 del árbol pide 5 puntos gastados en él y el nivel 3, 10. Reiniciarlo cuesta oro.",
     "builds": [
-      {"objetivo": "Leveo", "arbol": "Aventura", "reparto": "Well Rested (Bien descansado) 5 · Talented (Talentoso) 5 · Field Guide 3 · Frequent Flier 1 · Thrill of Adventure (Emoción de la aventura) 2", "nota": "Talented adelanta los talentos a nivel 5-9; Frequent Flier, vuelos a mitad de precio y un 20 % más rápidos."},
-      {"objetivo": "PvP de mundo", "arbol": "Aventura", "reparto": "Thrill of Adventure 5 · Well Rested 5 · High Alert 2 · Field Medicine 2 · Field Guide 2", "nota": "Propuesta Codex: Thrill of Adventure te devuelve hasta un 5 % de vida y maná tras cada muerte en el mundo; High Alert detecta sigilo 2 niveles mejor y Field Medicine acorta el debuff de vendas. Ninguno funciona en BG."},
-      {"objetivo": "PvP de BG y rangos", "arbol": "Recursos", "reparto": "For Great Honor 5 · The Quick and the Dead 2 · Gourmand 3 · Permanence 2 · Reagent Economy 1 · Reinforce 3", "nota": "+10 % de honor; sin reactivos de vendedor."},
-      {"objetivo": "Mazmorras y banda", "arbol": "Recursos", "reparto": "The Quick and the Dead 2 · Gourmand 3 · Reinforce 5 · Permanence 2 · Diplomat 3 · Reagent Economy 1", "nota": ""},
-      {"objetivo": "Profesiones y oro", "arbol": "Profesiones", "reparto": "Working Overtime 5 · Bountiful Harvest 5 · Bartering 2 · Performance Bonus 3 · Dedicated Study 1", "nota": "Recolectores (herboristería, desuello, minería) no dan puntos de legado; las de fabricación sí."}
+      {
+        "objetivo": "Leveo",
+        "arbol": "Aventura",
+        "reparto": "Well Rested (Bien descansado) 5 · Talented (Talentoso) 5 · Field Guide 3 · Frequent Flier 1 · Thrill of Adventure (Emoción de la aventura) 2",
+        "nota": "Talented adelanta los talentos a nivel 5-9; Frequent Flier, vuelos a mitad de precio y un 20 % más rápidos."
+      },
+      {
+        "objetivo": "PvP de mundo",
+        "arbol": "Aventura",
+        "reparto": "Thrill of Adventure 5 · Well Rested 5 · High Alert 2 · Field Medicine 2 · Field Guide 2",
+        "nota": "Propuesta Codex: Thrill of Adventure te devuelve hasta un 5 % de vida y maná tras cada muerte en el mundo; High Alert detecta sigilo 2 niveles mejor y Field Medicine acorta el debuff de vendas. Ninguno funciona en BG."
+      },
+      {
+        "objetivo": "PvP de BG y rangos",
+        "arbol": "Recursos",
+        "reparto": "For Great Honor 5 · The Quick and the Dead 2 · Gourmand 3 · Permanence 2 · Reagent Economy 1 · Reinforce 3",
+        "nota": "+10 % de honor; sin reactivos de vendedor."
+      },
+      {
+        "objetivo": "Mazmorras y banda",
+        "arbol": "Recursos",
+        "reparto": "The Quick and the Dead 2 · Gourmand 3 · Reinforce 5 · Permanence 2 · Diplomat 3 · Reagent Economy 1",
+        "nota": ""
+      },
+      {
+        "objetivo": "Profesiones y oro",
+        "arbol": "Profesiones",
+        "reparto": "Working Overtime 5 · Bountiful Harvest 5 · Bartering 2 · Performance Bonus 3 · Dedicated Study 1",
+        "nota": "Recolectores (herboristería, desuello, minería) no dan puntos de legado; las de fabricación sí."
+      }
     ],
     "fuente": "AllThings.How (11 nov) · Icy Veins (Legacy System) · Blizzard"
   },
-
   "zonas": {
     "intro": "Dónde se pega la gente en el ruleset PvP, por tramo de nivel. Incluye las zonas y mazmorras nuevas de Forever.",
     "lista": [
-      {"niveles": "15-25", "zona": "Montañas Crestagrana (Redridge)", "quien": "La Horda caza a la Alianza", "nota": ""},
-      {"niveles": "15-27", "zona": "Sierra Espolón (Stonetalon)", "quien": "La Alianza caza a la Horda", "nota": ""},
-      {"niveles": "18-30", "zona": "Vallefresno (Ashenvale)", "quien": "Las dos", "nota": "Zona disputada clásica."},
-      {"niveles": "18-30", "zona": "Bosque del Ocaso (Duskwood)", "quien": "La Horda caza a la Alianza", "nota": ""},
-      {"niveles": "20-30", "zona": "Los Humedales (Wetlands)", "quien": "La Horda caza a la Alianza", "nota": "Mazmorra nueva: Excavation Site (26-31)."},
-      {"niveles": "20-35", "zona": "Laderas de Trabalomas (Hillsbrad)", "quien": "Las dos", "nota": "Parada del barco en Costasur y ruta a Dalaran."},
-      {"niveles": "25-35", "zona": "Las Mil Agujas", "quien": "Las dos", "nota": ""},
-      {"niveles": "28-35", "zona": "Montañas de Alterac", "quien": "Las dos", "nota": "Mazmorra nueva: City of Dalaran (28-35)."},
-      {"niveles": "30-40", "zona": "Tierras Altas de Arathi", "quien": "Las dos", "nota": ""},
-      {"niveles": "30-40", "zona": "Desolace", "quien": "Las dos", "nota": "Linda con la zona nueva Shen'dralas."},
-      {"niveles": "30-45", "zona": "Vega de Tuercespina (Stranglethorn)", "quien": "Las dos", "nota": "Mazmorra nueva: Drowned City (35-40)."},
-      {"niveles": "35-45", "zona": "Riverglades (zona nueva)", "quien": "Las dos", "nota": "Mazmorra Krol'dok Stronghold (40-45) y puerto neutral Powderfuse Port."},
-      {"niveles": "35-45", "zona": "Marjal Revolcafango (Dustwallow)", "quien": "La Horda caza a la Alianza", "nota": "Mazmorra nueva Alcaz Prison (48-53). Al lado, el BG de las Islas Lanza Negra."},
-      {"niveles": "43-58", "zona": "La Garganta de Fuego y las Estepas Ardientes", "quien": "Las dos", "nota": "Entrada a la Montaña Roca Negra."},
-      {"niveles": "53-60", "zona": "Tierras de la Peste del Este", "quien": "Las dos", "nota": "Stratholme."},
-      {"niveles": "60", "zona": "Cuna del Invierno y Monte Hyjal", "quien": "Las dos", "nota": "Camino de Darkwhisper Gorge."}
+      {
+        "niveles": "15-25",
+        "zona": "Montañas Crestagrana (Redridge)",
+        "quien": "La Horda caza a la Alianza",
+        "nota": ""
+      },
+      {
+        "niveles": "15-27",
+        "zona": "Sierra Espolón (Stonetalon)",
+        "quien": "La Alianza caza a la Horda",
+        "nota": ""
+      },
+      {
+        "niveles": "18-30",
+        "zona": "Vallefresno (Ashenvale)",
+        "quien": "Las dos",
+        "nota": "Zona disputada clásica."
+      },
+      {
+        "niveles": "18-30",
+        "zona": "Bosque del Ocaso (Duskwood)",
+        "quien": "La Horda caza a la Alianza",
+        "nota": ""
+      },
+      {
+        "niveles": "20-30",
+        "zona": "Los Humedales (Wetlands)",
+        "quien": "La Horda caza a la Alianza",
+        "nota": "Mazmorra nueva: Excavation Site (26-31)."
+      },
+      {
+        "niveles": "20-35",
+        "zona": "Laderas de Trabalomas (Hillsbrad)",
+        "quien": "Las dos",
+        "nota": "Parada del barco en Costasur y ruta a Dalaran."
+      },
+      {
+        "niveles": "25-35",
+        "zona": "Las Mil Agujas",
+        "quien": "Las dos",
+        "nota": ""
+      },
+      {
+        "niveles": "28-35",
+        "zona": "Montañas de Alterac",
+        "quien": "Las dos",
+        "nota": "Mazmorra nueva: City of Dalaran (28-35)."
+      },
+      {
+        "niveles": "30-40",
+        "zona": "Tierras Altas de Arathi",
+        "quien": "Las dos",
+        "nota": ""
+      },
+      {
+        "niveles": "30-40",
+        "zona": "Desolace",
+        "quien": "Las dos",
+        "nota": "Linda con la zona nueva Shen'dralas."
+      },
+      {
+        "niveles": "30-45",
+        "zona": "Vega de Tuercespina (Stranglethorn)",
+        "quien": "Las dos",
+        "nota": "Mazmorra nueva: Drowned City (35-40)."
+      },
+      {
+        "niveles": "35-45",
+        "zona": "Riverglades (zona nueva)",
+        "quien": "Las dos",
+        "nota": "Mazmorra Krol'dok Stronghold (40-45) y puerto neutral Powderfuse Port."
+      },
+      {
+        "niveles": "35-45",
+        "zona": "Marjal Revolcafango (Dustwallow)",
+        "quien": "La Horda caza a la Alianza",
+        "nota": "Mazmorra nueva Alcaz Prison (48-53). Al lado, el BG de las Islas Lanza Negra."
+      },
+      {
+        "niveles": "43-58",
+        "zona": "La Garganta de Fuego y las Estepas Ardientes",
+        "quien": "Las dos",
+        "nota": "Entrada a la Montaña Roca Negra."
+      },
+      {
+        "niveles": "53-60",
+        "zona": "Tierras de la Peste del Este",
+        "quien": "Las dos",
+        "nota": "Stratholme."
+      },
+      {
+        "niveles": "60",
+        "zona": "Cuna del Invierno y Monte Hyjal",
+        "quien": "Las dos",
+        "nota": "Camino de Darkwhisper Gorge."
+      }
     ],
     "fuente": "Conquest Capped (World PvP tier list, 19 nov)"
   },
-
   "honor": {
     "puntos": [
       "Dos monedas: el honor compra equipo; los puntos de rango suben 14 rangos hacia títulos y recompensas épicas, con topes semanales.",
@@ -99,33 +329,127 @@
     ],
     "fuente": "Blizzard (How PvP Progression Works) · Icy Veins · Overgear · Gfinity (19 oct)"
   },
-
   "doble_espec": {
     "intro": "La doble especialización llega a nivel 40, junto con la montura. Propuesta de Codex por clase (combina el leveo con lo que más vas a usar):",
     "lista": [
-      {"clase": "Druida", "uno": "Feral (leveo y mundo)", "dos": "Restauración (BG y mazmorras)"},
-      {"clase": "Sacerdote", "uno": "Sombras (leveo)", "dos": "Disciplina (PvP y curar mazmorras)"},
-      {"clase": "Cazador", "uno": "Bestias (leveo)", "dos": "Supervivencia de control o Bestias + trampas (PvP)"},
-      {"clase": "Guerrero", "uno": "Armas (leveo y PvP)", "dos": "Protección (tanque de mazmorras)"},
-      {"clase": "Mago", "uno": "Escarcha de leveo (área)", "dos": "Escarcha PvP"},
-      {"clase": "Pícaro", "uno": "Combate (leveo)", "dos": "Sutileza (PvP)"},
-      {"clase": "Brujo", "uno": "Aflicción (leveo)", "dos": "Soul Link / Siphon Life (PvP)"},
-      {"clase": "Paladín", "uno": "Reprensión (leveo)", "dos": "Sagrado (BG y mazmorras)"},
-      {"clase": "Chamán", "uno": "Mejora (leveo)", "dos": "Restauración o Elemental PvP"}
+      {
+        "clase": "Druida",
+        "uno": "Feral (leveo y mundo)",
+        "dos": "Restauración (BG y mazmorras)"
+      },
+      {
+        "clase": "Sacerdote",
+        "uno": "Sombras (leveo)",
+        "dos": "Disciplina (curar mazmorras y BG); Sombras ya sirve para PvP de mundo"
+      },
+      {
+        "clase": "Cazador",
+        "uno": "Bestias (leveo)",
+        "dos": "Bestias + trampas (31/3/17, PvP de mundo) o Supervivencia de control (BG)"
+      },
+      {
+        "clase": "Guerrero",
+        "uno": "Armas (leveo y PvP)",
+        "dos": "Protección (tanque de mazmorras)"
+      },
+      {
+        "clase": "Mago",
+        "uno": "Escarcha de leveo (área)",
+        "dos": "Escarcha PvP"
+      },
+      {
+        "clase": "Pícaro",
+        "uno": "Combate (leveo)",
+        "dos": "Sutileza (PvP)"
+      },
+      {
+        "clase": "Brujo",
+        "uno": "Aflicción (leveo)",
+        "dos": "Demonología con Soul Link (PvP)"
+      },
+      {
+        "clase": "Paladín",
+        "uno": "Reprensión (leveo)",
+        "dos": "Sagrado (BG y mazmorras)"
+      },
+      {
+        "clase": "Chamán",
+        "uno": "Mejora (leveo)",
+        "dos": "Restauración o Elemental PvP"
+      }
     ],
     "fuente": "Propuesta Codex · Rankedboost (doble espec a 40)"
   },
-
   "fuentes": [
-    {"titulo": "World PvP tier list: hotspots, escapes, consumibles, capas", "autor": "Conquest Capped", "fecha": "2026-11-19", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-world-pvp-tier-list/", "tipo": "guia"},
-    {"titulo": "PvP Buffs and Consumables", "autor": "Rankedboost", "fecha": "2026-11-10", "url": "https://rankedboost.com/world-of-warcraft/forever/buffs/pvp/", "tipo": "guia"},
-    {"titulo": "Racial Abilities", "autor": "Warcraft Tavern", "fecha": "2026-11", "url": "https://www.warcrafttavern.com/forever/guides/racial-abilities/", "tipo": "guia"},
-    {"titulo": "Racials tier list", "autor": "Mobalytics", "fecha": "2026-10", "url": "https://mobalytics.gg/wow-forever/tier-lists/racials", "tipo": "guia"},
-    {"titulo": "Changes to Racial Abilities (26 oct)", "autor": "Warcraft Tavern / Blizzard", "fecha": "2026-10-26", "url": "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/", "tipo": "oficial"},
-    {"titulo": "Best Legacy Talents", "autor": "AllThings.How", "fecha": "2026-11-11", "url": "https://allthings.how/?p=342199", "tipo": "guia"},
-    {"titulo": "Legacy System Guide", "autor": "Icy Veins", "fecha": "2026-10-08", "url": "https://www.icy-veins.com/wow-forever/legacy-system", "tipo": "guia"},
-    {"titulo": "How PvP Progression Works", "autor": "Blizzard", "fecha": "2026-10", "url": "https://worldofwarcraft.blizzard.com/news/24303316", "tipo": "oficial"},
-    {"titulo": "PvP Rank System", "autor": "Icy Veins", "fecha": "2026-10", "url": "https://www.icy-veins.com/wow-forever/pvp-rank-system", "tipo": "guia"},
-    {"titulo": "Darkspear Islands", "autor": "Overgear", "fecha": "2026-11", "url": "https://overgear.com/guides/wow-forever/darkspear-islands/", "tipo": "guia"}
+    {
+      "titulo": "World PvP tier list: hotspots, escapes, consumibles, capas",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-19",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-world-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Buffs and Consumables",
+      "autor": "Rankedboost",
+      "fecha": "2026-11-10",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/buffs/pvp/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Racial Abilities",
+      "autor": "Warcraft Tavern",
+      "fecha": "2026-11",
+      "url": "https://www.warcrafttavern.com/forever/guides/racial-abilities/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Racials tier list",
+      "autor": "Mobalytics",
+      "fecha": "2026-10",
+      "url": "https://mobalytics.gg/wow-forever/tier-lists/racials",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Changes to Racial Abilities (26 oct)",
+      "autor": "Warcraft Tavern / Blizzard",
+      "fecha": "2026-10-26",
+      "url": "https://www.warcrafttavern.com/forever/news/changes-to-racial-abilities-in-wow-forever-ahead-of-name-reservations/",
+      "tipo": "oficial"
+    },
+    {
+      "titulo": "Best Legacy Talents",
+      "autor": "AllThings.How",
+      "fecha": "2026-11-11",
+      "url": "https://allthings.how/?p=342199",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Legacy System Guide",
+      "autor": "Icy Veins",
+      "fecha": "2026-10-08",
+      "url": "https://www.icy-veins.com/wow-forever/legacy-system",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "How PvP Progression Works",
+      "autor": "Blizzard",
+      "fecha": "2026-10",
+      "url": "https://worldofwarcraft.blizzard.com/news/24303316",
+      "tipo": "oficial"
+    },
+    {
+      "titulo": "PvP Rank System",
+      "autor": "Icy Veins",
+      "fecha": "2026-10",
+      "url": "https://www.icy-veins.com/wow-forever/pvp-rank-system",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Darkspear Islands",
+      "autor": "Overgear",
+      "fecha": "2026-11",
+      "url": "https://overgear.com/guides/wow-forever/darkspear-islands/",
+      "tipo": "guia"
+    }
   ]
 }

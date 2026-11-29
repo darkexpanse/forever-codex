@@ -181,75 +181,81 @@
       ]
     },
     "pvp": {
-      "titulo": "Sagrado — PvP con compañero (Maxroll)",
-      "puntos_final": "31 / 8 / 12",
-      "idea": "Kargoz: Sagrado es el paladín dominante en PvP. Holy Shock a 30 y Light's Vigil a 40; Divine Favor, Illumination y Holy Power para curar bajo presión. Brilla en pareja con un DPS.",
-      "fuente": "Maxroll (4 nov) vía Timesaver (el orden no está comprobado: verificar en el juego) · Kargoz",
+      "titulo": "Reprensión — PvP de mundo (mismo orden)",
+      "puntos_final": "12 / 8 / 31",
+      "idea": "Para ir solo por el mundo, Reprensión: el leveo de Maxroll ya trae Pursuit of Justice (velocidad, 21-22), Repentance (control, 33) y Seal of Command. Sagrado (31/8/12) solo compensa si subes en pareja con un DPS: es la spec que Kargoz prefiere para PvP, pero en solitario pega poco (Conquest Capped le da una D cazando).",
+      "fuente": "Maxroll vía Timesaver · Kargoz · Conquest Capped",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Spiritual Focus 1→5 · Reverence 1→2 · Healing Light 1→3",
+          "talentos": "Benediction 1→5 · Conviction 1→3 · Sanctified Judgement 1→2",
           "detalle": [
             {
               "niveles": "10-14",
-              "talento": "Spiritual Focus",
+              "talento": "Benediction",
               "rango": "1→5",
               "codex": false
             },
             {
-              "niveles": "15-16",
-              "talento": "Reverence",
-              "rango": "1→2",
+              "niveles": "15-17",
+              "talento": "Conviction",
+              "rango": "1→3",
               "codex": false
             },
             {
-              "niveles": "17-19",
-              "talento": "Healing Light",
-              "rango": "1→3",
+              "niveles": "18-19",
+              "talento": "Sanctified Judgement",
+              "rango": "1→2",
               "codex": false
             }
           ],
           "por_que": "",
-          "nota": "Leveo lento en solitario: pensado para ir con alguien."
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Divine Favor 1 · Illumination 1→4 · Oath of Light 1 · Illumination 5 · Infusion of Light 1→2 · Purifying Power 1",
+          "talentos": "Seal of Command 1 · Pursuit of Justice 1→2 · Sanctified Judgement 3 · Improved Judgement 1 · Two-Handed Weapon Specialization 1→3 · Sacred Arbiter 1 · Improved Judgement 2",
           "detalle": [
             {
               "niveles": "20",
-              "talento": "Divine Favor",
+              "talento": "Seal of Command",
               "rango": "1",
               "codex": false
             },
             {
-              "niveles": "21-24",
-              "talento": "Illumination",
-              "rango": "1→4",
-              "codex": false
-            },
-            {
-              "niveles": "25",
-              "talento": "Oath of Light",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "26",
-              "talento": "Illumination",
-              "rango": "5",
-              "codex": false
-            },
-            {
-              "niveles": "27-28",
-              "talento": "Infusion of Light",
+              "niveles": "21-22",
+              "talento": "Pursuit of Justice",
               "rango": "1→2",
               "codex": false
             },
             {
-              "niveles": "29",
-              "talento": "Purifying Power",
+              "niveles": "23",
+              "talento": "Sanctified Judgement",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "24",
+              "talento": "Improved Judgement",
               "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Two-Handed Weapon Specialization",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Sacred Arbiter",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Improved Judgement",
+              "rango": "2",
               "codex": false
             }
           ],
@@ -258,68 +264,62 @@
         },
         {
           "niveles": "30-39",
-          "talentos": "Holy Shock 1 · Boundless Light 1→2 · Purifying Power 2 · Holy Conduit 1 · Holy Power 1→5",
+          "talentos": "Vengeance 1→3 · Repentance 1 · Deflection 1 · Champion of the Light 1→5",
           "detalle": [
             {
-              "niveles": "30",
-              "talento": "Holy Shock",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "31-32",
-              "talento": "Boundless Light",
-              "rango": "1→2",
+              "niveles": "30-32",
+              "talento": "Vengeance",
+              "rango": "1→3",
               "codex": false
             },
             {
               "niveles": "33",
-              "talento": "Purifying Power",
-              "rango": "2",
+              "talento": "Repentance",
+              "rango": "1",
               "codex": false
             },
             {
               "niveles": "34",
-              "talento": "Holy Conduit",
+              "talento": "Deflection",
               "rango": "1",
               "codex": false
             },
             {
               "niveles": "35-39",
-              "talento": "Holy Power",
+              "talento": "Champion of the Light",
               "rango": "1→5",
               "codex": false
             }
           ],
           "por_que": "",
-          "nota": ""
+          "nota": "Repentance a 33: tu control para ganar el 1 contra 1."
         },
         {
           "niveles": "40-49",
-          "talentos": "Light's Vigil 1 · Benediction 1→5 · Conviction 1→3 · Sanctified Judgement 1",
+          "talentos": "Unsealed Wrath 1 · Divine Strength 1→5 · Reverence 1→2 · Improved Seals 1→2",
           "detalle": [
             {
               "niveles": "40",
-              "talento": "Light's Vigil",
+              "talento": "Unsealed Wrath",
               "rango": "1",
               "codex": false
             },
             {
               "niveles": "41-45",
-              "talento": "Benediction",
+              "talento": "Divine Strength",
               "rango": "1→5",
               "codex": false
             },
             {
-              "niveles": "46-48",
-              "talento": "Conviction",
-              "rango": "1→3",
+              "niveles": "46-47",
+              "talento": "Reverence",
+              "rango": "1→2",
               "codex": false
             },
             {
-              "niveles": "49",
-              "talento": "Sanctified Judgement",
-              "rango": "1",
+              "niveles": "48-49",
+              "talento": "Improved Seals",
+              "rango": "1→2",
               "codex": false
             }
           ],
@@ -328,18 +328,12 @@
         },
         {
           "niveles": "50-60",
-          "talentos": "Sanctified Judgement 2 · Pursuit of Justice 1→2 · Divine Intellect 1→5 · Guardian's Favor 1→2 · Sacred Duty 1",
+          "talentos": "Improved Seals 3→5 · Divine Intellect 1→5 · Precision 1→3",
           "detalle": [
             {
-              "niveles": "50",
-              "talento": "Sanctified Judgement",
-              "rango": "2",
-              "codex": false
-            },
-            {
-              "niveles": "51-52",
-              "talento": "Pursuit of Justice",
-              "rango": "1→2",
+              "niveles": "50-52",
+              "talento": "Improved Seals",
+              "rango": "3→5",
               "codex": false
             },
             {
@@ -349,15 +343,9 @@
               "codex": false
             },
             {
-              "niveles": "58-59",
-              "talento": "Guardian's Favor",
-              "rango": "1→2",
-              "codex": false
-            },
-            {
-              "niveles": "60",
-              "talento": "Sacred Duty",
-              "rango": "1",
+              "niveles": "58-60",
+              "talento": "Precision",
+              "rango": "1→3",
               "codex": false
             }
           ],

@@ -199,81 +199,69 @@
       ]
     },
     "pvp": {
-      "titulo": "Disciplina — PvP y curar (Maxroll)",
-      "puntos_final": "36 / 15 / 0",
-      "idea": "Escudos, Penance (30), Renewed Hope y Divine Aegis; Power Infusion a 40. Aguantas cualquier pelea larga y curas mazmorras sin cambiar de talentos.",
-      "fuente": "Maxroll (4 nov) vía Timesaver",
+      "titulo": "Sombras de mundo abierto — Blackout desde el 10",
+      "puntos_final": "17 / 0 / 34",
+      "idea": "Sombras es la mejor spec de PvP de mundo del sacerdote (Conquest Capped). Mismo orden de Maxroll, pero empiezas con Blackout 5/5 (tus hechizos de Sombras aturden 3 s al azar) en lugar de Shadow Focus e Improved Shadow Word: Pain, como recomiendan Icy Veins para PvP y la build Shadow PvP de Epiccarry. Silence a 34 y Shadowform a 40.",
+      "fuente": "Maxroll (orden) vía Timesaver · Icy Veins (Blackout para PvP) · Epiccarry (Shadow PvP: Blackout primero) · Conquest Capped",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Wand Specialization 1→2 · Twin Disciplines 1→3 · Holy Precision 1 · Twin Disciplines 4→5 · Mental Strength 1→2",
+          "talentos": "Blackout 1→5 · Spirit Tap 1→5",
           "detalle": [
             {
-              "niveles": "10-11",
-              "talento": "Wand Specialization",
-              "rango": "1→2",
+              "niveles": "10-14",
+              "talento": "Blackout",
+              "rango": "1→5",
               "codex": false
             },
             {
-              "niveles": "12-14",
-              "talento": "Twin Disciplines",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "15",
-              "talento": "Holy Precision",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "16-17",
-              "talento": "Twin Disciplines",
-              "rango": "4→5",
-              "codex": false
-            },
-            {
-              "niveles": "18-19",
-              "talento": "Mental Strength",
-              "rango": "1→2",
+              "niveles": "15-19",
+              "talento": "Spirit Tap",
+              "rango": "1→5",
               "codex": false
             }
           ],
           "por_que": "",
-          "nota": "Sin Spirit Tap: subes más lento en solitario que con Sombras, a cambio de aguantar más."
+          "nota": "Cambio respecto al PvE: Blackout en vez de Shadow Focus (10-12) e Improved Shadow Word: Pain (18-19)."
         },
         {
           "niveles": "20-29",
-          "talentos": "Inner Focus 1 · Meditation 1→3 · Improved Power Word: Shield 1→3 · Soul Warding 1 · Mental Agility 1→2",
+          "talentos": "Mind Flay 1 · Improved Mind Flay 1→2 · Shadow Reach 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→3 · Dark Inspiration 1",
           "detalle": [
             {
               "niveles": "20",
-              "talento": "Inner Focus",
+              "talento": "Mind Flay",
               "rango": "1",
               "codex": false
             },
             {
-              "niveles": "21-23",
-              "talento": "Meditation",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "24-26",
-              "talento": "Improved Power Word: Shield",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "27",
-              "talento": "Soul Warding",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "28-29",
-              "talento": "Mental Agility",
+              "niveles": "21-22",
+              "talento": "Improved Mind Flay",
               "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "23-24",
+              "talento": "Shadow Reach",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "25",
+              "talento": "Vampiric Embrace",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "26-28",
+              "talento": "Shadow Weaving",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Dark Inspiration",
+              "rango": "1",
               "codex": false
             }
           ],
@@ -282,30 +270,36 @@
         },
         {
           "niveles": "30-39",
-          "talentos": "Penance 1 · Renewed Hope 1→5 · Divine Aegis 1→3 · Mental Agility 3",
+          "talentos": "Dark Inspiration 2 · Devouring Contagion 1→2 · Dark Inspiration 3 · Silence 1 · Darkness 1→5",
           "detalle": [
             {
               "niveles": "30",
-              "talento": "Penance",
+              "talento": "Dark Inspiration",
+              "rango": "2",
+              "codex": false
+            },
+            {
+              "niveles": "31-32",
+              "talento": "Devouring Contagion",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "33",
+              "talento": "Dark Inspiration",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Silence",
               "rango": "1",
               "codex": false
             },
             {
-              "niveles": "31-35",
-              "talento": "Renewed Hope",
+              "niveles": "35-39",
+              "talento": "Darkness",
               "rango": "1→5",
-              "codex": false
-            },
-            {
-              "niveles": "36-38",
-              "talento": "Divine Aegis",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "39",
-              "talento": "Mental Agility",
-              "rango": "3",
               "codex": false
             }
           ],
@@ -314,24 +308,30 @@
         },
         {
           "niveles": "40-49",
-          "talentos": "Power Infusion 1 · Holy Specialization 1→5 · Divine Fury 1→4",
+          "talentos": "Shadowform 1 · Wand Specialization 1→2 · Twin Disciplines 1→5 · Mental Strength 1→2",
           "detalle": [
             {
               "niveles": "40",
-              "talento": "Power Infusion",
+              "talento": "Shadowform",
               "rango": "1",
               "codex": false
             },
             {
-              "niveles": "41-45",
-              "talento": "Holy Specialization",
+              "niveles": "41-42",
+              "talento": "Wand Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "43-47",
+              "talento": "Twin Disciplines",
               "rango": "1→5",
               "codex": false
             },
             {
-              "niveles": "46-49",
-              "talento": "Divine Fury",
-              "rango": "1→4",
+              "niveles": "48-49",
+              "talento": "Mental Strength",
+              "rango": "1→2",
               "codex": false
             }
           ],
@@ -340,30 +340,42 @@
         },
         {
           "niveles": "50-60",
-          "talentos": "Divine Fury 5 · Twilight Focus 1→3 · Power in Light 1→5 · Improved Renew 1→2",
+          "talentos": "Mental Strength 3 · Inner Focus 1 · Meditation 1→3 · Mental Agility 1→3 · Dark Inspiration 4→5 · Shadow Focus 1",
           "detalle": [
             {
               "niveles": "50",
-              "talento": "Divine Fury",
-              "rango": "5",
+              "talento": "Mental Strength",
+              "rango": "3",
               "codex": false
             },
             {
-              "niveles": "51-53",
-              "talento": "Twilight Focus",
+              "niveles": "51",
+              "talento": "Inner Focus",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-54",
+              "talento": "Meditation",
               "rango": "1→3",
               "codex": false
             },
             {
-              "niveles": "54-58",
-              "talento": "Power in Light",
-              "rango": "1→5",
+              "niveles": "55-57",
+              "talento": "Mental Agility",
+              "rango": "1→3",
               "codex": false
             },
             {
-              "niveles": "59-60",
-              "talento": "Improved Renew",
-              "rango": "1→2",
+              "niveles": "58-59",
+              "talento": "Dark Inspiration",
+              "rango": "4→5",
+              "codex": false
+            },
+            {
+              "niveles": "60",
+              "talento": "Shadow Focus",
+              "rango": "1",
               "codex": false
             }
           ],
@@ -429,15 +441,8 @@
     "tiers": "Leprestore (19 oct): Disciplina S en duelos y premades, B en mundo. Debilidades: sin Pain Suppression ni Mass Dispel, y sin temple contra ráfagas de guerrero y pícaro: el posicionamiento lo es todo."
   },
   "pvp_mundo": {
-    "resumen": "Disciplina es B en mundo abierto: gana duelos largos pero le cuesta escapar. Sombras es la alternativa si quieres matar rápido; Disciplina, si quieres no morir.",
+    "resumen": "Conquest Capped pone a Sombras como la mejor spec de PvP de mundo del sacerdote (B, igual que Leprestore pone a Disciplina). Sombras para cazar y cerrar peleas; Disciplina si vas con amigos y prefieres no morir.",
     "builds": [
-      {
-        "nombre": "Disciplina de desgaste",
-        "puntos": "33 / 0 / 18",
-        "clave": "La build Disciplina PvP",
-        "por_que": "Escudo, Penance y Psychic Scream; ganas cuando el otro se queda sin recursos.",
-        "fuente": "Rankedboost · Leprestore"
-      },
       {
         "nombre": "Sombras de ráfaga",
         "puntos": "15 / 3 / 33",
@@ -445,6 +450,13 @@
         "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos.",
         "fuente": "Rankedboost (Shadow DPS)",
         "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo."
+      },
+      {
+        "nombre": "Disciplina de desgaste",
+        "puntos": "33 / 0 / 18",
+        "clave": "La build Disciplina PvP",
+        "por_que": "Escudo, Penance y Psychic Scream; ganas cuando el otro se queda sin recursos.",
+        "fuente": "Rankedboost · Leprestore"
       }
     ],
     "consejos": [
@@ -580,6 +592,13 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Shadow Priest Leveling (Blackout vs Shadow Focus)",
+      "autor": "Icy Veins",
+      "fecha": "2026-10-17",
+      "url": "https://www.icy-veins.com/wow-forever/shadow-priest-leveling",
       "tipo": "guia"
     }
   ],
