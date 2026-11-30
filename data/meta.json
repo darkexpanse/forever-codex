@@ -26,6 +26,13 @@
     },
     {
       "fecha": "2026-11-16",
+      "clase": "Pícaro",
+      "cambio": "Los rangos de los venenos ya no pueden pasar del máximo. Arreglado que Shank en un objetivo sin tus puntos de combo te quitara los que tenías en otro.",
+      "impacto": "Corrección de bugs; las builds no cambian.",
+      "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2259-hotfixes-november-16-2026"
+    },
+    {
+      "fecha": "2026-11-16",
       "clase": "Druida",
       "cambio": "Arreglado que los rangos de Wild Growth no entraban en reutilización; Genesis ya aumenta el sangrado de Pounce.",
       "impacto": "Corrección de bugs.",

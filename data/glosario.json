@@ -285,6 +285,46 @@
       "en": "Ice Barrier",
       "es": "Barrera de hielo",
       "verificado": false
+    },
+    {
+      "en": "Sap",
+      "es": "Porrazo",
+      "verificado": false
+    },
+    {
+      "en": "Gouge",
+      "es": "Gubia",
+      "verificado": false
+    },
+    {
+      "en": "Preparation",
+      "es": "Preparación",
+      "verificado": false
+    },
+    {
+      "en": "Premeditation",
+      "es": "Premeditación",
+      "verificado": false
+    },
+    {
+      "en": "Hemorrhage",
+      "es": "Hemorragia",
+      "verificado": false
+    },
+    {
+      "en": "Backstab",
+      "es": "Puñalada",
+      "verificado": false
+    },
+    {
+      "en": "Ambush",
+      "es": "Emboscada",
+      "verificado": false
+    },
+    {
+      "en": "Sprint",
+      "es": "Sprint",
+      "verificado": false
     }
   ]
 }

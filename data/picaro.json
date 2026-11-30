@@ -2,8 +2,8 @@
   "id": "picaro",
   "nombre": "Pícaro",
   "color": "#fff468",
-  "resumen": "Combate es el leveo (matar rápido, esquivar y volver a la siguiente pelea). Asesinato y Combate son DPS de banda. Sutileza es la reina del PvP: Kargoz dice que tiene el kit de control más completo para aislar objetivos y preparar muertes.",
-  "razas": "Las guías aún no destacan una raza concreta para pícaro en Forever.",
+  "resumen": "Blizzard rehízo el pícaro entero el 2 de noviembre, dos días antes del lanzamiento: más daño, venenos que escalan mejor y talentos nuevos en los tres árboles. Combate es el leveo más rápido; Asesinato y Combate, DPS de banda. Sutileza es la reina del PvP: Kargoz dice que tiene el kit de control más completo, y Skill Capped la llama la spec definitiva para objetivos de BG.",
+  "razas": "PvP, Alianza: gnomo o humano (tier S para Perplexity y Skill Capped). Gnomo por Eureka! (ráfaga), Escape Artist y más energía máxima; humano por Will to Survive (quita aturdimientos) y Perception (ves a otros pícaros antes). Horda: no-muerto (elección de Skill Capped: Will of the Forsaken rompe Fear, Charm y Sleep sin gastar tiempo global) u orco (Blood Fury con la apertura y Hardiness acorta aturdimientos). Elfo de la noche, B; enano, Skyborne y trol, C. Para PvE: humano y orco.",
   "nombres_talentos": "Árboles en orden Asesinato / Combate / Sutileza. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
@@ -231,7 +231,7 @@
     "pvp": {
       "titulo": "Sutileza — PvP de mundo (Method)",
       "puntos_final": "9 / 21 / 21",
-      "idea": "Opportunity e Improved Ambush para abrir fuerte, Camouflage e Initiative (más puntos de combo al abrir), Premeditation y Ghostly Strike, y Elusiveness (Vanish y Blind antes) a 32.",
+      "idea": "Sutileza para pelear fuera desde el principio: Opportunity e Improved Ambush para abrir fuerte, Camouflage, Initiative (más puntos de combo al abrir), Premeditation y Ghostly Strike, Elusiveness (Vanish y Blind antes) a 32 y Hemorrhage a 34. Lo que sobra va a Combate para aguantar (Deflection, Riposte, Endurance).",
       "fuente": "Method (3 nov) vía Timesaver",
       "tramos": [
         {
@@ -434,7 +434,7 @@
             }
           ],
           "por_que": "",
-          "nota": ""
+          "nota": "Es un leveo híbrido para subir. A 60 respecializa a la build de PvP de Skill Capped (16/7/28, con Preparation, Premeditation y Dirty Deeds): ver pestaña PvP en BG."
         }
       ]
     }
@@ -455,42 +455,68 @@
       "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2",
       "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto.",
       "fuente": "Rankedboost"
+    },
+    {
+      "spec": "Sutileza (PvE)",
+      "rol": "DPS cuerpo a cuerpo (ráfaga o sangrados)",
+      "puntos": "6 / 14 / 31",
+      "clave": "Dos estilos: sangrados (Hemorrhage, Rupture, Garrote) o críticos grandes con Ambush y Backstab",
+      "por_que": "Forever rehízo Sutileza para que funcione también en banda, sobre todo en fase de ejecución y contra un solo objetivo.",
+      "fuente": "Mobalytics (<Progress> Djexde, 4 nov) · Warcraft Tavern · Icy Veins (Seliathan)",
+      "aviso": "Reparto de <Progress>; talentos exactos pendientes de cruzar con una segunda fuente."
     }
   ],
   "pvp_bg": {
-    "resumen": "Kargoz: Sutileza > Asesinato > Combate. Asesinato es la incógnita según cómo quede a 60.",
+    "resumen": "Las tres fuentes de PvP coinciden en Sutileza con Preparation, Premeditation, Initiative, Elusiveness e Improved Ambush. Skill Capped (19 nov) pone la build 16/7/28 como la mejor para BG y duelos; Kargoz ordena Sutileza > Asesinato > Combate.",
     "builds": [
       {
-        "nombre": "Sutileza PvP",
-        "puntos": "5 / 17 / 29",
-        "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
-        "por_que": "Abrir desde sigilo y controlar el duelo.",
-        "fuente": "Rankedboost"
+        "nombre": "Sutileza PvP (Skill Capped)",
+        "puntos": "16 / 7 / 28",
+        "clave": "Preparation, Hemorrhage, Premeditation, Ghostly Strike, Initiative, Improved Ambush, Elusiveness, Dirty Deeds · Cold Blood, Blood Splatter, Improved Gouge · Improved Sprint",
+        "por_que": "La mejor para BG y duelos según Skill Capped: abres con Premeditation e Initiative, Preparation te reinicia Vanish, Blind y Sprint, y Blood Splatter alarga Rupture y Garrote. Improved Sprint quita frenos.",
+        "fuente": "Skill Capped (19 nov)"
       },
       {
-        "nombre": "Sutileza (Kargoz)",
-        "puntos": "Sutileza",
-        "clave": "Cheap Shot, Kidney Shot, Gouge, Blind, Improved Sap, Preparation, Ghostly Strike, Hemorrhage",
-        "por_que": "El kit de control más completo para PvP organizado.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "nombre": "Backstab de BG",
+        "puntos": "12 / 16 / 23 (Perplexity) · 14 / 12 / 25 (Skill Capped)",
+        "clave": "Puncturing Wounds, Endurance, Improved Sprint · Preparation, Premeditation, Dirty Tricks, Quick Getaway (Skill Capped) · Malice, Murder, Relentless Strikes como obligatorios (Perplexity)",
+        "por_que": "Más utilidad: Sap y Blind más baratos (Dirty Tricks), Sap a un objetivo más (Quick Getaway) y Backstab con más crítico. Mejor en BG que en 1 contra 1.",
+        "fuente": "Perplexity (Mobalytics, 28 oct) · Skill Capped"
+      },
+      {
+        "nombre": "Sutileza PvP (Rankedboost)",
+        "puntos": "5 / 17 / 29",
+        "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
+        "por_que": "Alternativa con Improved Kick, que silencia un momento al interrumpir.",
+        "fuente": "Rankedboost (24 nov)"
       }
     ],
-    "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades (un equipo puede preferir otro sanador). Debilidades: sin temple ni Cloak of Shadows, sufre contra magia sostenida, DoTs y daño en área."
+    "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades. Conquest Capped: A en PvP de mundo (S cazando). Debilidades: sin temple ni Cloak of Shadows; sufre contra magia sostenida, DoTs y daño en área."
   },
   "pvp_mundo": {
-    "resumen": "A en mundo abierto: abres desde sigilo, te vas con Vanish y sacas partido del terreno y la información.",
+    "resumen": "A en mundo abierto (Leprestore y Conquest Capped, que le da una S cazando): abres desde sigilo, te vas con Vanish y sacas partido del terreno y la información.",
     "builds": [
       {
-        "nombre": "Sutileza PvP",
-        "puntos": "5 / 17 / 29",
-        "clave": "La build Sutileza PvP",
-        "por_que": "Eliges cada pelea y sales de las malas.",
-        "fuente": "Rankedboost · Leprestore"
+        "nombre": "Sutileza PvP (Skill Capped)",
+        "puntos": "16 / 7 / 28",
+        "clave": "La build de BG y duelos",
+        "por_que": "Preparation te da un segundo Vanish y un segundo Blind: ganas o te vas.",
+        "fuente": "Skill Capped"
+      },
+      {
+        "nombre": "Hemorrhage",
+        "puntos": "Variante de Perplexity",
+        "clave": "Hemorrhage y Setup, con Ghostly Strike en vez de Improved Ambush",
+        "por_que": "Más daño sostenido si te cuesta conectar la apertura.",
+        "fuente": "Perplexity (Mobalytics)"
       }
     ],
     "consejos": [
-      "No abras sin tener Vanish listo.",
-      "Contra brujos y sacerdotes de sombras, ojo a los DoTs: te sacan del sigilo y te desgastan.",
+      "O vas con todo (cooldowns incluidos) o juegas conservador y solo te comprometes cuando la muerte es casi segura (Perplexity).",
+      "Remorseless Attacks encadena muertes: tras matar a uno, el siguiente golpe tiene más crítico.",
+      "Gouge para reiniciar la pelea o escapar. No abras sin Vanish listo.",
+      "Rendimientos decrecientes: 50 %, 25 % e inmune, durante 15-20 s. Según Perplexity, Blind no tiene rendimientos decrecientes, y Sap sirve para reiniciarlos.",
+      "Contra brujos y sacerdotes de sombras, ojo a los DoTs: te impiden volver a sigilo y te desgastan.",
       "Sap al segundo enemigo antes de abrir al primero."
     ]
   },
@@ -506,14 +532,36 @@
     {
       "nivel": "34",
       "que": "Blind."
+    },
+    {
+      "nivel": "Nuevo",
+      "que": "Shank (2 rangos) es habilidad nueva de Forever, y Boot Knife un talento que interactúa con ella (arreglado el 16 nov)."
+    },
+    {
+      "nivel": "Cocina 60",
+      "que": "Té de cardo (Thistle Tea): Perplexity lo considera obligatorio para PvP; te recupera energía al instante."
     }
   ],
   "equipo": {
-    "stats": "Agilidad, Golpe y crítico. Asesinato: Golpe para que entren los venenos.",
-    "profesiones": "Peletería + Desuello, o Ingeniería para PvP. Venenos como profesión de clase.",
-    "notas": "Equipo de 60 aún oculto en el juego."
+    "stats": "PvP: Agilidad > crítico > poder de ataque > Aguante (Perplexity). Armas: mano derecha lenta para Backstab o Hemorrhage, dagas lentas (más de 1,8) para Mutilate, y mano izquierda rápida (menos de 1,6) para que salten los venenos. En BG, dos sets: uno de daño y otro con Aguante.",
+    "profesiones": "PvP: Ingeniería es obligatoria (Gnomish Death Ray, Goblin Rocket Helmet, Goblin Sapper Charge, Iron Grenade, Spider Belt, Flash Bomb) con Minería para los materiales. Primeros auxilios siempre al día y Cocina a 60 para el Té de cardo. Herrería opcional por la Glimmering Mithril Insignia. Leveo y oro: Peletería + Desuello.",
+    "notas": "Equipo de 60 aún oculto en el juego. Hotfix del 16 nov: los rangos de los venenos ya no pueden pasar del máximo."
   },
   "exoticos": [
+    {
+      "nombre": "Té de cardo (Thistle Tea)",
+      "que": "Te devuelve energía al instante: un Kidney Shot o un Eviscerate extra en mitad de la pelea.",
+      "como": "Cocina a 60.",
+      "confianza": "Confirmado",
+      "fuente": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+    },
+    {
+      "nombre": "Glimmering Mithril Insignia",
+      "que": "Abalorio de herrería que Perplexity recomienda para PvP.",
+      "como": "Herrería.",
+      "confianza": "Recomendación de guía",
+      "fuente": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+    },
     {
       "nombre": "Ruby-Adorned Blade",
       "que": "Arma de la cadena de espía del pícaro.",
@@ -571,6 +619,48 @@
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Subtlety Rogue PvP Guide (talentos y razas)",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Rogue PvP Guide",
+      "autor": "Perplexity (Mobalytics)",
+      "fecha": "2026-10-28",
+      "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Subtlety Rogue Guide",
+      "autor": "<Progress> Djexde (Mobalytics)",
+      "fecha": "2026-11-04",
+      "url": "https://mobalytics.gg/wow-forever/subtlety-rogue-build-guides",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Hotfixes 16 nov (venenos, Shank y Boot Knife)",
+      "autor": "Blizzard / PatchBot",
+      "fecha": "2026-11-16",
+      "url": "https://patchbot.io/games/world-of-warcraft-forever/articles/2259-hotfixes-november-16-2026",
+      "tipo": "oficial"
+    },
+    {
+      "titulo": "Notas del 2 de noviembre (rework del pícaro)",
+      "autor": "Kami Labs / Blizzard",
+      "fecha": "2026-11-02",
+      "url": "https://kami-labs.fr/en/wow-forever/patch-notes-2-novembre-notes-de-lancement/",
+      "tipo": "oficial"
+    },
+    {
+      "titulo": "World PvP tier list",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-19",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-world-pvp-tier-list/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -625,13 +715,18 @@
       },
       {
         "nombre": "Kick al foco",
-        "texto": "#showtooltip Kick\n/cast [@focus,exists,harm] Kick; Kick",
-        "para": "Cortar al sanador sin cambiar de objetivo."
+        "texto": "#showtooltip Kick\n/cast [@focus] Kick",
+        "para": "Cortar al sanador sin cambiar de objetivo (formato de Skill Capped para Forever)."
       },
       {
         "nombre": "Blind al foco",
-        "texto": "#showtooltip Blind\n/cast [@focus,exists,harm] Blind; Blind",
-        "para": "Cegar al segundo enemigo y seguir con el primero."
+        "texto": "#showtooltip Blind\n/cast [@focus] Blind",
+        "para": "Cegar al segundo enemigo y seguir con el primero (Skill Capped)."
+      },
+      {
+        "nombre": "Golpear sin sacarte del sigilo",
+        "texto": "#showtooltip Backstab\n/startattack [nostealth]\n/cast Backstab",
+        "para": "Solo activa el ataque automático si ya no estás en sigilo, para no romperlo al acercarte (idea de Perplexity; cambia Backstab por Hemorrhage o Mutilate según tu build)."
       }
     ]
   }
