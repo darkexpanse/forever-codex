@@ -1,12 +1,12 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "version_juego": "1.60.1 (build 71139)",
   "aviso": {
     "nivel": "info",
     "titulo": "Sin parche grande desde el lanzamiento (4 nov 2026)",
-    "texto": "Solo hotfixes. Ninguno obliga a rehacer las builds de esta guía, salvo Equilibrio (druida), revisado el 25 nov. Último bloque revisado: hotfixes del 9 al 25 de noviembre.",
+    "texto": "Solo hotfixes. Ninguno obliga a rehacer las builds de esta guía, salvo Equilibrio (druida), revisado el 25 nov. Último bloque revisado: hotfixes del 6 al 25 de noviembre (revisión del 30 nov).",
     "afecta": []
   },
   "hotfixes": [
