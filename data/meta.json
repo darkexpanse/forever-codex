@@ -1,20 +1,76 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "version_juego": "1.60.1 (build 71139)",
   "aviso": {
     "nivel": "info",
-    "titulo": "Sin parche grande desde el lanzamiento (4 nov 2026)",
-    "texto": "Solo hotfixes. Ninguno obliga a rehacer las builds de esta guía, salvo Equilibrio (druida), revisado el 25 nov. Último bloque revisado: hotfixes del 6 al 25 de noviembre (revisión del 30 nov).",
+    "titulo": "Sin parche grande; las bandas abren el 9 de diciembre",
+    "texto": "Solo hotfixes hasta el 25 nov (revisados el 1 dic; ninguno nuevo después). Equilibrio ya tiene build posterior al rehecho del 25 nov. El 9 dic abren Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40): hasta entonces ninguna build de banda está probada; las de PvE a 60 siguen siendo teoría de guías.",
     "afecta": []
   },
   "hotfixes": [
     {
       "fecha": "2026-11-25",
+      "clase": "Todas (PvP)",
+      "cambio": "Valle de Alterac rebalanceado: menos honor y reputación por matar al general, más por torres, cementerios y minas; el bonus de partida larga empieza a los 20 min (antes 60); PNJ enemigos más duros.",
+      "impacto": "Jugar objetivos rinde más que correr al general.",
+      "fuente": "https://www.skill-capped.com/wowarticles/forever/news/"
+    },
+    {
+      "fecha": "2026-11-25",
+      "clase": "Cazador / Brujo",
+      "cambio": "Arreglado que las mascotas no hicieran críticos cuerpo a cuerpo (y el súcubo/íncubo tenía un 5 % de más). Bestias: los halcones de Summon Hawk atacan al objetivo aunque estén en pasivo y se pueden despedir.",
+      "impacto": "Algo más de daño de mascota; las builds no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-25",
+      "clase": "Paladín",
+      "cambio": "Los Judgements se refrescan otra vez con los ataques; Exorcism puede ser crítico; Oath of Light (Sagrado) dura 60 min. Paladines y brujos sacan Equitación de oficial con la misión de clase.",
+      "impacto": "Pequeña mejora a Reprensión; las builds no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-25",
+      "clase": "Pícaro / Chamán / Guerrero",
+      "cambio": "Venenos y Blinding Powder ligados al recogerlos (temporal); Poised se quita al usar Sap o Distract. Chain Lightning ya consume Clearcasting con 5 cargas de Maelstrom Weapon. Weaponmaster (Armas) se vuelve a aplicar al morir en BG. The Quick and the Dead hace gratis Shadowform, Moonkin Form, Travel Form y Trueshot Aura.",
+      "impacto": "Correcciones; las builds no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-25",
       "clase": "Druida",
       "cambio": "Rehecha parte del árbol de Equilibrio (Starlight Wrath, Moon and Stars, Dreamstate sustituye a Moonfury, Moonkin Form +10 % daño). Improved Starfire baja a 2 puntos y resetea talentos a quien tuviera 3 o más.",
       "impacto": "Solo Equilibrio. Las builds de feral y resto no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-23",
+      "clase": "Varias",
+      "cambio": "Mortal Strike ya no se puede usar sin el punto de talento. Sombras puede usar Chastise en Shadowform. Intensity (Destrucción) funciona con Incinerate. Conjunto Feralheart 4 piezas da 4 de energía por segundo durante 5 s. Los buffs de mundo ya no se pierden al cambiar de zona (sí al entrar en banda).",
+      "impacto": "Arreglo de un exploit de guerrero; los buffs de mundo valen más para PvP de mundo.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-20",
+      "clase": "Pícaro / Brujo",
+      "cambio": "Blade Flurry hace que Shank golpee a un objetivo más. Demonic Aegis ya no se puede «guardar» en Demon Armor/Skin al quitar talentos. Stormshroud Armor 3 piezas: 3 % y 18 de energía (antes 4 % y 30). Mazmorras: 5 reinicios por hora (antes 10).",
+      "impacto": "Mejora a Combate en grupos; se acaba un truco de brujo.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-19",
+      "clase": "Paladín",
+      "cambio": "Reprensión: Two-Handed Weapon Specialization aumenta todo el daño Sagrado con arma a dos manos.",
+      "impacto": "Buff directo a la build de Reprensión con arma a dos manos.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-11-17",
+      "clase": "Varias",
+      "cambio": "Flurry (chamán) mantiene cargas con los ataques de Windfury Totem. Soulforge Armor (tanque paladín) da poder con hechizos en vez de Fuerza. Might of Stormwind y Warchief's Blessing se pierden al morir. No se puede montar en las salas de inicio de Garganta; misiones de Alterac a nivel 58.",
+      "impacto": "Menor.",
       "fuente": "https://news.blizzard.com/en-us/article/24315281"
     },
     {

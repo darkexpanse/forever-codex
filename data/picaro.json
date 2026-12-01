@@ -445,7 +445,7 @@
       "rol": "DPS cuerpo a cuerpo (venenos)",
       "puntos": "36 / 13 / 2",
       "clave": "Mutilate, Endurance 1/2, Opportunity 2/5, Malice, Vile Poisons, Seal Fate",
-      "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos.",
+      "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos. Alternativa de Metammo (21 nov): Mutilate 41/10/0 con dagas.",
       "fuente": "Rankedboost"
     },
     {
@@ -453,8 +453,8 @@
       "rol": "DPS cuerpo a cuerpo (armas)",
       "puntos": "16 / 35 / 0",
       "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2",
-      "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto.",
-      "fuente": "Rankedboost"
+      "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto. Desde el 20 nov Blade Flurry hace que Shank golpee a un segundo objetivo.",
+      "fuente": "Rankedboost · Metammo (15/36/0) · Leprestore (18/33/0)"
     },
     {
       "spec": "Sutileza (PvE)",
@@ -489,6 +489,13 @@
         "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
         "por_que": "Alternativa con Improved Kick, que silencia un momento al interrumpir.",
         "fuente": "Rankedboost (24 nov)"
+      },
+      {
+        "nombre": "Hemorrhage (Metammo)",
+        "puntos": "19 / 0 / 32",
+        "clave": "Death Mark, Premeditation, Improved Ambush, Initiative, Preparation",
+        "por_que": "Alternativa: Sutileza pura sin Combate, con Preparation para repetir los defensivos.",
+        "fuente": "Metammo (21 nov)"
       }
     ],
     "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades. Conquest Capped: A en PvP de mundo (S cazando). Debilidades: sin temple ni Cloak of Shadows; sufre contra magia sostenida, DoTs y daño en área."
@@ -660,6 +667,13 @@
       "autor": "Conquest Capped",
       "fecha": "2026-11-19",
       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-world-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

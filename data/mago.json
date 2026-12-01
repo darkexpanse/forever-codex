@@ -10,7 +10,7 @@
       "titulo": "Escarcha — leveo (orden de Mobalytics)",
       "puntos_final": "12 / 0 / 39",
       "idea": "Improved Frostbolt y Precision primero; Ice Lance, Ice Shards y Shatter a 20-29; Fingers of Frost, Cold Snap y Winter's Chill a 30-39; Ice Barrier a 40 y Arcane Concentration al final.",
-      "fuente": "Kami Labs (12 nov), orden de la guía de mago de Mobalytics. Timesaver tiene la build de Maxroll (18/0/33) pero sin orden por niveles.",
+      "fuente": "Kami Labs (12 nov), orden de la guía de mago de Mobalytics. Timesaver tiene la build de Maxroll (18/0/33) pero sin orden por niveles. Revisado el 1 dic: Icy Veins (Teloril), Method (Celz) y Warcraft Tavern solo dan el orden dentro de su calculadora, no en texto.",
       "tramos": [
         {
           "niveles": "10-19",
@@ -89,7 +89,7 @@
       "rol": "DPS a distancia",
       "puntos": "32 / 16 / 3",
       "clave": "Arcane Power, Heating Up, Precision 3/3",
-      "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga.",
+      "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga. Metammo (21 nov) carga más Arcano: 38/10/3 con Arcane Wrath y Presence of Mind.",
       "fuente": "Rankedboost"
     },
     {
@@ -98,7 +98,7 @@
       "puntos": "16 / 32 / 3",
       "clave": "Combustion, Arcane Meditation 1/3, Precision 3/3",
       "por_que": "Fireball y críticos que dejan daño en el tiempo, devuelven maná y aceleran Pyroblast. Combustion para la ráfaga.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo casi igual: 14/34/3"
     },
     {
       "spec": "Escarcha",
@@ -116,8 +116,8 @@
         "nombre": "Escarcha PvP",
         "puntos": "17 / 0 / 34",
         "clave": "Ice Barrier, Improved Counterspell 2/2, Frostbite 3/3, Shatter 3/3, Frost Warding 2/2",
-        "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos.",
-        "fuente": "Rankedboost"
+        "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos. Skill Capped añade Improved Counterspell (4 s de silencio) y el combo Frostbolt + Ice Lance con un proc de Fingers of Frost. Metammo (21 nov) va por 20/0/31 con Mana Shield.",
+        "fuente": "Rankedboost · Skill Capped (29 nov): mismo 17/0/34"
       },
       {
         "nombre": "Escarcha (Kargoz)",
@@ -222,6 +222,20 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/build-mage-givre-leveling-wow-forever/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Frost Mage PvP guide",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-29",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/frost-mage-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

@@ -391,7 +391,7 @@
       "rol": "Sanador (escudos)",
       "puntos": "31 / 20 / 0",
       "clave": "Power Infusion, Renewed Hope 5/5, Improved Power Word: Shield 3/3, Divine Aegis 3/3, Soul Warding, Holy Reach",
-      "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros.",
+      "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros. Leprestore (5 nov) propone 33/18/0 con Renewed Hope 5/5 y Mental Strength 5/5.",
       "fuente": "Rankedboost"
     },
     {
@@ -400,7 +400,7 @@
       "puntos": "18 / 33 / 0",
       "clave": "Spiritual Guidance 5/5, Spiritual Healing 3/3, Divine Fury 5/5, Improved Healing 3/3, Litany of Light 2/2, Prayer of Mending, Inner Focus, Spirit of Redemption",
       "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength.",
-      "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34)"
+      "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34) · Metammo (19/32/0)"
     },
     {
       "spec": "Sombras",
@@ -408,7 +408,7 @@
       "puntos": "15 / 3 / 33",
       "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
       "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo (21 nov) casi igual: 14/3/34"
     },
     {
       "spec": "Smite (Disciplina de daño)",
@@ -424,11 +424,25 @@
     "resumen": "En BGs el sacerdote es sanador: Kargoz pone Sagrado/Disciplina híbrido por delante (Prayer of Mending salta hasta 5 veces); Leprestore pone a Disciplina en tier S para premades y duelos.",
     "builds": [
       {
-        "nombre": "Disciplina PvP",
+        "nombre": "Disciplina PvP (Skill Capped)",
+        "puntos": "31 / 20 / 0",
+        "clave": "Power Infusion, Penance, Inner Focus, Soul Warding, Renewed Hope, Divine Aegis, Martyrdom, Holy Binding, Spell Warding, Blessed Recovery",
+        "por_que": "Recomendada: Skill Capped y Leprestore (5 nov) dan el mismo reparto. Penance cura y pega, y Power Infusion va al mejor DPS del centro. Variante para curar en equipo: 26/25/0 con Holy Nova y Divine Fury.",
+        "fuente": "Skill Capped (19 nov) · Leprestore (5 nov)"
+      },
+      {
+        "nombre": "Sombras PvP (Skill Capped)",
+        "puntos": "18 / 0 / 33",
+        "clave": "Shadowform, Silence, Mind Flay, Vampiric Embrace, Blackout, Improved Psychic Scream, Early Demise, Inner Focus, Silent Resolve, Martyrdom",
+        "por_que": "Silence al sanador cuando vais a matar y Vampiric Embrace cura al grupo. Híbrido Disc/Sombras 25/3/23 si prefieres Penance a Shadowform. Desde el 23 nov puedes usar Chastise en Shadowform.",
+        "fuente": "Skill Capped (19 nov)"
+      },
+      {
+        "nombre": "Disciplina/Sombras (Rankedboost)",
         "puntos": "33 / 0 / 18",
         "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2",
         "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost (alternativa: más presión, menos curación)"
       },
       {
         "nombre": "Sagrado/Disciplina (Kargoz)",
@@ -599,6 +613,27 @@
       "autor": "Icy Veins",
       "fecha": "2026-10-17",
       "url": "https://www.icy-veins.com/wow-forever/shadow-priest-leveling",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Discipline y Shadow Priest PvP guides",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Discipline Priest Guide (60 PvE 33/18/0, PvP 31/20/0)",
+      "autor": "Leprestore (Graham Smith)",
+      "fecha": "2026-11-05",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-discipline-priest-guide-best-builds-race-professions/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

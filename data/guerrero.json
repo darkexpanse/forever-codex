@@ -374,7 +374,7 @@
       "puntos": "18 / 33 / 0",
       "clave": "Bloodthirst, Spearing Strike, Furious Precision 3/3, Dual Wield Specialization 5/5, Improved Whirlwind 2/2, Flurry 3/3, Improved Berserker Rage 2/2, Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5, Deep Wounds 3/3",
       "por_que": "Mucho crítico: los críticos aceleran golpes con Flurry y sangran con Deep Wounds.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo (21 nov) casi igual: 17/34/0"
     },
     {
       "spec": "Armas",
@@ -389,13 +389,21 @@
       "rol": "Tanque",
       "puntos": "13 / 0 / 38",
       "clave": "Shield Slam, Anger Management, Shield Specialization 5/5, Bastion 5/5, Deflection 5/5, Improved Revenge 3/3, Iron Will 5/5, Master of Defense 2/2, Defiance 3/3, Improved Shield Wall 2/2, Focused Rage 3/3",
-      "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza.",
+      "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza. Metammo (21 nov) va por 0/9/42 (Bastion, Defiance, Focused Rage) sin nada en Armas: dos opciones.",
       "fuente": "Rankedboost"
     }
   ],
   "pvp_bg": {
     "resumen": "Kargoz: Armas > Protección > Furia. Armas sigue siendo de lo más ofensivo, sobre todo con un sanador pegado.",
     "builds": [
+      {
+        "nombre": "Armas PvP (Skill Capped)",
+        "puntos": "35 / 16 / 0",
+        "clave": "Mortal Strike, Sweeping Strikes, Bloodthrill, Spearing Strike, Weaponmaster, Deep Wounds, Impale, Improved Overpower, Improved Hamstring, Piercing Howl, Enrage",
+        "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho. Metammo (21 nov) va por 35/11/5 con Iron Will.",
+        "fuente": "Skill Capped (25 nov) · Metammo (35/11/5)",
+        "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro)."
+      },
       {
         "nombre": "Armas PvP",
         "puntos": "31 / 20 / 0",
@@ -517,6 +525,20 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Arms Warrior PvP guide",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-25",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/arms-warrior-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

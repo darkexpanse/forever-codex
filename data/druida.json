@@ -395,17 +395,17 @@
       "rol": "DPS cuerpo a cuerpo",
       "puntos": "9 / 32 / 10",
       "clave": "Shifting Power, Naturalist 5/5, Nature's Majesty 2/2, Savage Fury 2/2, Ferocity 5/5, Blood Frenzy 2/2, Rend and Tear 5/5, Shredding Attacks 3/3, Leader of the Pack",
-      "por_que": "Daño sostenido detrás del jefe. Shifting Power convierte maná en energía. Stats: Golpe al 9 % (Nature's Reach da 4 %) > Pericia > Crítico > Agilidad.",
+      "por_que": "Daño sostenido detrás del jefe. Shifting Power convierte maná en energía. Stats: Golpe al 9 % (Nature's Reach da 4 %) > Pericia > Crítico > Agilidad. Metammo (21 nov) propone 12/39/0, sin nada en Restauración.",
       "fuente": "Rankedboost · Warcraft Tavern"
     },
     {
       "spec": "Equilibrio",
       "rol": "DPS a distancia",
-      "puntos": "41 / 0 / 10",
-      "clave": "Moonkin Form, Naturalist, Improved Wrath, Improved Starfire, Vengeance, Eclipse 3/3, Nature's Grace, Moonglow",
-      "por_que": "Alternas Wrath rápido y Starfire fuerte; Eclipse acorta los Starfire.",
-      "fuente": "Rankedboost (21 nov)",
-      "aviso": "OJO: el hotfix del 25 nov rehízo este árbol (Improved Starfire pasa a 2 puntos, Dreamstate sustituye a Moonfury). La build se revisará en la próxima pasada."
+      "puntos": "36 / 0 / 15",
+      "clave": "Starlight Wrath 5/5, Moon and Stars 2/2, Vengeance 5/5, Eclipse 3/3, Genesis 5/5, Dreamstate 5/5, Moonkin Form · Restauración: Naturalist 5/5, Nature's Focus 5/5, Reflection 3/3, Subtlety 2/3",
+      "por_que": "Build ya hecha tras el rehecho del 25 nov: Improved Starfire se queda fuera en banda, Eclipse da +20 % de crítico a Wrath y Moonkin Form +10 % de daño Arcano y Naturaleza. Para mazmorras, Conquest Capped propone 38/0/13: Improved Starfire 2/2 y Heart of the Wild 5/5 en lugar de Nature's Focus y Subtlety. NeverFF coincide en 36/0/15 pero cambia Nature's Focus por Heart of the Wild y no coge Dreamstate.",
+      "fuente": "Conquest Capped (Sibop, 26 nov) · NeverFF (mismo reparto) · Blizzard (25 nov)",
+      "aviso": "Sin verificar en juego: es teoría posterior al hotfix del 25 nov. Las builds de Rankedboost, Metammo y Leprestore con Moonfury o Improved Starfire 5/5 ya no son válidas."
     },
     {
       "spec": "Restauración",
@@ -413,12 +413,26 @@
       "puntos": "11 / 0 / 40",
       "clave": "Wild Growth, Nature's Splendor, Improved Regrowth 5/5, Gift of Nature 5/5, Genesis 5/5, Living Spirit 3/3, Improved Rejuvenation 3/3, Bloom, Reflection 3/3",
       "por_que": "Curas en el tiempo más largas que rematan con una cura final; Wild Growth para el grupo (y desde el 13 nov cura el doble).",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo (21 nov) · Leprestore (6 nov): las tres dan 11/0/40"
     }
   ],
   "pvp_bg": {
     "resumen": "En campos de batalla el druida que manda es resto (o resto híbrido): sana instantáneo, lleva la bandera en Garganta Grito de Guerra y disputa nodos en Arathi. Feral solo destaca en duelos.",
     "builds": [
+      {
+        "nombre": "Feral PvP (Skill Capped)",
+        "puntos": "7 / 31 / 13",
+        "clave": "Shifting Power, Feral Charge, Leader of the Pack, Furor, Genesis, Heart of the Wild, Naturalist, Natural Shapeshifter",
+        "por_que": "Cambiar de forma rompe raíces y frenos; Feral Charge en gato y en oso. Para duelos, 0/35/16 con Swiftmend; para llevar la bandera, 0/30/21 con Natural Reaction, Thick Hide, Nature's Swiftness y Bloom.",
+        "fuente": "Skill Capped (29 nov)"
+      },
+      {
+        "nombre": "Resto general (Skill Capped)",
+        "puntos": "21 / 0 / 30",
+        "clave": "Nature's Swiftness, Swiftmend, Bloom, Improved Regrowth 5/5, Insect Swarm, Nature's Grace, Nature's Reach",
+        "por_que": "La build para empezar: curas instantáneas de emergencia y algo de presión con Insect Swarm. Variantes: Restokin 34/0/17 para duelos y Resto/Feral 11/23/17.",
+        "fuente": "Skill Capped (29 nov)"
+      },
       {
         "nombre": "Resto PvP",
         "puntos": "0 / 11 / 40",
@@ -452,6 +466,13 @@
         "clave": "La build de resto PvP",
         "por_que": "Para ir con amigos: los mantienes vivos y nadie te atrapa.",
         "fuente": "Rankedboost"
+      },
+      {
+        "nombre": "Tri-spec (Skill Capped)",
+        "puntos": "16 / 11 / 24",
+        "clave": "Insect Swarm, Feral Charge, Nature's Swiftness, Swiftmend, Bloom",
+        "por_que": "La que Skill Capped propone para duelos y mundo: un poco de todo para curarte, perseguir y huir.",
+        "fuente": "Skill Capped (29 nov)"
       }
     ],
     "consejos": [
@@ -563,9 +584,9 @@
       "tipo": "guia"
     },
     {
-      "titulo": "Feral / Restoration Druid PvP guides (pendientes de build de 60)",
+      "titulo": "Feral y Restoration Druid PvP guides (builds y variantes)",
       "autor": "Skill Capped",
-      "fecha": "2026-11",
+      "fecha": "2026-11-29",
       "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
       "tipo": "guia"
     },
@@ -588,6 +609,41 @@
       "autor": "Conquest Capped",
       "fecha": "2026-11-19",
       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-world-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Balance Druid Talents: raid y mazmorra tras el 25 nov",
+      "autor": "Conquest Capped (Sibop)",
+      "fecha": "2026-11-26",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-balance-druid-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Balance Druid build",
+      "autor": "NeverFF",
+      "fecha": "2026-11-26",
+      "url": "https://www.neverff.com/wow-forever/specs/druid/balance",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Balance Druid Adjustments - November 25",
+      "autor": "Blizzard (Kaivax)",
+      "fecha": "2026-11-25",
+      "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
+      "tipo": "oficial"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Restoration Druid Guide (60 PvE 11/0/40, PvP 0/20/31)",
+      "autor": "Leprestore (Graham Smith)",
+      "fecha": "2026-11-06",
+      "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-restoration-druid-guide-best-builds-rotation-race-professions/",
       "tipo": "guia"
     }
   ],

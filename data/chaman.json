@@ -374,14 +374,14 @@
       "puntos": "35 / 5 / 11",
       "clave": "Lightning Mastery, Water Shield, Thundering Strikes 5/5",
       "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo casi igual: 32/8/11"
     },
     {
       "spec": "Mejora",
       "rol": "DPS cuerpo a cuerpo",
       "puntos": "8 / 33 / 10",
       "clave": "Rage of the Farseer, Totemic Focus 5/5, Elemental Devastation 3/3",
-      "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock.",
+      "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock. Metammo (21 nov) va por 17/34/0 (Stormstrike, Rage of the Farseer): dos opciones.",
       "fuente": "Rankedboost"
     },
     {
@@ -390,7 +390,7 @@
       "puntos": "0 / 10 / 41",
       "clave": "Riptide, Thundering Strikes 5/5, Purification 5/5, Healing Way 3/3",
       "por_que": "Healing Wave y curas críticas más fuertes; Riptide y Restorative Totems para curar al grupo.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo (21 nov): las dos dan 0/10/41"
     }
   ],
   "pvp_bg": {
@@ -402,6 +402,13 @@
         "clave": "Lightning Mastery, Toughness 3/5, Earthbound, Elemental Warding",
         "por_que": "Más alcance, lanzamientos protegidos y raíces con Earthbind Totem.",
         "fuente": "Rankedboost"
+      },
+      {
+        "nombre": "Mejora PvP (Skill Capped)",
+        "puntos": "11 / 35 / 5",
+        "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon, Improved Stormstrike, Reverberation, Elemental Focus, Tidal Focus",
+        "por_que": "Rage of the Farseer funciona como un Bloodlust propio y 5 cargas de Maelstrom Weapon dan un Lightning Bolt instantáneo y gratis. Purga buffs pronto y guarda Grounding Totem para el hechizo que importa.",
+        "fuente": "Skill Capped (19 nov)"
       }
     ],
     "tiers": "Leprestore (beta 30): Elemental B en duelos y mundo, Elemental/Restauración A en premades."
@@ -499,6 +506,27 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Enhancement Shaman PvP guide",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/enhancement-shaman-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever News (27 nov): rehecho de talentos de chamán previsto como pronto a principios de 2027",
+      "autor": "Space4Games",
+      "fecha": "2026-11-27",
+      "url": "https://space4games.com/en/games-en/wow-forever-news-2026-11-27",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

@@ -411,7 +411,7 @@
       "rol": "DPS a distancia sin mascota",
       "puntos": "5 / 41 / 5 (Rankedboost) · 5 / 46 / 0 (Warcraft Tavern)",
       "clave": "Sniper Shot, Lone Wolf, Barrage 3/3, Lethal Attacks 5/5, Improved Arcane Shot 5/5, Careful Aim 5/5, Mortal Shots 5/5, Improved Tracking 5/5",
-      "por_que": "Sin mascota, Lone Wolf sube todo tu daño. Sniper Shot es el talento final nuevo de Forever. De lo más fuerte en daño ahora mismo.",
+      "por_que": "Sin mascota, Lone Wolf sube todo tu daño. Sniper Shot es el talento final nuevo de Forever. De lo más fuerte en daño ahora mismo. Metammo (21 nov) propone 0/38/13 con Lone Wolf (sin mascota).",
       "fuente": "Rankedboost · Warcraft Tavern"
     },
     {
@@ -430,8 +430,8 @@
         "nombre": "Supervivencia PvP (control)",
         "puntos": "0 / 21 / 30",
         "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot",
-        "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s.",
-        "fuente": "Rankedboost · Kargoz"
+        "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura).",
+        "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz"
       },
       {
         "nombre": "Bestias + Supervivencia",
@@ -439,6 +439,13 @@
         "clave": "Bestial Wrath, Entrapment, Clever Traps, Deterrence, Hawk Eye",
         "por_que": "Más daño de la mascota con las trampas de raíz. Leprestore pone al cazador Bestias/híbrido en tier S de premades.",
         "fuente": "Icy Veins · Leprestore"
+      },
+      {
+        "nombre": "Supervivencia + Bestias (Skill Capped)",
+        "puntos": "21 / 0 / 30",
+        "clave": "Intimidation, Summon Hawk, Unleashed Fury + núcleo de trampas de Supervivencia",
+        "por_que": "La otra opción de Skill Capped: cambias el paquete de Puntería por más mascota y el aturdimiento de Intimidation. Desde el 25 nov los halcones atacan aunque estén en pasivo.",
+        "fuente": "Skill Capped (19 nov)"
       }
     ],
     "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras)."
@@ -663,6 +670,20 @@
       "autor": "Playhub",
       "fecha": "2026-11",
       "url": "https://playhub.com/blog/wow-forever/hunter-pet-tier-list-654453",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Beast Mastery y Survival Hunter PvP guides",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/survival-hunter-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

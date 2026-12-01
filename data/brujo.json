@@ -386,7 +386,7 @@
       "puntos": "35 / 11 / 5",
       "clave": "Wrack, Demonic Sacrifice, Improved Shadow Bolt 5/5, Pandemic 3/3, Malevolence 5/5, Suppression 5/5, Improved Corruption 5/5, Soul Siphon 3/3, Shadow Mastery 5/5",
       "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo casi igual: 37/11/3"
     },
     {
       "spec": "Demonología",
@@ -401,7 +401,7 @@
       "rol": "DPS a distancia (fuego)",
       "puntos": "7 / 11 / 33",
       "clave": "Incinerate, Demonic Sacrifice, Suppression 5/5, Shadow and Flame 5/5, Aftermath 5/5, Fire and Brimstone 3/3, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3, Bane 5/5",
-      "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible.",
+      "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible. Desde el 23 nov Intensity también funciona con Incinerate. Metammo (21 nov) va por 5/11/35.",
       "fuente": "Rankedboost"
     }
   ],
@@ -409,11 +409,19 @@
     "resumen": "Kargoz: Demonología híbrida > Aflicción / Destrucción. Leprestore: Soul Link S en duelos y A en premades.",
     "builds": [
       {
+        "nombre": "Demonología PvP (Skill Capped)",
+        "puntos": "7 / 33 / 11",
+        "clave": "Demonic Pact, Soul Link, Demonic Sacrifice, Fel Domination, Master Demonologist, Demonic Knowledge, Decimation, Shadowburn, Molten Skin, Improved Corruption",
+        "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador.",
+        "fuente": "Skill Capped (19 nov)",
+        "aviso": "Desde el 20 nov Demonic Aegis ya no se puede guardar en Demon Armor/Skin al quitar talentos."
+      },
+      {
         "nombre": "Soul Link / Siphon Life (Kargoz)",
         "puntos": "Híbrido Aflicción/Demonología",
         "clave": "Soul Link, Siphon Life, Fel Concentration, Amplify Curse, Curse of Exhaustion, Pandemic, Drain Life, Demonic Brand",
         "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct) · Skill Capped (21/30/0, sin probar) · Metammo (20/31/0)"
       },
       {
         "nombre": "Destrucción PvP",
@@ -532,6 +540,20 @@
       "autor": "Icy Veins",
       "fecha": "2026-10-17",
       "url": "https://www.icy-veins.com/wow-forever/demonology-warlock-leveling",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Demonology Warlock PvP guide",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],

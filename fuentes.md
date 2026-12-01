@@ -20,6 +20,16 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Sanctum | Cazador leveo 1-60 | Mobalytics |
 | Ludideo | Cazador Bestias 1-60 | Mobalytics |
 | Feor | Cazador Puntería PvP | Mobalytics |
+| Perplexity | Pícaro PvP (build Backstab de 60) | Mobalytics, Twitch |
+| Djexde (<Progress>) | Pícaro Sutileza PvE | Mobalytics |
+| DonTheCrown | Pícaro leveo | Mobalytics |
+| KallTorak | Guerrero Protección (leveo y 60) | Mobalytics |
+| Tiqqle | Chamán Elemental leveo | Mobalytics |
+| Sibop | Druida Equilibrio tras el rehecho del 25 nov | Conquest Capped |
+| Teloril | Mago (leveo y PvE) | Icy Veins |
+| Nevermore | Mago leveo | Warcraft Tavern |
+
+Revisado el 1 dic: BirraGzeeZ no publica nada nuevo de Forever desde el 29 sep; si sigue así en la próxima pasada, se quita. Hay vídeos de PvP a 60 en YouTube (brujo Aflicción/Destrucción, druida feral, tier lists) pero no se pudieron leer sus canales ni descripciones: comprobar a mano.
 
 Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top de raid de Forever en cuanto haya gente con personajes de 60 publicando builds probadas.
 
@@ -34,6 +44,9 @@ Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top
 - Timesaver (orden de talentos 10-60 punto a punto): https://timesaver.gg/tools/wow-forever/talent-calculator/
 - Kami Labs (27 builds de leveo con orden): https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/
 - Maxroll (guías de leveo de Forever que usa Timesaver)
+- Metammo (27 builds de nivel 60 por clase, comprobadas contra los árboles del cliente): https://metammo.com/wow-forever/builds
+- Leprestore (guías por especialización con builds de 60 PvE y PvP, marcadas como teoría): https://leprestore.com/guides/world-of-warcraft-forever/
+- Conquest Capped (guías y notas de parche al día): https://conquestcapped.com/guides/wow-forever/
 
 ## Comunidad (para lo exótico; marcar «sin confirmar»)
 - Reddit: r/classicwow y los subreddits de Forever

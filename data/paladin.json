@@ -361,7 +361,7 @@
       "rol": "Sanador",
       "puntos": "31 / 20 / 0",
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
-      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná.",
+      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil.",
       "fuente": "Rankedboost"
     },
     {
@@ -370,7 +370,7 @@
       "puntos": "0 / 44 / 7",
       "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
       "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo casi igual: 0/43/8"
     },
     {
       "spec": "Reprensión",
@@ -378,7 +378,8 @@
       "puntos": "12 / 8 / 31",
       "clave": "Unsealed Wrath, Holy Conduit 2/2, Precision 3/3, Conviction 3/3, Vengeance 3/3, Champion of the Light 5/5, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Improved Seals 5/5",
       "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Metammo casi igual: 10/8/33",
+      "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico."
     }
   ],
   "pvp_bg": {
@@ -397,9 +398,16 @@
         "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
         "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
         "fuente": "Kargoz (Mobalytics, 13 oct)"
+      },
+      {
+        "nombre": "Reprensión PvP (Skill Capped)",
+        "puntos": "9 / 11 / 31",
+        "clave": "Unsealed Wrath, Repentance, Seal of Command, Sacred Arbiter, Improved Seals, Templar's Bulwark, Guardian's Favor, Vengeance, Pursuit of Justice, Sanctified Judgement",
+        "por_que": "Cuida a tu sanador y quita polimorfias y miedos; Repentance para tomar nodos. Unsealed Wrath guarda hasta 3 cargas de tu Seal y las cobras al cambiar de Seal.",
+        "fuente": "Skill Capped (19 nov)"
       }
     ],
-    "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo."
+    "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo. Skill Capped (19 nov): Sagrado y Reprensión en B; su build de Sagrado a 60 aún no está publicada."
   },
   "pvp_mundo": {
     "resumen": "C en mundo abierto, tanto Sagrado como Reprensión: cuesta mucho matarte, pero también te cuesta matar. Brilla protegiendo a un amigo.",
@@ -498,6 +506,20 @@
       "autor": "Kami Labs",
       "fecha": "2026-11-12",
       "url": "https://kami-labs.fr/en/wow-forever/builds-leveling-wow-forever-27-specialisations/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Holy y Retribution Paladin PvP guides",
+      "autor": "Skill Capped",
+      "fecha": "2026-11-19",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/retribution-paladin-pvp-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "WoW Forever Builds (27 builds de nivel 60, comprobadas contra los árboles del cliente; no probadas en juego)",
+      "autor": "Metammo",
+      "fecha": "2026-11-21",
+      "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
     }
   ],
