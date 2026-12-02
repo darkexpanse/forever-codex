@@ -1,15 +1,43 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "version_juego": "1.60.1 (build 71139)",
   "aviso": {
     "nivel": "info",
-    "titulo": "Sin parche grande; las bandas abren el 9 de diciembre",
-    "texto": "Solo hotfixes hasta el 25 nov (revisados el 1 dic; ninguno nuevo después). Equilibrio ya tiene build posterior al rehecho del 25 nov. El 9 dic abren Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40): hasta entonces ninguna build de banda está probada; las de PvE a 60 siguen siendo teoría de guías.",
+    "titulo": "Hotfix del 1 dic: más vida para todos; las bandas abren el 9 de diciembre",
+    "texto": "Hotfix del 1 dic (revisado el 2 dic): el Aguante da 15 de vida por punto, comida, vendas, pociones y bebidas rinden un 25 % más, y a cambio los enemigos del mundo pegan un 20 % más y los de mazmorras 50+ un 10 % más. Blizzard lo presenta como primer paso contra el burst en PvP y anuncia más cambios. El resto son arreglos de bugs de mago, brujo, sacerdote, druida, pícaro y chamán que no cambian ninguna build. El 9 dic abren Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40): hasta entonces ninguna build de banda está probada; las de PvE a 60 siguen siendo teoría de guías.",
     "afecta": []
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-01",
+      "clase": "Todas (general y PvP)",
+      "cambio": "Cada punto de Aguante por encima de 20 da 15 de vida (antes 10); comida, vendas y pociones de vida curan un 25 % más y las bebidas dan un 25 % más de maná. Blizzard calcula +25 % de vida al subir y +35 % a 60 con equipo de mazmorra o de honor. Lo plantea como primer paso contra el daño de ráfaga en PvP.",
+      "impacto": "Combates más largos: el Aguante vale más y el burst pierde peso; habrá más ajustes de PvP.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-12-01",
+      "clase": "Todas (leveo y mazmorras)",
+      "cambio": "Los enemigos del mundo abierto pegan un 20 % más y los de mazmorras de nivel 50+ un 10 % más (las de menos nivel no cambian). Arreglos de reaparición en La Masacre, Scholomance y Stratholme.",
+      "impacto": "Compensa la vida extra: al subir, no tirar de más enemigos de los que salían antes.",
+      "fuente": "https://www.wowhead.com/forever/news/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for-384039"
+    },
+    {
+      "fecha": "2026-12-01",
+      "clase": "Mago",
+      "cambio": "Arreglos: Clearcasting ya no se activa en rangos bajos ni dos veces a rango máximo; Frostfire Bolt deja de contar doble las cargas de Arcane Blast; Pyroblast seguido ya no aprovecha Heating Up; Fingers of Frost se tira una vez por oleada de Blizzard, no por objetivo. En PvP, Frigid Power pasa a ser Magia y se puede disipar.",
+      "impacto": "Menos procs de Fingers of Frost al farmear en área con Blizzard; las builds no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
+    {
+      "fecha": "2026-12-01",
+      "clase": "Brujo / Sacerdote / Druida / Pícaro / Chamán",
+      "cambio": "Brujo: súcubo e íncubo con el crítico de hechizos correcto, Bane of Havoc sigue al cambiar de objetivo y Demonic Sacrifice ya no se pierde al entrar con Demonic Pact. Sacerdote: Shadow Focus mejora el acierto de Mana Burn y Soulstone funciona con Spirit of Redemption. Druida: Feral Charge (gato) no rompe Prowl si falla por camino o línea de visión. Pícaro: Sap ya no sube habilidad de arma. Chamán: Windfury Totem aplica bien su poder de ataque. No muerto: Touch of the Grave no salta sobre control rompible ni raíces.",
+      "impacto": "Arreglos de bugs; las builds no cambian.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281"
+    },
     {
       "fecha": "2026-11-25",
       "clase": "Todas (PvP)",
