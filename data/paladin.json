@@ -379,7 +379,7 @@
       "clave": "Unsealed Wrath, Holy Conduit 2/2, Precision 3/3, Conviction 3/3, Vengeance 3/3, Champion of the Light 5/5, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Improved Seals 5/5",
       "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño.",
       "fuente": "Rankedboost · Metammo casi igual: 10/8/33",
-      "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico."
+      "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico. Desde el 3 dic Sanctified Judgements ya no devuelve maná de más con Benediction, y Eye for an Eye golpea a quien te pega (Blizzard)."
     }
   ],
   "pvp_bg": {
@@ -404,7 +404,8 @@
         "puntos": "9 / 11 / 31",
         "clave": "Unsealed Wrath, Repentance, Seal of Command, Sacred Arbiter, Improved Seals, Templar's Bulwark, Guardian's Favor, Vengeance, Pursuit of Justice, Sanctified Judgement",
         "por_que": "Cuida a tu sanador y quita polimorfias y miedos; Repentance para tomar nodos. Unsealed Wrath guarda hasta 3 cargas de tu Seal y las cobras al cambiar de Seal.",
-        "fuente": "Skill Capped (19 nov)"
+        "fuente": "Skill Capped (19 nov)",
+        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard)."
       }
     ],
     "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo. Skill Capped (19 nov): Sagrado y Reprensión en B; su build de Sagrado a 60 aún no está publicada."
@@ -452,10 +453,17 @@
   "exoticos": [
     {
       "nombre": "Shockadin (Sagrado de daño)",
-      "que": "Build de daño sagrado con Holy Shock que circula en guías de Forever.",
+      "que": "Build de daño sagrado con Holy Shock para emboscar en mundo abierto; hay vídeos de partidas a 60 (Zanjutsu, 24 nov) pero ninguna guía seria la recoge.",
       "como": "Talentos de Sagrado.",
       "confianza": "Sin confirmar: sin consenso en guías serias",
-      "fuente": "https://epiccarry.com/blogs/tag/wow-forever-hunter-leveling-build/"
+      "fuente": "https://www.youtube.com/watch?v=xpbDcPtseVY"
+    },
+    {
+      "nombre": "Granja de oro en área con Protección (13/33/5)",
+      "que": "Agrupar muchos enemigos y matarlos a la vez con Consecration y el bloqueo. Sitios señalados: Monasterio Escarlata (Armería y Catedral), Las Mazmorras de Ventormenta (solo Alianza), jefes de Maraudon y Dalson's Tears. Los jugadores hablan de unos 45-70 de oro por hora.",
+      "como": "Redoubt 5/5, Shield Specialization 2/2, Iron Creed 3/3, Shieldsworn, Templar's Bulwark, Reverence 2/2, Holy Conduit 2/2 y Spiritual Focus 5/5 con Concentration Aura; Reckoning 2 puntos y Deflection en Reprensión. Sin Pursuit of Justice.",
+      "confianza": "Sin verificar: build comprobada contra los datos de talentos, oro por hora según jugadores",
+      "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/"
     }
   ],
   "fuentes": [
@@ -521,6 +529,27 @@
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Paladin AoE Farming Guide",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-02",
+      "url": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Shockadin Ganking (World PvP)",
+      "autor": "Zanjutsu (YouTube)",
+      "fecha": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=xpbDcPtseVY",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Hotfixes 3 dic (Eye for an Eye, Sanctified Judgements)",
+      "autor": "Blizzard (vía Blue Tracker)",
+      "fecha": "2026-12-03",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/",
+      "tipo": "oficial"
     }
   ],
   "enfrentamientos": {

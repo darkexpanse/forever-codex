@@ -442,6 +442,14 @@
         "clave": "Soul Link, Siphon Life, Curse of Exhaustion",
         "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
         "fuente": "Kargoz · Leprestore"
+      },
+      {
+        "nombre": "SL/SL Demonología-Aflicción (Timesaver)",
+        "puntos": "21 / 30 / 0",
+        "clave": "Improved Corruption 5/5, Siphon Life, Soul Link, Master Demonologist 5/5, Demonic Embrace 5/5, Demonic Aegis 2/2",
+        "por_que": "Variante de la de Kargoz con Demonic Aegis para reforzar Demon Armor. Manáfago de normal y Voidwalker contra cuerpo a cuerpo.",
+        "fuente": "Timesaver (2 dic)",
+        "aviso": "Sin verificar: solo comprobada en la calculadora. Publicada antes del arreglo de Demonic Aegis del 3 dic."
       }
     ],
     "consejos": [
@@ -555,6 +563,27 @@
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
+    },
+    {
+      "titulo": "SL/SL Warlock Build (21/30/0)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-02",
+      "url": "https://timesaver.gg/blog/wow-forever-slsl-warlock-build",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "This is the build for level 60 warlock PvP (vídeo; Demonología profunda con Aflicción, alternativa SL/SL)",
+      "autor": "Jazggz (YouTube)",
+      "fecha": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=SJWQx5RHTRw",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Hotfixes 3 dic (Demonic Aegis)",
+      "autor": "Blizzard (vía Blue Tracker)",
+      "fecha": "2026-12-03",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/",
+      "tipo": "oficial"
     }
   ],
   "enfrentamientos": {

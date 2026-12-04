@@ -403,7 +403,7 @@
       "rol": "DPS a distancia",
       "puntos": "36 / 0 / 15",
       "clave": "Starlight Wrath 5/5, Moon and Stars 2/2, Vengeance 5/5, Eclipse 3/3, Genesis 5/5, Dreamstate 5/5, Moonkin Form · Restauración: Naturalist 5/5, Nature's Focus 5/5, Reflection 3/3, Subtlety 2/3",
-      "por_que": "Build ya hecha tras el rehecho del 25 nov: Improved Starfire se queda fuera en banda, Eclipse da +20 % de crítico a Wrath y Moonkin Form +10 % de daño Arcano y Naturaleza. Para mazmorras, Conquest Capped propone 38/0/13: Improved Starfire 2/2 y Heart of the Wild 5/5 en lugar de Nature's Focus y Subtlety. NeverFF coincide en 36/0/15 pero cambia Nature's Focus por Heart of the Wild y no coge Dreamstate.",
+      "por_que": "Build ya hecha tras el rehecho del 25 nov: Improved Starfire se queda fuera en banda, Eclipse da +20 % de crítico a Wrath y Moonkin Form +10 % de daño Arcano y Naturaleza. Para mazmorras, Conquest Capped propone 38/0/13: Improved Starfire 2/2 y Heart of the Wild 5/5 en lugar de Nature's Focus y Subtlety. NeverFF coincide en 36/0/15 pero cambia Nature's Focus por Heart of the Wild y no coge Dreamstate. Las simulaciones de wowsims (25 nov) dan al rehecho un +3 % de daño medio.",
       "fuente": "Conquest Capped (Sibop, 26 nov) · NeverFF (mismo reparto) · Blizzard (25 nov)",
       "aviso": "Sin verificar en juego: es teoría posterior al hotfix del 25 nov. Las builds de Rankedboost, Metammo y Leprestore con Moonfury o Improved Starfire 5/5 ya no son válidas."
     },
@@ -644,6 +644,20 @@
       "autor": "Leprestore (Graham Smith)",
       "fecha": "2026-11-06",
       "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-restoration-druid-guide-best-builds-rotation-race-professions/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Balance rework en el simulador (PR 1235)",
+      "autor": "wowsims",
+      "fecha": "2026-11-25",
+      "url": "https://github.com/wowsims/forever/pull/1235",
+      "tipo": "comunidad"
+    },
+    {
+      "titulo": "Feral DPS talents (Mono Cat y híbrido gato/oso)",
+      "autor": "Aprikat (Method)",
+      "fecha": "2026-12-02",
+      "url": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/talents",
       "tipo": "guia"
     }
   ],

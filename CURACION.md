@@ -44,7 +44,7 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - `leveo.pve` y `leveo.pvp` de cada clase llevan `tramos` con `detalle` (nivel o rango de niveles, talento, rango acumulado). Fuente principal: la calculadora de Timesaver (https://timesaver.gg/tools/wow-forever/talent-calculator/<clase>/<spec>), que publica el orden 10-60 de Maxroll, Method e Icy Veins comprobado contra los árboles del juego. Cruza con Kami Labs (orden de Mobalytics) y con Method.
 - Si una fuente cambia el orden, regenera los `detalle` completos (51 puntos, 10 por tramo y 11 en 50-60) y comprueba que el reparto final por árbol coincide con `puntos_final`.
 - Lo que añada Codex (por ejemplo, un punto que la fuente no lista) va con `"codex": true` y se explica en la `nota` del tramo.
-- Mago: Timesaver no publica orden por niveles; se usa el reparto por tramos de Kami Labs. Sustitúyelo por el orden punto a punto en cuanto alguna fuente lo publique.
+- Mago: Timesaver no publica orden por niveles; desde el 4 dic se usa el orden punto a punto de la guía de <Progress> en Mobalytics (18/0/33, igual que el reparto final de Maxroll). Kami Labs (12/0/39) queda como alternativa.
 
 ## Secciones que hay que mantener vivas
 

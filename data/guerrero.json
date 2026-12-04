@@ -373,8 +373,8 @@
       "rol": "DPS cuerpo a cuerpo (dos armas)",
       "puntos": "18 / 33 / 0",
       "clave": "Bloodthirst, Spearing Strike, Furious Precision 3/3, Dual Wield Specialization 5/5, Improved Whirlwind 2/2, Flurry 3/3, Improved Berserker Rage 2/2, Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5, Deep Wounds 3/3",
-      "por_que": "Mucho crítico: los críticos aceleran golpes con Flurry y sangran con Deep Wounds.",
-      "fuente": "Rankedboost · Metammo (21 nov) casi igual: 17/34/0"
+      "por_que": "Mucho crítico: los críticos aceleran golpes con Flurry y sangran con Deep Wounds. Conquest Capped da también una Furia a dos manos 20/31/0 (Two-Handed Weapon Specialization 3/3, Blood Craze 3/3), aunque según simulaciones de la comunidad las dos armas siguen por delante contra un objetivo.",
+      "fuente": "Rankedboost (18/33/0) · Metammo (21 nov) y Conquest Capped (Dmitro, 26 nov): 17/34/0"
     },
     {
       "spec": "Armas",
@@ -539,6 +539,13 @@
       "autor": "Metammo",
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Fury Warrior talents (17/34/0 y dos manos 20/31/0)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-11-26",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-fury-warrior-talents/",
       "tipo": "guia"
     }
   ],

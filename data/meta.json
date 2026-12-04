@@ -1,15 +1,47 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "version_juego": "1.60.1 (build 71139)",
   "aviso": {
-    "nivel": "info",
-    "titulo": "Hotfix del 1 dic: más vida para todos; las bandas abren el 9 de diciembre",
-    "texto": "Hotfix del 1 dic (revisado el 2 dic): el Aguante da 15 de vida por punto, comida, vendas, pociones y bebidas rinden un 25 % más, y a cambio los enemigos del mundo pegan un 20 % más y los de mazmorras 50+ un 10 % más. Blizzard lo presenta como primer paso contra el burst en PvP y anuncia más cambios. El resto son arreglos de bugs de mago, brujo, sacerdote, druida, pícaro y chamán que no cambian ninguna build. El 9 dic abren Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40): hasta entonces ninguna build de banda está probada; las de PvE a 60 siguen siendo teoría de guías.",
-    "afecta": []
+    "nivel": "alerta",
+    "titulo": "Hotfix del 3 dic: Reprensión, pícaro y brujo; las bandas abren el 9 de diciembre",
+    "texto": "Hotfix del 3 dic (revisado el 4 dic): Sanctified Judgements ya no devuelve maná de más junto a Benediction (menos maná para Reprensión), Eye for an Eye golpea a quien te pega y no salta con críticos de curas en el tiempo, Relentless Strikes (Asesinato) deja de contar siempre como 5/5 y Preparation ya reinicia Shank. Los buffs de Tributo de La Masacre se pierden al morir y el Discombobulator Ray desmonta. Ninguna guía ha cambiado aún sus builds por esto: vigilar Reprensión y los pícaros con menos de 5 puntos en Relentless Strikes. El 9 dic abren las primeras bandas; hasta entonces las builds de PvE a 60 siguen siendo teoría de guías.",
+    "afecta": [
+      "paladin",
+      "picaro",
+      "brujo"
+    ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-03",
+      "clase": "Paladín",
+      "cambio": "Eye for an Eye (Reprensión) devuelve el daño a quien te ha golpeado, no a tu objetivo, y ya no salta cuando te cura un crítico de una cura en el tiempo. Sanctified Judgements ya no devuelve más maná del previsto si llevas también Benediction.",
+      "impacto": "Reprensión pierde algo de maná en peleas largas; la build no cambia, pero vigila el maná al subir.",
+      "fuente": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "clase": "Pícaro",
+      "cambio": "Relentless Strikes (Asesinato) ya no funciona como si siempre tuviera 5/5: rinde según los puntos que tengas. Preparation (Sutileza) reinicia bien los tiempos de reutilización de Shank.",
+      "impacto": "Con menos de 5 puntos en Relentless Strikes pierdes energía respecto a antes; Preparation gana valor en PvP.",
+      "fuente": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "clase": "Brujo",
+      "cambio": "Demonic Aegis (Demonología) ya no hace que Demon Skin y Demon Armor se caigan al entrar o salir de una instancia.",
+      "impacto": "Arreglo de bug; las builds no cambian.",
+      "fuente": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "clase": "Todas (PvP de mundo y objetos)",
+      "cambio": "Los buffs de Tributo de La Masacre (Dire Maul) se pierden al morir. El Discombobulator Ray (ingeniería) ahora desmonta al objetivo.",
+      "impacto": "Morir en PvP de mundo te quita el buff de La Masacre; el rayo de ingeniería sirve para bajar de la montura a quien huye.",
+      "fuente": "https://www.wowhead.com/forever/news/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd-384091"
+    },
     {
       "fecha": "2026-12-01",
       "clase": "Todas (general y PvP)",

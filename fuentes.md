@@ -12,7 +12,6 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Kargoz | PvP, todas las clases | Mobalytics, YouTube |
 | Ruse Cruize | Druida feral y leveo | Mobalytics |
 | Visp (<Progress>) | Druida oso tanque | Mobalytics |
-| BirraGzeeZ (Honolulu) | Druida, sanadores | Method |
 | Celz (Honolulu) | Cazador, distancia | Method |
 | Rainy | Sacerdote | Icy Veins |
 | Yumytv | Sacerdote, paladín, leveo | Mobalytics |
@@ -25,11 +24,17 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | DonTheCrown | Pícaro leveo | Mobalytics |
 | KallTorak | Guerrero Protección (leveo y 60) | Mobalytics |
 | Tiqqle | Chamán Elemental leveo | Mobalytics |
-| Sibop | Druida Equilibrio tras el rehecho del 25 nov | Conquest Capped |
+| Sibop | Druida Equilibrio tras el rehecho del 25 nov; Sacerdote (Sombras, Disciplina, Sagrado); Paladín granja en área | Conquest Capped |
 | Teloril | Mago (leveo y PvE) | Icy Veins |
+| Avoid (<Progress>) | Mago Escarcha: orden de leveo nivel a nivel | Mobalytics |
+| StorisForever | Sacerdote Disciplina, sanar a 60 (leveado por él) | YouTube, Twitch |
+| Jazggz | Brujo PvP a 60 (Demonología/Aflicción, SL/SL) | YouTube |
+| Nien | Brujo Aflicción, PvP de mundo | YouTube, Twitch |
+| Zanjutsu | Paladín Shockadin, PvP de mundo | YouTube |
+| Kir · Dmitro | Cazador Supervivencia (Kir); Guerrero Furia y Sacerdote Sombras PvP (Dmitro) | Conquest Capped |
 | Nevermore | Mago leveo | Warcraft Tavern |
 
-Revisado el 1 dic: BirraGzeeZ no publica nada nuevo de Forever desde el 29 sep; si sigue así en la próxima pasada, se quita. Hay vídeos de PvP a 60 en YouTube (brujo Aflicción/Destrucción, druida feral, tier lists) pero no se pudieron leer sus canales ni descripciones: comprobar a mano.
+Revisado el 4 dic: quitado BirraGzeeZ (nada nuevo de Forever desde el 29 sep). Entran Avoid (<Progress>), StorisForever, Jazggz, Nien, Zanjutsu, Kir y Dmitro. Sin novedades del 28 nov al 4 dic de Kargoz, Ruse Cruize, Visp, Celz, Rainy, Yumytv, Toleduck, Sanctum, Ludideo, Feor, KallTorak, Tiqqle, Perplexity, Djexde ni DonTheCrown (las páginas de perfil de Mobalytics no se pudieron leer: comprobar a mano). Los vídeos de YouTube de PvP a 60 no traen los talentos en la descripción; hacen falta builds escritas para usarlos como fuente de builds.
 
 Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top de raid de Forever en cuanto haya gente con personajes de 60 publicando builds probadas.
 

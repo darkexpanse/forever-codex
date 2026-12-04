@@ -446,7 +446,8 @@
       "puntos": "36 / 13 / 2",
       "clave": "Mutilate, Endurance 1/2, Opportunity 2/5, Malice, Vile Poisons, Seal Fate",
       "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos. Alternativa de Metammo (21 nov): Mutilate 41/10/0 con dagas.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost",
+      "aviso": "Desde el 3 dic Relentless Strikes rinde según sus puntos reales (antes contaba siempre como 5/5): si no lo llevas a 5/5, ganas menos energía. Las guías aún no han ajustado sus builds."
     },
     {
       "spec": "Combate",
@@ -459,11 +460,11 @@
     {
       "spec": "Sutileza (PvE)",
       "rol": "DPS cuerpo a cuerpo (ráfaga o sangrados)",
-      "puntos": "6 / 14 / 31",
+      "puntos": "6 / 14 / 31 (<Progress>) · 12 / 8 / 31 (Conquest Capped)",
       "clave": "Dos estilos: sangrados (Hemorrhage, Rupture, Garrote) o críticos grandes con Ambush y Backstab",
-      "por_que": "Forever rehízo Sutileza para que funcione también en banda, sobre todo en fase de ejecución y contra un solo objetivo.",
-      "fuente": "Mobalytics (<Progress> Djexde, 4 nov) · Warcraft Tavern · Icy Veins (Seliathan)",
-      "aviso": "Reparto de <Progress>; talentos exactos pendientes de cruzar con una segunda fuente."
+      "por_que": "Forever rehízo Sutileza para que funcione también en banda, sobre todo en fase de ejecución y contra un solo objetivo. Conquest Capped (1 dic) propone 12/8/31 con Precision para banda, y en mazmorras pasa puntos a Setup; usa Shank con Boot Knife cuando tengas 3 o menos puntos de combo.",
+      "fuente": "Mobalytics (<Progress> Djexde, 4 nov) · Conquest Capped (1 dic) · Warcraft Tavern · Icy Veins (Seliathan)",
+      "aviso": "Dos repartos distintos en fuentes serias: 6/14/31 (<Progress>) y 12/8/31 (Conquest Capped). Ninguno probado en banda. Desde el 3 dic Preparation reinicia Shank."
     }
   ],
   "pvp_bg": {
@@ -481,7 +482,8 @@
         "puntos": "12 / 16 / 23 (Perplexity) · 14 / 12 / 25 (Skill Capped)",
         "clave": "Puncturing Wounds, Endurance, Improved Sprint · Preparation, Premeditation, Dirty Tricks, Quick Getaway (Skill Capped) · Malice, Murder, Relentless Strikes como obligatorios (Perplexity)",
         "por_que": "Más utilidad: Sap y Blind más baratos (Dirty Tricks), Sap a un objetivo más (Quick Getaway) y Backstab con más crítico. Mejor en BG que en 1 contra 1.",
-        "fuente": "Perplexity (Mobalytics, 28 oct) · Skill Capped"
+        "fuente": "Perplexity (Mobalytics, 28 oct) · Skill Capped",
+        "aviso": "Desde el 3 dic Relentless Strikes ya no cuenta como 5/5 si tienes menos puntos, y Preparation reinicia Shank (Blizzard)."
       },
       {
         "nombre": "Sutileza PvP (Rankedboost)",
@@ -675,6 +677,20 @@
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Subtlety Rogue Guide (raid y mazmorras)",
+      "autor": "Conquest Capped",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-subtlety-rogue-guide/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Hotfixes 3 dic (Relentless Strikes, Shank)",
+      "autor": "Blizzard (vía Blue Tracker)",
+      "fecha": "2026-12-03",
+      "url": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/",
+      "tipo": "oficial"
     }
   ],
   "enfrentamientos": {

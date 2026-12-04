@@ -421,6 +421,15 @@
       "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5",
       "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.",
       "fuente": "Rankedboost · Icy Veins"
+    },
+    {
+      "spec": "Supervivencia a distancia (banda)",
+      "rol": "DPS a distancia",
+      "puntos": "0 / 20 / 31",
+      "clave": "Careful Aim, Lone Wolf, Trueshot Aura (o Mortal Shots 5/5 si otro cazador ya lleva el aura), Predator's Edge 5/5",
+      "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast.",
+      "fuente": "Conquest Capped (Kir, 1 dic)",
+      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda."
     }
   ],
   "pvp_bg": {
@@ -684,6 +693,13 @@
       "autor": "Metammo",
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Survival Hunter talents (banda 0/20/31, mazmorra 16/4/31)",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-survival-hunter-talents/",
       "tipo": "guia"
     }
   ],

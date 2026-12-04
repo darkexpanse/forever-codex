@@ -392,14 +392,14 @@
       "puntos": "31 / 20 / 0",
       "clave": "Power Infusion, Renewed Hope 5/5, Improved Power Word: Shield 3/3, Divine Aegis 3/3, Soul Warding, Holy Reach",
       "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros. Leprestore (5 nov) propone 33/18/0 con Renewed Hope 5/5 y Mental Strength 5/5.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 31/20/0 en banda"
     },
     {
       "spec": "Sagrado",
       "rol": "Sanador (reactivo)",
       "puntos": "18 / 33 / 0",
       "clave": "Spiritual Guidance 5/5, Spiritual Healing 3/3, Divine Fury 5/5, Improved Healing 3/3, Litany of Light 2/2, Prayer of Mending, Inner Focus, Spirit of Redemption",
-      "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength.",
+      "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength. Conquest Capped (1 dic) carga más Sagrado: 16/35/0 en banda y 21/30/0 en mazmorras.",
       "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34) · Metammo (19/32/0)"
     },
     {
@@ -407,8 +407,8 @@
       "rol": "DPS a distancia",
       "puntos": "15 / 3 / 33",
       "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
-      "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar.",
-      "fuente": "Rankedboost · Metammo (21 nov) casi igual: 14/3/34"
+      "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar. Para mazmorras, Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5.",
+      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 15/3/33 · Metammo (21 nov) casi igual: 14/3/34"
     },
     {
       "spec": "Smite (Disciplina de daño)",
@@ -434,8 +434,8 @@
         "nombre": "Sombras PvP (Skill Capped)",
         "puntos": "18 / 0 / 33",
         "clave": "Shadowform, Silence, Mind Flay, Vampiric Embrace, Blackout, Improved Psychic Scream, Early Demise, Inner Focus, Silent Resolve, Martyrdom",
-        "por_que": "Silence al sanador cuando vais a matar y Vampiric Embrace cura al grupo. Híbrido Disc/Sombras 25/3/23 si prefieres Penance a Shadowform. Desde el 23 nov puedes usar Chastise en Shadowform.",
-        "fuente": "Skill Capped (19 nov)"
+        "por_que": "Silence al sanador cuando vais a matar y Vampiric Embrace cura al grupo. Híbrido Disc/Sombras 25/3/23 si prefieres Penance a Shadowform. Desde el 23 nov puedes usar Chastise en Shadowform. Skill Capped (1 dic) añade una variante 25/3/23; Conquest Capped propone 15/3/33 para BG y 17/3/31 contra cuerpo a cuerpo.",
+        "fuente": "Skill Capped (1 dic) · Conquest Capped (Dmitro, 30 nov): 15/3/33"
       },
       {
         "nombre": "Disciplina/Sombras (Rankedboost)",
@@ -635,6 +635,48 @@
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Shadow Priest talents (banda 15/3/33, mazmorra 13/0/38)",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-shadow-priest-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Discipline Priest talents",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-discipline-priest-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Holy Priest talents",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-priest-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Shadow Priest PvP talents",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-11-30",
+      "url": "https://conquestcapped.com/guides/wow-forever/shadow-priest-pvp-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Shadow Priest PvP talents (actualizado)",
+      "autor": "Skill Capped",
+      "fecha": "2026-12-01",
+      "url": "https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "You just hit 60: Priest healing guide (vídeo)",
+      "autor": "StorisForever (YouTube, Twitch)",
+      "fecha": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=2t3UHeXpDok",
+      "tipo": "creador"
     }
   ],
   "enfrentamientos": {

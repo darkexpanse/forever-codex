@@ -7,78 +7,386 @@
   "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
   "leveo": {
     "pve": {
-      "titulo": "Escarcha — leveo (orden de Mobalytics)",
-      "puntos_final": "12 / 0 / 39",
-      "idea": "Improved Frostbolt y Precision primero; Ice Lance, Ice Shards y Shatter a 20-29; Fingers of Frost, Cold Snap y Winter's Chill a 30-39; Ice Barrier a 40 y Arcane Concentration al final.",
-      "fuente": "Kami Labs (12 nov), orden de la guía de mago de Mobalytics. Timesaver tiene la build de Maxroll (18/0/33) pero sin orden por niveles. Revisado el 1 dic: Icy Veins (Teloril), Method (Celz) y Warcraft Tavern solo dan el orden dentro de su calculadora, no en texto.",
+      "titulo": "Escarcha — leveo (orden de <Progress>)",
+      "puntos_final": "18 / 0 / 33",
+      "idea": "Improved Frostbolt, Precision y Frostbite primero; Ice Lance, Ice Shards, Shatter e Ice Block a 20-29; Fingers of Frost, Arctic Reach, Cold Snap y Frost Channeling a 30-39; Ice Barrier a 40 y el resto en Arcano (Arcane Concentration, Missile Barrage, Arcane Blast). Alternativa de Kami Labs (12 nov): 12/0/39 con Winter's Chill 5/5 e Improved Blizzard en lugar de buena parte de Arcano.",
+      "fuente": "Mobalytics: guía de mago de <Progress> (Avoid, 31 oct), orden punto a punto. El reparto final 18/0/33 coincide con la build de Maxroll en Timesaver (comprobada el 3 dic), que no publica el orden. Method (Celz, 29 nov) solo da tramos.",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Frostbolt ×5 · Precision ×3 · Frostbite ×2",
+          "talentos": "Improved Frostbolt 1→5 · Precision 1→2 · Frostbite 1→3",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Improved Frostbolt",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Precision",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Frostbite",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Puntos por tramo exactos; el orden dentro del tramo no está publicado en texto (lo tiene la calculadora de Kami Labs)."
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Ice Lance ×1 · Ice Shards ×5 · Ice Block ×1 · Shatter ×3",
+          "talentos": "Ice Lance · Ice Shards 1→5 · Shatter 1→3 · Ice Block",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Ice Lance",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-24",
+              "talento": "Ice Shards",
+              "rango": "1→4",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Shatter",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Ice Shards",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Ice Block",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Fingers of Frost ×2 · Cold Snap ×1 · Improved Cone of Cold ×2 · Winter's Chill ×5",
+          "talentos": "Fingers of Frost 1→2 · Arctic Reach 1→2 · Cold Snap · Frost Channeling 1→3 · Precision 3 · Improved Cone of Cold 1",
+          "detalle": [
+            {
+              "niveles": "30-31",
+              "talento": "Fingers of Frost",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "32-33",
+              "talento": "Arctic Reach",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Cold Snap",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "35-37",
+              "talento": "Frost Channeling",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "38",
+              "talento": "Precision",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "39",
+              "talento": "Improved Cone of Cold",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Escarcha: Ice Barrier ×1 · Improved Cone of Cold ×1 · Frostbite ×1 · Frost Channeling ×3 · Improved Blizzard ×3 — Arcano: Improved Channeling ×1",
+          "talentos": "Ice Barrier · Arcano: Wand Specialization 1→2 · Arcane Resilience 1→3 · Missile Barrage 1→2 · Arcane Subtlety 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Ice Barrier",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-42",
+              "talento": "Wand Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "43-45",
+              "talento": "Arcane Resilience",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "46-47",
+              "talento": "Missile Barrage",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "48-49",
+              "talento": "Arcane Subtlety",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Sin verificar en juego (40+)."
+          "nota": "Sin verificar en juego: la beta llegaba a 30 y la propia guía lo avisa."
         },
         {
           "niveles": "50-60",
-          "talentos": "Arcano: Improved Channeling ×4 · Missile Barrage ×1 · Arcane Subtlety ×2 · Arcane Concentration ×4",
+          "talentos": "Arcano: Arcane Concentration 1→5 · Arcane Blast · Arcane Meditation 1→3 — Escarcha: Improved Cone of Cold 2→3",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Arcane Concentration",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "51",
+              "talento": "Arcane Blast",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-55",
+              "talento": "Arcane Concentration",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "56-58",
+              "talento": "Arcane Meditation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Improved Cone of Cold",
+              "rango": "2→3",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": ""
+          "nota": "Alternativa en 59-60: Arcane Wrath en vez de Improved Cone of Cold. Sin verificar en juego."
         }
       ]
     },
     "pvp": {
       "titulo": "Escarcha — PvP de mundo (mismo orden)",
-      "puntos_final": "12 / 0 / 39",
-      "idea": "El leveo de Escarcha ya trae Ice Lance, Shatter, Ice Block y Cold Snap antes de 30: es justo lo que pide el PvP. A 60 pasa a la build Escarcha PvP (17/0/34, con Improved Counterspell y Frost Warding) de la pestaña PvP en BG.",
-      "fuente": "Kami Labs · Rankedboost (Frost PvP) · Kargoz",
+      "puntos_final": "18 / 0 / 33",
+      "idea": "El leveo de Escarcha ya trae Ice Lance, Shatter, Ice Block, Cold Snap y Fingers of Frost antes de 35: es justo lo que pide el PvP. A 60 pasa a la build Escarcha PvP (17/0/34, con Improved Counterspell y Frost Warding) de la pestaña PvP en BG.",
+      "fuente": "Mobalytics (<Progress>, 31 oct) · Rankedboost (Frost PvP) · Skill Capped (29 nov) · Kargoz",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Improved Frostbolt ×5 · Precision ×3 · Frostbite ×2",
+          "talentos": "Improved Frostbolt 1→5 · Precision 1→2 · Frostbite 1→3",
+          "detalle": [
+            {
+              "niveles": "10-14",
+              "talento": "Improved Frostbolt",
+              "rango": "1→5",
+              "codex": false
+            },
+            {
+              "niveles": "15-16",
+              "talento": "Precision",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Frostbite",
+              "rango": "1→3",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Puntos por tramo exactos; el orden dentro del tramo no está publicado en texto (lo tiene la calculadora de Kami Labs)."
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Ice Lance ×1 · Ice Shards ×5 · Ice Block ×1 · Shatter ×3",
+          "talentos": "Ice Lance · Ice Shards 1→5 · Shatter 1→3 · Ice Block",
+          "detalle": [
+            {
+              "niveles": "20",
+              "talento": "Ice Lance",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "21-24",
+              "talento": "Ice Shards",
+              "rango": "1→4",
+              "codex": false
+            },
+            {
+              "niveles": "25-27",
+              "talento": "Shatter",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "28",
+              "talento": "Ice Shards",
+              "rango": "5",
+              "codex": false
+            },
+            {
+              "niveles": "29",
+              "talento": "Ice Block",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "30-39",
-          "talentos": "Fingers of Frost ×2 · Cold Snap ×1 · Improved Cone of Cold ×2 · Winter's Chill ×5",
+          "talentos": "Fingers of Frost 1→2 · Arctic Reach 1→2 · Cold Snap · Frost Channeling 1→3 · Precision 3 · Improved Cone of Cold 1",
+          "detalle": [
+            {
+              "niveles": "30-31",
+              "talento": "Fingers of Frost",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "32-33",
+              "talento": "Arctic Reach",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "34",
+              "talento": "Cold Snap",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "35-37",
+              "talento": "Frost Channeling",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "38",
+              "talento": "Precision",
+              "rango": "3",
+              "codex": false
+            },
+            {
+              "niveles": "39",
+              "talento": "Improved Cone of Cold",
+              "rango": "1",
+              "codex": false
+            }
+          ],
           "por_que": "",
           "nota": ""
         },
         {
           "niveles": "40-49",
-          "talentos": "Escarcha: Ice Barrier ×1 · Improved Cone of Cold ×1 · Frostbite ×1 · Frost Channeling ×3 · Improved Blizzard ×3 — Arcano: Improved Channeling ×1",
+          "talentos": "Ice Barrier · Arcano: Wand Specialization 1→2 · Arcane Resilience 1→3 · Missile Barrage 1→2 · Arcane Subtlety 1→2",
+          "detalle": [
+            {
+              "niveles": "40",
+              "talento": "Ice Barrier",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "41-42",
+              "talento": "Wand Specialization",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "43-45",
+              "talento": "Arcane Resilience",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "46-47",
+              "talento": "Missile Barrage",
+              "rango": "1→2",
+              "codex": false
+            },
+            {
+              "niveles": "48-49",
+              "talento": "Arcane Subtlety",
+              "rango": "1→2",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": "Sin verificar en juego (40+)."
+          "nota": "Sin verificar en juego: la beta llegaba a 30 y la propia guía lo avisa."
         },
         {
           "niveles": "50-60",
-          "talentos": "Arcano: Improved Channeling ×4 · Missile Barrage ×1 · Arcane Subtlety ×2 · Arcane Concentration ×4",
+          "talentos": "Arcano: Arcane Concentration 1→5 · Arcane Blast · Arcane Meditation 1→3 — Escarcha: Improved Cone of Cold 2→3",
+          "detalle": [
+            {
+              "niveles": "50",
+              "talento": "Arcane Concentration",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "51",
+              "talento": "Arcane Blast",
+              "rango": "1",
+              "codex": false
+            },
+            {
+              "niveles": "52-55",
+              "talento": "Arcane Concentration",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "56-58",
+              "talento": "Arcane Meditation",
+              "rango": "1→3",
+              "codex": false
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Improved Cone of Cold",
+              "rango": "2→3",
+              "codex": false
+            }
+          ],
           "por_que": "",
-          "nota": ""
+          "nota": "Alternativa en 59-60: Arcane Wrath en vez de Improved Cone of Cold. Sin verificar en juego."
         }
       ]
     }
@@ -236,6 +544,20 @@
       "autor": "Metammo",
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Frost Mage Guide – Progress (orden de talentos nivel a nivel)",
+      "autor": "Avoid (<Progress>, Mobalytics)",
+      "fecha": "2026-10-31",
+      "url": "https://mobalytics.gg/wow-forever/classes/frost-mage-guide-progress",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Frost Mage talents (3 builds de 60)",
+      "autor": "Celz (Method)",
+      "fecha": "2026-12-02",
+      "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/talents",
       "tipo": "guia"
     }
   ],
