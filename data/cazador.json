@@ -2,7 +2,7 @@
   "id": "cazador",
   "nombre": "Cazador",
   "color": "#aad372",
-  "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería, de lo más fuerte en daño; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
+  "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería era de lo más fuerte en daño hasta el nerf del 4 dic; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
   "razas": "Alianza: humano (2 % de crítico, quita aturdimientos, detecta sigilo) o elfo de la noche (+10 % crítico 15 s, Fusión de las sombras). También enano y Skyborne. Horda: orco (Blood Fury, crítico pasivo, aturdimientos más cortos).",
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
   "leveo": {
@@ -404,15 +404,17 @@
       "puntos": "31 / 20 / 0",
       "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)",
       "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.",
-      "fuente": "Icy Veins (31 oct) · Rankedboost"
+      "fuente": "Icy Veins (31 oct) · Rankedboost",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
     },
     {
       "spec": "Puntería",
       "rol": "DPS a distancia sin mascota",
       "puntos": "5 / 41 / 5 (Rankedboost) · 5 / 46 / 0 (Warcraft Tavern)",
       "clave": "Sniper Shot, Lone Wolf, Barrage 3/3, Lethal Attacks 5/5, Improved Arcane Shot 5/5, Careful Aim 5/5, Mortal Shots 5/5, Improved Tracking 5/5",
-      "por_que": "Sin mascota, Lone Wolf sube todo tu daño. Sniper Shot es el talento final nuevo de Forever. De lo más fuerte en daño ahora mismo. Metammo (21 nov) propone 0/38/13 con Lone Wolf (sin mascota).",
-      "fuente": "Rankedboost · Warcraft Tavern"
+      "por_que": "Sin mascota, Lone Wolf sube todo tu daño (15 % desde el 4 dic). Sniper Shot es el talento final nuevo de Forever. Era de lo más fuerte en daño hasta el nerf del 4 dic. Metammo (21 nov) propone 0/38/13 con Lone Wolf (sin mascota).",
+      "fuente": "Rankedboost · Warcraft Tavern",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
     },
     {
       "spec": "Supervivencia cuerpo a cuerpo",
@@ -420,7 +422,8 @@
       "puntos": "5 / 13 / 33",
       "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5",
       "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.",
-      "fuente": "Rankedboost · Icy Veins"
+      "fuente": "Rankedboost · Icy Veins",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
     },
     {
       "spec": "Supervivencia a distancia (banda)",
@@ -429,7 +432,7 @@
       "clave": "Careful Aim, Lone Wolf, Trueshot Aura (o Mortal Shots 5/5 si otro cazador ya lleva el aura), Predator's Edge 5/5",
       "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast.",
       "fuente": "Conquest Capped (Kir, 1 dic)",
-      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda."
+      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
     }
   ],
   "pvp_bg": {
@@ -440,24 +443,27 @@
         "puntos": "0 / 21 / 30",
         "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot",
         "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura).",
-        "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz"
+        "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       },
       {
         "nombre": "Bestias + Supervivencia",
         "puntos": "31 / 3 / 17",
         "clave": "Bestial Wrath, Entrapment, Clever Traps, Deterrence, Hawk Eye",
         "por_que": "Más daño de la mascota con las trampas de raíz. Leprestore pone al cazador Bestias/híbrido en tier S de premades.",
-        "fuente": "Icy Veins · Leprestore"
+        "fuente": "Icy Veins · Leprestore",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       },
       {
         "nombre": "Supervivencia + Bestias (Skill Capped)",
         "puntos": "21 / 0 / 30",
         "clave": "Intimidation, Summon Hawk, Unleashed Fury + núcleo de trampas de Supervivencia",
         "por_que": "La otra opción de Skill Capped: cambias el paquete de Puntería por más mascota y el aturdimiento de Intimidation. Desde el 25 nov los halcones atacan aunque estén en pasivo.",
-        "fuente": "Skill Capped (19 nov)"
+        "fuente": "Skill Capped (19 nov)",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       }
     ],
-    "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras)."
+    "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras). Ojo: el tier es anterior al nerf del 4 dic, que va justo contra la ráfaga en PvP."
   },
   "pvp_mundo": {
     "resumen": "Tier S en mundo abierto: alcance, trampas, mascota y rastreo para ver venir al enemigo y retirarte cuando quieras.",
@@ -467,14 +473,16 @@
         "puntos": "31 / 3 / 17",
         "clave": "La build PvP/World de Icy Veins",
         "por_que": "Pierdes algo de daño a cambio de control, supervivencia y alcance.",
-        "fuente": "Icy Veins"
+        "fuente": "Icy Veins",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       },
       {
         "nombre": "Supervivencia de control",
         "puntos": "0 / 21 / 30",
         "clave": "La build PvP de Rankedboost",
         "por_que": "Para cazar a cuerpo a cuerpo: nunca te alcanzan.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       }
     ],
     "consejos": [

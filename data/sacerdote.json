@@ -408,7 +408,8 @@
       "puntos": "15 / 3 / 33",
       "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
       "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar. Para mazmorras, Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5.",
-      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 15/3/33 · Metammo (21 nov) casi igual: 14/3/34"
+      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 15/3/33 · Metammo (21 nov) casi igual: 14/3/34",
+      "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
     },
     {
       "spec": "Smite (Disciplina de daño)",
@@ -435,14 +436,16 @@
         "puntos": "18 / 0 / 33",
         "clave": "Shadowform, Silence, Mind Flay, Vampiric Embrace, Blackout, Improved Psychic Scream, Early Demise, Inner Focus, Silent Resolve, Martyrdom",
         "por_que": "Silence al sanador cuando vais a matar y Vampiric Embrace cura al grupo. Híbrido Disc/Sombras 25/3/23 si prefieres Penance a Shadowform. Desde el 23 nov puedes usar Chastise en Shadowform. Skill Capped (1 dic) añade una variante 25/3/23; Conquest Capped propone 15/3/33 para BG y 17/3/31 contra cuerpo a cuerpo.",
-        "fuente": "Skill Capped (1 dic) · Conquest Capped (Dmitro, 30 nov): 15/3/33"
+        "fuente": "Skill Capped (1 dic) · Conquest Capped (Dmitro, 30 nov): 15/3/33",
+        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
       },
       {
         "nombre": "Disciplina/Sombras (Rankedboost)",
         "puntos": "33 / 0 / 18",
         "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2",
         "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.",
-        "fuente": "Rankedboost (alternativa: más presión, menos curación)"
+        "fuente": "Rankedboost (alternativa: más presión, menos curación)",
+        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
       },
       {
         "nombre": "Sagrado/Disciplina (Kargoz)",
@@ -463,7 +466,7 @@
         "clave": "Shadowform, Blackout, Vampiric Embrace",
         "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos.",
         "fuente": "Rankedboost (Shadow DPS)",
-        "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo."
+        "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
       },
       {
         "nombre": "Disciplina de desgaste",

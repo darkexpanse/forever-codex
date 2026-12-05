@@ -374,7 +374,8 @@
       "puntos": "35 / 5 / 11",
       "clave": "Lightning Mastery, Water Shield, Thundering Strikes 5/5",
       "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos.",
-      "fuente": "Rankedboost · Metammo casi igual: 32/8/11"
+      "fuente": "Rankedboost · Metammo casi igual: 32/8/11",
+      "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
     },
     {
       "spec": "Mejora",
@@ -382,7 +383,8 @@
       "puntos": "8 / 33 / 10",
       "clave": "Rage of the Farseer, Totemic Focus 5/5, Elemental Devastation 3/3",
       "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock. Metammo (21 nov) va por 17/34/0 (Stormstrike, Rage of the Farseer): dos opciones.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost",
+      "aviso": "Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
     },
     {
       "spec": "Restauración",
@@ -401,14 +403,16 @@
         "puntos": "31 / 20 / 0",
         "clave": "Lightning Mastery, Toughness 3/5, Earthbound, Elemental Warding",
         "por_que": "Más alcance, lanzamientos protegidos y raíces con Earthbind Totem.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
       },
       {
         "nombre": "Mejora PvP (Skill Capped)",
         "puntos": "11 / 35 / 5",
         "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon, Improved Stormstrike, Reverberation, Elemental Focus, Tidal Focus",
         "por_que": "Rage of the Farseer funciona como un Bloodlust propio y 5 cargas de Maelstrom Weapon dan un Lightning Bolt instantáneo y gratis. Purga buffs pronto y guarda Grounding Totem para el hechizo que importa.",
-        "fuente": "Skill Capped (19 nov)"
+        "fuente": "Skill Capped (19 nov)",
+        "aviso": "Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
       }
     ],
     "tiers": "Leprestore (beta 30): Elemental B en duelos y mundo, Elemental/Restauración A en premades."
@@ -421,7 +425,8 @@
         "puntos": "31 / 20 / 0",
         "clave": "La build Elemental PvP",
         "por_que": "Raíces de tótem y ráfaga de rayos.",
-        "fuente": "Rankedboost · Leprestore"
+        "fuente": "Rankedboost · Leprestore",
+        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
       }
     ],
     "consejos": [

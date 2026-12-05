@@ -1,19 +1,71 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "version_juego": "1.60.1 (build 71139)",
   "aviso": {
     "nivel": "alerta",
-    "titulo": "Hotfix del 3 dic: Reprensión, pícaro y brujo; las bandas abren el 9 de diciembre",
-    "texto": "Hotfix del 3 dic (revisado el 4 dic): Sanctified Judgements ya no devuelve maná de más junto a Benediction (menos maná para Reprensión), Eye for an Eye golpea a quien te pega y no salta con críticos de curas en el tiempo, Relentless Strikes (Asesinato) deja de contar siempre como 5/5 y Preparation ya reinicia Shank. Los buffs de Tributo de La Masacre se pierden al morir y el Discombobulator Ray desmonta. Ninguna guía ha cambiado aún sus builds por esto: vigilar Reprensión y los pícaros con menos de 5 puntos en Relentless Strikes. El 9 dic abren las primeras bandas; hasta entonces las builds de PvE a 60 siguen siendo teoría de guías.",
+    "titulo": "HAY PARCHE QUE AFECTA A CAZADOR, Y EL 7 DIC A PÍCARO, PALADÍN, DRUIDA, SACERDOTE Y CHAMÁN",
+    "texto": "Hotfix del 4 dic (ya activo): nerf a todos los cazadores para bajar la ráfaga en PvP. Arcane Shot hace un 30 % menos, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia (antes 143 y 100), Lone Wolf baja al 15 %, Summon Hawk hace un 25 % menos, Volley pasa a 30 s de reutilización y Strider Kick comparte tiempo con Aimed Shot y Multi-Shot. Anunciado para el lunes 7 dic: subidas a los pícaros (venenos, Eviscerate, Rupture, Mutilate, Aggression, Hemorrhage), Sombras y chamanes Elemental/Mejora; paladín mixto (menos daño de Seal of Fury, Judgement of Fury y Holy Shield; más amenaza y más cura con Holy Shock) y oso más duro pero con menos amenaza. Ninguna guía ha cambiado todavía sus builds: los repartos de talentos siguen igual, pero el ranking de daño puede moverse. Del 3 dic siguen pendientes Reprensión y Relentless Strikes. El 9 dic abren las bandas.",
     "afecta": [
-      "paladin",
+      "cazador",
       "picaro",
-      "brujo"
+      "paladin",
+      "druida",
+      "sacerdote",
+      "chaman"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-07",
+      "clase": "Pícaro",
+      "cambio": "Anunciado para el 7 dic: Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture +18 %. Mutilate pasa al 100 % de daño de arma (antes 90 %) y +50 % contra objetivos envenenados (antes 20 %). Aggression sube a 10/20/30 %. Hemorrhage pasa a 145 % (210 % con daga) y sube Rupture y Garrote un 40 % (antes 15 %). Boot Knife abarata 10 de energía el siguiente remate y Death Mark guarda un 50 % más de daño.",
+      "impacto": "Subida para las tres ramas; Sutileza de sangrados (Hemorrhage) y Asesinato con venenos son las que más ganan. Las builds no cambian de momento.",
+      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "clase": "Paladín",
+      "cambio": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza (antes 33 %) e Improved Righteous Fury reduce el daño 4/8/12 % (antes 3/6/9 %). Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos; Seal of Fury convierte en absorción el 100 % del daño (antes 50 %). Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "impacto": "Protección tanquea mejor pero pega menos; Sagrado cura más. Reprensión no cambia directamente.",
+      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "clase": "Druida",
+      "cambio": "Anunciado para el 7 dic: Natural Reaction da 2-10 % de esquiva (antes 1-5 %), Thick Hide 1/2/3 de armadura por nivel (antes 0,66/1,33/2) y Lacerate 20 % de daño de arma por acumulación (antes 10 %). Bajan los multiplicadores de amenaza de Maul (1,2), Lacerate (1,5 y 2,3 el sangrado) y Primal Bite (2,1).",
+      "impacto": "El oso aguanta más y pega más con Lacerate, pero genera bastante menos amenaza: cuidado al abrir en mazmorras.",
+      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "clase": "Sacerdote",
+      "cambio": "Anunciado para el 7 dic: Shadow Weaving da un 3 % de daño de Sombras por acumulación (antes 2 %) e Improved Mind Flay sube el daño de cada tick siguiente un 18/25 % (antes 10/20 %).",
+      "impacto": "Pequeña subida de daño para Sombras; la build no cambia.",
+      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "clase": "Chamán",
+      "cambio": "Anunciado para el 7 dic: Call of Thunder (Elemental) abarata un 50 % el maná de Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min. Maelstrom Weapon (Mejora) da 1-9 % de golpe con hechizos y sube el daño de Lightning Bolt un 3-15 % por acumulación.",
+      "impacto": "Elemental gana mucho aguante de maná; Mejora saca más de Maelstrom Weapon. Las builds no cambian.",
+      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "clase": "Cazador",
+      "cambio": "Nerf a todas las ramas: Arcane Shot hace un 30 % menos en todos los rangos; Hunter's Mark da 90 de poder de ataque a distancia en el rango máximo (antes 143) y Trueshot Aura 90 (antes 100); Lone Wolf sube el daño sin mascota un 15 % (antes 20 %); Summon Hawk hace un 25 % menos; Volley tiene 30 s de reutilización; Strider Kick comparte reutilización con Aimed Shot y Multi-Shot.",
+      "impacto": "Menos ráfaga en PvP (es lo que busca Blizzard) y menos daño en general; Puntería sin mascota es la que más pierde. Las builds siguen siendo las mismas mientras las guías no digan otra cosa.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+    },
+    {
+      "fecha": "2026-12-04",
+      "clase": "Todas (mazmorras)",
+      "cambio": "En Blackmaw Hold, la purga de Elder Bloodmane ya no quita beneficios a los jugadores.",
+      "impacto": "Los buffs aguantan en esa pelea.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+    },
     {
       "fecha": "2026-12-03",
       "clase": "Paladín",

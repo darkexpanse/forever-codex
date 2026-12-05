@@ -362,7 +362,8 @@
       "puntos": "31 / 20 / 0",
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
       "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost",
+      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
     },
     {
       "spec": "Protección",
@@ -370,7 +371,8 @@
       "puntos": "0 / 44 / 7",
       "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
       "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia.",
-      "fuente": "Rankedboost · Metammo casi igual: 0/43/8"
+      "fuente": "Rankedboost · Metammo casi igual: 0/43/8",
+      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño)."
     },
     {
       "spec": "Reprensión",
@@ -390,14 +392,16 @@
         "puntos": "24 / 27 / 0",
         "clave": "Stoicism 2/2, Holy Shock, Illumination 5/5, Spiritual Focus 5/5, Improved Hammer of Justice 3/3, Divine Precision 2/2",
         "por_que": "Seguir curando bajo presión: silencios y stuns más cortos sobre ti, lanzamientos protegidos, y el stun y Blessing of Protection vuelven antes.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
       },
       {
         "nombre": "Sagrado (Kargoz)",
         "puntos": "Sagrado",
         "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
         "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct)",
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
       },
       {
         "nombre": "Reprensión PvP (Skill Capped)",
@@ -418,7 +422,8 @@
         "puntos": "24 / 27 / 0",
         "clave": "La build Sagrado PvP",
         "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
-        "fuente": "Rankedboost · Leprestore"
+        "fuente": "Rankedboost · Leprestore",
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
       }
     ],
     "consejos": [
