@@ -1,5 +1,786 @@
 {
  "combate": "Un objetivo, jefe de nivel 63, 180 s ± 5, con los consumibles, bufos y perjuicios de banda del preset de wowsims. Equipo: el conjunto previo a banda de cada preset.",
+ "conocidas": {
+  "brujo": [
+   "Aftermath",
+   "Amplify Curse",
+   "Bane Of Doom Effect",
+   "Bane of Agony",
+   "Bane of Doom",
+   "Bane of Havoc",
+   "Banish",
+   "Blood Pact",
+   "Burning Shadow",
+   "Conflagrate",
+   "Consume Shadows",
+   "Corruption",
+   "Create Firestone",
+   "Create Healthstone",
+   "Create Soulstone",
+   "Create Spellstone",
+   "Curse Of Idiocy",
+   "Curse Of Recklessness",
+   "Curse Of The Elements",
+   "Curse Of Tongues",
+   "Curse Of Weakness",
+   "Curse of Exhaustion",
+   "Curse of Recklessness",
+   "Curse of Weakness",
+   "Curse of the Elements",
+   "Death Coil",
+   "Decimation",
+   "Demon Armor",
+   "Demon Skin",
+   "Demonic Brand",
+   "Demonic Sacrifice",
+   "Detect Invisibility",
+   "Devour Magic",
+   "Drain Life",
+   "Drain Mana",
+   "Drain Soul",
+   "Explorer Imp",
+   "Eye Of Kilrogg",
+   "Fear",
+   "Fel Domination",
+   "Fel Energy",
+   "Fel Stamina",
+   "Fire Shield",
+   "Firebolt",
+   "Flame",
+   "Health Funnel",
+   "Hellfire",
+   "Hellfire Effect",
+   "Howl Of Terror",
+   "Immolate",
+   "Improved Curse Of Exhaustion",
+   "Improved Curse Of Weakness",
+   "Improved Curse of Weakness",
+   "Improved Firebolt",
+   "Improved Firestone",
+   "Improved Healthstone",
+   "Improved Immolate",
+   "Improved Lash Of Pain",
+   "Improved Life Tap",
+   "Improved Shadow Bolt",
+   "Improved Spellstone",
+   "Improved Subjugate Demon",
+   "Incinerate",
+   "Inferno",
+   "Lash Of Pain",
+   "Lesser Invisibility",
+   "Life Tap",
+   "Paranoia",
+   "Phase Shift",
+   "Portal Of Summoning",
+   "Pyroclasm",
+   "Rain of Fire",
+   "Ritual Of Doom",
+   "Ritual Of Summoning",
+   "Sacrifice",
+   "Searing Pain",
+   "Seduction",
+   "Sense Demons",
+   "Shadow",
+   "Shadow Bolt",
+   "Shadow Trance",
+   "Shadow Ward",
+   "Shadowburn",
+   "Siphon Life",
+   "Soothing Kiss",
+   "Soul Fire",
+   "Soul Harvest",
+   "Soul Link",
+   "Spell Lock",
+   "Subjugate Demon",
+   "Suffering",
+   "Summon Felhunter",
+   "Summon Imp",
+   "Summon Incubus",
+   "Summon Succubus",
+   "Summon Voidwalker",
+   "Tainted Blood",
+   "Torment",
+   "Touch of Fire",
+   "Unending Breath",
+   "Unholy Power",
+   "Warlock Pet Scaling",
+   "Wrack"
+  ],
+  "cazador": [
+   "Aimed Shot",
+   "Arcane Resistance",
+   "Arcane Shot",
+   "Aspect Of The Beast",
+   "Aspect Of The Falcon",
+   "Aspect Of The Hawk",
+   "Aspect Of The Monkey",
+   "Aspect Of The Pack",
+   "Aspect Of The Viper",
+   "Aspect Of The Wild",
+   "Aspect of the Beast",
+   "Aspect of the Cheetah",
+   "Aspect of the Hawk",
+   "Auto Shot",
+   "Beast Lore",
+   "Beast Training",
+   "Bestial Swiftness",
+   "Bestial Wrath",
+   "Bite",
+   "Black Arrow",
+   "Call Pet",
+   "Charge",
+   "Claw",
+   "Cobra Reflexes",
+   "Concussive Shot",
+   "Counterattack",
+   "Cower",
+   "Dash",
+   "Dazed",
+   "Defensive State",
+   "Defensive State2",
+   "Defensive State2Triggered",
+   "Demoralizing Screech",
+   "Deterrence",
+   "Disengage",
+   "Dismember",
+   "Dismiss Pet",
+   "Distracting Shot",
+   "Dive",
+   "Dust Cloud",
+   "Eagle Eye",
+   "Enchanted Flare",
+   "Explosive Trap",
+   "Expose Prey",
+   "Eyes Of The Beast",
+   "Faster Attack I",
+   "Faster Attack II",
+   "Faster Attack III",
+   "Faster Attack IV",
+   "Faster Attack V",
+   "Faster Attack VI",
+   "Faster Attack VII",
+   "Feed Pet",
+   "Feign Death",
+   "Fire Resistance",
+   "Flare",
+   "Freezing Trap",
+   "Frenzy",
+   "Frost Resistance",
+   "Frost Trap",
+   "Furious Howl",
+   "Great Stamina",
+   "Growl",
+   "Harass",
+   "Heart Of The Lion",
+   "Humanoid Slaying",
+   "Hunter's Mark",
+   "Hunters Mark",
+   "Immolation Trap",
+   "Improved Concussive Shot",
+   "Improved Eyes Of The Beast",
+   "Improved Feign Death",
+   "Improved Mend Pet",
+   "Improved Wing Clip",
+   "Intimidation",
+   "Lacerate",
+   "Lacerating Strikes",
+   "Lava Breath",
+   "Lightning Breath",
+   "Melee Specialization",
+   "Mend Pet",
+   "Mine",
+   "Mongoose Bite",
+   "Multi-Shot",
+   "Natural Armor",
+   "Nature Resistance",
+   "Pet Aggression",
+   "Pet Hardiness",
+   "Pet Recovery",
+   "Pet Resistance",
+   "Pinch",
+   "Prowl",
+   "Quick Shots",
+   "Quick Strikes",
+   "Rapid Fire",
+   "Rapid Killing",
+   "Rapid Recuperation",
+   "Raptor Strike",
+   "Resourcefulness",
+   "Revive Pet",
+   "Savage Rend",
+   "Scare Beast",
+   "Scatter Shot",
+   "Scorpid Poison",
+   "Scorpid Sting",
+   "Serpent Sting",
+   "Shadow Resistance",
+   "Shell Shield",
+   "Slower Attack II",
+   "Slower Attack III",
+   "Sniper Shot",
+   "Strider Kick",
+   "Summon Hawk",
+   "Swipe",
+   "Tame Beast",
+   "Tendon Rip",
+   "Thunderstomp",
+   "Track Beasts",
+   "Track Demons",
+   "Track Dragonkin",
+   "Track Elementals",
+   "Track Giants",
+   "Track Hidden",
+   "Track Humanoids",
+   "Track Undead",
+   "Tranquilizing Shot",
+   "Tricksters Dance",
+   "Trueshot Aura",
+   "Viper Sting",
+   "Volley",
+   "Web",
+   "Wing Clip"
+  ],
+  "chaman": [
+   "Ancestral Fortitude",
+   "Ancestral Spirit",
+   "Astral Recall",
+   "Call Of The Ancestors",
+   "Call Of The Elements",
+   "Call Of The Spirits",
+   "Call of Thunder",
+   "Chain Heal",
+   "Chain Lightning",
+   "Clearcasting",
+   "Cure Disease",
+   "Cure Poison",
+   "Disease Cleansing Totem",
+   "Earth Shock",
+   "Earthbind Totem",
+   "Earthbound",
+   "Elemental Devastation",
+   "Elemental Focus",
+   "Enhancing Totems",
+   "Far Sight",
+   "Fire Nova",
+   "Fire Resistance Totem",
+   "Flame Shock",
+   "Flametongue Totem",
+   "Flametongue Weapon",
+   "Flurry",
+   "Frost Resistance",
+   "Frost Resistance Totem",
+   "Frost Shock",
+   "Frostbrand Weapon",
+   "Ghost Wolf",
+   "Grace Of Air Totem",
+   "Grace of Air",
+   "Grace of Air Totem",
+   "Grounding Totem",
+   "Healing Stream Totem",
+   "Healing Wave",
+   "Improved Stormstrike",
+   "Improved Weapon Totems",
+   "Lesser Healing Wave",
+   "Lightning Bolt",
+   "Lightning Mastery",
+   "Lightning Shield",
+   "Maelstrom Weapon",
+   "Magma Totem",
+   "Mana Spring",
+   "Mana Spring Totem",
+   "Mana Tide",
+   "Mana Tide Totem",
+   "Nature Resistance Totem",
+   "Nature's Swiftness",
+   "Natures Guidance",
+   "Poison Cleansing Totem",
+   "Purge",
+   "Rage of the Farseer",
+   "Reincarnation",
+   "Riptide",
+   "Rockbiter Weapon",
+   "Searing Totem",
+   "Sentry Totem",
+   "Shield Specialization",
+   "Spirit Weapons",
+   "Stoneclaw Totem",
+   "Stoneskin Totem",
+   "Stormstrike",
+   "Strength Of Earth Totem",
+   "Strength of Earth",
+   "Strength of Earth Totem",
+   "Totemic Call",
+   "Totemic Recall",
+   "Tremor Totem",
+   "Two Handed Axes And Maces",
+   "Water Breathing",
+   "Water Shield",
+   "Water Walking",
+   "Weapon Mastery",
+   "Windfury Totem",
+   "Windfury Weapon",
+   "Windwall Totem"
+  ],
+  "druida": [
+   "Abolish Poison",
+   "Aquatic Form",
+   "Barkskin",
+   "Bash",
+   "Bear Form",
+   "Blood Frenzy",
+   "Cat Form",
+   "Challenging Roar",
+   "Claw",
+   "Clearcasting",
+   "Cower",
+   "Cure Poison",
+   "Dash",
+   "Deeper Wilds",
+   "Demoralizing Roar",
+   "Dire Bear Form",
+   "Eclipse",
+   "Enrage",
+   "Entangling Roots",
+   "Faerie Fire",
+   "Feral Aggression",
+   "Feral Charge",
+   "Ferocious Bite",
+   "Frenzied Regeneration",
+   "Furor",
+   "Gift Of The Wild",
+   "Growl",
+   "Healing Touch",
+   "Hibernate",
+   "Hurricane",
+   "Improved Enrage",
+   "Improved Mark Of The Wild",
+   "Improved Mark of the Wild",
+   "Improved Starfire",
+   "Improved Thorns",
+   "Innervate",
+   "Insect Swarm",
+   "Lacerate",
+   "Leader of the Pack",
+   "Mark Of The Wild",
+   "Mark of the Wild",
+   "Maul",
+   "Moonfire",
+   "Moonkin Aura",
+   "Moonkin Form",
+   "Natural Reaction",
+   "Natural Weapons",
+   "Nature's Grace",
+   "Nature's Swiftness",
+   "Natures Grasp",
+   "Omen Of Clarity",
+   "Overgrowth",
+   "Pounce",
+   "Pounce Bleed",
+   "Primal Bite",
+   "Prowl",
+   "Rake",
+   "Ravage",
+   "Rebirth",
+   "Regrowth",
+   "Rejuvenation",
+   "Remove Curse",
+   "Revive",
+   "Rip",
+   "Shred",
+   "Soothe Animal",
+   "Starfire",
+   "Swiftmend",
+   "Swipe",
+   "Teleport Moonglade",
+   "Thorns",
+   "Track Humanoids",
+   "Tranquility",
+   "Travel Form",
+   "Wild Growth",
+   "Wrath"
+  ],
+  "guerrero": [
+   "Anger Management",
+   "Battle Shout",
+   "Battle Stance",
+   "Battle Stance Passive",
+   "Berserker Rage",
+   "Berserker Stance",
+   "Blood Craze",
+   "Bloodrage",
+   "Bloodthirst",
+   "Challenging Shout",
+   "Charge",
+   "Charge Rage Bonus Effect",
+   "Cleave",
+   "Concussion Blow",
+   "Death Wish",
+   "Deep Wound",
+   "Deep Wounds",
+   "Defensive Stance",
+   "Defensive State",
+   "Defiance",
+   "Demoralizing Shout",
+   "Disarm",
+   "Enrage",
+   "Execute",
+   "Flurry",
+   "Gore Drinker",
+   "Hamstring",
+   "Heroic Strike",
+   "Improved Battle Shout",
+   "Improved Challenging Shout",
+   "Improved Demoralizing Shout",
+   "Improved Hamstring",
+   "Improved Intimidating Shout",
+   "Improved Overpower",
+   "Improved Pummel",
+   "Improved Shield Bash",
+   "Improved Shield Block",
+   "Improved Tactical Mastery",
+   "Improved Taunt",
+   "Intercept",
+   "Intercept Stun",
+   "Intimidating Shout",
+   "Last Stand",
+   "Lingering Rage",
+   "Master Of Defense",
+   "Mocking Blow",
+   "Mortal Strike",
+   "Offensive State",
+   "Overpower",
+   "Piercing Howl",
+   "Pummel",
+   "Reckless Swings",
+   "Recklessness",
+   "Rend",
+   "Retaliation",
+   "Revenge",
+   "Shield Bash",
+   "Shield Block",
+   "Shield Slam",
+   "Shield Specialization",
+   "Shield Wall",
+   "Slam",
+   "Spearing Strike",
+   "Sunder Armor",
+   "Sweeping Strikes",
+   "Tactical Mastery",
+   "Taunt",
+   "Thunder Clap",
+   "Unbridled Wrath",
+   "Victorious",
+   "Victorious State",
+   "Victory Rush",
+   "Whirlwind"
+  ],
+  "mago": [
+   "Amplify Magic",
+   "Arcane Blast",
+   "Arcane Brilliance",
+   "Arcane Explosion",
+   "Arcane Intellect",
+   "Arcane Missile",
+   "Arcane Missiles",
+   "Arcane Power",
+   "Arcane Wrath",
+   "Blast Wave",
+   "Blink",
+   "Blizzard",
+   "Chilled",
+   "Clearcasting",
+   "Cold Snap",
+   "Combustion",
+   "Cone of Cold",
+   "Conjure Food",
+   "Conjure Mana Agate",
+   "Conjure Mana Citrine",
+   "Conjure Mana Jade",
+   "Conjure Mana Ruby",
+   "Conjure Water",
+   "Counterspell",
+   "Dampen Magic",
+   "Evocation",
+   "Expanded Intellect",
+   "Felfire",
+   "Fingers of Frost",
+   "Fire Blast",
+   "Fire Vulnerability",
+   "Fire Ward",
+   "Fireball",
+   "Flamestrike",
+   "Frigid Power",
+   "Frost Armor",
+   "Frost Nova",
+   "Frost Ward",
+   "Frost Warding",
+   "Frostbite",
+   "Frostbolt",
+   "Frostfire Bolt",
+   "Heating Up",
+   "Ice Armor",
+   "Ice Barrier",
+   "Ice Block",
+   "Ice Lance",
+   "Ignite",
+   "Impact",
+   "Mage Armor",
+   "Mana Shield",
+   "Missile Barrage",
+   "Polymorph",
+   "Polymorph Cow",
+   "Portal Darnassus",
+   "Portal Ironforge",
+   "Portal Orgrimmar",
+   "Portal Stormwind",
+   "Portal Thunder Bluff",
+   "Portal Undercity",
+   "Presence of Mind",
+   "Pyroblast",
+   "Remove Lesser Curse",
+   "Scorch",
+   "Slow Fall",
+   "Teleport Dalaran",
+   "Teleport Darnassus",
+   "Teleport Ironforge",
+   "Teleport Orgrimmar",
+   "Teleport Stormwind",
+   "Teleport Thunder Bluff",
+   "Teleport Undercity",
+   "Winters Chill"
+  ],
+  "paladin": [
+   "Blessing Of Freedom",
+   "Blessing Of Kings",
+   "Blessing Of Might",
+   "Blessing Of Protection",
+   "Blessing Of Sacrifice",
+   "Blessing Of Wisdom",
+   "Cleanse",
+   "Concentration Aura",
+   "Consecrated Ground",
+   "Consecration",
+   "Devotion Aura",
+   "Divine Favor",
+   "Divine Intervention",
+   "Divine Protection",
+   "Divine Shield",
+   "Echo of Fury",
+   "Enhanced Blessings",
+   "Exorcism",
+   "Exorcist",
+   "Fire Resistance Aura",
+   "Flash of Light",
+   "Forbearance",
+   "Frost Resistance Aura",
+   "Greater Blessing of Kings",
+   "Greater Blessing of Might",
+   "Greater Blessing of Wisdom",
+   "Hammer Of Justice",
+   "Hammer Of The Righteous",
+   "Hammer of Wrath",
+   "Holy Light",
+   "Holy Shield",
+   "Holy Shock",
+   "Holy Strike",
+   "Holy Wrath",
+   "Illumination",
+   "Improved Blessing Of Might",
+   "Improved Blessing Of Wisdom",
+   "Improved Blessing of Might",
+   "Improved Blessing of Wisdom",
+   "Improved Flash Of Light",
+   "Improved Retribution Aura",
+   "Improved Seal Of Fury",
+   "Improved Seal Of The Crusader",
+   "Improved Seal of the Crusader",
+   "Infusion of Light",
+   "Iron Creed",
+   "Judgement",
+   "Judgement Of Light",
+   "Judgement Of Wisdom",
+   "Judgement of Command",
+   "Judgement of Fury",
+   "Judgement of Justice",
+   "Judgement of Light",
+   "Judgement of Righteousness",
+   "Judgement of Wisdom",
+   "Judgement of the Crusader",
+   "Lasting Judgement",
+   "Lay on Hands",
+   "Light's Vigil",
+   "Oath of Light",
+   "Purify",
+   "Reckoning",
+   "Redemption",
+   "Redoubt",
+   "Repentance",
+   "Retribution Aura",
+   "Righteous Fury",
+   "Sanctified Judgement",
+   "Seal Of Command",
+   "Seal Of Justice",
+   "Seal of Command",
+   "Seal of Fury",
+   "Seal of Justice",
+   "Seal of Light",
+   "Seal of Righteousness",
+   "Seal of Wisdom",
+   "Seal of the Crusader",
+   "Sense Undead",
+   "Shadow Resistance Aura",
+   "Shield Specialization",
+   "Shieldsworn",
+   "Swift Judgement",
+   "Templar's Bulwark",
+   "Turn Undead",
+   "Vengeance",
+   "Vindication",
+   "Voice Of Truth"
+  ],
+  "picaro": [
+   "Adrenaline Rush",
+   "Ambush",
+   "Atrophic Poison",
+   "Backstab",
+   "Blade Flurry",
+   "Blind",
+   "Boot Knife",
+   "Cheap Shot",
+   "Cold Blood",
+   "Crippling Poison",
+   "Deadly Poison",
+   "Death Mark",
+   "Defensive State",
+   "Disarm Trap",
+   "Distract",
+   "Evasion",
+   "Eviscerate",
+   "Expose Armor",
+   "Feint",
+   "Fist Weapon Specialization",
+   "Flawless Execution",
+   "Garrote",
+   "Ghostly Strike",
+   "Gouge",
+   "Hemorrhage",
+   "Improved Expose Armor",
+   "Improved Kick",
+   "Improved Sap",
+   "Improved Sprint",
+   "Initiative",
+   "Instant Poison",
+   "Kick",
+   "Kidney Shot",
+   "Mind Numbing Poison",
+   "Mutilate",
+   "Numbing Poison",
+   "Occult Poison",
+   "Pick Pocket",
+   "Premeditation",
+   "Preparation",
+   "Puncturing Wounds",
+   "Quick Getaway",
+   "Redirect",
+   "Relentless Strikes",
+   "Remorseless",
+   "Riposte",
+   "Rogue Passive",
+   "Rupture",
+   "Ruthlessness",
+   "Sap",
+   "Sebacious Poison",
+   "Setup",
+   "Shank",
+   "Sinister Strike",
+   "Slice And Dice",
+   "Slice and Dice",
+   "Sprint",
+   "Stealth",
+   "Vanish",
+   "Venom",
+   "Wound Poison"
+  ],
+  "sacerdote": [
+   "Abolish Disease",
+   "Blackout",
+   "Blessed Recovery",
+   "Chastise",
+   "Confounding Flash",
+   "Contingency Plan",
+   "Cure Disease",
+   "Dark Inspiration",
+   "Dark Sacrifice",
+   "Desperate Prayer",
+   "Devouring Plague",
+   "Dispel Magic",
+   "Divine Aegis",
+   "Divine Grace",
+   "Divine Spirit",
+   "Elune's Grace",
+   "Fade",
+   "Fear Ward",
+   "Feedback",
+   "Flash Heal",
+   "Focused Casting",
+   "Force Of Will",
+   "Greater Heal",
+   "Heal",
+   "Hex of Weakness",
+   "Holy Fire",
+   "Holy Nova",
+   "Holy Purpose",
+   "Improved Power Word Fortitude",
+   "Improved Power Word: Fortitude",
+   "Improved Power Word: Shield",
+   "Increased Fortitude",
+   "Inner Fire",
+   "Inner Focus",
+   "Inspiration",
+   "Lesser Heal",
+   "Levitate",
+   "Lightwell",
+   "Mana Burn",
+   "Mind Blast",
+   "Mind Control",
+   "Mind Flay",
+   "Mind Soothe",
+   "Mind Vision",
+   "Penance",
+   "Power Infusion",
+   "Power Word Fortitude",
+   "Power Word: Fortitude",
+   "Power Word: Shield",
+   "Prayer Of Fortitude",
+   "Prayer Of Mending",
+   "Prayer of Fortitude",
+   "Prayer of Healing",
+   "Prayer of Mending",
+   "Prayer of Shadow Protection",
+   "Prayer of Spirit",
+   "Psychic Scream",
+   "Renew",
+   "Resurrection",
+   "Shackle Undead",
+   "Shadow Protection",
+   "Shadow Weaving",
+   "Shadow Word: Death",
+   "Shadow Word: Pain",
+   "Shadowfiend",
+   "Shadowform",
+   "Shadowguard",
+   "Silence",
+   "Smite",
+   "Spirit Of Redemption",
+   "Spirit Tap",
+   "Spirit of Redemption",
+   "Starshards",
+   "Touch Of Weakness",
+   "Touch of Weakness",
+   "Vampiric Embrace",
+   "Weakened Soul"
+  ]
+ },
  "especs": {
   "brujo/afliccion": {
    "builds": [
@@ -21,7 +802,92 @@
      ],
      "preset": [
       "warlock/dps/builds/aff_wrack.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Burning Shadow",
+        "pct": 100
+       },
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Shadow Trance",
+        "pct": 17
+       }
+      ],
+      "escenario": "aff_wrack",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Wrack",
+        "pct": 36.1,
+        "pm": 8.9
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 25.8,
+        "pm": 2.6
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 23.1,
+        "pm": 3.7
+       },
+       {
+        "clase": true,
+        "n": "Siphon Life",
+        "pct": 7.7,
+        "pm": 2.2
+       },
+       {
+        "clase": true,
+        "n": "Shadow Bolt",
+        "pct": 6.1,
+        "pm": 2.7
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.4
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Blood Fury",
+       "Corruption",
+       "Curse of the Elements",
+       "Death Coil",
+       "Life Tap",
+       "Shadow Bolt",
+       "Siphon Life",
+       "Wrack"
+      ]
+     }
     },
     {
      "codigo": "2550002013520105--0550205003",
@@ -39,7 +905,92 @@
      "guia": [],
      "preset": [
       "warlock/dps/builds/sm_ruin.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       }
+      ],
+      "escenario": "sm_ruin",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Shadow Bolt",
+        "pct": 48.9,
+        "pm": 15.6
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 13.5,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 11.2,
+        "pm": 0.8
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 8.9,
+        "pm": 3.5
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 4.7,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Siphon Life",
+        "pct": 4.3,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 1.0,
+        "pm": 5.1
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.8
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.4
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Corruption",
+       "Curse of the Elements",
+       "Immolate",
+       "Lash Of Pain",
+       "Life Tap",
+       "Shadow Bolt",
+       "Siphon Life"
+      ]
+     }
     },
     {
      "codigo": "2550001013520105--0550205103",
@@ -57,7 +1008,92 @@
      "guia": [
       "war2"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       }
+      ],
+      "escenario": "sm_ruin",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Shadow Bolt",
+        "pct": 49.0,
+        "pm": 15.6
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 13.6,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 11.2,
+        "pm": 0.8
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 8.9,
+        "pm": 3.5
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 4.5,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Siphon Life",
+        "pct": 4.3,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 1.0,
+        "pm": 5.1
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.4
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.8
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Corruption",
+       "Curse of the Elements",
+       "Immolate",
+       "Lash Of Pain",
+       "Life Tap",
+       "Shadow Bolt",
+       "Siphon Life"
+      ]
+     }
     }
    ],
    "cambios_probados": 44,
@@ -267,7 +1303,96 @@
      ],
      "preset": [
       "warlock/dps/builds/demo_shadow_brand.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Burning Shadow",
+        "pct": 100
+       },
+       {
+        "n": "Soul Link",
+        "pct": 100
+       },
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Decimation",
+        "pct": 34
+       }
+      ],
+      "escenario": "demo_sombra",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Shadow Bolt",
+        "pct": 50.0,
+        "pm": 15.5
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 10.2,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 10.1,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Searing Pain",
+        "pct": 7.5,
+        "pm": 6.3
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 3.4,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 1.8,
+        "pm": 5.1
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.3
+       }
+      ],
+      "usadas": [
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Corruption",
+       "Curse of the Elements",
+       "Lash Of Pain",
+       "Life Tap",
+       "Searing Pain",
+       "Shadow Bolt"
+      ]
+     }
     },
     {
      "codigo": "011-0305003201220301351-0050055003",
@@ -288,7 +1413,108 @@
      ],
      "preset": [
       "warlock/dps/builds/demo_fire_brand.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Touch of Fire",
+        "pct": 100
+       },
+       {
+        "n": "Soul Link",
+        "pct": 100
+       },
+       {
+        "n": "Blood Pact",
+        "pct": 100
+       },
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Decimation",
+        "pct": 34
+       }
+      ],
+      "escenario": "demo_fuego",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Searing Pain",
+        "pct": 39.0,
+        "pm": 25.2
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 13.2,
+        "pm": 3.7
+       },
+       {
+        "clase": true,
+        "mascota": "Imp",
+        "n": "Firebolt",
+        "pct": 11.9,
+        "pm": 30.0
+       },
+       {
+        "clase": true,
+        "n": "Soul Fire",
+        "pct": 8.0,
+        "pm": 2.3
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 7.7,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 7.3,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 2.6,
+        "pm": 0.8
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 3.0
+       }
+      ],
+      "usadas": [
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Corruption",
+       "Curse of the Elements",
+       "Death Coil",
+       "Firebolt",
+       "Immolate",
+       "Life Tap",
+       "Searing Pain",
+       "Soul Fire"
+      ]
+     }
     }
    ],
    "cambios_probados": 35,
@@ -502,7 +1728,121 @@
      "guia": [],
      "preset": [
       "warlock/dps/builds/destro.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Shadow",
+        "pct": 95
+       },
+       {
+        "n": "Flame",
+        "pct": 91
+       }
+      ],
+      "escenario": "destro",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Incinerate",
+        "pct": 35.5,
+        "pm": 13.1
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 13.3,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 11.2,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Conflagrate",
+        "pct": 10.8,
+        "pm": 5.2
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 9.1,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Shadowburn",
+        "pct": 6.4,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 4.5,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Soul Fire",
+        "pct": 0.9,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 0.9,
+        "pm": 5.1
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Conflagrate",
+       "Corruption",
+       "Curse of the Elements",
+       "Immolate",
+       "Incinerate",
+       "Lash Of Pain",
+       "Life Tap",
+       "Searing Pain",
+       "Shadowburn",
+       "Soul Fire"
+      ]
+     }
     },
     {
      "codigo": "2530000013-0004-0050355103101351",
@@ -520,7 +1860,121 @@
      "guia": [
       "war15"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Shadow",
+        "pct": 95
+       },
+       {
+        "n": "Flame",
+        "pct": 91
+       }
+      ],
+      "escenario": "destro",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Incinerate",
+        "pct": 36.1,
+        "pm": 13.3
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 13.3,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Conflagrate",
+        "pct": 10.8,
+        "pm": 5.2
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 10.3,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 9.2,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Shadowburn",
+        "pct": 6.4,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 4.2,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 1.0,
+        "pm": 5.1
+       },
+       {
+        "clase": true,
+        "n": "Soul Fire",
+        "pct": 0.9,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.6
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Conflagrate",
+       "Corruption",
+       "Curse of the Elements",
+       "Immolate",
+       "Incinerate",
+       "Lash Of Pain",
+       "Life Tap",
+       "Searing Pain",
+       "Shadowburn",
+       "Soul Fire"
+      ]
+     }
     },
     {
      "codigo": "2350000013-0004-0050355103101351",
@@ -538,7 +1992,121 @@
      "guia": [
       "war14"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Demon Armor",
+        "pct": 100
+       },
+       {
+        "n": "Shadow",
+        "pct": 94
+       },
+       {
+        "n": "Flame",
+        "pct": 89
+       }
+      ],
+      "escenario": "destro",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Incinerate",
+        "pct": 34.9,
+        "pm": 13.0
+       },
+       {
+        "clase": true,
+        "n": "Immolate",
+        "pct": 13.4,
+        "pm": 4.1
+       },
+       {
+        "clase": true,
+        "n": "Corruption",
+        "pct": 11.4,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Conflagrate",
+        "pct": 10.8,
+        "pm": 5.2
+       },
+       {
+        "clase": true,
+        "n": "Bane of Doom",
+        "pct": 9.1,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Shadowburn",
+        "pct": 6.3,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Bane of Agony",
+        "pct": 4.3,
+        "pm": 0.8
+       },
+       {
+        "clase": true,
+        "mascota": "Succubus",
+        "n": "Lash Of Pain",
+        "pct": 1.0,
+        "pm": 5.1
+       },
+       {
+        "clase": true,
+        "n": "Soul Fire",
+        "pct": 0.9,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Amplify Curse",
+       "Bane of Agony",
+       "Bane of Doom",
+       "Blood Fury",
+       "Conflagrate",
+       "Corruption",
+       "Curse of the Elements",
+       "Immolate",
+       "Incinerate",
+       "Lash Of Pain",
+       "Life Tap",
+       "Searing Pain",
+       "Shadowburn",
+       "Soul Fire"
+      ]
+     }
     }
    ],
    "cambios_probados": 43,
@@ -745,7 +2313,126 @@
      ],
      "preset": [
       "hunter/dps/builds/bm.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Track Dragonkin",
+        "pct": 100
+       },
+       {
+        "n": "Trueshot Aura",
+        "pct": 100
+       },
+       {
+        "n": "Aspect of the Hawk",
+        "pct": 100
+       },
+       {
+        "n": "Quick Shots",
+        "pct": 38
+       }
+      ],
+      "escenario": "bm",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Aimed Shot",
+        "pct": 14.0,
+        "pm": 7.5
+       },
+       {
+        "clase": true,
+        "n": "Serpent Sting",
+        "pct": 11.8,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "mascota": "Cat",
+        "n": "Claw",
+        "pct": 6.0,
+        "pm": 31.5
+       },
+       {
+        "clase": true,
+        "n": "Arcane Shot",
+        "pct": 3.3,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Summon Hawk",
+        "pct": 2.5,
+        "pm": 6.7
+       },
+       {
+        "clase": true,
+        "mascota": "Cat",
+        "n": "Bite",
+        "pct": 0.5,
+        "pm": 1.5
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Bestial Wrath",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "mascota": "Cat",
+        "n": "Dash",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Aimed Shot",
+       "Arcane Shot",
+       "Aspect of the Hawk",
+       "Bestial Wrath",
+       "Bite",
+       "Blood Fury",
+       "Claw",
+       "Dash",
+       "Hunter's Mark",
+       "Rapid Fire",
+       "Serpent Sting",
+       "Summon Hawk",
+       "Track Dragonkin"
+      ]
+     }
     }
    ],
    "cambios_probados": 34,
@@ -945,7 +2632,127 @@
      ],
      "preset": [
       "hunter/dps/builds/mm.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Track Dragonkin",
+        "pct": 100
+       },
+       {
+        "n": "Trueshot Aura",
+        "pct": 100
+       },
+       {
+        "n": "Aspect of the Hawk",
+        "pct": 100
+       },
+       {
+        "n": "Rapid Recuperation",
+        "pct": 93
+       },
+       {
+        "n": "Quick Shots",
+        "pct": 37
+       },
+       {
+        "n": "Sniper Shot",
+        "pct": 18
+       }
+      ],
+      "escenario": "mm",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Arcane Shot",
+        "pct": 14.2,
+        "pm": 12.3
+       },
+       {
+        "clase": true,
+        "n": "Aimed Shot",
+        "pct": 13.1,
+        "pm": 6.4
+       },
+       {
+        "clase": true,
+        "n": "Serpent Sting",
+        "pct": 12.6,
+        "pm": 3.9
+       },
+       {
+        "clase": true,
+        "n": "Sniper Shot",
+        "pct": 8.4,
+        "pm": 3.3
+       },
+       {
+        "clase": true,
+        "mascota": "Raptor",
+        "n": "Claw",
+        "pct": 3.8,
+        "pm": 27.0
+       },
+       {
+        "clase": true,
+        "mascota": "Raptor",
+        "n": "Bite",
+        "pct": 0.2,
+        "pm": 1.0
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "mascota": "Raptor",
+        "n": "Dash",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Aimed Shot",
+       "Arcane Shot",
+       "Aspect of the Hawk",
+       "Bite",
+       "Blood Fury",
+       "Claw",
+       "Dash",
+       "Hunter's Mark",
+       "Rapid Fire",
+       "Serpent Sting",
+       "Sniper Shot",
+       "Track Dragonkin"
+      ]
+     }
     }
    ],
    "cambios_probados": 36,
@@ -1134,7 +2941,138 @@
      ],
      "preset": [
       "hunter/dps/builds/sv_weave.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Track Dragonkin",
+        "pct": 100
+       },
+       {
+        "n": "Trueshot Aura",
+        "pct": 100
+       },
+       {
+        "n": "Aspect of the Hawk",
+        "pct": 100
+       },
+       {
+        "n": "Resourcefulness",
+        "pct": 97
+       },
+       {
+        "n": "Expose Prey",
+        "pct": 31
+       },
+       {
+        "n": "Raptor Strike",
+        "pct": 17
+       }
+      ],
+      "escenario": "sv_weave",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Serpent Sting",
+        "pct": 13.0,
+        "pm": 3.9
+       },
+       {
+        "clase": true,
+        "n": "Raptor Strike",
+        "pct": 12.8,
+        "pm": 7.6
+       },
+       {
+        "clase": true,
+        "n": "Arcane Shot",
+        "pct": 9.4,
+        "pm": 7.8
+       },
+       {
+        "clase": true,
+        "n": "Multi-Shot",
+        "pct": 9.1,
+        "pm": 6.9
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 6.7,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Mongoose Bite",
+        "pct": 6.4,
+        "pm": 4.5
+       },
+       {
+        "clase": true,
+        "n": "Immolation Trap",
+        "pct": 5.4,
+        "pm": 2.4
+       },
+       {
+        "clase": true,
+        "n": "Lacerating Strikes",
+        "pct": 1.8,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Wing Clip",
+        "pct": 0.9,
+        "pm": 7.9
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Arcane Shot",
+       "Aspect of the Hawk",
+       "Blood Fury",
+       "Hunter's Mark",
+       "Immolation Trap",
+       "Lacerating Strikes",
+       "Mongoose Bite",
+       "Multi-Shot",
+       "Rapid Fire",
+       "Raptor Strike",
+       "Serpent Sting",
+       "Track Dragonkin",
+       "Windfury Totem",
+       "Wing Clip"
+      ]
+     }
     },
     {
      "codigo": "53200005001-005005-5002302300500221",
@@ -1158,7 +3096,154 @@
      ],
      "preset": [
       "hunter/dps/builds/sv_melee.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Track Dragonkin",
+        "pct": 100
+       },
+       {
+        "n": "Aspect of the Beast",
+        "pct": 100
+       },
+       {
+        "n": "Quick Strikes",
+        "pct": 63
+       },
+       {
+        "n": "Expose Prey",
+        "pct": 34
+       },
+       {
+        "n": "Strider Kick",
+        "pct": 32
+       },
+       {
+        "n": "Raptor Strike",
+        "pct": 19
+       }
+      ],
+      "escenario": "sv_melee",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Raptor Strike",
+        "pct": 9.3,
+        "pm": 8.1
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 7.8,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Immolation Trap",
+        "pct": 7.1,
+        "pm": 3.3
+       },
+       {
+        "clase": true,
+        "n": "Serpent Sting",
+        "pct": 6.9,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Mongoose Bite",
+        "pct": 6.3,
+        "pm": 6.8
+       },
+       {
+        "clase": true,
+        "n": "Strider Kick",
+        "pct": 5.3,
+        "pm": 6.4
+       },
+       {
+        "clase": true,
+        "mascota": "Raptor",
+        "n": "Claw",
+        "pct": 3.9,
+        "pm": 25.0
+       },
+       {
+        "clase": true,
+        "n": "Summon Hawk",
+        "pct": 2.5,
+        "pm": 7.8
+       },
+       {
+        "clase": true,
+        "n": "Wing Clip",
+        "pct": 1.2,
+        "pm": 10.8
+       },
+       {
+        "clase": true,
+        "n": "Arcane Shot",
+        "pct": 0.4,
+        "pm": 0.4
+       },
+       {
+        "clase": true,
+        "mascota": "Raptor",
+        "n": "Bite",
+        "pct": 0.2,
+        "pm": 0.6
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Beast",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Shot",
+       "Aspect of the Beast",
+       "Bite",
+       "Blood Fury",
+       "Claw",
+       "Hunter's Mark",
+       "Immolation Trap",
+       "Mongoose Bite",
+       "Rapid Fire",
+       "Raptor Strike",
+       "Serpent Sting",
+       "Strider Kick",
+       "Summon Hawk",
+       "Track Dragonkin",
+       "Windfury Totem",
+       "Wing Clip"
+      ]
+     }
     },
     {
      "codigo": "3-00510503113-52225303000021004",
@@ -1176,13 +3261,102 @@
        0.4
       ]
      },
-     "escenario": "sv_weave",
+     "escenario": "sv",
      "guia": [
       "sv-dist"
      ],
      "preset": [
       "hunter/dps/builds/sv.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Track Dragonkin",
+        "pct": 100
+       },
+       {
+        "n": "Trueshot Aura",
+        "pct": 100
+       },
+       {
+        "n": "Aspect of the Hawk",
+        "pct": 100
+       },
+       {
+        "n": "Resourcefulness",
+        "pct": 90
+       },
+       {
+        "n": "Expose Prey",
+        "pct": 29
+       },
+       {
+        "n": "Quick Shots",
+        "pct": 24
+       }
+      ],
+      "escenario": "sv",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Aimed Shot",
+        "pct": 19.5,
+        "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Arcane Shot",
+        "pct": 17.3,
+        "pm": 11.4
+       },
+       {
+        "clase": true,
+        "n": "Serpent Sting",
+        "pct": 15.0,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Aimed Shot",
+       "Arcane Shot",
+       "Aspect of the Hawk",
+       "Blood Fury",
+       "Hunter's Mark",
+       "Rapid Fire",
+       "Serpent Sting",
+       "Track Dragonkin"
+      ]
+     }
     }
    ],
    "cambios_probados": 70,
@@ -1404,6 +3578,137 @@
       "utilidad": false
      }
     ],
+    "uso": {
+     "efectos": [
+      {
+       "n": "Track Dragonkin",
+       "pct": 100
+      },
+      {
+       "n": "Trueshot Aura",
+       "pct": 100
+      },
+      {
+       "n": "Aspect of the Hawk",
+       "pct": 100
+      },
+      {
+       "n": "Resourcefulness",
+       "pct": 97
+      },
+      {
+       "n": "Expose Prey",
+       "pct": 30
+      },
+      {
+       "n": "Raptor Strike",
+       "pct": 17
+      }
+     ],
+     "escenario": "sv_weave",
+     "habilidades": [
+      {
+       "clase": true,
+       "n": "Serpent Sting",
+       "pct": 12.8,
+       "pm": 3.9
+      },
+      {
+       "clase": true,
+       "n": "Raptor Strike",
+       "pct": 12.7,
+       "pm": 7.6
+      },
+      {
+       "clase": true,
+       "n": "Arcane Shot",
+       "pct": 9.2,
+       "pm": 7.8
+      },
+      {
+       "clase": true,
+       "n": "Multi-Shot",
+       "pct": 9.1,
+       "pm": 7.0
+      },
+      {
+       "clase": true,
+       "n": "Immolation Trap",
+       "pct": 6.7,
+       "pm": 2.9
+      },
+      {
+       "clase": false,
+       "n": "Windfury Totem",
+       "pct": 6.6,
+       "pm": 0.0
+      },
+      {
+       "clase": true,
+       "n": "Mongoose Bite",
+       "pct": 6.2,
+       "pm": 4.5
+      },
+      {
+       "clase": true,
+       "n": "Lacerating Strikes",
+       "pct": 1.7,
+       "pm": 0.0
+      },
+      {
+       "clase": true,
+       "n": "Wing Clip",
+       "pct": 0.9,
+       "pm": 7.4
+      },
+      {
+       "clase": true,
+       "n": "Aspect of the Hawk",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Track Dragonkin",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Hunter's Mark",
+       "pct": 0.0,
+       "pm": 0.7
+      },
+      {
+       "clase": false,
+       "n": "Blood Fury",
+       "pct": 0.0,
+       "pm": 0.7
+      },
+      {
+       "clase": true,
+       "n": "Rapid Fire",
+       "pct": 0.0,
+       "pm": 0.3
+      }
+     ],
+     "usadas": [
+      "Arcane Shot",
+      "Aspect of the Hawk",
+      "Blood Fury",
+      "Hunter's Mark",
+      "Immolation Trap",
+      "Lacerating Strikes",
+      "Mongoose Bite",
+      "Multi-Shot",
+      "Rapid Fire",
+      "Raptor Strike",
+      "Serpent Sting",
+      "Track Dragonkin",
+      "Windfury Totem",
+      "Wing Clip"
+     ]
+    },
     "z": 27.2
    }
   },
@@ -1424,7 +3729,96 @@
      ],
      "preset": [
       "shaman/elemental/defaults.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Windfury Totem",
+        "pct": 100
+       },
+       {
+        "n": "Strength of Earth",
+        "pct": 100
+       },
+       {
+        "n": "Mana Spring",
+        "pct": 100
+       },
+       {
+        "n": "Searing Totem",
+        "pct": 98
+       },
+       {
+        "n": "Lightning Mastery",
+        "pct": 17
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 11
+       }
+      ],
+      "escenario": "elemental",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Lightning Bolt",
+        "pct": 65.6,
+        "pm": 23.0
+       },
+       {
+        "clase": true,
+        "n": "Chain Lightning",
+        "pct": 19.4,
+        "pm": 6.3
+       },
+       {
+        "clase": true,
+        "n": "Flame Shock",
+        "pct": 10.6,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Searing Totem",
+        "pct": 3.9,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Windfury Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Strength of Earth Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Lightning Mastery",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Chain Lightning",
+       "Flame Shock",
+       "Lightning Bolt",
+       "Lightning Mastery",
+       "Mana Spring Totem",
+       "Searing Totem",
+       "Strength of Earth Totem",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "5500331013001351-04-053150001001",
@@ -1438,7 +3832,104 @@
      "guia": [],
      "preset": [
       "shaman (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Windfury Totem",
+        "pct": 100
+       },
+       {
+        "n": "Strength of Earth",
+        "pct": 100
+       },
+       {
+        "n": "Mana Spring",
+        "pct": 99
+       },
+       {
+        "n": "Searing Totem",
+        "pct": 98
+       },
+       {
+        "n": "Lightning Mastery",
+        "pct": 17
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 11
+       }
+      ],
+      "escenario": "elemental",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Lightning Bolt",
+        "pct": 65.5,
+        "pm": 23.0
+       },
+       {
+        "clase": true,
+        "n": "Chain Lightning",
+        "pct": 19.4,
+        "pm": 6.3
+       },
+       {
+        "clase": true,
+        "n": "Flame Shock",
+        "pct": 10.7,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Searing Totem",
+        "pct": 3.9,
+        "pm": 1.3
+       },
+       {
+        "clase": false,
+        "n": "Water Shield",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Windfury Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Strength of Earth Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.4
+       },
+       {
+        "clase": true,
+        "n": "Lightning Mastery",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Chain Lightning",
+       "Flame Shock",
+       "Lightning Bolt",
+       "Lightning Mastery",
+       "Mana Spring Totem",
+       "Mana Tide Totem",
+       "Searing Totem",
+       "Strength of Earth Totem",
+       "Water Shield",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 39,
@@ -1631,7 +4122,134 @@
      ],
      "preset": [
       "shaman/enhancement/builds/default.build.json"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Grace of Air",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Totem",
+        "pct": 100
+       },
+       {
+        "n": "Strength of Earth",
+        "pct": 100
+       },
+       {
+        "n": "Mana Spring",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Weapon",
+        "pct": 100
+       },
+       {
+        "n": "Improved Stormstrike",
+        "pct": 99
+       },
+       {
+        "n": "Magma Totem",
+        "pct": 99
+       },
+       {
+        "n": "Flurry",
+        "pct": 80
+       },
+       {
+        "n": "Maelstrom Weapon",
+        "pct": 80
+       },
+       {
+        "n": "Elemental Devastation",
+        "pct": 49
+       },
+       {
+        "n": "Rage of the Farseer",
+        "pct": 14
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 11
+       }
+      ],
+      "escenario": "mejora",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Earth Shock",
+        "pct": 13.7,
+        "pm": 7.9
+       },
+       {
+        "clase": true,
+        "n": "Lightning Bolt",
+        "pct": 13.3,
+        "pm": 4.6
+       },
+       {
+        "clase": true,
+        "n": "Flame Shock",
+        "pct": 7.1,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Fire Nova",
+        "pct": 6.9,
+        "pm": 7.9
+       },
+       {
+        "clase": true,
+        "n": "Stormstrike",
+        "pct": 6.9,
+        "pm": 7.2
+       },
+       {
+        "clase": true,
+        "n": "Windfury Totem",
+        "pct": 6.2,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Magma Totem",
+        "pct": 6.1,
+        "pm": 1.7
+       },
+       {
+        "clase": true,
+        "n": "Strength of Earth Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rage of the Farseer",
+        "pct": 0.0,
+        "pm": 0.5
+       }
+      ],
+      "usadas": [
+       "Earth Shock",
+       "Fire Nova",
+       "Flame Shock",
+       "Lightning Bolt",
+       "Magma Totem",
+       "Mana Spring Totem",
+       "Rage of the Farseer",
+       "Stormstrike",
+       "Strength of Earth Totem",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "053303102-053030310051212251",
@@ -1645,7 +4263,134 @@
      "guia": [
       "sha8"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Grace of Air",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Totem",
+        "pct": 100
+       },
+       {
+        "n": "Strength of Earth",
+        "pct": 100
+       },
+       {
+        "n": "Mana Spring",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Weapon",
+        "pct": 100
+       },
+       {
+        "n": "Improved Stormstrike",
+        "pct": 99
+       },
+       {
+        "n": "Magma Totem",
+        "pct": 99
+       },
+       {
+        "n": "Maelstrom Weapon",
+        "pct": 80
+       },
+       {
+        "n": "Flurry",
+        "pct": 79
+       },
+       {
+        "n": "Elemental Devastation",
+        "pct": 48
+       },
+       {
+        "n": "Rage of the Farseer",
+        "pct": 14
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 11
+       }
+      ],
+      "escenario": "mejora",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Earth Shock",
+        "pct": 13.7,
+        "pm": 7.8
+       },
+       {
+        "clase": true,
+        "n": "Lightning Bolt",
+        "pct": 13.1,
+        "pm": 4.4
+       },
+       {
+        "clase": true,
+        "n": "Flame Shock",
+        "pct": 7.3,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Fire Nova",
+        "pct": 6.9,
+        "pm": 7.9
+       },
+       {
+        "clase": true,
+        "n": "Stormstrike",
+        "pct": 6.9,
+        "pm": 7.2
+       },
+       {
+        "clase": true,
+        "n": "Magma Totem",
+        "pct": 6.1,
+        "pm": 1.7
+       },
+       {
+        "clase": true,
+        "n": "Windfury Totem",
+        "pct": 6.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Strength of Earth Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rage of the Farseer",
+        "pct": 0.0,
+        "pm": 0.5
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Earth Shock",
+       "Fire Nova",
+       "Flame Shock",
+       "Lightning Bolt",
+       "Magma Totem",
+       "Mana Spring Totem",
+       "Rage of the Farseer",
+       "Stormstrike",
+       "Strength of Earth Totem",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "053303102-05303031002121221-053",
@@ -1659,7 +4404,123 @@
      "guia": [
       "sha7"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Grace of Air",
+        "pct": 100
+       },
+       {
+        "n": "Magma Totem",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Totem",
+        "pct": 100
+       },
+       {
+        "n": "Strength of Earth",
+        "pct": 100
+       },
+       {
+        "n": "Mana Spring",
+        "pct": 100
+       },
+       {
+        "n": "Windfury Weapon",
+        "pct": 100
+       },
+       {
+        "n": "Improved Stormstrike",
+        "pct": 99
+       },
+       {
+        "n": "Flurry",
+        "pct": 82
+       },
+       {
+        "n": "Maelstrom Weapon",
+        "pct": 80
+       },
+       {
+        "n": "Elemental Devastation",
+        "pct": 43
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 11
+       }
+      ],
+      "escenario": "mejora",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Earth Shock",
+        "pct": 15.5,
+        "pm": 7.8
+       },
+       {
+        "clase": true,
+        "n": "Flame Shock",
+        "pct": 8.4,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Fire Nova",
+        "pct": 8.2,
+        "pm": 8.4
+       },
+       {
+        "clase": true,
+        "n": "Stormstrike",
+        "pct": 8.0,
+        "pm": 7.1
+       },
+       {
+        "clase": true,
+        "n": "Magma Totem",
+        "pct": 6.9,
+        "pm": 1.7
+       },
+       {
+        "clase": true,
+        "n": "Windfury Totem",
+        "pct": 6.4,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Lightning Bolt",
+        "pct": 5.5,
+        "pm": 2.5
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Strength of Earth Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Earth Shock",
+       "Fire Nova",
+       "Flame Shock",
+       "Lightning Bolt",
+       "Magma Totem",
+       "Mana Spring Totem",
+       "Stormstrike",
+       "Strength of Earth Totem",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 73,
@@ -1879,6 +4740,133 @@
       "utilidad": true
      }
     ],
+    "uso": {
+     "efectos": [
+      {
+       "n": "Grace of Air",
+       "pct": 100
+      },
+      {
+       "n": "Windfury Totem",
+       "pct": 100
+      },
+      {
+       "n": "Strength of Earth",
+       "pct": 100
+      },
+      {
+       "n": "Mana Spring",
+       "pct": 100
+      },
+      {
+       "n": "Windfury Weapon",
+       "pct": 100
+      },
+      {
+       "n": "Improved Stormstrike",
+       "pct": 99
+      },
+      {
+       "n": "Magma Totem",
+       "pct": 99
+      },
+      {
+       "n": "Flurry",
+       "pct": 80
+      },
+      {
+       "n": "Maelstrom Weapon",
+       "pct": 80
+      },
+      {
+       "n": "Elemental Devastation",
+       "pct": 50
+      },
+      {
+       "n": "Rage of the Farseer",
+       "pct": 14
+      },
+      {
+       "n": "Clearcasting",
+       "pct": 11
+      }
+     ],
+     "escenario": "mejora",
+     "habilidades": [
+      {
+       "clase": true,
+       "n": "Earth Shock",
+       "pct": 13.8,
+       "pm": 8.0
+      },
+      {
+       "clase": true,
+       "n": "Lightning Bolt",
+       "pct": 13.3,
+       "pm": 4.6
+      },
+      {
+       "clase": true,
+       "n": "Flame Shock",
+       "pct": 7.2,
+       "pm": 2.9
+      },
+      {
+       "clase": true,
+       "n": "Stormstrike",
+       "pct": 6.9,
+       "pm": 7.3
+      },
+      {
+       "clase": true,
+       "n": "Fire Nova",
+       "pct": 6.8,
+       "pm": 7.9
+      },
+      {
+       "clase": true,
+       "n": "Windfury Totem",
+       "pct": 6.1,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Magma Totem",
+       "pct": 6.0,
+       "pm": 1.7
+      },
+      {
+       "clase": true,
+       "n": "Strength of Earth Totem",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Mana Spring Totem",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Rage of the Farseer",
+       "pct": 0.0,
+       "pm": 0.5
+      }
+     ],
+     "usadas": [
+      "Earth Shock",
+      "Fire Nova",
+      "Flame Shock",
+      "Lightning Bolt",
+      "Magma Totem",
+      "Mana Spring Totem",
+      "Rage of the Farseer",
+      "Stormstrike",
+      "Strength of Earth Totem",
+      "Windfury Totem"
+     ]
+    },
     "z": 14.5
    }
   },
@@ -1898,7 +4886,68 @@
      ],
      "preset": [
       "druid/balance/defaults.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Moonkin Form",
+        "pct": 100
+       },
+       {
+        "n": "Mark of the Wild",
+        "pct": 100
+       },
+       {
+        "n": "Moonkin Aura",
+        "pct": 100
+       },
+       {
+        "n": "Eclipse",
+        "pct": 85
+       },
+       {
+        "n": "Nature's Grace",
+        "pct": 33
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 15
+       }
+      ],
+      "escenario": "equilibrio",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Starfire",
+        "pct": 53.8,
+        "pm": 15.6
+       },
+       {
+        "clase": true,
+        "n": "Wrath",
+        "pct": 15.4,
+        "pm": 8.8
+       },
+       {
+        "clase": true,
+        "n": "Moonfire",
+        "pct": 15.2,
+        "pm": 4.6
+       },
+       {
+        "clase": true,
+        "n": "Insect Swarm",
+        "pct": 13.9,
+        "pm": 3.7
+       }
+      ],
+      "usadas": [
+       "Insect Swarm",
+       "Moonfire",
+       "Starfire",
+       "Wrath"
+      ]
+     }
     },
     {
      "codigo": "5532223115221301--5053",
@@ -1912,7 +4961,68 @@
      "guia": [
       "eq-maz"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Moonkin Form",
+        "pct": 100
+       },
+       {
+        "n": "Mark of the Wild",
+        "pct": 100
+       },
+       {
+        "n": "Moonkin Aura",
+        "pct": 100
+       },
+       {
+        "n": "Eclipse",
+        "pct": 85
+       },
+       {
+        "n": "Nature's Grace",
+        "pct": 32
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 15
+       }
+      ],
+      "escenario": "equilibrio",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Starfire",
+        "pct": 53.8,
+        "pm": 15.5
+       },
+       {
+        "clase": true,
+        "n": "Wrath",
+        "pct": 15.4,
+        "pm": 8.8
+       },
+       {
+        "clase": true,
+        "n": "Moonfire",
+        "pct": 15.2,
+        "pm": 4.5
+       },
+       {
+        "clase": true,
+        "n": "Insect Swarm",
+        "pct": 13.8,
+        "pm": 3.7
+       }
+      ],
+      "usadas": [
+       "Insect Swarm",
+       "Moonfire",
+       "Starfire",
+       "Wrath"
+      ]
+     }
     }
    ],
    "cambios_probados": 42,
@@ -2117,7 +5227,92 @@
      ],
      "preset": [
       "druid/feralcat (Cat)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Cat Form",
+        "pct": 100
+       },
+       {
+        "n": "Mark of the Wild",
+        "pct": 100
+       },
+       {
+        "n": "Leader of the Pack",
+        "pct": 100
+       }
+      ],
+      "escenario": "gato",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Shred",
+        "pct": 24.7,
+        "pm": 16.5
+       },
+       {
+        "clase": true,
+        "n": "Rip",
+        "pct": 22.6,
+        "pm": 4.1
+       },
+       {
+        "clase": true,
+        "n": "Rake",
+        "pct": 14.2,
+        "pm": 6.2
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 7.3,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Ferocious Bite",
+        "pct": 5.0,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "n": "Prowl",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Faerie Fire",
+        "pct": 0.0,
+        "pm": 1.9
+       },
+       {
+        "clase": true,
+        "n": "Dash",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Shifting Power",
+        "pct": 0.0,
+        "pm": 7.3
+       }
+      ],
+      "usadas": [
+       "Dash",
+       "Faerie Fire",
+       "Ferocious Bite",
+       "Gift of Arthas",
+       "Prowl",
+       "Rake",
+       "Rip",
+       "Shifting Power",
+       "Shred",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "050012-50230302123110125011-055",
@@ -2131,13 +5326,105 @@
        0.3
       ]
      },
-     "escenario": "gato",
+     "escenario": "gato_hibrido",
      "guia": [
       "feral-hib"
      ],
      "preset": [
       "druid/feralcat (Hybrid)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Cat Form",
+        "pct": 100
+       },
+       {
+        "n": "Mark of the Wild",
+        "pct": 100
+       },
+       {
+        "n": "Leader of the Pack",
+        "pct": 100
+       }
+      ],
+      "escenario": "gato_hibrido",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Rip",
+        "pct": 24.2,
+        "pm": 4.6
+       },
+       {
+        "clase": true,
+        "n": "Claw",
+        "pct": 21.4,
+        "pm": 16.9
+       },
+       {
+        "clase": true,
+        "n": "Rake",
+        "pct": 14.6,
+        "pm": 6.2
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 8.2,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Shred",
+        "pct": 3.1,
+        "pm": 1.9
+       },
+       {
+        "clase": true,
+        "n": "Ferocious Bite",
+        "pct": 1.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Shifting Power",
+        "pct": 0.0,
+        "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Faerie Fire",
+        "pct": 0.0,
+        "pm": 1.9
+       },
+       {
+        "clase": true,
+        "n": "Prowl",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Dash",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Claw",
+       "Dash",
+       "Faerie Fire",
+       "Ferocious Bite",
+       "Gift of Arthas",
+       "Prowl",
+       "Rake",
+       "Rip",
+       "Shifting Power",
+       "Shred",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 83,
@@ -2364,6 +5651,91 @@
       "utilidad": true
      }
     ],
+    "uso": {
+     "efectos": [
+      {
+       "n": "Cat Form",
+       "pct": 100
+      },
+      {
+       "n": "Mark of the Wild",
+       "pct": 100
+      },
+      {
+       "n": "Leader of the Pack",
+       "pct": 100
+      }
+     ],
+     "escenario": "gato",
+     "habilidades": [
+      {
+       "clase": true,
+       "n": "Shred",
+       "pct": 24.6,
+       "pm": 16.3
+      },
+      {
+       "clase": true,
+       "n": "Rip",
+       "pct": 22.4,
+       "pm": 4.0
+      },
+      {
+       "clase": true,
+       "n": "Rake",
+       "pct": 14.1,
+       "pm": 6.1
+      },
+      {
+       "clase": false,
+       "n": "Windfury Totem",
+       "pct": 7.5,
+       "pm": 0.0
+      },
+      {
+       "clase": true,
+       "n": "Ferocious Bite",
+       "pct": 5.1,
+       "pm": 1.8
+      },
+      {
+       "clase": true,
+       "n": "Prowl",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Dash",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Faerie Fire",
+       "pct": 0.0,
+       "pm": 1.9
+      },
+      {
+       "clase": false,
+       "n": "Shifting Power",
+       "pct": 0.0,
+       "pm": 7.4
+      }
+     ],
+     "usadas": [
+      "Dash",
+      "Faerie Fire",
+      "Ferocious Bite",
+      "Gift of Arthas",
+      "Prowl",
+      "Rake",
+      "Rip",
+      "Shifting Power",
+      "Shred",
+      "Windfury Totem"
+     ]
+    },
     "z": 58.0
    }
   },
@@ -2383,7 +5755,137 @@
      ],
      "preset": [
       "warrior/dps (Arms)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Stance",
+        "pct": 100
+       },
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Overpower",
+        "pct": 22
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 15
+       }
+      ],
+      "escenario": "armas",
+      "habilidades": [
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 17.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Mortal Strike",
+        "pct": 14.4,
+        "pm": 8.5
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 13.0,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Slam",
+        "pct": 7.7,
+        "pm": 4.8
+       },
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 6.7,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.9,
+        "pm": 23.3
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 3.2,
+        "pm": 2.5
+       },
+       {
+        "clase": true,
+        "n": "Spearing Strike",
+        "pct": 2.9,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 1.3,
+        "pm": 11.9
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 1.0
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.4
+       },
+       {
+        "clase": true,
+        "n": "Charge",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Blood Fury",
+       "Bloodrage",
+       "Charge",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Mortal Strike",
+       "Overpower",
+       "Rend",
+       "Slam",
+       "Spearing Strike",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "30303213132215201-05500005002-2",
@@ -2397,7 +5899,137 @@
      "guia": [
       "war2"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Stance",
+        "pct": 100
+       },
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Overpower",
+        "pct": 22
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 15
+       }
+      ],
+      "escenario": "armas",
+      "habilidades": [
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 17.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Mortal Strike",
+        "pct": 14.4,
+        "pm": 8.5
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 13.1,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Slam",
+        "pct": 7.7,
+        "pm": 4.8
+       },
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 6.6,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.9,
+        "pm": 23.3
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 3.2,
+        "pm": 2.5
+       },
+       {
+        "clase": true,
+        "n": "Spearing Strike",
+        "pct": 2.9,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 1.3,
+        "pm": 11.9
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Charge",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 1.0
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Blood Fury",
+       "Bloodrage",
+       "Charge",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Mortal Strike",
+       "Overpower",
+       "Rend",
+       "Slam",
+       "Spearing Strike",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 35,
@@ -2615,7 +6247,178 @@
      ],
      "preset": [
       "warrior/dps (Fury)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Berserker Stance",
+        "pct": 87
+       },
+       {
+        "n": "Flurry",
+        "pct": 82
+       },
+       {
+        "n": "Overpower",
+        "pct": 26
+       },
+       {
+        "n": "Heroic Strike",
+        "pct": 25
+       },
+       {
+        "n": "Death Wish",
+        "pct": 16
+       },
+       {
+        "n": "Reckless Swings",
+        "pct": 15
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 13
+       },
+       {
+        "n": "Battle Stance",
+        "pct": 13
+       }
+      ],
+      "escenario": "furia",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 12.6,
+        "pm": 6.0
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 12.3,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Heroic Strike",
+        "pct": 10.9,
+        "pm": 9.2
+       },
+       {
+        "clase": true,
+        "n": "Bloodthirst",
+        "pct": 10.4,
+        "pm": 6.8
+       },
+       {
+        "clase": true,
+        "n": "Whirlwind",
+        "pct": 9.0,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 6.5,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.6,
+        "pm": 46.0
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 2.5,
+        "pm": 2.1
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 1.0,
+        "pm": 9.1
+       },
+       {
+        "clase": true,
+        "n": "Berserker Stance",
+        "pct": 0.0,
+        "pm": 5.8
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.6
+       },
+       {
+        "clase": true,
+        "n": "Reckless Swings",
+        "pct": 0.0,
+        "pm": 3.2
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Death Wish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 0.9
+       },
+       {
+        "clase": true,
+        "n": "Intercept",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Berserker Stance",
+       "Blood Fury",
+       "Bloodrage",
+       "Bloodthirst",
+       "Death Wish",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Heroic Strike",
+       "Intercept",
+       "Overpower",
+       "Reckless Swings",
+       "Rend",
+       "Whirlwind",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "30303213002-051530055120100231",
@@ -2633,7 +6436,178 @@
      "guia": [
       "war7"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Berserker Stance",
+        "pct": 87
+       },
+       {
+        "n": "Flurry",
+        "pct": 82
+       },
+       {
+        "n": "Overpower",
+        "pct": 26
+       },
+       {
+        "n": "Heroic Strike",
+        "pct": 24
+       },
+       {
+        "n": "Death Wish",
+        "pct": 16
+       },
+       {
+        "n": "Reckless Swings",
+        "pct": 15
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 13
+       },
+       {
+        "n": "Battle Stance",
+        "pct": 13
+       }
+      ],
+      "escenario": "furia",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 12.5,
+        "pm": 6.0
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 12.3,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Heroic Strike",
+        "pct": 10.7,
+        "pm": 9.0
+       },
+       {
+        "clase": true,
+        "n": "Bloodthirst",
+        "pct": 10.4,
+        "pm": 6.8
+       },
+       {
+        "clase": true,
+        "n": "Whirlwind",
+        "pct": 9.0,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 6.5,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.6,
+        "pm": 46.0
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 2.5,
+        "pm": 2.2
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 1.0,
+        "pm": 9.1
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Berserker Stance",
+        "pct": 0.0,
+        "pm": 5.9
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Reckless Swings",
+        "pct": 0.0,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Intercept",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Death Wish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 0.9
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 5.9
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Berserker Stance",
+       "Blood Fury",
+       "Bloodrage",
+       "Bloodthirst",
+       "Death Wish",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Heroic Strike",
+       "Intercept",
+       "Overpower",
+       "Reckless Swings",
+       "Rend",
+       "Whirlwind",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "30303213102-050530035122100231",
@@ -2651,7 +6625,185 @@
      "guia": [],
      "preset": [
       "warrior (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Berserker Stance",
+        "pct": 85
+       },
+       {
+        "n": "Flurry",
+        "pct": 82
+       },
+       {
+        "n": "Overpower",
+        "pct": 26
+       },
+       {
+        "n": "Heroic Strike",
+        "pct": 25
+       },
+       {
+        "n": "Death Wish",
+        "pct": 16
+       },
+       {
+        "n": "Battle Stance",
+        "pct": 15
+       },
+       {
+        "n": "Reckless Swings",
+        "pct": 14
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 13
+       }
+      ],
+      "escenario": "furia",
+      "habilidades": [
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 12.3,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 12.3,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Heroic Strike",
+        "pct": 10.7,
+        "pm": 9.0
+       },
+       {
+        "clase": true,
+        "n": "Bloodthirst",
+        "pct": 10.2,
+        "pm": 6.6
+       },
+       {
+        "clase": true,
+        "n": "Whirlwind",
+        "pct": 8.8,
+        "pm": 5.4
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 6.5,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.6,
+        "pm": 46.0
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 2.4,
+        "pm": 2.1
+       },
+       {
+        "clase": true,
+        "n": "Spearing Strike",
+        "pct": 0.9,
+        "pm": 1.4
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 0.9,
+        "pm": 8.5
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 0.9
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.5
+       },
+       {
+        "clase": true,
+        "n": "Berserker Stance",
+        "pct": 0.0,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Reckless Swings",
+        "pct": 0.0,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Death Wish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Intercept",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Berserker Stance",
+       "Blood Fury",
+       "Bloodrage",
+       "Bloodthirst",
+       "Death Wish",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Heroic Strike",
+       "Intercept",
+       "Overpower",
+       "Reckless Swings",
+       "Rend",
+       "Spearing Strike",
+       "Whirlwind",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "30303213032-050500350122110231",
@@ -2669,7 +6821,182 @@
      "guia": [],
      "preset": [
       "warrior/dps (Fury 2H)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Battle Shout",
+        "pct": 98
+       },
+       {
+        "n": "Flurry",
+        "pct": 95
+       },
+       {
+        "n": "Berserker Stance",
+        "pct": 88
+       },
+       {
+        "n": "Gore Drinker",
+        "pct": 36
+       },
+       {
+        "n": "Reckless Swings",
+        "pct": 18
+       },
+       {
+        "n": "Death Wish",
+        "pct": 16
+       },
+       {
+        "n": "Overpower",
+        "pct": 15
+       },
+       {
+        "n": "Bloodrage",
+        "pct": 14
+       },
+       {
+        "n": "Battle Stance",
+        "pct": 12
+       },
+       {
+        "n": "Heroic Strike",
+        "pct": 11
+       }
+      ],
+      "escenario": "furia_2m",
+      "habilidades": [
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 18.1,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Execute",
+        "pct": 12.6,
+        "pm": 5.7
+       },
+       {
+        "clase": true,
+        "n": "Bloodthirst",
+        "pct": 11.0,
+        "pm": 6.0
+       },
+       {
+        "clase": true,
+        "n": "Whirlwind",
+        "pct": 8.6,
+        "pm": 5.1
+       },
+       {
+        "clase": true,
+        "n": "Overpower",
+        "pct": 8.2,
+        "pm": 3.8
+       },
+       {
+        "clase": true,
+        "n": "Heroic Strike",
+        "pct": 4.9,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Deep Wound",
+        "pct": 4.6,
+        "pm": 23.3
+       },
+       {
+        "clase": true,
+        "n": "Rend",
+        "pct": 2.6,
+        "pm": 2.0
+       },
+       {
+        "clase": true,
+        "n": "Hamstring",
+        "pct": 1.6,
+        "pm": 14.6
+       },
+       {
+        "clase": true,
+        "n": "Bloodrage",
+        "pct": 0.0,
+        "pm": 1.0
+       },
+       {
+        "clase": true,
+        "n": "Death Wish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Battle Shout",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Reckless Swings",
+        "pct": 0.0,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "n": "Berserker Rage",
+        "pct": 0.0,
+        "pm": 0.5
+       },
+       {
+        "clase": true,
+        "n": "Battle Stance",
+        "pct": 0.0,
+        "pm": 4.7
+       },
+       {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Berserker Stance",
+        "pct": 0.0,
+        "pm": 4.7
+       },
+       {
+        "clase": true,
+        "n": "Intercept",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Battle Shout",
+       "Battle Stance",
+       "Berserker Rage",
+       "Berserker Stance",
+       "Blood Fury",
+       "Bloodrage",
+       "Bloodthirst",
+       "Death Wish",
+       "Deep Wound",
+       "Execute",
+       "Hamstring",
+       "Heroic Strike",
+       "Intercept",
+       "Overpower",
+       "Reckless Swings",
+       "Rend",
+       "Whirlwind",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 37,
@@ -2893,7 +7220,103 @@
      ],
      "preset": [
       "mage/dps (Arcane Fire)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Blast",
+        "pct": 86
+       },
+       {
+        "n": "Heating Up",
+        "pct": 78
+       },
+       {
+        "n": "Missile Barrage",
+        "pct": 21
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 14
+       }
+      ],
+      "escenario": "arcano_fuego",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Arcane Missiles",
+        "pct": 24.6,
+        "pm": 8.9
+       },
+       {
+        "clase": true,
+        "n": "Arcane Blast",
+        "pct": 20.3,
+        "pm": 12.0
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 17.0,
+        "pm": 8.8
+       },
+       {
+        "clase": true,
+        "n": "Pyroblast",
+        "pct": 15.9,
+        "pm": 3.4
+       },
+       {
+        "clase": true,
+        "n": "Arcane Wrath",
+        "pct": 15.7,
+        "pm": 3.4
+       },
+       {
+        "clase": true,
+        "n": "Ignite",
+        "pct": 4.7,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Scorch",
+        "pct": 1.7,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Presence of Mind",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Arcane Power",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Blast",
+       "Arcane Missiles",
+       "Arcane Power",
+       "Arcane Wrath",
+       "Fire Blast",
+       "Ignite",
+       "Presence of Mind",
+       "Pyroblast",
+       "Scorch"
+      ]
+     }
     },
     {
      "codigo": "050205223101311531-5500003-003",
@@ -2911,7 +7334,78 @@
      "guia": [],
      "preset": [
       "mage/dps (Arcane)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Blast",
+        "pct": 85
+       },
+       {
+        "n": "Missile Barrage",
+        "pct": 16
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 12
+       }
+      ],
+      "escenario": "arcano",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Arcane Wrath",
+        "pct": 32.9,
+        "pm": 6.5
+       },
+       {
+        "clase": true,
+        "n": "Arcane Missiles",
+        "pct": 30.4,
+        "pm": 9.8
+       },
+       {
+        "clase": true,
+        "n": "Arcane Blast",
+        "pct": 23.2,
+        "pm": 12.0
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 13.4,
+        "pm": 6.2
+       },
+       {
+        "clase": true,
+        "n": "Arcane Power",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Presence of Mind",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Blast",
+       "Arcane Missiles",
+       "Arcane Power",
+       "Arcane Wrath",
+       "Fire Blast",
+       "Presence of Mind"
+      ]
+     }
     }
    ],
    "cambios_probados": 78,
@@ -3139,6 +7633,103 @@
       "utilidad": true
      }
     ],
+    "uso": {
+     "efectos": [
+      {
+       "n": "Arcane Intellect",
+       "pct": 100
+      },
+      {
+       "n": "Mage Armor",
+       "pct": 100
+      },
+      {
+       "n": "Arcane Blast",
+       "pct": 86
+      },
+      {
+       "n": "Heating Up",
+       "pct": 77
+      },
+      {
+       "n": "Missile Barrage",
+       "pct": 21
+      },
+      {
+       "n": "Clearcasting",
+       "pct": 14
+      }
+     ],
+     "escenario": "arcano_fuego",
+     "habilidades": [
+      {
+       "clase": true,
+       "n": "Arcane Missiles",
+       "pct": 24.5,
+       "pm": 8.9
+      },
+      {
+       "clase": true,
+       "n": "Arcane Blast",
+       "pct": 20.1,
+       "pm": 11.9
+      },
+      {
+       "clase": true,
+       "n": "Fire Blast",
+       "pct": 17.0,
+       "pm": 8.8
+      },
+      {
+       "clase": true,
+       "n": "Pyroblast",
+       "pct": 16.0,
+       "pm": 3.4
+      },
+      {
+       "clase": true,
+       "n": "Arcane Wrath",
+       "pct": 15.7,
+       "pm": 3.4
+      },
+      {
+       "clase": true,
+       "n": "Ignite",
+       "pct": 4.8,
+       "pm": 0.0
+      },
+      {
+       "clase": true,
+       "n": "Scorch",
+       "pct": 1.9,
+       "pm": 1.4
+      },
+      {
+       "clase": true,
+       "n": "Arcane Power",
+       "pct": 0.0,
+       "pm": 0.3
+      },
+      {
+       "clase": true,
+       "n": "Presence of Mind",
+       "pct": 0.0,
+       "pm": 0.3
+      }
+     ],
+     "usadas": [
+      "Arcane Blast",
+      "Arcane Missiles",
+      "Arcane Power",
+      "Arcane Wrath",
+      "Evocation",
+      "Fire Blast",
+      "Ignite",
+      "Presence of Mind",
+      "Pyroblast",
+      "Scorch"
+     ]
+    },
     "z": 5.7
    }
   },
@@ -3160,7 +7751,82 @@
      "guia": [
       "mag12"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Frigid Power",
+        "pct": 100
+       },
+       {
+        "n": "Ice Barrier",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Fingers of Frost",
+        "pct": 25
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 12
+       }
+      ],
+      "escenario": "escarcha",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Frostbolt",
+        "pct": 66.7,
+        "pm": 20.0
+       },
+       {
+        "clase": true,
+        "n": "Cone of Cold",
+        "pct": 25.7,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Ice Lance",
+        "pct": 7.6,
+        "pm": 1.9
+       },
+       {
+        "clase": true,
+        "n": "Ice Barrier",
+        "pct": 0.0,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Cold Snap",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Blink",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Blink",
+       "Cold Snap",
+       "Cone of Cold",
+       "Frostbolt",
+       "Ice Barrier",
+       "Ice Lance"
+      ]
+     }
     },
     {
      "codigo": "2032250100003--053500001121331251",
@@ -3180,7 +7846,82 @@
      ],
      "preset": [
       "mage (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Frigid Power",
+        "pct": 100
+       },
+       {
+        "n": "Ice Barrier",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Fingers of Frost",
+        "pct": 27
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 12
+       }
+      ],
+      "escenario": "escarcha",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Frostbolt",
+        "pct": 67.4,
+        "pm": 20.0
+       },
+       {
+        "clase": true,
+        "n": "Cone of Cold",
+        "pct": 25.1,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Ice Lance",
+        "pct": 7.4,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "n": "Ice Barrier",
+        "pct": 0.0,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Blink",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Cold Snap",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Blink",
+       "Cold Snap",
+       "Cone of Cold",
+       "Frostbolt",
+       "Ice Barrier",
+       "Ice Lance"
+      ]
+     }
     },
     {
      "codigo": "203205-5-053500011121331251",
@@ -3198,7 +7939,82 @@
      "guia": [],
      "preset": [
       "mage/dps (Frost Incin)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Frigid Power",
+        "pct": 100
+       },
+       {
+        "n": "Ice Barrier",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Fingers of Frost",
+        "pct": 27
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 12
+       }
+      ],
+      "escenario": "escarcha",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Frostbolt",
+        "pct": 67.2,
+        "pm": 19.9
+       },
+       {
+        "clase": true,
+        "n": "Cone of Cold",
+        "pct": 25.0,
+        "pm": 4.0
+       },
+       {
+        "clase": true,
+        "n": "Ice Lance",
+        "pct": 7.9,
+        "pm": 1.8
+       },
+       {
+        "clase": true,
+        "n": "Blink",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Ice Barrier",
+        "pct": 0.0,
+        "pm": 1.3
+       },
+       {
+        "clase": true,
+        "n": "Cold Snap",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Blink",
+       "Cold Snap",
+       "Cone of Cold",
+       "Frostbolt",
+       "Ice Barrier",
+       "Ice Lance"
+      ]
+     }
     }
    ],
    "cambios_probados": 41,
@@ -3422,7 +8238,96 @@
      ],
      "preset": [
       "mage/dps (Fire)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Blast",
+        "pct": 83
+       },
+       {
+        "n": "Heating Up",
+        "pct": 78
+       },
+       {
+        "n": "Missile Barrage",
+        "pct": 13
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 13
+       }
+      ],
+      "escenario": "fuego",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Pyroblast",
+        "pct": 26.3,
+        "pm": 5.0
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 22.4,
+        "pm": 10.0
+       },
+       {
+        "clase": true,
+        "n": "Fireball",
+        "pct": 21.0,
+        "pm": 6.1
+       },
+       {
+        "clase": true,
+        "n": "Ignite",
+        "pct": 10.7,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Scorch",
+        "pct": 8.3,
+        "pm": 5.9
+       },
+       {
+        "clase": true,
+        "n": "Arcane Missiles",
+        "pct": 8.0,
+        "pm": 4.2
+       },
+       {
+        "clase": true,
+        "n": "Arcane Blast",
+        "pct": 3.4,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Combustion",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Blast",
+       "Arcane Missiles",
+       "Combustion",
+       "Fire Blast",
+       "Fireball",
+       "Ignite",
+       "Pyroblast",
+       "Scorch"
+      ]
+     }
     },
     {
      "codigo": "0502052011001-54500001230133031-003",
@@ -3440,7 +8345,92 @@
      "guia": [],
      "preset": [
       "mage (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Blast",
+        "pct": 87
+       },
+       {
+        "n": "Heating Up",
+        "pct": 80
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 13
+       }
+      ],
+      "escenario": "fuego",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Pyroblast",
+        "pct": 27.8,
+        "pm": 5.3
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 22.3,
+        "pm": 9.9
+       },
+       {
+        "clase": true,
+        "n": "Scorch",
+        "pct": 16.2,
+        "pm": 11.1
+       },
+       {
+        "clase": true,
+        "n": "Fireball",
+        "pct": 12.4,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Ignite",
+        "pct": 11.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Arcane Missiles",
+        "pct": 6.8,
+        "pm": 3.5
+       },
+       {
+        "clase": true,
+        "n": "Arcane Blast",
+        "pct": 3.6,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Combustion",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Blast",
+       "Arcane Missiles",
+       "Combustion",
+       "Fire Blast",
+       "Fireball",
+       "Ignite",
+       "Pyroblast",
+       "Scorch"
+      ]
+     }
     },
     {
      "codigo": "0502052001002-54500001230133031-003",
@@ -3458,7 +8448,96 @@
      "guia": [],
      "preset": [
       "mage (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Arcane Blast",
+        "pct": 87
+       },
+       {
+        "n": "Heating Up",
+        "pct": 80
+       },
+       {
+        "n": "Clearcasting",
+        "pct": 13
+       },
+       {
+        "n": "Missile Barrage",
+        "pct": 10
+       }
+      ],
+      "escenario": "fuego",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Pyroblast",
+        "pct": 27.8,
+        "pm": 5.3
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 22.3,
+        "pm": 9.9
+       },
+       {
+        "clase": true,
+        "n": "Scorch",
+        "pct": 16.1,
+        "pm": 11.1
+       },
+       {
+        "clase": true,
+        "n": "Fireball",
+        "pct": 12.4,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Ignite",
+        "pct": 11.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Arcane Missiles",
+        "pct": 6.8,
+        "pm": 3.5
+       },
+       {
+        "clase": true,
+        "n": "Arcane Blast",
+        "pct": 3.5,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Combustion",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Arcane Blast",
+       "Arcane Missiles",
+       "Combustion",
+       "Fire Blast",
+       "Fireball",
+       "Ignite",
+       "Pyroblast",
+       "Scorch"
+      ]
+     }
     },
     {
      "codigo": "-5550000123011303-2035010311013002",
@@ -3476,7 +8555,68 @@
      "guia": [],
      "preset": [
       "mage/dps (FFB)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Arcane Intellect",
+        "pct": 100
+       },
+       {
+        "n": "Mage Armor",
+        "pct": 100
+       },
+       {
+        "n": "Heating Up",
+        "pct": 72
+       },
+       {
+        "n": "Fingers of Frost",
+        "pct": 14
+       }
+      ],
+      "escenario": "ffb",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Frostfire Bolt",
+        "pct": 40.1,
+        "pm": 13.8
+       },
+       {
+        "clase": true,
+        "n": "Pyroblast",
+        "pct": 23.5,
+        "pm": 4.6
+       },
+       {
+        "clase": true,
+        "n": "Fire Blast",
+        "pct": 16.1,
+        "pm": 7.2
+       },
+       {
+        "clase": true,
+        "n": "Ignite",
+        "pct": 14.9,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Scorch",
+        "pct": 5.5,
+        "pm": 4.0
+       }
+      ],
+      "usadas": [
+       "Evocation",
+       "Fire Blast",
+       "Frostfire Bolt",
+       "Ignite",
+       "Pyroblast",
+       "Scorch"
+      ]
+     }
     }
    ],
    "cambios_probados": 42,
@@ -3694,7 +8834,119 @@
      ],
      "preset": [
       "paladin/retribution/builds/unsealed_wrath.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Greater Blessing of Kings",
+        "pct": 100
+       },
+       {
+        "n": "Greater Blessing of Might",
+        "pct": 100
+       },
+       {
+        "n": "Greater Blessing of Wisdom",
+        "pct": 100
+       },
+       {
+        "n": "Retribution Aura",
+        "pct": 100
+       },
+       {
+        "n": "Vengeance",
+        "pct": 98
+       },
+       {
+        "n": "Consecration",
+        "pct": 92
+       },
+       {
+        "n": "Seal of Command",
+        "pct": 80
+       },
+       {
+        "n": "Seal of Righteousness",
+        "pct": 19
+       }
+      ],
+      "escenario": "ret_uw",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Seal of Command",
+        "pct": 20.9,
+        "pm": 3.9
+       },
+       {
+        "clase": true,
+        "n": "Judgement of Command",
+        "pct": 11.9,
+        "pm": 7.1
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 10.2,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Holy Strike",
+        "pct": 10.0,
+        "pm": 5.8
+       },
+       {
+        "clase": true,
+        "n": "Consecration",
+        "pct": 9.4,
+        "pm": 7.0
+       },
+       {
+        "clase": true,
+        "n": "Seal of Righteousness",
+        "pct": 5.1,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Hammer of Wrath",
+        "pct": 4.6,
+        "pm": 2.0
+       },
+       {
+        "clase": true,
+        "n": "Judgement of the Crusader",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Seal of the Crusader",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Retribution Aura",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Consecration",
+       "Hammer of Wrath",
+       "Holy Strike",
+       "Judgement of Command",
+       "Judgement of Righteousness",
+       "Judgement of the Crusader",
+       "Retribution Aura",
+       "Seal of Command",
+       "Seal of Righteousness",
+       "Seal of the Crusader",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "05025210221001--0523330110130035",
@@ -3712,7 +8964,125 @@
      "guia": [],
      "preset": [
       "paladin/retribution/builds/holy_shock.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Greater Blessing of Kings",
+        "pct": 100
+       },
+       {
+        "n": "Greater Blessing of Might",
+        "pct": 100
+       },
+       {
+        "n": "Greater Blessing of Wisdom",
+        "pct": 100
+       },
+       {
+        "n": "Retribution Aura",
+        "pct": 100
+       },
+       {
+        "n": "Seal of Command",
+        "pct": 99
+       },
+       {
+        "n": "Vengeance",
+        "pct": 98
+       },
+       {
+        "n": "Consecration",
+        "pct": 96
+       },
+       {
+        "n": "Infusion of Light",
+        "pct": 41
+       }
+      ],
+      "escenario": "ret_hs",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Seal of Command",
+        "pct": 14.9,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Judgement of Command",
+        "pct": 13.4,
+        "pm": 7.2
+       },
+       {
+        "clase": true,
+        "n": "Holy Shock",
+        "pct": 11.5,
+        "pm": 5.8
+       },
+       {
+        "clase": true,
+        "n": "Consecration",
+        "pct": 11.5,
+        "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Holy Strike",
+        "pct": 10.1,
+        "pm": 5.9
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 8.7,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Hammer of Wrath",
+        "pct": 4.2,
+        "pm": 1.7
+       },
+       {
+        "clase": true,
+        "n": "Retribution Aura",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Judgement of the Crusader",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Seal of the Crusader",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Divine Favor",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Consecration",
+       "Divine Favor",
+       "Hammer of Wrath",
+       "Holy Shock",
+       "Holy Strike",
+       "Judgement of Command",
+       "Judgement of the Crusader",
+       "Retribution Aura",
+       "Seal of Command",
+       "Seal of the Crusader",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 30,
@@ -3924,7 +9294,94 @@
      ],
      "preset": [
       "rogue/dps (Asn Muti)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Slice and Dice",
+        "pct": 88
+       },
+       {
+        "n": "Venom",
+        "pct": 60
+       }
+      ],
+      "escenario": "mutilar",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Eviscerate",
+        "pct": 26.4,
+        "pm": 11.2
+       },
+       {
+        "clase": true,
+        "n": "Mutilate",
+        "pct": 23.0,
+        "pm": 14.1
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 9.7,
+        "pm": 30.8
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 8.3,
+        "pm": 26.8
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 6.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 1.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 0.6,
+        "pm": 6.1
+       },
+       {
+        "clase": true,
+        "n": "Slice and Dice",
+        "pct": 0.0,
+        "pm": 3.1
+       },
+       {
+        "clase": true,
+        "n": "Vanish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Cold Blood",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Cold Blood",
+       "Deadly Poison",
+       "Eviscerate",
+       "Garrote",
+       "Instant Poison",
+       "Mutilate",
+       "Shank",
+       "Slice and Dice",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 33,
@@ -4159,7 +9616,105 @@
      "guia": [],
      "preset": [
       "rogue (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Slice and Dice",
+        "pct": 91
+       },
+       {
+        "n": "Venom",
+        "pct": 74
+       },
+       {
+        "n": "Blade Flurry",
+        "pct": 15
+       }
+      ],
+      "escenario": "combate_ss",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Sinister Strike",
+        "pct": 22.0,
+        "pm": 20.9
+       },
+       {
+        "clase": true,
+        "n": "Eviscerate",
+        "pct": 11.7,
+        "pm": 3.6
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 10.5,
+        "pm": 23.2
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 9.3,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 7.4,
+        "pm": 21.8
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 1.5,
+        "pm": 7.5
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 0.7,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Slice and Dice",
+        "pct": 0.0,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Cold Blood",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Vanish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Blade Flurry",
+        "pct": 0.0,
+        "pm": 0.7
+       }
+      ],
+      "usadas": [
+       "Blade Flurry",
+       "Cold Blood",
+       "Deadly Poison",
+       "Eviscerate",
+       "Garrote",
+       "Instant Poison",
+       "Shank",
+       "Sinister Strike",
+       "Slice and Dice",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "00530320201-3200132202012321551",
@@ -4180,7 +9735,108 @@
      ],
      "preset": [
       "rogue/dps (Combat SS)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Slice and Dice",
+        "pct": 92
+       },
+       {
+        "n": "Blade Flurry",
+        "pct": 15
+       }
+      ],
+      "escenario": "combate_ss",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Sinister Strike",
+        "pct": 24.4,
+        "pm": 22.0
+       },
+       {
+        "clase": true,
+        "n": "Eviscerate",
+        "pct": 13.0,
+        "pm": 3.8
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 10.2,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 6.8,
+        "pm": 15.3
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 3.1,
+        "pm": 12.9
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 1.6,
+        "pm": 7.5
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 0.7,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Cold Blood",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Slice and Dice",
+        "pct": 0.0,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Vanish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Blade Flurry",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Adrenaline Rush",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Adrenaline Rush",
+       "Blade Flurry",
+       "Cold Blood",
+       "Deadly Poison",
+       "Eviscerate",
+       "Garrote",
+       "Instant Poison",
+       "Shank",
+       "Sinister Strike",
+       "Slice and Dice",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "005303002-3203030202012321351-005",
@@ -4194,11 +9850,105 @@
        0.4
       ]
      },
-     "escenario": "combate_ss",
+     "escenario": "combate_bs",
      "guia": [],
      "preset": [
       "rogue/dps (Combat BS)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Slice and Dice",
+        "pct": 90
+       },
+       {
+        "n": "Blade Flurry",
+        "pct": 15
+       }
+      ],
+      "escenario": "combate_bs",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Backstab",
+        "pct": 25.4,
+        "pm": 14.0
+       },
+       {
+        "clase": true,
+        "n": "Eviscerate",
+        "pct": 13.4,
+        "pm": 4.2
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 7.6,
+        "pm": 17.4
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 7.2,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 3.6,
+        "pm": 13.9
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 1.6,
+        "pm": 7.5
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 0.9,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Slice and Dice",
+        "pct": 0.0,
+        "pm": 3.2
+       },
+       {
+        "clase": true,
+        "n": "Blade Flurry",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Adrenaline Rush",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Vanish",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Adrenaline Rush",
+       "Backstab",
+       "Blade Flurry",
+       "Deadly Poison",
+       "Eviscerate",
+       "Garrote",
+       "Instant Poison",
+       "Shank",
+       "Slice and Dice",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 33,
@@ -4436,7 +10186,96 @@
      ],
      "preset": [
       "rogue/dps (Subtlety Death Mark)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Boot Knife",
+        "pct": 40
+       },
+       {
+        "n": "Ghostly Strike",
+        "pct": 25
+       }
+      ],
+      "escenario": "hemo",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Death Mark",
+        "pct": 27.8,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Hemorrhage",
+        "pct": 14.5,
+        "pm": 16.6
+       },
+       {
+        "clase": true,
+        "n": "Rupture",
+        "pct": 11.0,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 9.8,
+        "pm": 2.3
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 7.6,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 5.0,
+        "pm": 11.4
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 2.2,
+        "pm": 10.4
+       },
+       {
+        "clase": true,
+        "n": "Ghostly Strike",
+        "pct": 1.7,
+        "pm": 2.3
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 0.6,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Premeditation",
+        "pct": 0.0,
+        "pm": 0.8
+       }
+      ],
+      "usadas": [
+       "Deadly Poison",
+       "Death Mark",
+       "Garrote",
+       "Ghostly Strike",
+       "Hemorrhage",
+       "Instant Poison",
+       "Premeditation",
+       "Preparation",
+       "Rupture",
+       "Shank",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "00530301-320003-005233031321001151",
@@ -4450,7 +10289,96 @@
      "guia": [
       "rog12"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Boot Knife",
+        "pct": 40
+       },
+       {
+        "n": "Ghostly Strike",
+        "pct": 25
+       }
+      ],
+      "escenario": "hemo",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Death Mark",
+        "pct": 27.9,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Hemorrhage",
+        "pct": 14.2,
+        "pm": 16.6
+       },
+       {
+        "clase": true,
+        "n": "Rupture",
+        "pct": 11.0,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 9.9,
+        "pm": 2.3
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 7.7,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 5.0,
+        "pm": 11.4
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 2.2,
+        "pm": 10.4
+       },
+       {
+        "clase": true,
+        "n": "Ghostly Strike",
+        "pct": 1.6,
+        "pm": 2.3
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 0.6,
+        "pm": 5.6
+       },
+       {
+        "clase": true,
+        "n": "Premeditation",
+        "pct": 0.0,
+        "pm": 0.8
+       }
+      ],
+      "usadas": [
+       "Deadly Poison",
+       "Death Mark",
+       "Garrote",
+       "Ghostly Strike",
+       "Hemorrhage",
+       "Instant Poison",
+       "Premeditation",
+       "Preparation",
+       "Rupture",
+       "Shank",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "codigo": "0053031121135102-02-0052030313210001",
@@ -4464,7 +10392,119 @@
      "guia": [],
      "preset": [
       "rogue (otro preset)"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Slice and Dice",
+        "pct": 96
+       },
+       {
+        "n": "Venom",
+        "pct": 59
+       },
+       {
+        "n": "Ghostly Strike",
+        "pct": 22
+       }
+      ],
+      "escenario": "hemo",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Hemorrhage",
+        "pct": 19.3,
+        "pm": 20.5
+       },
+       {
+        "clase": true,
+        "n": "Rupture",
+        "pct": 11.2,
+        "pm": 3.0
+       },
+       {
+        "clase": true,
+        "n": "Garrote",
+        "pct": 10.1,
+        "pm": 2.2
+       },
+       {
+        "clase": false,
+        "n": "Windfury Totem",
+        "pct": 9.0,
+        "pm": 0.0
+       },
+       {
+        "clase": true,
+        "n": "Deadly Poison",
+        "pct": 8.6,
+        "pm": 22.5
+       },
+       {
+        "clase": true,
+        "n": "Eviscerate",
+        "pct": 6.8,
+        "pm": 3.3
+       },
+       {
+        "clase": true,
+        "n": "Instant Poison",
+        "pct": 6.8,
+        "pm": 24.9
+       },
+       {
+        "clase": true,
+        "n": "Ghostly Strike",
+        "pct": 1.7,
+        "pm": 2.1
+       },
+       {
+        "clase": true,
+        "n": "Shank",
+        "pct": 0.6,
+        "pm": 6.0
+       },
+       {
+        "clase": true,
+        "n": "Slice and Dice",
+        "pct": 0.0,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Vanish",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Premeditation",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Cold Blood",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Cold Blood",
+       "Deadly Poison",
+       "Eviscerate",
+       "Garrote",
+       "Ghostly Strike",
+       "Hemorrhage",
+       "Instant Poison",
+       "Premeditation",
+       "Rupture",
+       "Shank",
+       "Slice and Dice",
+       "Vanish",
+       "Windfury Totem"
+      ]
+     }
     }
    ],
    "cambios_probados": 33,
@@ -4703,7 +10743,78 @@
      ],
      "preset": [
       "priest/dps/defaults.siml"
-     ]
+     ],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Dark Inspiration",
+        "pct": 100
+       },
+       {
+        "n": "Shadowform",
+        "pct": 100
+       },
+       {
+        "n": "Prayer of Spirit",
+        "pct": 100
+       },
+       {
+        "n": "Power Word: Fortitude",
+        "pct": 100
+       },
+       {
+        "n": "Inner Fire",
+        "pct": 100
+       }
+      ],
+      "escenario": "sombras",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Mind Flay",
+        "pct": 43.4,
+        "pm": 12.3
+       },
+       {
+        "clase": true,
+        "n": "Shadow Word: Pain",
+        "pct": 18.6,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Mind Blast",
+        "pct": 18.6,
+        "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Devouring Plague",
+        "pct": 11.3,
+        "pm": 2.6
+       },
+       {
+        "clase": true,
+        "n": "Shadow Word: Death",
+        "pct": 7.4,
+        "pm": 2.9
+       },
+       {
+        "clase": true,
+        "n": "Inner Focus",
+        "pct": 0.0,
+        "pm": 0.3
+       }
+      ],
+      "usadas": [
+       "Devouring Plague",
+       "Inner Focus",
+       "Mind Blast",
+       "Mind Flay",
+       "Shadow Word: Death",
+       "Shadow Word: Pain"
+      ]
+     }
     },
     {
      "codigo": "00530200003--50542201251302051",
@@ -4717,7 +10828,71 @@
      "guia": [
       "som-maz"
      ],
-     "preset": []
+     "preset": [],
+     "uso": {
+      "efectos": [
+       {
+        "n": "Dark Inspiration",
+        "pct": 100
+       },
+       {
+        "n": "Shadowform",
+        "pct": 100
+       },
+       {
+        "n": "Prayer of Spirit",
+        "pct": 100
+       },
+       {
+        "n": "Power Word: Fortitude",
+        "pct": 100
+       },
+       {
+        "n": "Inner Fire",
+        "pct": 100
+       }
+      ],
+      "escenario": "sombras",
+      "habilidades": [
+       {
+        "clase": true,
+        "n": "Mind Flay",
+        "pct": 43.3,
+        "pm": 12.3
+       },
+       {
+        "clase": true,
+        "n": "Shadow Word: Pain",
+        "pct": 18.7,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
+        "n": "Mind Blast",
+        "pct": 18.6,
+        "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Devouring Plague",
+        "pct": 11.4,
+        "pm": 2.6
+       },
+       {
+        "clase": true,
+        "n": "Shadow Word: Death",
+        "pct": 7.4,
+        "pm": 2.9
+       }
+      ],
+      "usadas": [
+       "Devouring Plague",
+       "Mind Blast",
+       "Mind Flay",
+       "Shadow Word: Death",
+       "Shadow Word: Pain"
+      ]
+     }
     }
    ],
    "cambios_probados": 40,

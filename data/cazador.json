@@ -1362,8 +1362,8 @@
             ],
             "prioridad": [
               "Hunter's Mark y Serpent Sting puestos.",
-              "Ciclo: Summon Hawk, Summon Hawk, Arcane Shot.",
-              "Aimed Shot en los huecos."
+              "Aimed Shot cada vez que vuelva: es el disparo que más daño te hace.",
+              "Entre medias: Summon Hawk, Summon Hawk, Arcane Shot."
             ],
             "nota": "El simulador usa un felino. Con un solo objetivo no usa Multi-Shot.",
             "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
@@ -2483,10 +2483,11 @@
               "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
               "Rapid Fire a distancia, a partir de los 5 s."
             ],
-            "nota": "Se juega igual que «Alternando disparos y golpes, sin mascota», de la que sale.",
+            "nota": "Sale de «Alternando disparos y golpes, sin mascota» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Alternando disparos y golpes, sin mascota» moviendo 1 punto de Mortal Shots a Survivalist's Discipline. En el simulador hace un 0,67 % más de daño a un objetivo (1064 → 1071 dps, con 50.000 combates por build).",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.33"
+            "fuente": "Codex IA · simulación con wowsims v1.0.33",
+            "juego_revisado": true
           }
         ],
         "bg": [

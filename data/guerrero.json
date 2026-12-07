@@ -961,7 +961,7 @@
               "Rend siempre puesto.",
               "Spearing Strike en los huecos.",
               "Execute cuando el jefe esté bajo.",
-              "Heroic Strike solo con 90 o más de ira."
+              "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto"
@@ -1479,16 +1479,17 @@
               "Bloodthirst": 1
             },
             "apertura": [
-              "Berserker Rage, Bloodrage y Battle Shout antes de entrar. Death Wish y Recklessness con la ráfaga."
+              "Berserker Rage, Bloodrage y Battle Shout antes de entrar. Death Wish al empezar."
             ],
             "prioridad": [
               "Execute cuando el jefe esté bajo.",
-              "Whirlwind.",
-              "Bloodthirst.",
+              "Bloodthirst y Whirlwind en cuanto vuelvan.",
+              "Reckless Swings en cuanto vuelva.",
               "Heroic Strike con 40 o más de ira.",
-              "Rend y Overpower cambiando de postura si vas bajo de ira."
+              "Pasa a Battle Stance para Overpower y Rend, y vuelve a Berserker Stance: el simulador cambia unas 6 veces por minuto.",
+              "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
-            "nota": "Contra gigantes y dragones, el simulador mueve un punto de Enrage a Spearing Strike.",
+            "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Contra gigantes y dragones mueve un punto de Enrage a Spearing Strike.",
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }

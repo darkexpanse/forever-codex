@@ -1489,12 +1489,13 @@
             ],
             "prioridad": [
               "Slice and Dice siempre activo.",
-              "Rupture si va a durar.",
+              "Shank en cuanto vuelva: no da puntos de combo, pero mantiene Venom.",
               "Cold Blood + Eviscerate.",
               "Mutilate para generar, con veneno puesto."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
-            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo reparto"
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo reparto",
+            "nota": "El simulador no usa Rupture con esta build: todos los puntos van a Slice and Dice y Eviscerate."
           }
         ],
         "bg": [
@@ -1867,15 +1868,15 @@
               "Adrenaline Rush": 1
             },
             "apertura": [
-              "Ambush o Garrote desde sigilo. Blade Flurry y Adrenaline Rush con Slice and Dice activo."
+              "Garrote desde sigilo. Blade Flurry y Adrenaline Rush con Slice and Dice activo."
             ],
             "prioridad": [
               "Slice and Dice siempre activo.",
-              "Rupture si compensa.",
+              "Shank en cuanto vuelva: es un golpe aparte que no da puntos de combo.",
               "Eviscerate con 5 puntos.",
               "Sinister Strike para generar."
             ],
-            "nota": "Con dagas, el simulador usa 13/33/5 y Backstab.",
+            "nota": "El simulador no usa Rupture con esta build. Con dagas, usa 13/33/5 y Backstab.",
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
@@ -1908,16 +1909,19 @@
               "Hack and Slash": 1,
               "Flash of Steel": 5
             },
-            "apertura": [],
             "prioridad": [
               "Slice and Dice siempre activo.",
-              "Rupture si compensa.",
+              "Shank en cuanto vuelva: no da puntos de combo, pero mantiene Venom activo unas tres cuartas partes del combate. Es lo que distingue a esta build.",
               "Eviscerate con 5 puntos.",
               "Sinister Strike para generar."
             ],
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1031 dps frente a 1000 de «Un objetivo»). La prioridad es la de «Un objetivo», sin lo que esta build no lleva.",
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1031 dps frente a 1000 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
-            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: criterio de Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: rotación del simulador, resumida por Codex",
+            "apertura": [
+              "Garrote desde sigilo. Blade Flurry con Slice and Dice activo."
+            ],
+            "juego_revisado": true
           }
         ],
         "bg": [
@@ -2103,17 +2107,18 @@
               "Death Mark": 1
             },
             "apertura": [
-              "Premeditation y Garrote. Vanish y Preparation para repetir la apertura."
+              "Premeditation y Garrote."
             ],
             "prioridad": [
-              "Death Mark con 4 o más puntos.",
+              "Death Mark con 4 o más puntos: es más de una cuarta parte de tu daño.",
               "Rupture siempre puesta.",
-              "Slice and Dice.",
-              "Eviscerate con los puntos que sobren.",
+              "Garrote cada vez que puedas repetirlo: el simulador lo pone más de 2 veces por minuto.",
+              "Shank en cuanto vuelva.",
               "Ghostly Strike y Hemorrhage para generar."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
-            "fuente": "wowsims (simulador, 7 dic) · Timesaver: 12/8/31, casi igual"
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: 12/8/31, casi igual",
+            "nota": "El simulador no usa Slice and Dice ni Eviscerate con esta build."
           }
         ],
         "bg": [

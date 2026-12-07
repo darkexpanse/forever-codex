@@ -14,7 +14,7 @@ Reglas y umbrales: CURACION.md, «Motor de evidencia». No necesita el simulador
 import datetime, json, pathlib, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-from comprobar import DATA, codigo_arbol, leer, menciones, norm
+from comprobar import DATA, PASIVAS, codigo_arbol, leer, norm
 
 HOY = datetime.date.today().isoformat()
 MODOS = ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo")
@@ -45,18 +45,26 @@ def variantes(ev, ver):
         propias = [b for b in raid if not b.get("puesta_por") and b.get("origen") != "ia-sim"]
         d = lambda b: b["dps"][b["escenario"]][0]
         pts = lambda arbol: " / ".join(str(sum(arbol.get(t["n"], 0) for t in a["talentos"])) for a in A[clase])
-        juego = lambda base, arbol: {q: [f for f in base[q] if not menciones(A[clase], c, {"arbol": arbol, q: [f]}, [])] for q in ("apertura", "prioridad", "area") if base.get(q)}
+        def juego(i, arbol, u):
+            """«Cómo se juega» de una build del motor: el texto repasado a mano si lo hay (`juego_revisado`) y, si no, la lista
+            de lo que pulsa el simulador con esa build, por daño. Nunca se copia el texto de otra build."""
+            vieja = next((b for b in raid if b["id"] == i), None)
+            if vieja and vieja.get("juego_revisado") and vieja.get("arbol") == arbol:
+                return {q: vieja[q] for q in ("apertura", "prioridad", "area", "juego_revisado") if q in vieja}
+            hab = [h for h in u["habilidades"] if not h.get("mascota") and h["n"] not in PASIVAS and h["pm"] >= 1]
+            return {"prioridad": [f"{h['n']}: unas {num(h['pm'], 1)} veces por minuto" + (f" ({num(h['pct'], 0)} % del daño)." if h["pct"] >= 1 else ".") for h in hab],
+                    "juego_auto": "Lista sacada de lo que pulsa el simulador con esta build, ordenada por daño. Falta repasarla a mano."}
         nuevas = {}
         # 1) el preset de wowsims, si ninguna build de la guía lo iguala
         guia = [b for b in r["builds"] if any(i in b["guia"] for i in (x["id"] for x in propias))]
-        if not set(top["guia"]) & {x["id"] for x in propias} and top["preset"] and (not guia or d(top) >= d(guia[0]) * (1 + M["publicar_pct"] / 100)):
+        if not set(top["guia"]) & {x["id"] for x in propias} and top["preset"] and (not guia or d(top) >= d(guia[0]) * (1 + M["recomendar_pct"] / 100)):
             arbol, base = de_sim(r["orden_talentos"], top["codigo"]), propias[0]
             esc = next(x for x in r["escenarios"] if x["id"] == top["escenario"])
-            nuevas[f"{espec}-preset"] = {"id": f"{espec}-preset", "titulo": "Preset del simulador", "puesta_por": "motor", "puntos": pts(arbol), "arbol": arbol, **juego(base, arbol),
+            nuevas[f"{espec}-preset"] = {"id": f"{espec}-preset", "titulo": "Preset del simulador", "puesta_por": "motor", "puntos": pts(arbol), "arbol": arbol, **juego(f"{espec}-preset", arbol, top["uso"]),
                 "nota": f"La añade el motor de Codex: es el reparto que trae wowsims para «{esc['nombre']}» y mide más que las builds que había en la guía"
-                        + (f" ({num(d(top))} dps frente a {num(d(guia[0]))} de «{next(x['titulo'] for x in propias if x['id'] in guia[0]['guia'])}»)." if guia else ".") + f" La prioridad es la de «{base['titulo']}», sin lo que esta build no lleva.",
+                        + (f" ({num(d(top))} dps frente a {num(d(guia[0]))} de «{next(x['titulo'] for x in propias if x['id'] in guia[0]['guia'])}»)." if guia else "."),
                 "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
-                "fuente": f"wowsims (preset del simulador, {sim['version']}) · Juego: criterio de Codex"}
+                "fuente": f"wowsims (preset del simulador, {sim['version']}) · Juego: rotación del simulador, resumida por Codex"}
             S["repartos"].setdefault(clase, {}).setdefault(codigo_arbol(A[clase], arbol), {"fuente": f"wowsims (preset del simulador, {sim['version']})", "url": sim["url"], "visto": r["fecha"]})
         # 2) la variante de la búsqueda
         if v and v["estado"] != "descartada":
@@ -64,8 +72,8 @@ def variantes(ev, ver):
             ids = next(x for x in r["builds"] if x["codigo"] == v["desde"])["guia"]
             base = next((b for b in propias if b["id"] in ids), nuevas.get(f"{espec}-preset") or propias[0])
             pasos = "; ".join(f"1 punto de {p['quita']} a {p['pon']}" for p in v["pasos"])
-            nuevas[f"{espec}-ia"] = {"id": f"{espec}-ia", "titulo": "Variante del motor", "origen": "ia-sim", "puntos": pts(arbol), "arbol": arbol, **juego(base, arbol),
-                "nota": f"Se juega igual que «{base['titulo']}», de la que sale.",
+            nuevas[f"{espec}-ia"] = {"id": f"{espec}-ia", "titulo": "Variante del motor", "origen": "ia-sim", "puntos": pts(arbol), "arbol": arbol, **juego(f"{espec}-ia", arbol, v["uso"]),
+                "nota": f"Sale de «{base['titulo']}» y el simulador la juega con la misma rotación.",
                 "evidencia": f"Sale de «{base['titulo']}» moviendo {pasos}. En el simulador hace un {num(v['gana_pct'], 2)} % más de daño a un objetivo "
                              f"({num(v['dps_antes'][0])} → {num(v['dps_despues'][0])} dps, con {num(v['iteraciones'])} combates por build)."
                              + (f" Quita puntos de {', '.join(v['no_medidos'])}, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra." if v["no_medidos"] else ""),
@@ -109,18 +117,23 @@ def recomendaciones(ev, ver):
                     i = medidas[0]
                     if ant and ant.get("auto") and ant["id"] in medidas and ant["id"] != i and dps[i][0][0] < dps[ant["id"]][0][0] * (1 + M["publicar_pct"] / 100):
                         i = ant["id"]   # no se cambia de recomendada por una diferencia que no llega al umbral
-                    if len(medidas) > 1:
+                    esc = lambda x: dps[x][1]["escenario"] if dps[x][1] else None
+                    dif = lambda x: 100 * (dps[i][0][0] / dps[x][0][0] - 1)
+                    # empate: menos de un 1 % con el mismo equipo y rotación, o menos de un 3 % si cada una se mide con los suyos
+                    emp = [x for x in medidas if x != i and abs(dif(x)) < (M["recomendar_pct"] if esc(x) == esc(i) else 3 * M["recomendar_pct"])]
+                    if emp:
+                        if ant and ant.get("auto") and ant["id"] in emp + [i]: i, emp = ant["id"], sorted(set(emp + [i]) - {ant["id"]})   # entre empatadas no se cambia la que había
+                        mot = "Empate en el simulador: " + ", ".join(f"«{tit[x]}» {num(dps[x][0][0])} dps" for x in [i] + emp) + ". La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas."
+                    elif len(medidas) > 1:
                         o = next(x for x in medidas if x != i)
-                        dif = 100 * (dps[i][0][0] / dps[o][0][0] - 1)
-                        mot = f"Es la que más daño hace en el simulador: {num(dps[i][0][0])} dps a un objetivo, un {num(dif, 1)} % más que «{tit[o]}» ({num(dps[o][0][0])})."
-                        if abs(dif) < M["recomendar_pct"]: mot += " Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas."
+                        mot = f"Es la que más daño hace en el simulador: {num(dps[i][0][0])} dps a un objetivo, un {num(dif(o), 1)} % más que «{tit[o]}» ({num(dps[o][0][0])})."
                     else:
                         mot = f"Medida en el simulador: {num(dps[i][0][0])} dps a un objetivo."
                     if v and v["estado"] == "alternativa" and any(b["id"] == f"{e['id']}-ia" for b in L):
                         mot += f" La variante del motor gana un {num(v['gana_pct'], 1)} %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa."
                     elif not v or v["estado"] == "descartada":
                         mot += f" El motor probó {r['cambios_probados']} cambios de un punto y ninguno pasa el umbral para publicarse."
-                    rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True}
+                    rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True, **({"empate": emp} if emp else {})}
                 elif len(C) == 1:
                     rec = {"id": C[0]["id"], "tipo": "unica", "auto": True,
                            "motivo": "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else f"Medida contra un solo objetivo: {num(dps[C[0]['id']][0][0])} dps. El simulador no mide grupos de enemigos." if m == "mazmorras" and C[0]["id"] in dps else ""}

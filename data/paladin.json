@@ -2189,17 +2189,18 @@
               "Unsealed Wrath": 1
             },
             "apertura": [
-              "Judgement al acercarte y sello nuevo."
+              "Judgement of the Crusader al acercarte y sello nuevo."
             ],
             "prioridad": [
-              "Judgement.",
+              "Judgement of Command en cuanto vuelva.",
               "Hammer of Wrath cuando se pueda.",
               "Holy Strike.",
-              "Alterna Seal of Fury y Seal of Righteousness para cobrar Unsealed Wrath.",
-              "Consecration y Exorcism con más del 10 % de maná."
+              "Alterna Seal of Command y Seal of Righteousness para cobrar Unsealed Wrath.",
+              "Consecration en cuanto vuelva, con más del 10 % de maná."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
-            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol",
+            "nota": "Es la rotación que mide el simulador. Contra este jefe no usa Exorcism. Alternar con Seal of Fury en lugar de Seal of Command es otra rotación que aquí no está medida."
           }
         ],
         "bg": [

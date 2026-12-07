@@ -47,7 +47,8 @@ def main():
             for r in pag.evaluate("state.meta.clases.flatMap(c => state.clases[c].especs.flatMap(e => Object.keys(e.modos).filter(m => e.modos[m].length > 1).map(m => `${c}/guia/${e.id}/${m}`)))"):
                 n += 1
                 pag.goto("about:blank"); pag.goto(f"{base}#{r}"); pag.wait_for_selector(".pasos")
-                if pag.locator(".paso-b .rec:not(.alt):not(.ia)").count() != 1: mal.append(f"{modo} {r}: tiene que haber exactamente una build recomendada a la vista")
+                estrella, empate = pag.locator(".paso-b .rec:not(.alt):not(.ia):not(.emp)").count(), pag.locator(".paso-b .rec.emp").count()
+                if not (estrella == 1 and empate == 0 or estrella == 0 and empate >= 2): mal.append(f"{modo} {r}: tiene que haber una build recomendada a la vista, o un empate entre dos o más")
                 if pag.locator(".recbox").count() != 1 or len(pag.inner_text(".recbox")) < 60: mal.append(f"{modo} {r}: falta el motivo de la recomendación")
                 if pag.evaluate("calc.ruta !== null"): mal.append(f"{modo} {r}: hay varias builds y una viene elegida")
                 if pag.evaluate("document.documentElement.scrollWidth > innerWidth"): mal.append(f"{modo} {r}: se sale de la pantalla")

@@ -13,25 +13,44 @@ const evDe=(cid,e)=>state.ev?.especs?.[`${cid}/${e}`];
 const esIA=b=>/^ia-/.test(b?.origen||"");
 const nombreBuild=(cid,id)=>{const x=rutasDe(cid).find(y=>y.id===id);return x?x.n:id};
 
+const codSim=(o,arbol)=>o.map(a=>a.map(t=>arbol[t]||0).join("").replace(/0+$/,"")).join("-").replace(/-+$/,"");
+function medidaDe(cid,x){ // lo que mide el simulador para esta build, buscándola por su reparto
+  const r=evDe(cid,x.e); if(!r||!x.b?.arbol) return null;
+  const c=codSim(r.orden_talentos,x.b.arbol), v=r.variante;
+  return r.builds.find(b=>b.codigo===c)||(v&&v.estado!=="descartada"&&v.codigo===c?{codigo:c,escenario:v.escenario,dps:{[v.escenario]:v.dps_despues},uso:v.uso,ia:true}:null);
+}
+const nombresDe=(cid,e,r,cod)=>[...new Set(rutasDe(cid).filter(y=>y.e===e&&y.m!=="otras"&&y.b.arbol&&codSim(r.orden_talentos,y.b.arbol)===cod).map(y=>y.n))];
+function pintarUso(cid,x){ // en «Cómo se juega»: lo que pulsa de verdad el simulador con esta build
+  const m=medidaDe(cid,x), u=m?.uso, r=evDe(cid,x.e); if(!u||!["raid","mazmorras"].includes(x.m)) return "";
+  const sc=r.escenarios.find(e=>e.id===u.escenario), H=u.habilidades.filter(h=>h.pm>=0.3||h.pct>=1), E=u.efectos.filter(e=>e.pct<100);
+  return `<section class="espec"><h3>Lo que hace el simulador con esta build</h3><p class="etqs">${etq("sim",sc?sc.nombre+", un objetivo":"un objetivo")}</p>
+    <div class="twrap"><table class="simt"><thead><tr><th>Habilidad</th><th class="n">Usos por minuto</th><th class="n">Parte del daño</th></tr></thead><tbody>
+    ${H.map(h=>`<tr><td>${esc_(h)}</td><td class="n">${num(h.pm,1)}</td><td class="n">${h.pct>=0.5?num(h.pct,0)+" %":"—"}</td></tr>`).join("")}</tbody></table></div>
+    ${E.length?`<p class="small"><b>Efectos que mantiene:</b> ${E.map(e=>`${esc(nom(e.n))} ${e.pct} % del combate`).join(" · ")}.</p>`:""}
+    <p class="small">Sale de simular el combate, no de una guía: sirve para comprobar que la prioridad de arriba es la que se ha medido. Los venenos, sangrados y golpes extra cuentan como «usos» aunque no los pulses. El resto del daño son golpes y disparos automáticos.${x.m==="mazmorras"?" Medido contra un solo objetivo: con varios enemigos cambia.":""}</p></section>`;
+}
+const esc_=h=>esc(nom(h.n))+(h.mascota?` <small>(${esc(h.mascota)})</small>`:"");
 function insignias(cid,x){ // lo que se ve en el botón de cada build: nunca la elige, solo la señala
   const r=recDe(cid,x.e,x.m);
-  return (r&&r.id===x.id?` <span class="rec" title="La que recomienda Codex. Abajo tienes el motivo.">★ Recomendada</span>`:"")
+  const emp=r?.empate&&[r.id,...r.empate].includes(x.id);
+  return (emp?` <span class="rec emp" title="Empatada en el simulador con otra build. Abajo tienes las cifras.">≈ Empate</span>`:r&&r.id===x.id?` <span class="rec" title="La que recomienda Codex. Abajo tienes el motivo.">★ Recomendada</span>`:"")
     +(r?.papeles?.some(p=>p.id===x.id&&p.id!==r.id)?` <span class="rec alt" title="Recomendada para otro papel">★ ${esc(r.papeles.find(p=>p.id===x.id).corto)}</span>`:"")
     +(esIA(x.b)?` <span class="rec ia" title="${ETQ.ia[1]}">IA</span>`:"");
 }
 function motivoRec(cid,e,m){ // debajo de la lista de builds
   const r=recDe(cid,e,m); if(!r||r.tipo==="unica"&&!r.papeles) return "";
-  return `<div class="recbox">${etq(TIPO_REC[r.tipo]||"op")} <b>Codex recomienda «${esc(nombreBuild(cid,r.id))}».</b> ${tx(r.motivo)}
+  return `<div class="recbox">${etq(TIPO_REC[r.tipo]||"op")} <b>${r.empate?"Codex no ve ganadora.":`Codex recomienda «${esc(nombreBuild(cid,r.id))}».`}</b> ${tx(r.motivo)}
     ${(r.papeles||[]).filter(p=>p.id!==r.id).map(p=>`<br><b>${esc(p.si)}:</b> «${esc(nombreBuild(cid,p.id))}».`).join("")}
     <span class="small">No se elige sola: toca la que quieras. ${r.fecha?`Revisado el ${fmtFecha(r.fecha)}.`:""}</span></div>`;
 }
 
 function pintarPorque(c,x){
   const cid=c.id, modo=x.m==="otras"?null:x.m, r=modo&&recDe(cid,x.e,modo), ev=evDe(cid,x.e), J=state.juicios?.builds?.[`${cid}/${x.id}`], K=state.criterios?.actividades?.[modo];
-  const med=ev?.builds.find(b=>b.guia.includes(x.id)), S=state.ev?.simulador, M=state.ev?.metodo;
+  const med=medidaDe(cid,x), S=state.ev?.simulador, M=state.ev?.metodo;
   let h=`<section class="espec"><p class="etqs">${esIA(x.b)?etq("ia",x.b.origen==="ia-sim"?"variante hecha por el motor de simulación":"propuesta por juicio"):etq("fuente",(x.b.arbol_de||x.b.fuente||"").replace(/^Árbol: |^Ruta: |^Build: /,"").split(" · ")[0])}
     ${med?etq("sim","daño a un objetivo, nivel 60"):""}${J?etq("juicio","rúbrica v"+J.criterios):""}</p>`;
-  if(r) h+=r.id===x.id&&r.tipo!=="unica"?`<div class="box"><b>★ Es la que recomienda Codex para ${esc(MODOS[modo].toLowerCase())}.</b> ${tx(r.motivo)}</div>`
+  if(r?.empate&&[r.id,...r.empate].includes(x.id)) h+=`<div class="box"><b>≈ Empatada con otra build.</b> ${tx(r.motivo)}</div>`;
+  else if(r) h+=r.id===x.id&&r.tipo!=="unica"?`<div class="box"><b>★ Es la que recomienda Codex para ${esc(MODOS[modo].toLowerCase())}.</b> ${tx(r.motivo)}</div>`
     :r.tipo==="unica"&&!r.papeles?`<p>Es la única build de la guía para esto: no hay nada que comparar. ${tx(r.motivo||"")}</p>`
     :`<div class="box">Para ${esc(MODOS[modo].toLowerCase())} Codex recomienda <b>«${esc(nombreBuild(cid,r.id))}»</b>. ${tx(r.motivo)}${(r.papeles||[]).filter(p=>p.id===x.id).map(p=>`<br><b>Esta es la recomendada ${esc(p.si.toLowerCase())}.</b>`).join("")}</div>`;
   if(esIA(x.b)&&x.b.evidencia) h+=`<p>${tx(x.b.evidencia)}</p>`;
@@ -48,21 +67,21 @@ function pintarPorque(c,x){
 }
 function pintarSim(cid,x,ev,med,S,M){
   const E=ev.escenarios, top=ev.builds[0], mejor=top.dps[top.escenario][0], v=ev.variante, T=ev.talentos, propio=med&&T.codigo===med.codigo;
-  const fila=b=>{const n=b.guia.length?b.guia.map(i=>nombreBuild(cid,i)).join(", "):"Otro preset de wowsims", m=b.dps[b.escenario];
-    return `<tr class="${med&&b.codigo===med.codigo?"yo":""}"><td>${esc(n)}${v&&v.estado!=="descartada"&&b.codigo===v.codigo?" "+etq("ia"):""}</td>${E.map(e=>`<td class="n${e.id===b.escenario?" b":""}">${b.dps[e.id]?num(b.dps[e.id][0]):"—"}</td>`).join("")}<td class="n">${m[0]===mejor?"la mejor":pct(100*(m[0]-mejor)/mejor)}</td></tr>`};
-  const max=Math.max(...T.lista.map(t=>-t.pct),1), ia=esIA(x.b)&&v&&v.estado!=="descartada";
-  const filaIA=ia?`<tr class="yo"><td>${esc(x.n)} ${etq("ia")}</td>${E.map(e=>`<td class="n${e.id===v.escenario?" b":""}">${e.id===v.escenario?num(v.dps_despues[0]):"—"}</td>`).join("")}<td class="n">${pct(100*(v.dps_despues[0]-mejor)/mejor)}</td></tr>`:"";
+  const L=[...ev.builds,...(v&&v.estado!=="descartada"?[{codigo:v.codigo,escenario:v.escenario,dps:{[v.escenario]:v.dps_despues},ia:true}]:[])].sort((a,b)=>b.dps[b.escenario][0]-a.dps[a.escenario][0]);
+  const fila=b=>{const n=nombresDe(cid,x.e,ev,b.codigo).join(", ")||"Otro preset de wowsims", m=b.dps[b.escenario];
+    return `<tr class="${med&&b.codigo===med.codigo?"yo":""}"><td>${esc(n)}${b.ia?" "+etq("ia"):""}</td>${E.map(e=>`<td class="n${e.id===b.escenario?" b":""}">${b.dps[e.id]?num(b.dps[e.id][0]):"—"}</td>`).join("")}<td class="n">${b===L[0]?"la que más":pct(100*(m[0]-L[0].dps[L[0].escenario][0])/L[0].dps[L[0].escenario][0])}</td></tr>`};
+  const max=Math.max(...T.lista.map(t=>-t.pct),1);
   return `<section class="espec"><h3>Simulación: daño a un objetivo</h3>
-    ${med||ia?"":`<p class="small">Esta build no está medida como build de daño en banda. Estas son las de su especialización:</p>`}
-    <div class="twrap"><table class="simt"><thead><tr><th>Build</th>${E.map(e=>`<th class="n" title="${esc(e.preset)}">${esc(e.nombre)}</th>`).join("")}<th class="n">Frente a la mejor</th></tr></thead><tbody>${filaIA}${ev.builds.map(fila).join("")}</tbody></table></div>
-    <p class="small">Daño por segundo. Cada columna es una forma de jugar con su equipo y su rotación (los presets de wowsims); en negrita, donde más rinde cada build. Margen de error de cada cifra: ±${num(Math.max(...ev.builds.flatMap(b=>Object.values(b.dps).map(d=>d[1])))*2,0)} dps.</p>
+    ${med?"":`<p class="small">Esta build no está medida como build de daño en banda. Estas son las de su especialización:</p>`}
+    <div class="twrap"><table class="simt"><thead><tr><th>Build</th>${E.map(e=>`<th class="n" title="${esc(e.preset)}">${esc(e.nombre)}</th>`).join("")}<th class="n">Frente a la primera</th></tr></thead><tbody>${L.map(fila).join("")}</tbody></table></div>
+    <p class="small">Daño por segundo. Cada columna es una forma de jugar con su equipo y su rotación (los presets de wowsims); en negrita, la suya. Diferencias de menos de un 1 %, o de menos de un 3 % entre columnas distintas (cambia el equipo), son un empate. Margen de error de cada cifra: ±${num(Math.max(...ev.builds.flatMap(b=>Object.values(b.dps).map(d=>d[1])))*2,0)} dps.</p>
     ${v?`<div class="box">${etq("ia","búsqueda del motor")} ${v.estado==="descartada"
         ?`El motor probó ${num(ev.cambios_probados)} cambios de un punto a partir de la mejor build. Lo mejor que encontró gana ${pct(v.gana_pct)}: no llega al mínimo del ${num(M.publicar_pct,1)} % para publicarse.`
-        :`Partiendo de «${esc(nombreBuild(cid,(ev.builds.find(b=>b.codigo===v.desde)||{guia:[]}).guia[0]||"la mejor"))}», el motor encontró una variante que hace <b>${pct(v.gana_pct)}</b> más daño (${num(v.dps_antes[0])} → ${num(v.dps_despues[0])} dps, ±${num(v.dps_despues[1]*2,1)}; ${num(v.iteraciones)} combates simulados por build). Cambios: ${v.pasos.map(p=>`quita 1 de <b>${esc(nom(p.quita))}</b> y lo pone en <b>${esc(nom(p.pon))}</b>`).join("; ")}.
+        :`Partiendo de «${esc(nombresDe(cid,x.e,ev,v.desde)[0]||"la que más mide")}», el motor encontró una variante que hace <b>${pct(v.gana_pct)}</b> más daño (${num(v.dps_antes[0])} → ${num(v.dps_despues[0])} dps, ±${num(v.dps_despues[1]*2,1)}; ${num(v.iteraciones)} combates simulados por build). Cambios: ${v.pasos.map(p=>`quita 1 de <b>${esc(nom(p.quita))}</b> y lo pone en <b>${esc(nom(p.pon))}</b>`).join("; ")}.
           ${v.no_medidos.length?` Ojo: quitar puntos de ${v.no_medidos.map(n=>esc(nom(n))).join(", ")} no cambia el daño medido, así que el simulador no sabe lo que pierdes fuera de esa cifra (control, defensa, movilidad).`:""}
           ${v.estado==="recomendada"?" Pasa el umbral para ser la recomendada.":` ${v.gana_pct<M.recomendar_pct?`Gana menos del ${num(M.recomendar_pct,0)} %`:"Quita talentos de utilidad que el simulador no sabe valorar"}: queda como alternativa, no sustituye a la de la fuente.`}`}</div>`
       :`<p class="small">${etq("ia","búsqueda del motor")} El motor probó ${num(ev.cambios_probados)} cambios de un punto a partir de la mejor build y ninguno gana más del ${num(M.paso_min_pct,2)} %: no hay variante que publicar.</p>`}
-    <h4>Qué aporta cada talento${propio?"":` (medido sobre «${esc(nombreBuild(cid,(ev.builds.find(b=>b.codigo===T.codigo)||{guia:[]}).guia[0]||"la mejor build"))}»)`}</h4>
+    <h4>Qué aporta cada talento${propio?"":` (medido sobre «${esc(nombresDe(cid,x.e,ev,T.codigo)[0]||"la que más mide")}»)`}</h4>
     <div class="tval">${T.lista.map(t=>`<div><span>${esc(nom(t.n))} <small>${t.r}</small></span>${t.modelado?`<i><b style="width:${Math.max(0,-t.pct)/max*100}%"></b></i><em>${Math.abs(t.pct)<=T.ruido_pct?"≈ 0":pct(-t.pct)}</em>`:`<i></i><em class="nm" title="El simulador no lee este talento: no puede decir cuánto vale">no lo mide</em>`}</div>`).join("")}</div>
     <p class="small">Daño que pierde la build si quitas ese talento entero. Por debajo de ±${num(T.ruido_pct,2)} % es ruido. Un «≈ 0» no significa inútil: defensa, control, recursos fuera de combate o bufos al grupo no salen en una cifra de daño propio.</p>
     <details><summary>Cómo está medido y cómo repetirlo</summary><p class="small">${esc(state.ev.combate)} Simulador: <a href="${esc(S.url)}" target="_blank" rel="noopener">${esc(S.nombre)}</a> ${esc(S.version)} (${fmtFecha(S.fecha)}). ${num(M.iter_medida)} combates por build y forma de jugar; las variantes se confirman con ${num(M.iter_confirmacion*M.semillas.length)}. Medido el ${fmtFecha(ev.fecha)}.

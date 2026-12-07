@@ -858,11 +858,11 @@
               "Lightning Shield y los cuatro tótems antes de empezar."
             ],
             "prioridad": [
-              "Tótems siempre puestos.",
+              "Tótems siempre puestos, Searing Totem incluido.",
               "Lightning Mastery con Flame Shock activo.",
               "Chain Lightning en cuanto vuelva.",
               "Flame Shock siempre puesto.",
-              "Lightning Bolt de relleno."
+              "Lightning Bolt de relleno: dos tercios de tu daño."
             ],
             "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8.",
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
@@ -1267,20 +1267,22 @@
               "Rage of the Farseer": 1,
               "Tidal Focus": 2
             },
+            "prioridad": [
+              "Tótems puestos; Magma Totem se repone cada vez que se acaba.",
+              "Flame Shock siempre puesto.",
+              "Stormstrike en cuanto vuelva.",
+              "Earth Shock en cuanto vuelva, si Flame Shock sigue puesto.",
+              "Lightning Bolt con cargas de Maelstrom Weapon.",
+              "Fire Nova en cuanto vuelva: el simulador la usa tanto como Earth Shock.",
+              "Rage of the Farseer cuando esté lista."
+            ],
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1007 dps frente a 976 de «Un objetivo»).",
+            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
+            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: rotación del simulador, resumida por Codex",
             "apertura": [
               "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
             ],
-            "prioridad": [
-              "Tótems puestos.",
-              "Flame Shock.",
-              "Stormstrike.",
-              "Earth Shock.",
-              "Lightning Bolt con cargas de Maelstrom Weapon.",
-              "Fire Nova en los huecos."
-            ],
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1007 dps frente a 976 de «Un objetivo»). La prioridad es la de «Un objetivo», sin lo que esta build no lleva.",
-            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
-            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: criterio de Codex"
+            "juego_revisado": true
           },
           {
             "id": "mejora-ia",
@@ -1307,21 +1309,23 @@
               "Rage of the Farseer": 1,
               "Tidal Focus": 2
             },
+            "prioridad": [
+              "Tótems puestos; Magma Totem se repone cada vez que se acaba.",
+              "Flame Shock siempre puesto.",
+              "Stormstrike en cuanto vuelva.",
+              "Earth Shock en cuanto vuelva, si Flame Shock sigue puesto.",
+              "Lightning Bolt con cargas de Maelstrom Weapon.",
+              "Fire Nova en cuanto vuelva.",
+              "Rage of the Farseer cuando esté lista."
+            ],
+            "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,58 % más de daño a un objetivo (1007 → 1013 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.33",
             "apertura": [
               "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
             ],
-            "prioridad": [
-              "Tótems puestos.",
-              "Flame Shock.",
-              "Stormstrike.",
-              "Earth Shock.",
-              "Lightning Bolt con cargas de Maelstrom Weapon.",
-              "Fire Nova en los huecos."
-            ],
-            "nota": "Se juega igual que «Preset del simulador», de la que sale.",
-            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,58 % más de daño a un objetivo (1007 → 1013 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
-            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.33"
+            "juego_revisado": true
           }
         ],
         "bg": [

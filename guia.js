@@ -102,7 +102,7 @@ function pintarJuego(c,x){
   return `<section class="espec"><p>${esIA(b)?etq("ia"):/Codex/.test(b.fuente||"")?etq("op","en parte"):etq("fuente")} <span class="small">${esc(b.fuente)}</span></p>
     ${b.aviso?`<div class="note2">${esc(b.aviso)}</div>`:""}
     ${otra?`<div class="box"><b>Talentos clave:</b> ${tx(b.clave)}</div><p>${tx(b.por_que)}</p>`:`<div class="ebs">${li("Apertura",b.apertura)}${li("Prioridad",b.prioridad,true)}${li("Contra varios",b.area)}</div>`}
-    ${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>
+    ${b.juego_auto?`<p class="small">${etq("calc")} ${esc(b.juego_auto)}</p>`:""}${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>${pintarUso(c.id,x)}
   <section class="espec"><h3>Errores típicos</h3><ul class="tips">${e.errores.map(z=>`<li>${tx(z)}</li>`).join("")}</ul></section>
   ${pvp?`<section class="espec"><h3>${x.m==="bg"?"El "+esc(c.nombre.toLowerCase())+" en campos de batalla":"Cómo ganar fuera"}</h3><p>${tx(P.resumen)}</p>${P.consejos?`<ul class="tips">${P.consejos.map(z=>`<li>${tx(z)}</li>`).join("")}</ul>`:`<div class="box"><b>Tier y debilidades:</b> ${tx(P.tiers)}</div>`}
     <p class="small">Más: <a href="#${c.id}/enfrentamientos" onclick="ir(null,'enfrentamientos');return false">cómo ganar a cada clase</a>, <a href="#${c.id}/macros" onclick="ir(null,'macros');return false">macros</a> y <a href="#general/consumibles" onclick="ir('general','consumibles');return false">consumibles</a>.</p></section>`:""}`;
@@ -190,7 +190,7 @@ const nom=n=>state.idioma==="en"?n:nombreEs(n)||n;
 function pintarTalentos(x){
   const L=x?.L, propio=x&&(x.B||/[Oo]rden[^·]*Codex/.test(x.b.fuente||"")||L?.tramos.some(t=>t.detalle?.some(d=>d.codex)));
   const notas=(L?.tramos||[]).flatMap(t=>[t.por_que,t.nota].filter(Boolean).map(z=>[t.niveles,z]));
-  return `<p class="etqs">${etq("ok","se puede poner en el juego")}${x?` ${esIA(x.b)?etq("ia","hecha por la IA de Codex: mira «Por qué»"):etq("fuente",(x.b.arbol_de||L?.fuente||x.b.fuente||"").replace(/^Árbol: |^Ruta: /,"").split(" · ")[0])}${evDe(calc.clase,x.e)?.builds.some(b=>b.guia.includes(x.id))?" "+etq("sim","daño medido: mira «Por qué»"):""}${propio?" "+etq("op",x.B?"el orden lo pone una regla de Codex":"parte del orden es de Codex"):""}`:""}</p>
+  return `<p class="etqs">${etq("ok","se puede poner en el juego")}${x?` ${esIA(x.b)?etq("ia","hecha por la IA de Codex: mira «Por qué»"):etq("fuente",(x.b.arbol_de||L?.fuente||x.b.fuente||"").replace(/^Árbol: |^Ruta: /,"").split(" · ")[0])}${medidaDe(calc.clase,x)?" "+etq("sim","daño medido: mira «Por qué»"):""}${propio?" "+etq("op",x.B?"el orden lo pone una regla de Codex":"parte del orden es de Codex"):""}`:""}</p>
   <div class="cacc"><button class="stab" id="cquitar" onclick="calc.quitar=!calc.quitar;refrescar()">Quitar puntos</button>
     <button class="stab" onclick="vaciar()">Empezar de cero</button><button class="stab" onclick="copiarEnlace()">Copiar enlace</button>
     <span class="small">${tactil?"Toca un talento para poner un punto.":"Clic pone un punto, clic derecho lo quita. Pasa el ratón para ver qué hace (rango 1)."} Si tocas una ruta, sigues tú desde el nivel que estés viendo.</span></div>

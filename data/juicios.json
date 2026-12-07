@@ -83,8 +83,11 @@
   "brujo/demonologia/raid": {
    "id": "war10",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 961 dps a un objetivo, un 0,4 % más que «Un objetivo (fuego)» (957). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Empate en el simulador: «Un objetivo (sombras)» 961 dps, «Un objetivo (fuego)» 957 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
+   "empate": [
+    "war9"
+   ],
    "fecha": "2026-12-07"
   },
   "brujo/destruccion/bg": {
@@ -123,9 +126,9 @@
    "fecha": "2026-12-07"
   },
   "brujo/destruccion/raid": {
-   "id": "destruccion-preset",
+   "id": "war15",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 911 dps a un objetivo, un 0,5 % más que «Un objetivo» (906). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 906 dps a un objetivo. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
    "fecha": "2026-12-07"
   },
@@ -251,7 +254,7 @@
   "cazador/supervivencia/raid": {
    "id": "sv-weave",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1064 dps a un objetivo, un 12,0 % más que «Solo a distancia, sin mascota» (950). La variante del motor gana un 0,7 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1064 dps a un objetivo, un 30,5 % más que «Solo a distancia, sin mascota» (815). La variante del motor gana un 0,7 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
    "fecha": "2026-12-07"
   },
@@ -455,7 +458,7 @@
    "id": "feral-hib",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 952 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida contra un solo objetivo: 826 dps. El simulador no mide grupos de enemigos.",
    "fecha": "2026-12-07"
   },
   "druida/feral/mundo": {
@@ -1377,14 +1380,6 @@
    "despues": "combate-preset",
    "tipo": "simulacion",
    "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 1031 dps a un objetivo, un 3,0 % más que «Un objetivo» (1000). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse."
-  },
-  {
-   "fecha": "2026-12-07",
-   "donde": "brujo/destruccion/raid",
-   "antes": "war15",
-   "despues": "destruccion-preset",
-   "tipo": "simulacion",
-   "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 911 dps a un objetivo, un 0,5 % más que «Un objetivo» (906). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse."
   }
  ]
 }

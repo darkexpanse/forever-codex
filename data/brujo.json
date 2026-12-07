@@ -1497,11 +1497,10 @@
             ],
             "prioridad": [
               "Tu maldición y Bane of Doom si va a durar más de un minuto.",
-              "Searing Pain para mantener Demonic Brand.",
               "Immolate y Corruption puestos.",
               "Soul Fire con Decimation.",
-              "Searing Pain de relleno.",
-              "Life Tap por debajo del 35 %."
+              "Searing Pain de relleno: mantiene Demonic Brand y es casi todo lo que lanzas.",
+              "Life Tap cuando baje el maná: el simulador lo usa unas 3 veces por minuto."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
@@ -1534,8 +1533,11 @@
               "Shadow Bolt y Corruption."
             ],
             "prioridad": [
-              "Igual que la de fuego, con Shadow Bolt de relleno.",
-              "Corruption siempre puesta."
+              "Tu maldición y Bane of Doom si va a durar más de un minuto.",
+              "Searing Pain para mantener Demonic Brand.",
+              "Corruption siempre puesta.",
+              "Shadow Bolt de relleno: es la mitad de tu daño.",
+              "Life Tap cuando baje el maná: el simulador lo usa unas 4 veces por minuto."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic)"
@@ -2074,53 +2076,14 @@
             ],
             "prioridad": [
               "Tu maldición y Bane of Doom si va a durar más de un minuto.",
-              "Immolate siempre puesto.",
-              "Conflagrate.",
-              "Shadowburn.",
+              "Immolate y Corruption siempre puestos.",
+              "Conflagrate en cuanto vuelva.",
+              "Shadowburn en cuanto vuelva.",
               "Incinerate de relleno.",
-              "Life Tap por debajo del 35 %."
+              "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
             ],
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
-          },
-          {
-            "id": "destruccion-preset",
-            "titulo": "Preset del simulador",
-            "puesta_por": "motor",
-            "puntos": "18 / 0 / 33",
-            "arbol": {
-              "Improved Life Tap": 2,
-              "Suppression": 5,
-              "Improved Corruption": 5,
-              "Improved Bane of Agony": 2,
-              "Amplify Curse": 1,
-              "Pandemic": 3,
-              "Bane": 5,
-              "Cataclysm": 3,
-              "Aftermath": 5,
-              "Ruin": 5,
-              "Shadowburn": 1,
-              "Agonizing Flames": 3,
-              "Conflagrate": 1,
-              "Bane of Havoc": 1,
-              "Fire and Brimstone": 3,
-              "Shadow and Flame": 5,
-              "Incinerate": 1
-            },
-            "apertura": [
-              "Soul Fire para que impacte al empezar y luego Immolate."
-            ],
-            "prioridad": [
-              "Tu maldición y Bane of Doom si va a durar más de un minuto.",
-              "Immolate siempre puesto.",
-              "Conflagrate.",
-              "Shadowburn.",
-              "Incinerate de relleno.",
-              "Life Tap por debajo del 35 %."
-            ],
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Destrucción» y mide más que las builds que había en la guía (911 dps frente a 906 de «Un objetivo»). La prioridad es la de «Un objetivo», sin lo que esta build no lleva.",
-            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
-            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: criterio de Codex"
           }
         ],
         "bg": [

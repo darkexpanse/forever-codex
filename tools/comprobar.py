@@ -188,6 +188,7 @@ def motor(cid, arboles, c):
                 x = ids.get(rec["id"], {})
                 if x.get("origen") == "ia-sim" and (r or {}).get("variante", {}).get("estado") != "recomendada": err.append("recomienda una variante de IA que no pasa el umbral para sustituir a la de fuente")
                 if x.get("origen") == "ia-juicio" and any("origen" not in b for b in L): err.append("una propuesta por rúbrica no puede pasar por delante de una build de fuente")
+                err += [f"empate con «{i}»: no está en esta actividad" for i in rec.get("empate", []) if i not in ids]
                 err += [f"papel de «{p['id']}»: no está en esta actividad" for p in rec.get("papeles", []) if p["id"] not in ids]
             for b in L:
                 j = J["builds"].get(f"{cid}/{b['id']}")
@@ -201,14 +202,52 @@ def motor(cid, arboles, c):
     return casos
 
 
+# efectos que el simulador apunta como «usos» pero que no pulsa nadie: no se exige nombrarlos en la prioridad.
+# Si el comprobador pide una habilidad que en realidad es pasiva, añádela aquí; si se pulsa, escríbela en el texto.
+PASIVAS = {"Deadly Poison", "Instant Poison", "Deep Wound", "Ignite", "Windfury Totem", "Lacerating Strikes", "Blood Fury"}
+# nombres que salen en los textos y que el simulador no «usa» porque son efectos, bufos de antes del combate o recursos de emergencia
+NO_SE_PULSAN = {"Clearcasting", "Auto Shot", "Demonic Brand", "Lightning Shield", "Innervate", "Dark Sacrifice"}
+USO_MIN = 2.0   # usos por minuto a partir de los cuales una habilidad tiene que salir en «Cómo se juega»
+
+
+def codigo_sim(orden, arbol):
+    n = {norm(k): v for k, v in arbol.items() if v}
+    return "-".join("".join(str(n.get(norm(t), 0)) for t in a).rstrip("0") for a in orden).rstrip("-")
+
+
+def juego(cid, c, avisos):
+    """«Cómo se juega» de las builds de raid medidas tiene que contar lo que el simulador hace de verdad."""
+    EV, casos = leer("evidencia"), []
+    glos = sorted({x["en"] for x in leer("glosario")["lista"]} | set(EV.get("conocidas", {}).get(cid, [])), key=len, reverse=True)
+    rx = re.compile(r"(?<![A-Za-z])(" + "|".join(map(re.escape, glos)) + r")(?![A-Za-z])")
+    for e in c["especs"]:
+        r = EV["especs"].get(f"{cid}/{e['id']}")
+        if not r: continue
+        usos = {b["codigo"]: b.get("uso") for b in r["builds"]}
+        if r.get("variante"): usos[r["variante"]["codigo"]] = r["variante"].get("uso")
+        for b in e["modos"]["raid"]:
+            u = "arbol" in b and usos.get(codigo_sim(r["orden_talentos"], b["arbol"]))
+            if not u: continue
+            texto = " ".join(f for q in ("apertura", "prioridad", "area") for f in b.get(q, [])) + " " + b.get("nota", "")
+            dichas = set(rx.findall(texto))
+            err = [f"el simulador usa {h['n']} {str(h['pm']).replace('.', ',')} veces por minuto y «Cómo se juega» no la nombra"
+                   for h in u["habilidades"] if not h.get("mascota") and h["pm"] >= USO_MIN and h["n"] not in PASIVAS and h["n"] not in dichas]
+            if err: casos.append((f"juego {e['id']}/raid «{b['titulo']}»", err))
+            orden = set(rx.findall(" ".join(f for q in ("apertura", "prioridad") for f in b.get(q, []))))
+            avisos += [f"{cid} {b['id']}: el texto manda usar {n} y el simulador no la usa nunca con esta build" for n in sorted(orden)
+                       if n in EV.get("conocidas", {}).get(cid, []) and n not in u["usadas"] and n not in NO_SE_PULSAN and n not in {x["n"] for x in u["efectos"]}]
+    return casos
+
+
 def main():
-    A, mal, n = leer("arboles")["clases"], 0, 0
+    A, mal, n, avisos = leer("arboles")["clases"], 0, 0, []
     for cid in leer("meta")["clases"]:
         c = leer(cid)
         casos = [(f"leveo {m}", ruta(A[cid], L)) for m, L in c["leveo"].items()]
         for sec, bs in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])):
             casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
         casos += especs(A[cid], c) + sellos(cid, A[cid], c) + motor(cid, A[cid], c)
+        if (DATA / "evidencia.json").exists(): casos += juego(cid, c, avisos)
         faltan = [f"{e['id']}/{m}" for e in c["especs"] for m in ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo") if not e["modos"].get(m)]
         if faltan: casos.append(("modos", [f"sin ninguna build: {', '.join(faltan)}"]))
         for nombre, err in casos:
@@ -216,6 +255,7 @@ def main():
             if err:
                 mal += 1
                 print(f"✗ {cid} · {nombre}"); [print(f"    {e}") for e in err]
+    for a in avisos: print("aviso:", a)
     print(f"{mal} de {n} builds con errores" if mal else f"Todo correcto: {n} builds comprobadas")
     return 1 if mal else 0
 

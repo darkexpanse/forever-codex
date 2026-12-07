@@ -1202,7 +1202,7 @@
               "Naturalist": 5
             },
             "apertura": [
-              "Prowl y Dash antes de empezar; Ravage al llegar."
+              "Prowl y Dash antes de empezar."
             ],
             "prioridad": [
               "Faerie Fire si no lo pone otro.",
@@ -1282,9 +1282,6 @@
               "Heart of the Wild": 5,
               "Naturalist": 5
             },
-            "apertura": [
-              "Prowl y Dash antes de empezar; Ravage al llegar."
-            ],
             "prioridad": [
               "Faerie Fire si no lo pone otro.",
               "Si salta Clearcasting, Shred.",
@@ -1294,10 +1291,14 @@
               "Ferocious Bite con 4-5 puntos si a Rip le quedan más de 4 s y tienes unos 60-65 de energía.",
               "Shifting Power por debajo de unos 53 de energía."
             ],
-            "nota": "Se juega igual que «Gato», de la que sale.",
+            "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,20 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.33"
+            "fuente": "Codex IA · simulación con wowsims v1.0.33",
+            "apertura": [
+              "Prowl y Dash antes de empezar."
+            ],
+            "juego_revisado": true
           }
         ],
         "bg": [

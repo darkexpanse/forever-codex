@@ -113,6 +113,11 @@ def candidatas(clase, espec):
     return out
 
 
+def propio(clase, espec, cad):
+    """Si el reparto es el preset de un escenario, se mide jugando así y no con el equipo y la rotación de otro."""
+    return next((e["id"] for e in E.ESCENARIOS[clase] if espec in e["para"] and E._base(clase, e["id"])[1]["player"]["talentsString"].rstrip("-") == cad), None)
+
+
 def vecinos(clase, arbol):
     """Talentos a los que se puede quitar un punto y talentos a los que se puede añadir uno sin romper el árbol."""
     quita, pon = [], []
@@ -165,6 +170,49 @@ def desglose(clase, eid, cadena, n):
     return sorted(out, key=lambda x: x["pct"]), round(100 * eb * 1.41 / base, 2)
 
 
+@functools.cache
+def nombres(clase):
+    """id de hechizo -> nombre en inglés: la base de datos de wowsims y los datos generados de la clase."""
+    n = {s["id"]: s["name"] for s in json.loads((sim.CLON / "assets/database/db.json").read_text())["spellIcons"]}
+    propios = set()
+    for f in (sim.CLON / "sim" / EN[clase]).rglob("spell_data_auto_gen.go"):
+        for nom, ids in re.findall(r"^\s+(\w+):\s+spelldata\.Ranked\(([\d, ]+)\)", f.read_text(), re.M):
+            for i in map(int, ids.split(",")):
+                propios.add(i)
+                n.setdefault(i, re.sub(r"(?<=[a-z])(?=[A-Z])", " ", nom).replace(" Triggered", ""))
+    return n, propios
+
+
+def uso(clase, eid, cadena, n=2000):
+    """Qué pulsa de verdad el simulador con esa build: usos por minuto y parte del daño de cada habilidad, y cuánto
+    tiempo tiene activos los efectos de la clase. Sirve para comprobar que «Cómo se juega» cuenta lo mismo."""
+    r = sim.correr(sim.peticion(E.escenario(clase, eid, cadena), None, n, METODO["semillas"][0]))[3]
+    nom, propios = nombres(clase)
+    dur, its = r["avgIterationDuration"], r["iterationsDone"]
+    def filas(u, pet=None):
+        out = []
+        for a in u["actions"]:
+            i = a["id"]
+            k = i.get("spellId") or i.get("itemId") or 0
+            casts, dano = sum(x.get("casts", 0) for x in a["targets"]) / its, sum(x.get("damage", 0) for x in a["targets"]) / its
+            out.append({"id": k, "n": nom.get(k) if i.get("spellId") else None, "pm": casts / dur * 60, "d": dano, "clase": k in propios and bool(i.get("spellId")), "mascota": pet})
+        return out
+    p = r["raidMetrics"]["parties"][0]["players"][0]
+    F = filas(p) + [x for q in p.get("pets", []) for x in filas(q, q.get("name") or "mascota")]
+    total = sum(x["d"] for x in F) or 1
+    junt = {}
+    for x in F:   # los rangos y etiquetas de una misma habilidad, juntos
+        if not x["n"]: continue
+        j = junt.setdefault((x["n"], x["mascota"]), {"n": x["n"], "pm": 0, "pct": 0, "clase": False, **({"mascota": x["mascota"]} if x["mascota"] else {})})
+        j["pm"] += x["pm"]; j["pct"] += 100 * x["d"] / total; j["clase"] |= x["clase"]
+    hab = sorted(({**j, "pm": round(j["pm"], 1), "pct": round(j["pct"], 1)} for j in junt.values() if j["pm"] >= 0.3 or j["pct"] >= 1), key=lambda j: -j["pct"])
+    aur = {}
+    for a in p["auras"]:
+        k = a["id"].get("spellId")
+        if k in propios and nom.get(k): aur[nom[k]] = max(aur.get(nom[k], 0), round(100 * a.get("uptimeSecondsAvg", 0) / dur))
+    return {"escenario": eid, "habilidades": hab, "usadas": sorted({j["n"] for j in junt.values() if j["pm"] > 0.05 or j["pct"] > 0.05}), "efectos": [{"n": k, "pct": v} for k, v in sorted(aur.items(), key=lambda kv: -kv[1]) if 10 <= v]}
+
+
 def evaluar(clase, espec, log=print):
     escs = [e for e in E.ESCENARIOS[clase] if espec in e["para"]]
     cand, S0 = candidatas(clase, espec), METODO["semillas"][0]
@@ -173,10 +221,11 @@ def evaluar(clase, espec, log=print):
         if p := pega(clase, de_sim(clase, cad)):
             log(f"    ! {cad}: {p}"); continue
         d = {e["id"]: medir(clase, e["id"], cad, METODO["iter_medida"], S0) for e in escs}
-        mejor = max(d, key=lambda k: d[k][0])
+        mejor = propio(clase, espec, cad) or max(d, key=lambda k: d[k][0])
         builds.append({"codigo": cad, "guia": o["guia"], "preset": o["preset"], "escenario": mejor,
                        "dps": {k: [round(m, 1), round(x, 1)] for k, (m, x) in d.items()}})
         log(f"    {cad:44s} {' '.join(f'{k}={m:.0f}' for k, (m, _) in d.items())}  guía={o['guia']} preset={bool(o['preset'])}")
+    for b in builds: b["uso"] = uso(clase, b["escenario"], b["codigo"])
     builds.sort(key=lambda b: -b["dps"][b["escenario"]][0])
     top = builds[0]
     eid = top["escenario"]
@@ -191,7 +240,7 @@ def evaluar(clase, espec, log=print):
         ciegos = sorted({p["quita"] for p in pasos if p["utilidad"]})
         estado = "descartada" if g < METODO["publicar_pct"] or z < METODO["z_min"] else "alternativa" if g < METODO["recomendar_pct"] or ciegos else "recomendada"
         r["variante"] = {"codigo": final, "desde": top["codigo"], "escenario": eid, "pasos": pasos, "dps_antes": [round(ma, 1), round(ea, 2)], "dps_despues": [round(mb, 1), round(eb, 2)],
-                         "gana_pct": round(g, 2), "z": round(z, 1), "iteraciones": METODO["iter_confirmacion"] * len(METODO["semillas"]), "no_medidos": ciegos, "estado": estado}
+                         "uso": uso(clase, eid, final), "gana_pct": round(g, 2), "z": round(z, 1), "iteraciones": METODO["iter_confirmacion"] * len(METODO["semillas"]), "no_medidos": ciegos, "estado": estado}
         log(f"    variante {final}: {g:+.2f} % (z={z:.1f}) -> {estado}")
     return r
 
@@ -215,6 +264,8 @@ def guardar(ev):
     commit = subprocess.run(["git", "-C", str(sim.CLON), "log", "-1", "--format=%h %cs"], capture_output=True, text=True).stdout.split()
     ev["simulador"] = {"nombre": "wowsims/forever", "url": "https://github.com/wowsims/forever", "version": sim.version(), "commit": commit[0], "fecha": commit[1]}
     ev["metodo"] = METODO
+    # nombres de las habilidades y talentos que el simulador conoce de cada clase: para saber si un texto nombra algo que nunca usa
+    ev["conocidas"] = {c: sorted({nombres(c)[0][i] for i in nombres(c)[1] if i in nombres(c)[0]}) for c in E.ESCENARIOS}
     ev["combate"] = "Un objetivo, jefe de nivel 63, 180 s ± 5, con los consumibles, bufos y perjuicios de banda del preset de wowsims. Equipo: el conjunto previo a banda de cada preset."
     SALIDA.write_text(json.dumps(ev, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
@@ -233,6 +284,19 @@ def cmd_medir(args):
         ev["especs"][k] = evaluar(clase, espec, lambda s: print(s, flush=True))
         guardar(ev)
         print(f"   {time.time() - t:.0f} s", flush=True)
+
+
+def cmd_uso(_):
+    """Rellena «uso» en lo ya medido, sin volver a medir el daño."""
+    ev = cargar()
+    for k, r in sorted(ev["especs"].items()):
+        clase, espec = k.split("/")
+        for b in r["builds"]: b["escenario"] = propio(clase, espec, b["codigo"]) or b["escenario"]
+        r["builds"].sort(key=lambda b: -b["dps"][b["escenario"]][0])
+        for b in r["builds"]: b["uso"] = uso(clase, b["escenario"], b["codigo"])
+        if r.get("variante"): r["variante"]["uso"] = uso(clase, r["variante"]["escenario"], r["variante"]["codigo"])
+        print(k, flush=True)
+    guardar(ev)
 
 
 def cmd_sanidad(_):
@@ -271,4 +335,4 @@ def cmd_resumen(_):
 
 if __name__ == "__main__":
     a = sys.argv[1:] or ["resumen"]
-    sys.exit({"medir": cmd_medir, "sanidad": cmd_sanidad, "resumen": cmd_resumen}[a[0]](a[1:]) or 0)
+    sys.exit({"medir": cmd_medir, "uso": cmd_uso, "sanidad": cmd_sanidad, "resumen": cmd_resumen}[a[0]](a[1:]) or 0)
