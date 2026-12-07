@@ -374,7 +374,29 @@
       "puntos": "18 / 33 / 0",
       "clave": "Bloodthirst, Spearing Strike, Furious Precision 3/3, Dual Wield Specialization 5/5, Improved Whirlwind 2/2, Flurry 3/3, Improved Berserker Rage 2/2, Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5, Deep Wounds 3/3",
       "por_que": "Mucho crítico: los críticos aceleran golpes con Flurry y sangran con Deep Wounds. Conquest Capped da también una Furia a dos manos 20/31/0 (Two-Handed Weapon Specialization 3/3, Blood Craze 3/3), aunque según simulaciones de la comunidad las dos armas siguen por delante contra un objetivo.",
-      "fuente": "Rankedboost (18/33/0) · Metammo (21 nov) y Conquest Capped (Dmitro, 26 nov): 17/34/0"
+      "fuente": "Rankedboost (18/33/0) · Metammo (21 nov) y Conquest Capped (Dmitro, 26 nov): 17/34/0",
+      "arbol": {
+        "Death Wish": 1,
+        "Flurry": 3,
+        "Bloodthirst": 1,
+        "Enrage": 5,
+        "Dual Wield Specialization": 5,
+        "Unbridled Wrath": 5,
+        "Cruelty": 5,
+        "Impale": 2,
+        "Spearing Strike": 1,
+        "Deep Wounds": 3,
+        "Anger Management": 1,
+        "Improved Overpower": 2,
+        "Furious Precision": 3,
+        "Improved Tactical Mastery": 3,
+        "Improved Rend": 3,
+        "Improved Heroic Strike": 3,
+        "Improved Whirlwind": 2,
+        "Improved Berserker Rage": 2,
+        "Reckless Swings": 1
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Armas",
@@ -382,7 +404,30 @@
       "puntos": "32 / 17 / 2",
       "clave": "Mortal Strike, Reckless Swings, Improved Bloodrage 2/2, Bloodthrill 2/2, Spearing Strike, Improved Execute 1/2, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Two-Handed Weapon Specialization 3/3, Improved Slam 2/2",
       "por_que": "Rend siempre puesto y Overpower cuando salte; Sweeping Strikes para grupos de dos.",
-      "fuente": "Rankedboost · Conquest Capped (Dmitro, 26 nov) · Timesaver (5 dic)"
+      "fuente": "Rankedboost · Conquest Capped (Dmitro, 26 nov) · Timesaver (5 dic)",
+      "arbol": {
+        "Enrage": 5,
+        "Improved Execute": 1,
+        "Unbridled Wrath": 5,
+        "Cruelty": 5,
+        "Mortal Strike": 1,
+        "Weaponmaster": 5,
+        "Sweeping Strikes": 1,
+        "Impale": 2,
+        "Two-Handed Weapon Specialization": 3,
+        "Spearing Strike": 1,
+        "Deep Wounds": 3,
+        "Anger Management": 1,
+        "Improved Overpower": 2,
+        "Improved Tactical Mastery": 3,
+        "Improved Rend": 3,
+        "Improved Heroic Strike": 3,
+        "Improved Bloodrage": 2,
+        "Bloodthrill": 2,
+        "Improved Slam": 2,
+        "Reckless Swings": 1
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Protección",
@@ -391,7 +436,26 @@
       "clave": "Shield Slam, Bastion 5/5, Shield Specialization 5/5, Anticipation 5/5, Defiance 3/3, Improved Shield Wall 2/2 · Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5 · Deflection 4/5",
       "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza; los 15 de Furia suman daño y amenaza. En mazmorras, Timesaver baja Anticipation a 2/5 y mete Improved Thunder Clap 3/3; Conquest Capped va por 2/17/32. Alternativas: 17/2/32 con Impale (Conquest Capped), 8/5/38 (Rankedboost, antes 13/0/38) y 0/9/42 (Metammo).",
       "fuente": "Conquest Capped (Dmitro, 1 dic) · Timesaver (dic) · Rankedboost (8/5/38)",
-      "aviso": "No probada en banda (abren el 9 dic). El reparto 4/15/32 sí se juega ya a 60 en BG."
+      "aviso": "No probada en banda (abren el 9 dic). El reparto 4/15/32 sí se juega ya a 60 en BG.",
+      "arbol": {
+        "Deflection": 4,
+        "Cruelty": 5,
+        "Unbridled Wrath": 5,
+        "Enrage": 5,
+        "Shield Specialization": 5,
+        "Anticipation": 5,
+        "Improved Revenge": 3,
+        "Last Stand": 1,
+        "Master of Defense": 2,
+        "Defiance": 3,
+        "Vanguard": 1,
+        "Improved Shield Wall": 2,
+        "Concussion Blow": 1,
+        "Focused Rage": 3,
+        "Bastion": 5,
+        "Shield Slam": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     }
   ],
   "pvp_bg": {
@@ -403,7 +467,30 @@
         "clave": "Mortal Strike, Sweeping Strikes, Bloodthrill, Spearing Strike, Weaponmaster, Deep Wounds, Impale, Improved Overpower, Improved Hamstring, Piercing Howl, Enrage",
         "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho. Metammo (21 nov) va por 35/11/5 con Iron Will. A 60 no hay consenso: entre los 38 mejores Armas en BG de la clasificación de Timesaver, 32/19/0 lo llevan el 26 % y 35/16/0 el 21 %.",
         "fuente": "Skill Capped (25 nov) · Timesaver (5 dic) · Metammo (35/11/5)",
-        "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro)."
+        "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro).",
+        "arbol": {
+          "Deflection": 2,
+          "Improved Rend": 3,
+          "Improved Charge": 1,
+          "Improved Tactical Mastery": 3,
+          "Improved Overpower": 2,
+          "Anger Management": 1,
+          "Deep Wounds": 3,
+          "Spearing Strike": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Impale": 2,
+          "Bloodthrill": 2,
+          "Sweeping Strikes": 1,
+          "Weaponmaster": 5,
+          "Improved Slam": 2,
+          "Improved Hamstring": 3,
+          "Mortal Strike": 1,
+          "Cruelty": 5,
+          "Lingering Rage": 5,
+          "Piercing Howl": 1,
+          "Enrage": 5
+        },
+        "arbol_de": "Skill Capped (25 nov)"
       },
       {
         "nombre": "Armas PvP",
@@ -411,14 +498,16 @@
         "clave": "Mortal Strike, Furious Precision, Improved Hamstring 3/3, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Improved Slam 2/2, Bloodthrill 2/2, Improved Tactical Mastery 3/3, Lingering Rage 5/5",
         "por_que": "Cortar curación y frenar. Abre con paciencia y comprométete cuando el objetivo esté fijado.",
         "fuente": "Rankedboost",
-        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo. A 60 se ven las dos en BG: 11 % y 8 % de los 38 mejores Armas (Timesaver, 5 dic)."
+        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo. A 60 se ven las dos en BG: 11 % y 8 % de los 38 mejores Armas (Timesaver, 5 dic).",
+        "equivale": "war4"
       },
       {
         "nombre": "Armas/Protección (Kargoz)",
         "puntos": "Armas > Protección",
         "clave": "Mortal Strike, Sweeping Strikes, Spearing Strike, Improved Hamstring, Sword Specialization, Shield Specialization, Master of Defense, Last Stand, Shield Wall",
         "por_que": "Más aguante para cuando el sanador no llega.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct)",
+        "equivale": "war4"
       },
       {
         "nombre": "Protección PvP (Timesaver)",
@@ -485,7 +574,28 @@
         "clave": "La build Armas PvP",
         "por_que": "Improved Hamstring y Tactical Mastery para no soltar al objetivo.",
         "fuente": "Rankedboost · Leprestore",
-        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo."
+        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo.",
+        "arbol": {
+          "Enrage": 5,
+          "Blood Craze": 3,
+          "Unbridled Wrath": 5,
+          "Cruelty": 5,
+          "Mortal Strike": 1,
+          "Weaponmaster": 5,
+          "Sweeping Strikes": 1,
+          "Impale": 2,
+          "Two-Handed Weapon Specialization": 3,
+          "Deep Wounds": 3,
+          "Anger Management": 1,
+          "Improved Overpower": 2,
+          "Improved Tactical Mastery": 3,
+          "Improved Charge": 2,
+          "Improved Rend": 3,
+          "Improved Heroic Strike": 3,
+          "Lingering Rage": 2,
+          "Improved Slam": 2
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       }
     ],
     "consejos": [
@@ -666,6 +776,20 @@
       "fecha": "2026-12",
       "url": "https://timesaver.gg/guides/wow-forever/warrior/protection/talents",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/warrior",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -724,5 +848,857 @@
         "para": "Interrumpir aunque estés en otra actitud (con Tactical Mastery no pierdes ira)."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "armas",
+      "nombre": "Armas",
+      "resumen": "Mortal Strike, sangrados y Overpower. La del leveo y la del PvP.",
+      "stats": "Por punto: Golpe hasta el 8 % > Crítico > Fuerza > Agilidad > Pericia > Celeridad. El arma a dos manos cuenta por su DPS, y mucho.",
+      "errores": [
+        "Gastar Intercept antes del primer freno del rival.",
+        "Dejar caer Rend: alimenta los Overpower de Bloodthrill.",
+        "Heroic Strike con poca ira.",
+        "Ir solo sin sanador contra quien te frena."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war1",
+            "titulo": "Leveo PvE y PvP de mundo",
+            "ruta": "pve",
+            "prioridad": [
+              "Charge para abrir y Rend.",
+              "Overpower cuando salte.",
+              "Mortal Strike desde el 40.",
+              "Victory Rush tras cada muerte."
+            ],
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war2",
+            "titulo": "Grupos",
+            "puntos": "32 / 17 / 2",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Spearing Strike": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Impale": 2,
+              "Bloodthrill": 2,
+              "Sweeping Strikes": 1,
+              "Weaponmaster": 5,
+              "Improved Slam": 2,
+              "Mortal Strike": 1,
+              "Cruelty": 5,
+              "Lingering Rage": 5,
+              "Enrage": 5,
+              "Improved Execute": 2,
+              "Improved Bloodrage": 2
+            },
+            "prioridad": [
+              "Sweeping Strikes con 2 o más enemigos.",
+              "Overpower, Whirlwind y Mortal Strike.",
+              "Cleave con 40 o más de ira."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war3",
+            "titulo": "Un objetivo",
+            "puntos": "32 / 17 / 2",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Spearing Strike": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Impale": 2,
+              "Bloodthrill": 2,
+              "Sweeping Strikes": 1,
+              "Weaponmaster": 5,
+              "Improved Slam": 2,
+              "Mortal Strike": 1,
+              "Booming Voice": 5,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Improved Execute": 2,
+              "Improved Bloodrage": 2
+            },
+            "apertura": [
+              "Bloodrage y Battle Shout 3 s antes. Death Wish con la ráfaga."
+            ],
+            "prioridad": [
+              "Overpower cuando salte.",
+              "Mortal Strike en cuanto vuelva.",
+              "Slam justo después de un golpe automático.",
+              "Rend siempre puesto.",
+              "Spearing Strike en los huecos.",
+              "Execute cuando el jefe esté bajo.",
+              "Heroic Strike solo con 90 o más de ira."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war4",
+            "titulo": "Campos de batalla",
+            "puntos": "35 / 16 / 0",
+            "arbol": {
+              "Deflection": 2,
+              "Improved Rend": 3,
+              "Improved Charge": 1,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Spearing Strike": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Impale": 2,
+              "Bloodthrill": 2,
+              "Sweeping Strikes": 1,
+              "Weaponmaster": 5,
+              "Improved Slam": 2,
+              "Improved Hamstring": 3,
+              "Mortal Strike": 1,
+              "Cruelty": 5,
+              "Lingering Rage": 5,
+              "Piercing Howl": 1,
+              "Enrage": 5
+            },
+            "prioridad": [
+              "Mortal Strike siempre en el objetivo que queréis matar.",
+              "Hamstring para que no se vaya.",
+              "Spearing Strike para desmontar a sanadores y portadores.",
+              "Intimidating Shout para separar al sanador."
+            ],
+            "nota": "Si mueres mucho, pasa los 5 puntos de Enrage a Iron Will.",
+            "fuente": "Skill Capped (25 nov) · Timesaver: mismo árbol"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war5",
+            "titulo": "Mundo",
+            "puntos": "35 / 16 / 0",
+            "arbol": {
+              "Deflection": 2,
+              "Improved Rend": 3,
+              "Improved Charge": 1,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Spearing Strike": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Impale": 2,
+              "Bloodthrill": 2,
+              "Sweeping Strikes": 1,
+              "Weaponmaster": 5,
+              "Improved Slam": 2,
+              "Improved Hamstring": 3,
+              "Mortal Strike": 1,
+              "Cruelty": 5,
+              "Lingering Rage": 5,
+              "Piercing Howl": 1,
+              "Enrage": 5
+            },
+            "apertura": [
+              "Charge y Rend."
+            ],
+            "prioridad": [
+              "Hamstring, Mortal Strike y Overpower.",
+              "Guarda Intercept para después del primer freno.",
+              "Victory Rush si encadenas peleas."
+            ],
+            "nota": "Solo sufres contra magos, cazadores y druidas. En pareja con un sanador cambia mucho.",
+            "fuente": "Árbol: Skill Capped (vale para BG y duelos) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "furia",
+      "nombre": "Furia",
+      "resumen": "Dos armas y mucho crítico. El daño de banda del guerrero.",
+      "stats": "Por punto: Pericia > Crítico > Fuerza > Celeridad > Agilidad y Golpe. El arma principal cuenta por su DPS.",
+      "errores": [
+        "Guardar la ira: gástala.",
+        "Dejar Bloodthirst o Whirlwind parados.",
+        "Heroic Strike sin ira para Bloodthirst.",
+        "Usarla sola en PvP: no corta curación ni tiene escape."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war6",
+            "titulo": "Leveo",
+            "puntos": "19 / 32 / 0",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Cruelty 1→5 · Unbridled Wrath 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Cruelty",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Unbridled Wrath",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Blood Craze 1→3 · Enrage 1→2 · Dual Wield Specialization 1→5",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Blood Craze",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Enrage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25-29",
+                    "talento": "Dual Wield Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Gore Drinker 1→2 · Death Wish 1 · Enrage 3→4 · Flurry 1→3 · Improved Whirlwind 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30-31",
+                    "talento": "Gore Drinker",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32",
+                    "talento": "Death Wish",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Enrage",
+                    "rango": "3→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-37",
+                    "talento": "Flurry",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Improved Whirlwind",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Bloodthirst 1 · Improved Rend 1→3 · Deflection 1→2 · Improved Tactical Mastery 1→3 · Improved Overpower 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Bloodthirst",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Improved Rend",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-45",
+                    "talento": "Deflection",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Improved Tactical Mastery",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Improved Overpower",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Improved Overpower 2 · Anger Management 1 · Deep Wounds 1→3 · Enrage 5 · Deflection 3 · Impale 1→2 · Deflection 4→5",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Improved Overpower",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51",
+                    "talento": "Anger Management",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-54",
+                    "talento": "Deep Wounds",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Enrage",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Deflection",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-58",
+                    "talento": "Impale",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Deflection",
+                    "rango": "4→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Charge, Rend y Overpower cuando salte.",
+              "Bloodthirst y Whirlwind cuando los tengas."
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war7",
+            "titulo": "Grupos",
+            "puntos": "17 / 34 / 0",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Impale": 2,
+              "Cruelty": 5,
+              "Lingering Rage": 1,
+              "Unbridled Wrath": 5,
+              "Furious Precision": 3,
+              "Enrage": 5,
+              "Dual Wield Specialization": 5,
+              "Reckless Swings": 1,
+              "Improved Execute": 2,
+              "Death Wish": 1,
+              "Improved Whirlwind": 2,
+              "Flurry": 3,
+              "Bloodthirst": 1
+            },
+            "prioridad": [
+              "Sweeping Strikes.",
+              "Whirlwind lo primero.",
+              "Cleave con 25 o más de ira.",
+              "Bloodthirst."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war8",
+            "titulo": "Un objetivo",
+            "puntos": "17 / 34 / 0",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Impale": 2,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Furious Precision": 3,
+              "Enrage": 4,
+              "Dual Wield Specialization": 5,
+              "Reckless Swings": 1,
+              "Improved Execute": 2,
+              "Improved Berserker Rage": 2,
+              "Death Wish": 1,
+              "Improved Whirlwind": 2,
+              "Flurry": 3,
+              "Bloodthirst": 1
+            },
+            "apertura": [
+              "Berserker Rage, Bloodrage y Battle Shout antes de entrar. Death Wish y Recklessness con la ráfaga."
+            ],
+            "prioridad": [
+              "Execute cuando el jefe esté bajo.",
+              "Whirlwind.",
+              "Bloodthirst.",
+              "Heroic Strike con 40 o más de ira.",
+              "Rend y Overpower cambiando de postura si vas bajo de ira."
+            ],
+            "nota": "Contra gigantes y dragones, el simulador mueve un punto de Enrage a Spearing Strike.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war9",
+            "titulo": "Campos de batalla",
+            "puntos": "17 / 34 / 0",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Impale": 2,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Furious Precision": 3,
+              "Enrage": 4,
+              "Dual Wield Specialization": 5,
+              "Reckless Swings": 1,
+              "Improved Execute": 2,
+              "Improved Berserker Rage": 2,
+              "Death Wish": 1,
+              "Improved Whirlwind": 2,
+              "Flurry": 3,
+              "Bloodthirst": 1
+            },
+            "prioridad": [
+              "Pégate a tu sanador y entra cuando el otro equipo esté ocupado.",
+              "Whirlwind y Bloodthirst sobre el grupo.",
+              "Execute a los heridos."
+            ],
+            "nota": "La lleva el 52 % de los 100 mejores Furia en BG.",
+            "fuente": "Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war10",
+            "titulo": "Furia con escudo",
+            "puntos": "5 / 31 / 15",
+            "arbol": {
+              "Deflection": 5,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Piercing Howl": 1,
+              "Blood Craze": 3,
+              "Enrage": 5,
+              "Reckless Swings": 1,
+              "Improved Berserker Rage": 2,
+              "Death Wish": 1,
+              "Gore Drinker": 2,
+              "Improved Whirlwind": 2,
+              "Flurry": 3,
+              "Bloodthirst": 1,
+              "Shield Specialization": 5,
+              "Anticipation": 4,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2
+            },
+            "prioridad": [
+              "Aguanta con escudo mientras te frenan y cambia a dos armas para pegar.",
+              "Piercing Howl y Hamstring para no soltar al objetivo."
+            ],
+            "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proteccion",
+      "nombre": "Protección",
+      "resumen": "El tanque de escudo: bloqueas, ganas ira y la gastas en Shield Slam.",
+      "stats": "Por punto: Pericia > Aguante > valor de bloqueo > Fuerza y Agilidad > Defensa > Crítico. Golpe hasta el 8 %.",
+      "errores": [
+        "No tener Shield Block listo antes de Revenge.",
+        "Olvidar Thunder Clap y Demoralizing Shout.",
+        "Encadenar Last Stand y Shield Wall a la vez."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war11",
+            "titulo": "Leveo tanqueando",
+            "puntos": "10 / 10 / 31",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Shield Specialization 1→5 · Improved Revenge 1→3 · Improved Thunder Clap 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Shield Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Improved Revenge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Improved Thunder Clap",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Master of Defense 1→2 · Improved Thunder Clap 3 · Last Stand 1 · Improved Bloodrage 1 · Vanguard 1 · Improved Bloodrage 2 · Anticipation 1→3",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Master of Defense",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22",
+                    "talento": "Improved Thunder Clap",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23",
+                    "talento": "Last Stand",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Improved Bloodrage",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Vanguard",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Improved Bloodrage",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-29",
+                    "talento": "Anticipation",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Concussion Blow 1 · Focused Rage 1→3 · Anticipation 4 · Bastion 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Concussion Blow",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Focused Rage",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34",
+                    "talento": "Anticipation",
+                    "rango": "4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Bastion",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Shield Slam 1 · Improved Rend 1→3 · Deflection 1→5 · Cruelty 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Shield Slam",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Improved Rend",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-48",
+                    "talento": "Deflection",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Cruelty",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Cruelty 2→5 · Improved Charge 1→2 · Unbridled Wrath 1→5",
+                "detalle": [
+                  {
+                    "niveles": "50-53",
+                    "talento": "Cruelty",
+                    "rango": "2→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-55",
+                    "talento": "Improved Charge",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-60",
+                    "talento": "Unbridled Wrath",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Shield Block, Revenge y Sunder Armor.",
+              "Thunder Clap con varios."
+            ],
+            "nota": "Para ir de mazmorra en mazmorra.",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war12",
+            "titulo": "Tanquear grupos",
+            "puntos": "4 / 15 / 32",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 2,
+              "Improved Revenge": 3,
+              "Improved Thunder Clap": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Defiance": 3,
+              "Vanguard": 1,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "prioridad": [
+              "Thunder Clap con 2 o más enemigos.",
+              "Sweeping Strikes si la tienes.",
+              "Revenge y Shield Slam alternando objetivos."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war13",
+            "titulo": "Tanquear un jefe",
+            "puntos": "4 / 15 / 32",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 5,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Defiance": 3,
+              "Vanguard": 1,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "apertura": [
+              "Bloodrage y Battle Shout antes de entrar."
+            ],
+            "prioridad": [
+              "Shield Block para activar Revenge.",
+              "Revenge.",
+              "Shield Slam.",
+              "Thunder Clap y Demoralizing Shout siempre puestos.",
+              "Sunder Armor hasta 5.",
+              "Heroic Strike con 20 o más de ira."
+            ],
+            "nota": "Last Stand hacia el 40 % de vida y Shield Wall hacia el 35 %, nunca juntos.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war14",
+            "titulo": "Defender nodos",
+            "puntos": "4 / 15 / 32",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 5,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Defiance": 3,
+              "Vanguard": 1,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "prioridad": [
+              "Aguanta la bandera y molesta: Concussion Blow, Shield Bash e Intimidating Shout.",
+              "Shield Slam al que intente capturar."
+            ],
+            "nota": "El más usado por los 70 mejores Protección en BG.",
+            "fuente": "Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war15",
+            "titulo": "Mundo",
+            "puntos": "4 / 15 / 32",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 5,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Defiance": 3,
+              "Vanguard": 1,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "prioridad": [
+              "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
+              "Concussion Blow para rematar o irte."
+            ],
+            "nota": "Matas despacio. No hay una build específica de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    }
+  ]
 }

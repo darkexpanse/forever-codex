@@ -399,7 +399,27 @@
       "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)",
       "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.",
       "fuente": "Icy Veins (31 oct) · Rankedboost · Timesaver (5 dic) · Wowhead revisó su guía tras el nerf y mantiene lo que recomienda (4 dic)",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard).",
+      "arbol": {
+        "Deadly Aspects": 5,
+        "Endurance Training": 3,
+        "Focused Fire": 2,
+        "Bestial Swiftness": 1,
+        "Unleashed Fury": 5,
+        "Ferocity": 5,
+        "Summon Hawk": 1,
+        "Intimidation": 1,
+        "Bestial Discipline": 2,
+        "Frenzy": 5,
+        "Bestial Wrath": 1,
+        "Lethal Attacks": 5,
+        "Improved Stings": 3,
+        "Careful Aim": 5,
+        "Improved Arcane Shot": 2,
+        "Trueshot Aura": 1,
+        "Mortal Shots": 4
+      },
+      "arbol_de": "wowsims (simulador, 7 dic); mismo reparto, pero cambia Mortal Shots"
     },
     {
       "spec": "Puntería",
@@ -408,7 +428,24 @@
       "clave": "Sniper Shot, Trueshot Aura, Improved Arcane Shot 5/5, Improved Stings, Deadly Aspects, Focused Fire 2/2, Improved Tracking",
       "por_que": "Cambio por el nerf: con Lone Wolf al 15 %, Wowhead, Conquest Capped y Timesaver ponen la mascota por delante. Sin mascota (Lone Wolf) quedan como alternativas 5/41/5 (Rankedboost, Conquest Capped), 5/46/0 (Warcraft Tavern) y 0/38/13 (Metammo): útiles si la mascota se te muere mucho. Para jugar solo, Conquest Capped da 16/31/4 con Summon Hawk.",
       "fuente": "Conquest Capped (Kir, 5 dic) · Timesaver (dic) · Wowhead (Docoda, 4 dic: mascota mejor que Lone Wolf)",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic."
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic.",
+      "arbol": {
+        "Deadly Aspects": 5,
+        "Focused Fire": 2,
+        "Lethal Attacks": 5,
+        "Improved Stings": 3,
+        "Efficiency": 5,
+        "Careful Aim": 5,
+        "Rapid Killing": 2,
+        "Improved Arcane Shot": 5,
+        "Trueshot Aura": 1,
+        "Mortal Shots": 5,
+        "Rapid Recuperation": 2,
+        "Ranged Weapon Specialization": 5,
+        "Sniper Shot": 1,
+        "Improved Tracking": 5
+      },
+      "arbol_de": "wowsims (simulador, 7 dic)"
     },
     {
       "spec": "Supervivencia cuerpo a cuerpo",
@@ -417,7 +454,27 @@
       "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5",
       "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.",
       "fuente": "Rankedboost · Icy Veins",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro)."
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
+      "arbol": {
+        "Deadly Aspects": 5,
+        "Strider Kick": 1,
+        "Resourcefulness": 2,
+        "Lacerating Strikes": 1,
+        "Expose Prey": 2,
+        "Surefooted": 3,
+        "Survival Tactics": 2,
+        "Clever Traps": 2,
+        "Survivalist": 3,
+        "Savage Strikes": 2,
+        "Improved Tracking": 5,
+        "Rapid Killing": 2,
+        "Lone Wolf": 1,
+        "Careful Aim": 5,
+        "Lethal Attacks": 5,
+        "Lightning Reflexes": 5,
+        "Predator's Edge": 5
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Supervivencia a distancia (banda)",
@@ -426,7 +483,28 @@
       "clave": "Careful Aim, Lone Wolf, Trueshot Aura (o Mortal Shots 5/5 si otro cazador ya lleva el aura), Predator's Edge 5/5",
       "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast. Tras el nerf los simuladores no se ponen de acuerdo: en MythicSim Supervivencia sale 1.ª alternando disparos y golpes; en Forever Upgrades, 19.ª con una rotación sin Aimed Shot ni Multi-Shot (Kami Labs, 6 dic).",
       "fuente": "Conquest Capped (Kir, 1 dic)",
-      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro)."
+      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
+      "arbol": {
+        "Lethal Attacks": 5,
+        "Improved Stings": 3,
+        "Careful Aim": 5,
+        "Improved Arcane Shot": 1,
+        "Lone Wolf": 1,
+        "Trueshot Aura": 1,
+        "Mortal Shots": 4,
+        "Improved Tracking": 5,
+        "Savage Strikes": 2,
+        "Survivalist": 3,
+        "Clever Traps": 2,
+        "Surefooted": 3,
+        "Predator's Edge": 5,
+        "Resourcefulness": 2,
+        "Expose Prey": 2,
+        "Survivalist's Discipline": 1,
+        "Lightning Reflexes": 5,
+        "Lacerating Strikes": 1
+      },
+      "arbol_de": "wowsims (simulador, 7 dic)"
     }
   ],
   "pvp_bg": {
@@ -438,7 +516,28 @@
         "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot",
         "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura). Es un reparto que ya se juega a 60: lo llevan 16 de los 100 mejores Supervivencia en BG de la clasificación de Timesaver. El más usado allí es 0/20/31 (32 de 100), que suele cambiar control (Scatter Shot, Deterrence, Entrapment) por daño (Lone Wolf, Expose Prey, Lacerating Strikes).",
         "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz · Timesaver (6 dic)",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "arbol": {
+          "Resourcefulness": 1,
+          "Deterrence": 1,
+          "Surefooted": 3,
+          "Survival Tactics": 2,
+          "Counterattack": 1,
+          "Improved Wing Clip": 3,
+          "Clever Traps": 2,
+          "Entrapment": 5,
+          "Deflection": 5,
+          "Scatter Shot": 1,
+          "Rapid Killing": 1,
+          "Lone Wolf": 1,
+          "Careful Aim": 5,
+          "Lethal Attacks": 5,
+          "Improved Concussive Shot": 5,
+          "Hawk Eye": 3,
+          "Lightning Reflexes": 5,
+          "Survivalist's Discipline": 2
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Bestias + Supervivencia",
@@ -446,7 +545,30 @@
         "clave": "Bestial Wrath, Entrapment, Clever Traps, Deterrence, Hawk Eye",
         "por_que": "Más daño de la mascota con las trampas de raíz. Leprestore pone al cazador Bestias/híbrido en tier S de premades.",
         "fuente": "Icy Veins · Leprestore",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "arbol": {
+          "Deadly Aspects": 5,
+          "Improved Revive Pet": 2,
+          "Focused Fire": 2,
+          "Endurance Training": 1,
+          "Bestial Swiftness": 1,
+          "Pathfinding": 2,
+          "Unleashed Fury": 5,
+          "Summon Hawk": 1,
+          "Ferocity": 5,
+          "Intimidation": 1,
+          "Bestial Discipline": 2,
+          "Frenzy": 3,
+          "Bestial Wrath": 1,
+          "Hawk Eye": 3,
+          "Deflection": 5,
+          "Entrapment": 5,
+          "Clever Traps": 2,
+          "Deterrence": 1,
+          "Surefooted": 2,
+          "Survival Tactics": 2
+        },
+        "arbol_de": "la ruta de leveo pvp"
       },
       {
         "nombre": "Supervivencia + Bestias (Skill Capped)",
@@ -454,7 +576,31 @@
         "clave": "Intimidation, Summon Hawk, Unleashed Fury + núcleo de trampas de Supervivencia",
         "por_que": "La otra opción de Skill Capped: cambias el paquete de Puntería por más mascota y el aturdimiento de Intimidation. Desde el 25 nov los halcones atacan aunque estén en pasivo.",
         "fuente": "Skill Capped (19 nov)",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "arbol": {
+          "Deadly Aspects": 5,
+          "Focused Fire": 2,
+          "Improved Aspect of the Monkey": 3,
+          "Improved Revive Pet": 2,
+          "Bestial Swiftness": 1,
+          "Unleashed Fury": 5,
+          "Ferocity": 1,
+          "Summon Hawk": 1,
+          "Intimidation": 1,
+          "Improved Tracking": 5,
+          "Entrapment": 3,
+          "Survivalist": 2,
+          "Clever Traps": 1,
+          "Surefooted": 3,
+          "Deterrence": 1,
+          "Predator's Edge": 4,
+          "Counterattack": 1,
+          "Resourcefulness": 2,
+          "Survivalist's Discipline": 2,
+          "Strider Kick": 1,
+          "Lightning Reflexes": 5
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       },
       {
         "nombre": "Puntería + Supervivencia (Timesaver)",
@@ -497,7 +643,30 @@
         "clave": "La build PvP/World de Icy Veins",
         "por_que": "Pierdes algo de daño a cambio de control, supervivencia y alcance.",
         "fuente": "Icy Veins",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "arbol": {
+          "Deadly Aspects": 5,
+          "Improved Revive Pet": 2,
+          "Focused Fire": 2,
+          "Endurance Training": 1,
+          "Bestial Swiftness": 1,
+          "Pathfinding": 2,
+          "Unleashed Fury": 5,
+          "Summon Hawk": 1,
+          "Ferocity": 5,
+          "Intimidation": 1,
+          "Bestial Discipline": 2,
+          "Frenzy": 3,
+          "Bestial Wrath": 1,
+          "Hawk Eye": 3,
+          "Deflection": 5,
+          "Entrapment": 5,
+          "Clever Traps": 2,
+          "Deterrence": 1,
+          "Surefooted": 2,
+          "Survival Tactics": 2
+        },
+        "arbol_de": "la ruta de leveo pvp"
       },
       {
         "nombre": "Supervivencia de control",
@@ -505,7 +674,28 @@
         "clave": "La build PvP de Rankedboost",
         "por_que": "Para cazar a cuerpo a cuerpo: nunca te alcanzan.",
         "fuente": "Rankedboost",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "arbol": {
+          "Improved Concussive Shot": 5,
+          "Lethal Attacks": 5,
+          "Careful Aim": 5,
+          "Trueshot Aura": 1,
+          "Mortal Shots": 4,
+          "Scatter Shot": 1,
+          "Improved Tracking": 5,
+          "Entrapment": 3,
+          "Survivalist": 2,
+          "Clever Traps": 1,
+          "Surefooted": 3,
+          "Deterrence": 1,
+          "Predator's Edge": 4,
+          "Counterattack": 1,
+          "Resourcefulness": 2,
+          "Survivalist's Discipline": 2,
+          "Strider Kick": 1,
+          "Lightning Reflexes": 5
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       }
     ],
     "consejos": [
@@ -809,6 +999,13 @@
       "fecha": "2026-12-07",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/hunter",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1174,26 +1371,40 @@
         "bg": [
           {
             "id": "bm-bg",
-            "titulo": "Mascota y trampas",
-            "tarjetas": [
-              "pvp_bg:Bestias + Supervivencia"
-            ],
+            "titulo": "Campos de batalla",
             "prioridad": [
               "Mascota al sanador y tú al que persiga.",
               "Bestial Wrath cuando el objetivo no tenga escapatoria.",
               "Trampa donde defiendas."
             ],
-            "nota": "Skill Capped la pone en tier S y fácil, pero aún no publica talentos. Es anterior al nerf del 4 dic.",
-            "fuente": "Icy Veins · Skill Capped (19 nov) · Juego: criterio de Codex"
+            "nota": "Para más trampas y menos daño, la ruta de mundo (31/3/17).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Endurance Training": 3,
+              "Focused Fire": 2,
+              "Bestial Swiftness": 1,
+              "Unleashed Fury": 5,
+              "Ferocity": 5,
+              "Summon Hawk": 1,
+              "Intimidation": 1,
+              "Bestial Discipline": 2,
+              "Frenzy": 5,
+              "Bestial Wrath": 1,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4
+            }
           }
         ],
         "mundo": [
           {
             "id": "bm-mundo",
             "titulo": "Mundo",
-            "tarjetas": [
-              "pvp_mundo:Bestias + trampas"
-            ],
             "apertura": [
               "Hunter's Mark y mascota de lejos, Serpent Sting y Arcane Shot."
             ],
@@ -1202,7 +1413,8 @@
               "Deterrence si te pegan cuerpo a cuerpo.",
               "Feign Death para cortar la pelea."
             ],
-            "fuente": "Build: Icy Veins · Juego: criterio de Codex"
+            "fuente": "Build: Icy Veins · Juego: criterio de Codex",
+            "ruta": "pvp"
           }
         ]
       }
@@ -1223,7 +1435,162 @@
           {
             "id": "mm-lv",
             "titulo": "Leveo",
-            "hueco": "No hay todavía una ruta punto a punto contrastada. Bestias sube más cómodo y puedes cambiar a 60."
+            "puntos": "15 / 36 / 0",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Lethal Attacks 1→5 · Efficiency 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Lethal Attacks",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Efficiency",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Careful Aim 1→5 · Trueshot Aura 1 · Rapid Killing 1→2 · Improved Arcane Shot 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20-24",
+                    "talento": "Careful Aim",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Trueshot Aura",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Rapid Killing",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Improved Arcane Shot",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Scatter Shot 1 · Improved Arcane Shot 3→5 · Mortal Shots 1→5 · Rapid Recuperation 1",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Scatter Shot",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Improved Arcane Shot",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-38",
+                    "talento": "Mortal Shots",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Rapid Recuperation",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Rapid Recuperation 2 · Ranged Weapon Specialization 1→5 · Deadly Aspects 1→4",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Rapid Recuperation",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Ranged Weapon Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-49",
+                    "talento": "Deadly Aspects",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Deadly Aspects 5 · Endurance Training 1→3 · Focused Fire 1→2 · Bestial Swiftness 1 · Unleashed Fury 1→4",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Deadly Aspects",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-53",
+                    "talento": "Endurance Training",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-55",
+                    "talento": "Focused Fire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Bestial Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-60",
+                    "talento": "Unleashed Fury",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Orden y prioridad: criterio de Codex",
+            "prioridad": [
+              "Mascota delante, Serpent Sting, Aimed Shot y Arcane Shot."
+            ],
+            "nota": "El orden lo pone Codex, porque la fuente no lo publica. Bestias sube más cómodo."
           }
         ],
         "mazmorras": [
@@ -1298,23 +1665,66 @@
           {
             "id": "mm-bg",
             "titulo": "Alcance y trampas",
-            "tarjetas": [
-              "pvp_bg:Puntería + Supervivencia (Timesaver)"
-            ],
             "prioridad": [
               "Dispara desde el máximo alcance, detrás de los tuyos.",
               "Scatter Shot al que se te eche encima, trampa y distancia."
             ],
-            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex"
+            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex",
+            "puntos": "0 / 27 / 24",
+            "arbol": {
+              "Hawk Eye": 3,
+              "Lethal Attacks": 5,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4,
+              "Rapid Recuperation": 2,
+              "Barrage": 3,
+              "Scatter Shot": 1,
+              "Improved Tracking": 5,
+              "Entrapment": 5,
+              "Survivalist": 3,
+              "Clever Traps": 2,
+              "Surefooted": 3,
+              "Deterrence": 1,
+              "Survival Tactics": 1,
+              "Resourcefulness": 2,
+              "Survivalist's Discipline": 2
+            }
+          },
+          {
+            "id": "mm-pura",
+            "titulo": "Puntería pura",
+            "puntos": "5 / 41 / 5",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Efficiency": 4,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Improved Arcane Shot": 5,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 5,
+              "Rapid Recuperation": 2,
+              "Barrage": 2,
+              "Ranged Weapon Specialization": 5,
+              "Sniper Shot": 1,
+              "Improved Tracking": 5
+            },
+            "prioridad": [
+              "Todo a daño desde el máximo alcance, detrás de los tuyos."
+            ],
+            "nota": "La más usada por los 100 mejores Puntería en BG, con un 50 % de victorias.",
+            "fuente": "Timesaver (dic)"
           }
         ],
         "mundo": [
           {
             "id": "mm-mundo",
             "titulo": "Mundo",
-            "tarjetas": [
-              "pvp_bg:Puntería + Supervivencia (Timesaver)"
-            ],
             "apertura": [
               "Aimed Shot desde lejos, Arcane Shot y Serpent Sting."
             ],
@@ -1323,7 +1733,29 @@
               "Si llega: Scatter Shot, trampa y fuera."
             ],
             "nota": "No hay una build específica de mundo publicada; esta es la de BG.",
-            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex"
+            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex",
+            "puntos": "0 / 27 / 24",
+            "arbol": {
+              "Hawk Eye": 3,
+              "Lethal Attacks": 5,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4,
+              "Rapid Recuperation": 2,
+              "Barrage": 3,
+              "Scatter Shot": 1,
+              "Improved Tracking": 5,
+              "Entrapment": 5,
+              "Survivalist": 3,
+              "Clever Traps": 2,
+              "Surefooted": 3,
+              "Deterrence": 1,
+              "Survival Tactics": 1,
+              "Resourcefulness": 2,
+              "Survivalist's Discipline": 2
+            }
           }
         ]
       }
@@ -1344,7 +1776,175 @@
           {
             "id": "sv-lv",
             "titulo": "Leveo",
-            "hueco": "No hay todavía una ruta punto a punto contrastada. Bestias sube más cómodo y puedes cambiar a 60."
+            "puntos": "0 / 17 / 34",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Lethal Attacks 1→5 · Improved Tracking 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Lethal Attacks",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Improved Tracking",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Savage Strikes 1→2 · Survivalist 1→3 · Surefooted 1→3 · Clever Traps 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Savage Strikes",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-24",
+                    "talento": "Survivalist",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25-27",
+                    "talento": "Surefooted",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Clever Traps",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Predator's Edge 1→5 · Strider Kick 1 · Expose Prey 1→2 · Survivalist's Discipline 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30-34",
+                    "talento": "Predator's Edge",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35",
+                    "talento": "Strider Kick",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-37",
+                    "talento": "Expose Prey",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Survivalist's Discipline",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Lightning Reflexes 1→5 · Lacerating Strikes 1 · Resourcefulness 1 · Survival Tactics 1→2 · Careful Aim 1",
+                "detalle": [
+                  {
+                    "niveles": "40-44",
+                    "talento": "Lightning Reflexes",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45",
+                    "talento": "Lacerating Strikes",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46",
+                    "talento": "Resourcefulness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-48",
+                    "talento": "Survival Tactics",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Careful Aim",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Careful Aim 2→5 · Lone Wolf 1 · Improved Stings 1→3 · Efficiency 1 · Mortal Shots 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50-53",
+                    "talento": "Careful Aim",
+                    "rango": "2→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54",
+                    "talento": "Lone Wolf",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-57",
+                    "talento": "Improved Stings",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58",
+                    "talento": "Efficiency",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Mortal Shots",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "prioridad": [
+              "Serpent Sting y Arcane Shot mientras se acerca.",
+              "Raptor Strike, Mongoose Bite y Strider Kick cuerpo a cuerpo."
+            ],
+            "nota": "Bestias sube más cómodo."
           }
         ],
         "mazmorras": [
@@ -1461,35 +2061,73 @@
           {
             "id": "sv-bg",
             "titulo": "Defender y cortar el paso",
-            "tarjetas": [
-              "pvp_bg:Supervivencia PvP (control)",
-              "pvp_bg:Supervivencia + Bestias (Skill Capped)"
-            ],
             "prioridad": [
               "Defiende la base con trampas.",
               "Hunter's Mark al portador de la bandera y a por él.",
               "Colócate entre el portador y su base."
             ],
             "nota": "Sufres contra ferales y guerreros.",
-            "fuente": "Skill Capped (19 nov)"
+            "fuente": "Skill Capped (19 nov) · Timesaver: mismo árbol",
+            "puntos": "0 / 21 / 30",
+            "arbol": {
+              "Improved Concussive Shot": 5,
+              "Lethal Attacks": 5,
+              "Careful Aim": 5,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4,
+              "Scatter Shot": 1,
+              "Improved Tracking": 5,
+              "Entrapment": 3,
+              "Survivalist": 2,
+              "Clever Traps": 1,
+              "Surefooted": 3,
+              "Deterrence": 1,
+              "Predator's Edge": 4,
+              "Counterattack": 1,
+              "Resourcefulness": 2,
+              "Survivalist's Discipline": 2,
+              "Strider Kick": 1,
+              "Lightning Reflexes": 5
+            }
           }
         ],
         "mundo": [
           {
             "id": "sv-mundo",
-            "titulo": "Mundo",
-            "tarjetas": [
-              "pvp_mundo:Supervivencia de control"
-            ],
+            "titulo": "Trampas y mascota",
             "apertura": [
               "Trampa puesta antes de que te vean, Hunter's Mark y Serpent Sting."
             ],
             "prioridad": [
-              "Llévalo a la trampa; Entrapment lo deja enraizado.",
+              "Intimidation para aturdir y trampa a sus pies.",
               "Wing Clip y distancia.",
               "Deterrence o Feign Death si se tuerce."
             ],
-            "fuente": "Build: Rankedboost · Juego: criterio de Codex"
+            "fuente": "Árbol: Skill Capped (19 nov) · Juego: criterio de Codex",
+            "puntos": "21 / 0 / 30",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Focused Fire": 2,
+              "Improved Aspect of the Monkey": 3,
+              "Improved Revive Pet": 2,
+              "Bestial Swiftness": 1,
+              "Unleashed Fury": 5,
+              "Ferocity": 1,
+              "Summon Hawk": 1,
+              "Intimidation": 1,
+              "Improved Tracking": 5,
+              "Entrapment": 3,
+              "Survivalist": 2,
+              "Clever Traps": 1,
+              "Surefooted": 3,
+              "Deterrence": 1,
+              "Predator's Edge": 4,
+              "Counterattack": 1,
+              "Resourcefulness": 2,
+              "Survivalist's Discipline": 2,
+              "Strider Kick": 1,
+              "Lightning Reflexes": 5
+            }
           }
         ]
       }

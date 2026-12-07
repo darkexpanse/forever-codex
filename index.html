@@ -83,6 +83,7 @@ ul.tips li{margin:4px 0}
 .results a:hover,.results a:focus{background:var(--panel)}
 .results small{color:var(--muted)}
 .results mark{background:#5a4620;color:#fff}
+.nom{border-bottom:1px dotted #6b6050}
 .es{color:var(--muted);font-size:.85em;font-style:italic}
 .es.v{color:#a9dc94}
 pre.macro{background:#0b0a09;border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:13px ui-monospace,monospace;white-space:pre-wrap;color:#e8dcc4;margin:6px 0}
@@ -132,6 +133,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   <h1>Forever Codex <span>WoW: Forever</span></h1>
   <p class="sub" id="subtitulo"></p>
   <p class="meta-line" id="metaline"></p>
+  <button class="stab" id="idioma" onclick="cambiarIdioma()"></button>
   <div class="search"><input id="q" type="search" placeholder="Buscar talento, objeto, mascota, zona… (p. ej. Feral Charge, Broken Tooth)" autocomplete="off" aria-label="Buscar en la guía"><div class="results" id="res" hidden></div></div>
 </header>
 <main>
@@ -142,10 +144,10 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 </main>
 <footer>
   Hecho condensando guías, creadores de contenido y comunidad. Cada dato lleva su fuente; lo marcado «sin verificar» es teoría hasta que se pruebe en el juego.
-  Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano en verde están verificados; en gris, pendientes de verificar. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
+  Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano son los de Wowhead; pasa el ratón para ver el inglés. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
-<script src="calc.js?v=3"></script>
+<script src="calc.js?v=4"></script>
 <script>
 const SEC_CLASE=[
   ["especs","Especializaciones"],["leveo","Leveo 1-60"],["calc","Calculadora"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],["pvp_mundo","PvP de mundo"],
@@ -156,17 +158,18 @@ const SEC_GEN=[
   ["consumibles","Consumibles y gadgets"],["raciales","Raciales"],["legado","Legado"],
   ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["fuentes","Fuentes"]
 ];
-const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve",glos:[]};
+const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve",glos:[],idioma:guardado("codex-idioma")==="en"?"en":"es"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
 const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas","especs"].includes(k)||state.clases[id]?.[k]);
 let glosRe=null,glosMap={};
-function tx(t){ // escapa y añade el nombre en castellano tras cada talento conocido
-  let h=esc(t); if(!glosRe) return h;
-  return h.replace(glosRe,m=>{const g=glosMap[m];return g&&g.es!==m?`${m} <span class="es${g.verificado?" v":""}" title="${g.verificado?"Nombre en castellano verificado":"Traducción habitual, pendiente de verificar"}">(${esc(g.es)})</span>`:m});
+function tx(t){ // escapa y pone los talentos y habilidades en el idioma elegido; el otro nombre sale al pasar el ratón
+  let h=esc(t); if(!glosRe||state.idioma==="en") return h;
+  return h.replace(glosRe,m=>{const g=glosMap[m];return g&&g.es!==m?`<span class="nom" title="${esc(m)}">${esc(g.es)}</span>`:m});
 }
+function cambiarIdioma(){state.idioma=state.idioma==="en"?"es":"en";guardado("codex-idioma",state.idioma);pintarCabecera();pintar()}
 async function cargar(){
   const j=u=>fetch(u,{cache:"no-cache"}).then(r=>r.json());
   const meta=await j("data/meta.json"); state.meta=meta;
@@ -199,6 +202,7 @@ function pintarCabecera(){
   const m=state.meta;
   $("#subtitulo").textContent=m.subtitulo;
   $("#metaline").textContent=`Versión del juego ${m.version_juego} · Actualizado ${fmtFecha(m.actualizado)}`;
+  $("#idioma").textContent=state.idioma==="en"?"Habilidades en inglés · cambiar a castellano":"Habilidades en castellano · cambiar a inglés";
   const a=m.aviso, b=$("#banner");
   b.className="banner "+(a.nivel==="alerta"?"alerta":a.nivel==="aviso"?"aviso":"");
   b.innerHTML=`<h2>${a.nivel==="alerta"?"⚠ ":""}${esc(a.titulo)}</h2><p>${esc(a.texto)}</p>
@@ -216,9 +220,9 @@ function pintarTabs(){
 }
 const fuenteSpan=f=>f?`<div class="src">Fuente: ${esc(f)}</div>`:"";
 function tarjeta(b){
-  const c=state.clases[state.clase], id=b.arbol&&[["r",c.pve60],["b",c.pvp_bg.builds],["m",c.pvp_mundo.builds]].map(([p,l])=>l.includes(b)?p+l.indexOf(b):"").join("");
+  const c=state.clases[state.clase], id=b.equivale||b.arbol&&[["r",c.pve60],["b",c.pvp_bg.builds],["m",c.pvp_mundo.builds]].map(([p,l])=>l.includes(b)?p+l.indexOf(b):"").join("");
   return `<article class="card"><h4>${esc(b.spec||b.nombre)}</h4>${b.rol?`<div class="rol">${esc(b.rol)}</div>`:""}
-  <div class="pts">${esc(b.puntos)}</div>${id?`<button class="verarbol" onclick="verEnArbol('${id}')">Ver en el árbol</button>`:""}
+  <div class="pts">${esc(b.puntos)}</div>${id?`<button class="verarbol" onclick="verEnArbol('${id}')">${b.equivale?"Ver una build completa parecida":"Ver los 51 puntos"}</button>${b.arbol_de?`<div class="src">51 puntos de ${tx(b.arbol_de)}</div>`:""}`:""}
   <div class="k"><b>Talentos clave</b>${tx(b.clave)}</div>
   <div class="y"><b>Por qué</b>${tx(b.por_que)}</div>
   ${b.aviso?`<div class="warn">${esc(b.aviso)}</div>`:""}${fuenteSpan(b.fuente)}</article>`;
@@ -261,7 +265,7 @@ function pintar(){
       <button aria-pressed="${state.modo==="pvp"}" onclick="ir(null,null,'pvp')">Leveo PvP de mundo</button></div>
     <h3>${esc(L.titulo)} <span class="pill">${esc(L.puntos_final)}</span></h3>
     <p class="small">${esc(L.idea)}</p><button class="verarbol" onclick="verEnArbol('${state.modo}')">Ver en el árbol, nivel a nivel</button>`+tabla(["Nivel","Talentos, en orden"],L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td>${t.detalle?`<ul class="det">${t.detalle.map(d=>`<li><span class="dl">${esc(d.niveles)}</span><span class="dt">${tx(d.talento)}</span><span class="dr">${esc(d.rango)}${d.codex?" ✱":""}</span></li>`).join("")}</ul>`:`<div class="t">${tx(t.talentos)}</div>`}${t.por_que?`<div class="why">${tx(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`))+
-    `<p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}). ${esc(c.nombres_talentos)}</p>`;
+    `<p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}).</p>`;
   }else if(s==="pve60"){
     h+=`<h3>Builds de nivel 60 por especialización</h3><div class="grid">${c.pve60.map(tarjeta).join("")}</div>`;
   }else if(s==="pvp_bg"){const P=c.pvp_bg;

@@ -1,330 +1,3290 @@
 {
-  "nota": "Nombres en castellano. Los marcados como verificados están comprobados; el resto es la traducción habitual del cliente en castellano, pendiente de comprobar contra es.wowhead en la próxima revisión.",
-  "lista": [
-    {
-      "en": "Thrill of Adventure",
-      "es": "Emoción de la aventura",
-      "verificado": true
-    },
-    {
-      "en": "Well Rested",
-      "es": "Bien descansado",
-      "verificado": true
-    },
-    {
-      "en": "Talented",
-      "es": "Talentoso",
-      "verificado": true
-    },
-    {
-      "en": "Ferocity",
-      "es": "Ferocidad",
-      "verificado": false
-    },
-    {
-      "en": "Furor",
-      "es": "Furor",
-      "verificado": false
-    },
-    {
-      "en": "Feral Swiftness",
-      "es": "Presteza feral",
-      "verificado": false
-    },
-    {
-      "en": "Feral Instinct",
-      "es": "Instinto feral",
-      "verificado": false
-    },
-    {
-      "en": "Feral Charge",
-      "es": "Carga feral",
-      "verificado": false
-    },
-    {
-      "en": "Sharpened Claws",
-      "es": "Garras afiladas",
-      "verificado": false
-    },
-    {
-      "en": "Savage Fury",
-      "es": "Furia salvaje",
-      "verificado": false
-    },
-    {
-      "en": "Lacerate",
-      "es": "Lacerar",
-      "verificado": false
-    },
-    {
-      "en": "Predatory Discipline",
-      "es": "Disciplina depredadora",
-      "verificado": false
-    },
-    {
-      "en": "Predatory Strikes",
-      "es": "Golpes depredadores",
-      "verificado": false
-    },
-    {
-      "en": "Brutal Impact",
-      "es": "Impacto brutal",
-      "verificado": false
-    },
-    {
-      "en": "Leader of the Pack",
-      "es": "Líder de la manada",
-      "verificado": false
-    },
-    {
-      "en": "Primal Bite",
-      "es": "Mordisco primigenio",
-      "verificado": false
-    },
-    {
-      "en": "Mortal Strike",
-      "es": "Golpe mortal",
-      "verificado": false
-    },
-    {
-      "en": "Shadowform",
-      "es": "Forma de las Sombras",
-      "verificado": false
-    },
-    {
-      "en": "Bestial Wrath",
-      "es": "Cólera de las bestias",
-      "verificado": false
-    },
-    {
-      "en": "Feign Death",
-      "es": "Fingir muerte",
-      "verificado": false
-    },
-    {
-      "en": "Psychic Scream",
-      "es": "Alarido psíquico",
-      "verificado": false
-    },
-    {
-      "en": "Power Word: Shield",
-      "es": "Palabra de poder: escudo",
-      "verificado": false
-    },
-    {
-      "en": "Frost Nova",
-      "es": "Nova de Escarcha",
-      "verificado": false
-    },
-    {
-      "en": "Blink",
-      "es": "Traslación",
-      "verificado": false
-    },
-    {
-      "en": "Polymorph",
-      "es": "Polimorfia",
-      "verificado": false
-    },
-    {
-      "en": "Counterspell",
-      "es": "Contrahechizo",
-      "verificado": false
-    },
-    {
-      "en": "Ice Block",
-      "es": "Bloque de hielo",
-      "verificado": false
-    },
-    {
-      "en": "Vanish",
-      "es": "Esfumarse",
-      "verificado": false
-    },
-    {
-      "en": "Blind",
-      "es": "Ceguera",
-      "verificado": false
-    },
-    {
-      "en": "Kidney Shot",
-      "es": "Golpe en los riñones",
-      "verificado": false
-    },
-    {
-      "en": "Cheap Shot",
-      "es": "Golpe bajo",
-      "verificado": false
-    },
-    {
-      "en": "Death Coil",
-      "es": "Espiral de la muerte",
-      "verificado": false
-    },
-    {
-      "en": "Divine Shield",
-      "es": "Escudo divino",
-      "verificado": false
-    },
-    {
-      "en": "Hammer of Justice",
-      "es": "Martillo de justicia",
-      "verificado": false
-    },
-    {
-      "en": "Blessing of Freedom",
-      "es": "Bendición de libertad",
-      "verificado": false
-    },
-    {
-      "en": "Blessing of Protection",
-      "es": "Bendición de protección",
-      "verificado": false
-    },
-    {
-      "en": "Purge",
-      "es": "Purgar",
-      "verificado": false
-    },
-    {
-      "en": "Hamstring",
-      "es": "Seccionar",
-      "verificado": false
-    },
-    {
-      "en": "Intercept",
-      "es": "Interceptar",
-      "verificado": false
-    },
-    {
-      "en": "Soul Link",
-      "es": "Vínculo de alma",
-      "verificado": false
-    },
-    {
-      "en": "Siphon Life",
-      "es": "Succionar vida",
-      "verificado": false
-    },
-    {
-      "en": "Curse of Exhaustion",
-      "es": "Maldición de agotamiento",
-      "verificado": false
-    },
-    {
-      "en": "Penance",
-      "es": "Penitencia",
-      "verificado": false
-    },
-    {
-      "en": "Power Infusion",
-      "es": "Infusión de poder",
-      "verificado": false
-    },
-    {
-      "en": "Pounce",
-      "es": "Abalanzarse",
-      "verificado": false
-    },
-    {
-      "en": "Bash",
-      "es": "Azote",
-      "verificado": false
-    },
-    {
-      "en": "Entangling Roots",
-      "es": "Raíces enredadoras",
-      "verificado": false
-    },
-    {
-      "en": "Travel Form",
-      "es": "Forma de viaje",
-      "verificado": false
-    },
-    {
-      "en": "Scatter Shot",
-      "es": "Disparo de dispersión",
-      "verificado": false
-    },
-    {
-      "en": "Freezing Trap",
-      "es": "Trampa congelante",
-      "verificado": false
-    },
-    {
-      "en": "Wing Clip",
-      "es": "Cortar alas",
-      "verificado": false
-    },
-    {
-      "en": "Deterrence",
-      "es": "Disuasión",
-      "verificado": false
-    },
-    {
-      "en": "Intimidation",
-      "es": "Intimidación",
-      "verificado": false
-    },
-    {
-      "en": "Evasion",
-      "es": "Evasión",
-      "verificado": false
-    },
-    {
-      "en": "Spirit Tap",
-      "es": "Golpe de espíritu",
-      "verificado": false
-    },
-    {
-      "en": "Shatter",
-      "es": "Hacerse añicos",
-      "verificado": false
-    },
-    {
-      "en": "Ice Barrier",
-      "es": "Barrera de hielo",
-      "verificado": false
-    },
-    {
-      "en": "Sap",
-      "es": "Porrazo",
-      "verificado": false
-    },
-    {
-      "en": "Gouge",
-      "es": "Gubia",
-      "verificado": false
-    },
-    {
-      "en": "Preparation",
-      "es": "Preparación",
-      "verificado": false
-    },
-    {
-      "en": "Premeditation",
-      "es": "Premeditación",
-      "verificado": false
-    },
-    {
-      "en": "Hemorrhage",
-      "es": "Hemorragia",
-      "verificado": false
-    },
-    {
-      "en": "Backstab",
-      "es": "Puñalada",
-      "verificado": false
-    },
-    {
-      "en": "Ambush",
-      "es": "Emboscada",
-      "verificado": false
-    },
-    {
-      "en": "Sprint",
-      "es": "Sprint",
-      "verificado": false
-    }
-  ]
+ "nota": "Nombres del cliente en castellano según Wowhead (Forever, es), leídos el 7 dic 2026. verificado=false: pendiente.",
+ "lista": [
+  {
+   "en": "Accelerant",
+   "es": "Acelerante",
+   "verificado": true
+  },
+  {
+   "en": "Adrenaline Rush",
+   "es": "Subidón de adrenalina",
+   "verificado": true
+  },
+  {
+   "en": "Aftermath",
+   "es": "Secuelas",
+   "verificado": true
+  },
+  {
+   "en": "Aggression",
+   "es": "Agresión",
+   "verificado": true
+  },
+  {
+   "en": "Agonizing Flames",
+   "es": "Llamas agonizantes",
+   "verificado": true
+  },
+  {
+   "en": "Aimed Shot",
+   "es": "Tiro de puntería",
+   "verificado": true
+  },
+  {
+   "en": "Ambush",
+   "es": "Emboscada",
+   "verificado": true
+  },
+  {
+   "en": "Amplify Curse",
+   "es": "Amplificar maldición",
+   "verificado": true
+  },
+  {
+   "en": "Ancestral Healing",
+   "es": "Curación ancestral",
+   "verificado": true
+  },
+  {
+   "en": "Ancestral Knowledge",
+   "es": "Conocimiento ancestral",
+   "verificado": true
+  },
+  {
+   "en": "Anger Management",
+   "es": "Control de furia",
+   "verificado": true
+  },
+  {
+   "en": "Anticipation",
+   "es": "Anticipación",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Blast",
+   "es": "Explosión Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Concentration",
+   "es": "Concentración Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Explosion",
+   "es": "Deflagración Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Geometry",
+   "es": "Geometría Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Impact",
+   "es": "Impacto Arcano",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Instability",
+   "es": "Inestabilidad Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Intellect",
+   "es": "Intelecto Arcano",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Meditation",
+   "es": "Meditación Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Mind",
+   "es": "Mente Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Missiles",
+   "es": "Misiles Arcanos",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Power",
+   "es": "Poder Arcano",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Resilience",
+   "es": "Recuperación Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Shielding",
+   "es": "Protección Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Shot",
+   "es": "Tiro Arcano",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Subtlety",
+   "es": "Sutileza Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arcane Wrath",
+   "es": "Cólera Arcana",
+   "verificado": true
+  },
+  {
+   "en": "Arctic Reach",
+   "es": "Alcance ártico",
+   "verificado": true
+  },
+  {
+   "en": "Aspect of the Beast",
+   "es": "Aspecto de la bestia",
+   "verificado": true
+  },
+  {
+   "en": "Aspect of the Cheetah",
+   "es": "Aspecto del guepardo",
+   "verificado": true
+  },
+  {
+   "en": "Aspect of the Hawk",
+   "es": "Aspecto del halcón",
+   "verificado": true
+  },
+  {
+   "en": "Backstab",
+   "es": "Puñalada",
+   "verificado": true
+  },
+  {
+   "en": "Bane",
+   "es": "Aterrar",
+   "verificado": true
+  },
+  {
+   "en": "Bane of Agony",
+   "es": "Terror de agonía",
+   "verificado": true
+  },
+  {
+   "en": "Bane of Doom",
+   "es": "Terror de fatalidad",
+   "verificado": true
+  },
+  {
+   "en": "Bane of Havoc",
+   "es": "Terror de caos",
+   "verificado": true
+  },
+  {
+   "en": "Barkskin",
+   "es": "Pielcorteza",
+   "verificado": true
+  },
+  {
+   "en": "Barrage",
+   "es": "Aluvión",
+   "verificado": true
+  },
+  {
+   "en": "Bash",
+   "es": "Azote",
+   "verificado": true
+  },
+  {
+   "en": "Bastion",
+   "es": "Bastión",
+   "verificado": true
+  },
+  {
+   "en": "Battle Shout",
+   "es": "Grito de guerra",
+   "verificado": true
+  },
+  {
+   "en": "Bear Form",
+   "es": "Forma de oso",
+   "verificado": true
+  },
+  {
+   "en": "Benediction",
+   "es": "Oración",
+   "verificado": true
+  },
+  {
+   "en": "Berserker Rage",
+   "es": "Ira rabiosa",
+   "verificado": true
+  },
+  {
+   "en": "Berserker Stance",
+   "es": "Actitud rabiosa",
+   "verificado": true
+  },
+  {
+   "en": "Berserking",
+   "es": "Iracundia",
+   "verificado": true
+  },
+  {
+   "en": "Bestial Discipline",
+   "es": "Disciplina de bestias",
+   "verificado": true
+  },
+  {
+   "en": "Bestial Swiftness",
+   "es": "Rapidez de bestias",
+   "verificado": true
+  },
+  {
+   "en": "Bestial Wrath",
+   "es": "Ira de bestias",
+   "verificado": true
+  },
+  {
+   "en": "Blackout",
+   "es": "Desmayo",
+   "verificado": true
+  },
+  {
+   "en": "Blade Flurry",
+   "es": "Ráfaga con espada",
+   "verificado": true
+  },
+  {
+   "en": "Blast Wave",
+   "es": "Ola explosiva",
+   "verificado": true
+  },
+  {
+   "en": "Blessed Recovery",
+   "es": "Recuperación bendita",
+   "verificado": true
+  },
+  {
+   "en": "Blessing of Freedom",
+   "es": "Bendición de Libertad",
+   "verificado": true
+  },
+  {
+   "en": "Blessing of Kings",
+   "es": "Bendición de los Reyes",
+   "verificado": true
+  },
+  {
+   "en": "Blessing of Protection",
+   "es": "Bendición de Protección",
+   "verificado": true
+  },
+  {
+   "en": "Blessing of Wisdom",
+   "es": "Bendición de Sabiduría",
+   "verificado": true
+  },
+  {
+   "en": "Blind",
+   "es": "Ceguera",
+   "verificado": true
+  },
+  {
+   "en": "Blink",
+   "es": "Traslación",
+   "verificado": true
+  },
+  {
+   "en": "Blizzard",
+   "es": "Ventisca",
+   "verificado": true
+  },
+  {
+   "en": "Blood Craze",
+   "es": "Manía sangrienta",
+   "verificado": true
+  },
+  {
+   "en": "Blood Frenzy",
+   "es": "Frenesí sangriento",
+   "verificado": true
+  },
+  {
+   "en": "Blood Splatter",
+   "es": "Salpicadura de sangre",
+   "verificado": true
+  },
+  {
+   "en": "Bloodrage",
+   "es": "Sanguinario",
+   "verificado": true
+  },
+  {
+   "en": "Bloodthirst",
+   "es": "Sed de sangre",
+   "verificado": true
+  },
+  {
+   "en": "Bloodthrill",
+   "es": "Fragor de la sangre",
+   "verificado": true
+  },
+  {
+   "en": "Bloom",
+   "es": "Floración",
+   "verificado": true
+  },
+  {
+   "en": "Booming Voice",
+   "es": "Voz retumbante",
+   "verificado": true
+  },
+  {
+   "en": "Boot Knife",
+   "es": "Cuchillo de bota",
+   "verificado": true
+  },
+  {
+   "en": "Boundless Light",
+   "es": "Luz sin límites",
+   "verificado": true
+  },
+  {
+   "en": "Brutal Impact",
+   "es": "Impacto brutal",
+   "verificado": true
+  },
+  {
+   "en": "Burning Soul",
+   "es": "Alma ardiente",
+   "verificado": true
+  },
+  {
+   "en": "Call Pet",
+   "es": "Llamar a mascota",
+   "verificado": true
+  },
+  {
+   "en": "Call of Flame",
+   "es": "Llamada de la llama",
+   "verificado": true
+  },
+  {
+   "en": "Call of Thunder",
+   "es": "Llamada del trueno",
+   "verificado": true
+  },
+  {
+   "en": "Camouflage",
+   "es": "Camuflaje",
+   "verificado": true
+  },
+  {
+   "en": "Careful Aim",
+   "es": "Afinar la puntería",
+   "verificado": true
+  },
+  {
+   "en": "Cat Form",
+   "es": "Forma felina",
+   "verificado": true
+  },
+  {
+   "en": "Cataclysm",
+   "es": "Cataclismo",
+   "verificado": true
+  },
+  {
+   "en": "Chain Heal",
+   "es": "Curación en cadena",
+   "verificado": true
+  },
+  {
+   "en": "Chain Lightning",
+   "es": "Cadena de relámpagos",
+   "verificado": true
+  },
+  {
+   "en": "Challenging Shout",
+   "es": "Grito desafiante",
+   "verificado": true
+  },
+  {
+   "en": "Champion of the Light",
+   "es": "Campeón de la Luz",
+   "verificado": true
+  },
+  {
+   "en": "Charge",
+   "es": "Embestir",
+   "verificado": true
+  },
+  {
+   "en": "Cheap Shot",
+   "es": "Golpe bajo",
+   "verificado": true
+  },
+  {
+   "en": "Claw",
+   "es": "Zarpa",
+   "verificado": true
+  },
+  {
+   "en": "Clearcasting",
+   "es": "Conjuro libre",
+   "verificado": true
+  },
+  {
+   "en": "Cleave",
+   "es": "Mellar",
+   "verificado": true
+  },
+  {
+   "en": "Clever Traps",
+   "es": "Trampas inteligentes",
+   "verificado": true
+  },
+  {
+   "en": "Cold Blood",
+   "es": "Sangre fría",
+   "verificado": true
+  },
+  {
+   "en": "Cold Snap",
+   "es": "Mordedura helada",
+   "verificado": true
+  },
+  {
+   "en": "Combustion",
+   "es": "Combustión",
+   "verificado": true
+  },
+  {
+   "en": "Composure",
+   "es": "Compostura",
+   "verificado": true
+  },
+  {
+   "en": "Concussion",
+   "es": "Concusión",
+   "verificado": true
+  },
+  {
+   "en": "Concussion Blow",
+   "es": "Golpe de concusión",
+   "verificado": true
+  },
+  {
+   "en": "Concussive Shot",
+   "es": "Disparo de concusión",
+   "verificado": true
+  },
+  {
+   "en": "Cone of Cold",
+   "es": "Cono de frío",
+   "verificado": true
+  },
+  {
+   "en": "Conflagrate",
+   "es": "Conflagrar",
+   "verificado": true
+  },
+  {
+   "en": "Consecrated Ground",
+   "es": "Suelo consagrado",
+   "verificado": true
+  },
+  {
+   "en": "Consecration",
+   "es": "Consagración",
+   "verificado": true
+  },
+  {
+   "en": "Convection",
+   "es": "Convección",
+   "verificado": true
+  },
+  {
+   "en": "Conviction",
+   "es": "Convicción",
+   "verificado": true
+  },
+  {
+   "en": "Corruption",
+   "es": "Corrupción",
+   "verificado": true
+  },
+  {
+   "en": "Counterattack",
+   "es": "Contraataque",
+   "verificado": true
+  },
+  {
+   "en": "Counterspell",
+   "es": "Contrahechizo",
+   "verificado": true
+  },
+  {
+   "en": "Coup de Grace",
+   "es": "Golpe de gracia",
+   "verificado": true
+  },
+  {
+   "en": "Critical Mass",
+   "es": "Masa crítica",
+   "verificado": true
+  },
+  {
+   "en": "Cruelty",
+   "es": "Crueldad",
+   "verificado": true
+  },
+  {
+   "en": "Curse of Exhaustion",
+   "es": "Maldición de agotamiento",
+   "verificado": true
+  },
+  {
+   "en": "Curse of Tongues",
+   "es": "Maldición de la lengua",
+   "verificado": true
+  },
+  {
+   "en": "Curse of Weakness",
+   "es": "Maldición de debilidad",
+   "verificado": true
+  },
+  {
+   "en": "Dark Inspiration",
+   "es": "Inspiración macabra",
+   "verificado": true
+  },
+  {
+   "en": "Darkness",
+   "es": "Oscuridad",
+   "verificado": true
+  },
+  {
+   "en": "Dash",
+   "es": "Diligencia",
+   "verificado": true
+  },
+  {
+   "en": "Deadly Aspects",
+   "es": "Aspectos letales",
+   "verificado": true
+  },
+  {
+   "en": "Death Coil",
+   "es": "Espiral mortal",
+   "verificado": true
+  },
+  {
+   "en": "Death Mark",
+   "es": "Marca de muerte",
+   "verificado": true
+  },
+  {
+   "en": "Death Wish",
+   "es": "Deseo de la Muerte",
+   "verificado": true
+  },
+  {
+   "en": "Decimation",
+   "es": "Exterminio",
+   "verificado": true
+  },
+  {
+   "en": "Deep Wounds",
+   "es": "Heridas profundas",
+   "verificado": true
+  },
+  {
+   "en": "Defiance",
+   "es": "Desafío",
+   "verificado": true
+  },
+  {
+   "en": "Deflection",
+   "es": "Desvío",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Aegis",
+   "es": "Égida demoníaca",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Brand",
+   "es": "Marca demoníaca",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Embrace",
+   "es": "Abrazo demoníaco",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Energies",
+   "es": "Energías demoníacas",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Knowledge",
+   "es": "Conocimiento demoníaco",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Pact",
+   "es": "Pacto demoníaco",
+   "verificado": true
+  },
+  {
+   "en": "Demonic Sacrifice",
+   "es": "Sacrificio demoníaco",
+   "verificado": true
+  },
+  {
+   "en": "Demoralizing Roar",
+   "es": "Clamor desmoralizador",
+   "verificado": true
+  },
+  {
+   "en": "Demoralizing Shout",
+   "es": "Grito desmoralizador",
+   "verificado": true
+  },
+  {
+   "en": "Destructive Reach",
+   "es": "Alcance destructivo",
+   "verificado": true
+  },
+  {
+   "en": "Deterrence",
+   "es": "Disuasión",
+   "verificado": true
+  },
+  {
+   "en": "Devotion Aura",
+   "es": "Aura de devoción",
+   "verificado": true
+  },
+  {
+   "en": "Devouring Contagion",
+   "es": "Contagio devorador",
+   "verificado": true
+  },
+  {
+   "en": "Devouring Plague",
+   "es": "Peste devoradora",
+   "verificado": true
+  },
+  {
+   "en": "Dirty Deeds",
+   "es": "Trabajos sucios",
+   "verificado": true
+  },
+  {
+   "en": "Dirty Tricks",
+   "es": "Jugarretas",
+   "verificado": true
+  },
+  {
+   "en": "Dispel Magic",
+   "es": "Disipar magia",
+   "verificado": true
+  },
+  {
+   "en": "Divine Aegis",
+   "es": "Égida divina",
+   "verificado": true
+  },
+  {
+   "en": "Divine Favor",
+   "es": "Favor divino",
+   "verificado": true
+  },
+  {
+   "en": "Divine Fury",
+   "es": "Furia divina",
+   "verificado": true
+  },
+  {
+   "en": "Divine Intellect",
+   "es": "Intelecto divino",
+   "verificado": true
+  },
+  {
+   "en": "Divine Precision",
+   "es": "Precisión divina",
+   "verificado": true
+  },
+  {
+   "en": "Divine Shield",
+   "es": "Escudo divino",
+   "verificado": true
+  },
+  {
+   "en": "Divine Strength",
+   "es": "Fuerza divina",
+   "verificado": true
+  },
+  {
+   "en": "Drain Life",
+   "es": "Drenar vida",
+   "verificado": true
+  },
+  {
+   "en": "Drain Soul",
+   "es": "Drenar alma",
+   "verificado": true
+  },
+  {
+   "en": "Dreamstate",
+   "es": "Estado onírico",
+   "verificado": true
+  },
+  {
+   "en": "Dual Wield Specialization",
+   "es": "Especialización en doble empuñadura",
+   "verificado": true
+  },
+  {
+   "en": "Eagle Eye",
+   "es": "Ojo de águila",
+   "verificado": true
+  },
+  {
+   "en": "Early Demise",
+   "es": "Muerte prematura",
+   "verificado": true
+  },
+  {
+   "en": "Earth Shock",
+   "es": "Choque de tierra",
+   "verificado": true
+  },
+  {
+   "en": "Earth's Grasp",
+   "es": "Garra de la Tierra",
+   "verificado": true
+  },
+  {
+   "en": "Earthbind Totem",
+   "es": "Tótem Nexo Terrestre",
+   "verificado": true
+  },
+  {
+   "en": "Earthbound",
+   "es": "Vinculado a la tierra",
+   "verificado": true
+  },
+  {
+   "en": "Eclipse",
+   "es": "Eclipse",
+   "verificado": true
+  },
+  {
+   "en": "Efficiency",
+   "es": "Eficacia",
+   "verificado": true
+  },
+  {
+   "en": "Efficient Strikes",
+   "es": "Golpes eficientes",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Alacrity",
+   "es": "Prontitud elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Devastation",
+   "es": "Devastación elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Focus",
+   "es": "Enfoque elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Fury",
+   "es": "Furia elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Reach",
+   "es": "Alcance elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Warding",
+   "es": "Custodia elemental",
+   "verificado": true
+  },
+  {
+   "en": "Elemental Weapons",
+   "es": "Armas elementales",
+   "verificado": true
+  },
+  {
+   "en": "Elune's Grace",
+   "es": "Gracia de Elune",
+   "verificado": true
+  },
+  {
+   "en": "Elusiveness",
+   "es": "Elusión",
+   "verificado": true
+  },
+  {
+   "en": "Endurance",
+   "es": "Robustez",
+   "verificado": true
+  },
+  {
+   "en": "Endurance Training",
+   "es": "Entrenamiento en aguante",
+   "verificado": true
+  },
+  {
+   "en": "Enrage",
+   "es": "Enfurecer",
+   "verificado": true
+  },
+  {
+   "en": "Entangling Roots",
+   "es": "Enredaderas",
+   "verificado": true
+  },
+  {
+   "en": "Entrapment",
+   "es": "Atrapamiento",
+   "verificado": true
+  },
+  {
+   "en": "Evasion",
+   "es": "Evasión",
+   "verificado": true
+  },
+  {
+   "en": "Eviscerate",
+   "es": "Eviscerar",
+   "verificado": true
+  },
+  {
+   "en": "Evocation",
+   "es": "Evocación",
+   "verificado": true
+  },
+  {
+   "en": "Execute",
+   "es": "Ejecutar",
+   "verificado": true
+  },
+  {
+   "en": "Exorcism",
+   "es": "Exorcismo",
+   "verificado": true
+  },
+  {
+   "en": "Explosive Trap",
+   "es": "Trampa explosiva",
+   "verificado": true
+  },
+  {
+   "en": "Expose Armor",
+   "es": "Exponer armadura",
+   "verificado": true
+  },
+  {
+   "en": "Expose Prey",
+   "es": "Exponer presa",
+   "verificado": true
+  },
+  {
+   "en": "Eye for an Eye",
+   "es": "Ojo por ojo",
+   "verificado": true
+  },
+  {
+   "en": "Eye of the Storm",
+   "es": "Ojo de la tormenta",
+   "verificado": true
+  },
+  {
+   "en": "Fade",
+   "es": "Desvanecer",
+   "verificado": true
+  },
+  {
+   "en": "Faerie Fire",
+   "es": "Fuego feérico",
+   "verificado": true
+  },
+  {
+   "en": "Fear",
+   "es": "Miedo",
+   "verificado": true
+  },
+  {
+   "en": "Fear Ward",
+   "es": "Custodia de miedo",
+   "verificado": true
+  },
+  {
+   "en": "Feign Death",
+   "es": "Fingir muerte",
+   "verificado": true
+  },
+  {
+   "en": "Fel Concentration",
+   "es": "Concentración vil",
+   "verificado": true
+  },
+  {
+   "en": "Fel Domination",
+   "es": "Dominio de lo maldito",
+   "verificado": true
+  },
+  {
+   "en": "Fel Vitality",
+   "es": "Vitalidad vil",
+   "verificado": true
+  },
+  {
+   "en": "Feral Charge",
+   "es": "Carga feral",
+   "verificado": true
+  },
+  {
+   "en": "Feral Instinct",
+   "es": "Instinto feral",
+   "verificado": true
+  },
+  {
+   "en": "Feral Swiftness",
+   "es": "Presteza feral",
+   "verificado": true
+  },
+  {
+   "en": "Ferocious Bite",
+   "es": "Mordedura feroz",
+   "verificado": true
+  },
+  {
+   "en": "Ferocity",
+   "es": "Ferocidad",
+   "verificado": true
+  },
+  {
+   "en": "Fingers of Frost",
+   "es": "Dedos de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Fire Blast",
+   "es": "Explosión de Fuego",
+   "verificado": true
+  },
+  {
+   "en": "Fire Power",
+   "es": "Poder de Fuego",
+   "verificado": true
+  },
+  {
+   "en": "Fire and Brimstone",
+   "es": "Fuego y azufre",
+   "verificado": true
+  },
+  {
+   "en": "Fireball",
+   "es": "Bola de Fuego",
+   "verificado": true
+  },
+  {
+   "en": "Flame Shock",
+   "es": "Choque de llamas",
+   "verificado": true
+  },
+  {
+   "en": "Flame Throwing",
+   "es": "Lanzallamas",
+   "verificado": true
+  },
+  {
+   "en": "Flamestrike",
+   "es": "Fogonazo",
+   "verificado": true
+  },
+  {
+   "en": "Flash Heal",
+   "es": "Destello curativo",
+   "verificado": true
+  },
+  {
+   "en": "Flash of Light",
+   "es": "Destello de Luz",
+   "verificado": true
+  },
+  {
+   "en": "Flash of Steel",
+   "es": "Destello de acero",
+   "verificado": true
+  },
+  {
+   "en": "Flawless Execution",
+   "es": "Ejecución impecable",
+   "verificado": true
+  },
+  {
+   "en": "Flurry",
+   "es": "Aluvión",
+   "verificado": true
+  },
+  {
+   "en": "Focused Fire",
+   "es": "Fuego enfocado",
+   "verificado": true
+  },
+  {
+   "en": "Focused Rage",
+   "es": "Ira enfocada",
+   "verificado": true
+  },
+  {
+   "en": "Freezing Trap",
+   "es": "Trampa congelante",
+   "verificado": true
+  },
+  {
+   "en": "Frenzied Regeneration",
+   "es": "Regeneración frenética",
+   "verificado": true
+  },
+  {
+   "en": "Frenzy",
+   "es": "Frenesí",
+   "verificado": true
+  },
+  {
+   "en": "Frost Armor",
+   "es": "Armadura de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frost Channeling",
+   "es": "Canalización de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frost Nova",
+   "es": "Nova de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frost Shock",
+   "es": "Choque de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frost Warding",
+   "es": "Custodia de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frostbite",
+   "es": "Mordiescarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frostbolt",
+   "es": "Descarga de Escarcha",
+   "verificado": true
+  },
+  {
+   "en": "Frostfire Bolt",
+   "es": "Descarga de Pirofrío",
+   "verificado": true
+  },
+  {
+   "en": "Furious Precision",
+   "es": "Precisión furiosa",
+   "verificado": true
+  },
+  {
+   "en": "Furor",
+   "es": "Furor",
+   "verificado": true
+  },
+  {
+   "en": "Genesis",
+   "es": "Génesis",
+   "verificado": true
+  },
+  {
+   "en": "Ghost Wolf",
+   "es": "Lobo fantasmal",
+   "verificado": true
+  },
+  {
+   "en": "Ghostly Strike",
+   "es": "Golpe fantasmal",
+   "verificado": true
+  },
+  {
+   "en": "Gift of Nature",
+   "es": "Regalo de la Naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Gore Drinker",
+   "es": "Bebedor de entrañas",
+   "verificado": true
+  },
+  {
+   "en": "Gouge",
+   "es": "Incapacitación",
+   "verificado": true
+  },
+  {
+   "en": "Greater Heal",
+   "es": "Curación superior",
+   "verificado": true
+  },
+  {
+   "en": "Grim Reach",
+   "es": "Alcance macabro",
+   "verificado": true
+  },
+  {
+   "en": "Grounding Totem",
+   "es": "Tótem derribador",
+   "verificado": true
+  },
+  {
+   "en": "Growl",
+   "es": "Bramido",
+   "verificado": true
+  },
+  {
+   "en": "Guardian Totems",
+   "es": "Tótems del Guardián",
+   "verificado": true
+  },
+  {
+   "en": "Guardian's Favor",
+   "es": "Favor del Guardián",
+   "verificado": true
+  },
+  {
+   "en": "Hack and Slash",
+   "es": "Cortar y rebanar",
+   "verificado": true
+  },
+  {
+   "en": "Hammer of Justice",
+   "es": "Martillo de justicia",
+   "verificado": true
+  },
+  {
+   "en": "Hammer of Wrath",
+   "es": "Martillo de cólera",
+   "verificado": true
+  },
+  {
+   "en": "Hamstring",
+   "es": "Seccionar",
+   "verificado": true
+  },
+  {
+   "en": "Hawk Eye",
+   "es": "Ojo de águila",
+   "verificado": true
+  },
+  {
+   "en": "Heal",
+   "es": "Curar",
+   "verificado": true
+  },
+  {
+   "en": "Healing Focus",
+   "es": "Enfoque curativo",
+   "verificado": true
+  },
+  {
+   "en": "Healing Light",
+   "es": "Luz curativa",
+   "verificado": true
+  },
+  {
+   "en": "Healing Touch",
+   "es": "Toque curativo",
+   "verificado": true
+  },
+  {
+   "en": "Healing Wave",
+   "es": "Onda de curación",
+   "verificado": true
+  },
+  {
+   "en": "Healing Way",
+   "es": "Forma curativa",
+   "verificado": true
+  },
+  {
+   "en": "Heart of the Wild",
+   "es": "Corazón de lo Salvaje",
+   "verificado": true
+  },
+  {
+   "en": "Heating Up",
+   "es": "Calentamiento",
+   "verificado": true
+  },
+  {
+   "en": "Heightened Senses",
+   "es": "Sentidos agudizados",
+   "verificado": true
+  },
+  {
+   "en": "Hellfire",
+   "es": "Piroinferno",
+   "verificado": true
+  },
+  {
+   "en": "Hemorrhage",
+   "es": "Hemorragia",
+   "verificado": true
+  },
+  {
+   "en": "Heroic Strike",
+   "es": "Golpe heroico",
+   "verificado": true
+  },
+  {
+   "en": "Holy Binding",
+   "es": "Vinculación sagrada",
+   "verificado": true
+  },
+  {
+   "en": "Holy Conduit",
+   "es": "Conducto Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Fire",
+   "es": "Fuego Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Light",
+   "es": "Luz Sagrada",
+   "verificado": true
+  },
+  {
+   "en": "Holy Nova",
+   "es": "Nova Sagrada",
+   "verificado": true
+  },
+  {
+   "en": "Holy Power",
+   "es": "Poder Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Precision",
+   "es": "Precisión Sagrada",
+   "verificado": true
+  },
+  {
+   "en": "Holy Reach",
+   "es": "Alcance Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Shield",
+   "es": "Escudo Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Shock",
+   "es": "Choque Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Holy Specialization",
+   "es": "Especialización Sagrada",
+   "verificado": true
+  },
+  {
+   "en": "Holy Strike",
+   "es": "Golpe Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Howl of Terror",
+   "es": "Aullido de terror",
+   "verificado": true
+  },
+  {
+   "en": "Hunter's Mark",
+   "es": "Marca del cazador",
+   "verificado": true
+  },
+  {
+   "en": "Hurricane",
+   "es": "Huracán",
+   "verificado": true
+  },
+  {
+   "en": "Ice Armor",
+   "es": "Armadura de hielo",
+   "verificado": true
+  },
+  {
+   "en": "Ice Barrier",
+   "es": "Barrera de hielo",
+   "verificado": true
+  },
+  {
+   "en": "Ice Block",
+   "es": "Bloqueo de hielo",
+   "verificado": true
+  },
+  {
+   "en": "Ice Lance",
+   "es": "Lanza de hielo",
+   "verificado": true
+  },
+  {
+   "en": "Ice Shards",
+   "es": "Fragmentos de hielo",
+   "verificado": true
+  },
+  {
+   "en": "Ignite",
+   "es": "Ignición",
+   "verificado": true
+  },
+  {
+   "en": "Illumination",
+   "es": "Iluminación",
+   "verificado": true
+  },
+  {
+   "en": "Immolate",
+   "es": "Inmolar",
+   "verificado": true
+  },
+  {
+   "en": "Immolation Trap",
+   "es": "Trampa de inmolación",
+   "verificado": true
+  },
+  {
+   "en": "Impact",
+   "es": "Impacto",
+   "verificado": true
+  },
+  {
+   "en": "Impale",
+   "es": "Clavar",
+   "verificado": true
+  },
+  {
+   "en": "Improved Ambush",
+   "es": "Emboscada mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Arcane Shot",
+   "es": "Disparo Arcano mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Aspect of the Monkey",
+   "es": "Aspecto del Mono mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Bane of Agony",
+   "es": "Terror de agonía mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Berserker Rage",
+   "es": "Ira rabiosa mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Blizzard",
+   "es": "Ventisca mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Bloodrage",
+   "es": "Sanguinario mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Channeling",
+   "es": "Canalización mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Charge",
+   "es": "Embestir mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Concussive Shot",
+   "es": "Disparo de concusión mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Cone of Cold",
+   "es": "Cono de frío mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Corruption",
+   "es": "Corrupción mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Counterspell",
+   "es": "Contrahechizo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Disarm",
+   "es": "Desarmar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Drains",
+   "es": "Drenajes mejorados",
+   "verificado": true
+  },
+  {
+   "en": "Improved Entangling Roots",
+   "es": "Enredaderas",
+   "verificado": true
+  },
+  {
+   "en": "Improved Execute",
+   "es": "Ejecutar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Expose Armor",
+   "es": "Exponer armadura mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Felhunter",
+   "es": "Manáfago mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Fire Blast",
+   "es": "Explosión de Fuego mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Fire Ward",
+   "es": "Custodia de Fuego mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Flamestrike",
+   "es": "Fogonazo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Frost Nova",
+   "es": "Nova de Escarcha mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Frostbolt",
+   "es": "Descarga de Escarcha mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Ghost Wolf",
+   "es": "Lobo fantasmal mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Gouge",
+   "es": "Incapacitación mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Hammer of Justice",
+   "es": "Martillo de justicia mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Hamstring",
+   "es": "Seccionar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Healing",
+   "es": "Curación mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Healing Wave",
+   "es": "Onda de curación mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Health Funnel",
+   "es": "Cauce de salud mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Heroic Strike",
+   "es": "Golpe heroico mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Imp",
+   "es": "Diablillo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Inner Fire",
+   "es": "Fuego interno mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Intercept",
+   "es": "Intercepción mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Judgement",
+   "es": "Sentencia mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Kick",
+   "es": "Patada mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Kidney Shot",
+   "es": "Golpe a los riñones mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Life Tap",
+   "es": "Transfusión de vida mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Lightning Shield",
+   "es": "Escudo de relámpagos mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Mana Burn",
+   "es": "Quemar maná mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Mend Pet",
+   "es": "Sanar mascota mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Mind Blast",
+   "es": "Explosión mental mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Mind Flay",
+   "es": "Tortura mental mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Overpower",
+   "es": "Abrumar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Poisons",
+   "es": "Venenos mejorados",
+   "verificado": true
+  },
+  {
+   "en": "Improved Power Word: Shield",
+   "es": "Poder de la palabra mejorado: escudo",
+   "verificado": true
+  },
+  {
+   "en": "Improved Psychic Scream",
+   "es": "Alarido psíquico mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Regrowth",
+   "es": "Recrecimiento mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Reincarnation",
+   "es": "Reencarnación mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Rejuvenation",
+   "es": "Rejuvenecimiento mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Rend",
+   "es": "Desgarrar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Renew",
+   "es": "Renovar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Revenge",
+   "es": "Revancha mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Revive Pet",
+   "es": "Revivir mascota mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Righteous Fury",
+   "es": "Furia justa mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Sayaad",
+   "es": "Sayaad mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Scorch",
+   "es": "Chamuscar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Seals",
+   "es": "Sellos mejorados",
+   "verificado": true
+  },
+  {
+   "en": "Improved Shadow Bolt",
+   "es": "Descarga de Sombras mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Shadow Word: Pain",
+   "es": "Palabra de las Sombras: dolor mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Shield Bash",
+   "es": "Azote de escudo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Shield Wall",
+   "es": "Muro de escudo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Slam",
+   "es": "Embate mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Slice and Dice",
+   "es": "Hacer picadillo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Sprint",
+   "es": "Correr mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Starfire",
+   "es": "Fuego estelar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Stings",
+   "es": "Picaduras mejoradas",
+   "verificado": true
+  },
+  {
+   "en": "Improved Stormstrike",
+   "es": "Golpe de tormenta mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Sunder Armor",
+   "es": "Hender armadura mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Tactical Mastery",
+   "es": "Maestría táctica mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Thunder Clap",
+   "es": "Trueno mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Tracking",
+   "es": "Rastreo mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Tranquility",
+   "es": "Tranquilidad mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Improved Voidwalker",
+   "es": "Abisario mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Whirlwind",
+   "es": "Torbellino mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Improved Wing Clip",
+   "es": "Cortar alas mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Incinerate",
+   "es": "Incinerar",
+   "verificado": true
+  },
+  {
+   "en": "Incineration",
+   "es": "Incineración",
+   "verificado": true
+  },
+  {
+   "en": "Infusion of Light",
+   "es": "Infusión de Luz",
+   "verificado": true
+  },
+  {
+   "en": "Initiative",
+   "es": "Iniciativa",
+   "verificado": true
+  },
+  {
+   "en": "Inner Fire",
+   "es": "Fuego interno",
+   "verificado": true
+  },
+  {
+   "en": "Inner Focus",
+   "es": "Enfoque interno",
+   "verificado": true
+  },
+  {
+   "en": "Innervate",
+   "es": "Enervar",
+   "verificado": true
+  },
+  {
+   "en": "Insect Swarm",
+   "es": "Enjambre de insectos",
+   "verificado": true
+  },
+  {
+   "en": "Inspiration",
+   "es": "Inspiración",
+   "verificado": true
+  },
+  {
+   "en": "Intensity",
+   "es": "Intensidad",
+   "verificado": true
+  },
+  {
+   "en": "Intercept",
+   "es": "Interceptar",
+   "verificado": true
+  },
+  {
+   "en": "Intimidating Shout",
+   "es": "Grito intimidador",
+   "verificado": true
+  },
+  {
+   "en": "Intimidation",
+   "es": "Intimidación",
+   "verificado": true
+  },
+  {
+   "en": "Iron Creed",
+   "es": "Credo férreo",
+   "verificado": true
+  },
+  {
+   "en": "Iron Will",
+   "es": "Voluntad férrea",
+   "verificado": true
+  },
+  {
+   "en": "Judgement",
+   "es": "Sentencia",
+   "verificado": true
+  },
+  {
+   "en": "Kick",
+   "es": "Patada",
+   "verificado": true
+  },
+  {
+   "en": "Kidney Shot",
+   "es": "Golpe a los riñones",
+   "verificado": true
+  },
+  {
+   "en": "Lacerate",
+   "es": "Lacerar",
+   "verificado": true
+  },
+  {
+   "en": "Lacerating Strikes",
+   "es": "Golpes lacerantes",
+   "verificado": true
+  },
+  {
+   "en": "Last Stand",
+   "es": "Última posición",
+   "verificado": true
+  },
+  {
+   "en": "Lay on Hands",
+   "es": "Imposición de manos",
+   "verificado": true
+  },
+  {
+   "en": "Leader of the Pack",
+   "es": "Líder de la manada",
+   "verificado": true
+  },
+  {
+   "en": "Lesser Heal",
+   "es": "Curación inferior",
+   "verificado": true
+  },
+  {
+   "en": "Lesser Healing Wave",
+   "es": "Onda inferior de curación",
+   "verificado": true
+  },
+  {
+   "en": "Lethal Attacks",
+   "es": "Ataques letales",
+   "verificado": true
+  },
+  {
+   "en": "Lethality",
+   "es": "Letalidad",
+   "verificado": true
+  },
+  {
+   "en": "Life Tap",
+   "es": "Transfusión de vida",
+   "verificado": true
+  },
+  {
+   "en": "Light's Vigil",
+   "es": "Vigilia de la Luz",
+   "verificado": true
+  },
+  {
+   "en": "Lightning Bolt",
+   "es": "Descarga de relámpagos",
+   "verificado": true
+  },
+  {
+   "en": "Lightning Mastery",
+   "es": "Maestría de Relámpago",
+   "verificado": true
+  },
+  {
+   "en": "Lightning Overload",
+   "es": "Sobrecarga de relámpagos",
+   "verificado": true
+  },
+  {
+   "en": "Lightning Reflexes",
+   "es": "Reflejos de relámpago",
+   "verificado": true
+  },
+  {
+   "en": "Lightning Shield",
+   "es": "Escudo de relámpagos",
+   "verificado": true
+  },
+  {
+   "en": "Lingering Rage",
+   "es": "Ira persistente",
+   "verificado": true
+  },
+  {
+   "en": "Litany of Light",
+   "es": "Letanía de la Luz",
+   "verificado": true
+  },
+  {
+   "en": "Living Spirit",
+   "es": "Espíritu vivo",
+   "verificado": true
+  },
+  {
+   "en": "Lone Wolf",
+   "es": "Lobo solitario",
+   "verificado": true
+  },
+  {
+   "en": "Maelstrom Weapon",
+   "es": "Arma vorágine",
+   "verificado": true
+  },
+  {
+   "en": "Mage Armor",
+   "es": "Armadura de mago",
+   "verificado": true
+  },
+  {
+   "en": "Magic Absorption",
+   "es": "Absorción mágica",
+   "verificado": true
+  },
+  {
+   "en": "Magma Totem",
+   "es": "Tótem de magma",
+   "verificado": true
+  },
+  {
+   "en": "Malevolence",
+   "es": "Malevolencia",
+   "verificado": true
+  },
+  {
+   "en": "Malice",
+   "es": "Maldad",
+   "verificado": true
+  },
+  {
+   "en": "Mana Burn",
+   "es": "Quemar maná",
+   "verificado": true
+  },
+  {
+   "en": "Mana Shield",
+   "es": "Escudo de maná",
+   "verificado": true
+  },
+  {
+   "en": "Mana Spring Totem",
+   "es": "Tótem Fuente de maná",
+   "verificado": true
+  },
+  {
+   "en": "Mana Tide Totem",
+   "es": "Tótem de marea de maná",
+   "verificado": true
+  },
+  {
+   "en": "Mark of the Wild",
+   "es": "Marca de lo salvaje",
+   "verificado": true
+  },
+  {
+   "en": "Martyrdom",
+   "es": "Martirio",
+   "verificado": true
+  },
+  {
+   "en": "Master Demonologist",
+   "es": "Maestro demonogista",
+   "verificado": true
+  },
+  {
+   "en": "Master Summoner",
+   "es": "Maestro invocador",
+   "verificado": true
+  },
+  {
+   "en": "Master of Deception",
+   "es": "Maestro de la decepción",
+   "verificado": true
+  },
+  {
+   "en": "Master of Defense",
+   "es": "Maestro de defensa",
+   "verificado": true
+  },
+  {
+   "en": "Master of Elements",
+   "es": "Maestro de los elementos",
+   "verificado": true
+  },
+  {
+   "en": "Maul",
+   "es": "Machaque",
+   "verificado": true
+  },
+  {
+   "en": "Meditation",
+   "es": "Meditación",
+   "verificado": true
+  },
+  {
+   "en": "Mend Pet",
+   "es": "Sanar mascota",
+   "verificado": true
+  },
+  {
+   "en": "Mental Agility",
+   "es": "Agilidad mental",
+   "verificado": true
+  },
+  {
+   "en": "Mental Dexterity",
+   "es": "Maña mental",
+   "verificado": true
+  },
+  {
+   "en": "Mental Quickness",
+   "es": "Presura mental",
+   "verificado": true
+  },
+  {
+   "en": "Mental Strength",
+   "es": "Fuerza mental",
+   "verificado": true
+  },
+  {
+   "en": "Mind Blast",
+   "es": "Explosión mental",
+   "verificado": true
+  },
+  {
+   "en": "Mind Control",
+   "es": "Control mental",
+   "verificado": true
+  },
+  {
+   "en": "Mind Flay",
+   "es": "Despelleje mental",
+   "verificado": true
+  },
+  {
+   "en": "Mind Vision",
+   "es": "Visión mental",
+   "verificado": true
+  },
+  {
+   "en": "Mindfulness",
+   "es": "Conciencia",
+   "verificado": true
+  },
+  {
+   "en": "Missile Barrage",
+   "es": "Tromba de misiles",
+   "verificado": true
+  },
+  {
+   "en": "Molten Skin",
+   "es": "Piel de arrabio",
+   "verificado": true
+  },
+  {
+   "en": "Mongoose Bite",
+   "es": "Mordedura de mangosta",
+   "verificado": true
+  },
+  {
+   "en": "Moon and Stars",
+   "es": "Fuegolunar mejorado",
+   "verificado": true
+  },
+  {
+   "en": "Moonfire",
+   "es": "Fuegolunar",
+   "verificado": true
+  },
+  {
+   "en": "Moonglow",
+   "es": "Brillo lunar",
+   "verificado": true
+  },
+  {
+   "en": "Moonkin Form",
+   "es": "Forma de lechúcico lunar",
+   "verificado": true
+  },
+  {
+   "en": "Mortal Shots",
+   "es": "Disparos mortales",
+   "verificado": true
+  },
+  {
+   "en": "Mortal Strike",
+   "es": "Golpe mortal",
+   "verificado": true
+  },
+  {
+   "en": "Multi-Shot",
+   "es": "Multidisparo",
+   "verificado": true
+  },
+  {
+   "en": "Mutilate",
+   "es": "Mutilar",
+   "verificado": true
+  },
+  {
+   "en": "Natural Grace",
+   "es": "Gracia natural",
+   "verificado": true
+  },
+  {
+   "en": "Natural Instinct",
+   "es": "Instinto natural",
+   "verificado": true
+  },
+  {
+   "en": "Natural Reaction",
+   "es": "Reacción natural",
+   "verificado": true
+  },
+  {
+   "en": "Natural Shapeshifter",
+   "es": "Metamorfosis natural",
+   "verificado": true
+  },
+  {
+   "en": "Naturalist",
+   "es": "Naturalista",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Focus",
+   "es": "Enfoque de la naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Grace",
+   "es": "Gracia de la naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Majesty",
+   "es": "Majestuosidad de la naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Reach",
+   "es": "Alcance de la naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Splendor",
+   "es": "Esplendor de la naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nature's Swiftness",
+   "es": "Rapidez de la Naturaleza",
+   "verificado": true
+  },
+  {
+   "en": "Nightfall",
+   "es": "Ocaso",
+   "verificado": true
+  },
+  {
+   "en": "Oath of Light",
+   "es": "Juramento de luz",
+   "verificado": true
+  },
+  {
+   "en": "Opportunity",
+   "es": "Oportunidad",
+   "verificado": true
+  },
+  {
+   "en": "Overgrowth",
+   "es": "Sobrecrecimiento",
+   "verificado": true
+  },
+  {
+   "en": "Overpower",
+   "es": "Abrumar",
+   "verificado": true
+  },
+  {
+   "en": "Pandemic",
+   "es": "Pandemia",
+   "verificado": true
+  },
+  {
+   "en": "Pathfinding",
+   "es": "Encontrar camino",
+   "verificado": true
+  },
+  {
+   "en": "Penance",
+   "es": "Penitencia",
+   "verificado": true
+  },
+  {
+   "en": "Permafrost",
+   "es": "Escarcha permanente",
+   "verificado": true
+  },
+  {
+   "en": "Piercing Howl",
+   "es": "Aullido penetrante",
+   "verificado": true
+  },
+  {
+   "en": "Polymorph",
+   "es": "Polimorfia",
+   "verificado": true
+  },
+  {
+   "en": "Pounce",
+   "es": "Lanzarse",
+   "verificado": true
+  },
+  {
+   "en": "Power Infusion",
+   "es": "Infusión de poder",
+   "verificado": true
+  },
+  {
+   "en": "Power Word: Fortitude",
+   "es": "Palabra de poder: entereza",
+   "verificado": true
+  },
+  {
+   "en": "Power Word: Shield",
+   "es": "Palabra de poder: escudo",
+   "verificado": true
+  },
+  {
+   "en": "Power in Light",
+   "es": "Poder en la Luz",
+   "verificado": true
+  },
+  {
+   "en": "Prayer of Fortitude",
+   "es": "Rezo de entereza",
+   "verificado": true
+  },
+  {
+   "en": "Prayer of Healing",
+   "es": "Rezo de curación",
+   "verificado": true
+  },
+  {
+   "en": "Prayer of Mending",
+   "es": "Rezo de alivio",
+   "verificado": true
+  },
+  {
+   "en": "Prayer of Spirit",
+   "es": "Rezo de espíritu",
+   "verificado": true
+  },
+  {
+   "en": "Precision",
+   "es": "Precisión",
+   "verificado": true
+  },
+  {
+   "en": "Predator's Edge",
+   "es": "Filo de depredador",
+   "verificado": true
+  },
+  {
+   "en": "Predatory Discipline",
+   "es": "Disciplina depredadora",
+   "verificado": true
+  },
+  {
+   "en": "Predatory Strikes",
+   "es": "Golpes depredadores",
+   "verificado": true
+  },
+  {
+   "en": "Premeditation",
+   "es": "Premeditación",
+   "verificado": true
+  },
+  {
+   "en": "Preparation",
+   "es": "Preparación",
+   "verificado": true
+  },
+  {
+   "en": "Presence of Mind",
+   "es": "Presencia mental",
+   "verificado": true
+  },
+  {
+   "en": "Primal Bite",
+   "es": "Mordisco primigenio",
+   "verificado": true
+  },
+  {
+   "en": "Prowl",
+   "es": "Acechar",
+   "verificado": true
+  },
+  {
+   "en": "Psychic Scream",
+   "es": "Alarido psíquico",
+   "verificado": true
+  },
+  {
+   "en": "Pummel",
+   "es": "Zurrar",
+   "verificado": true
+  },
+  {
+   "en": "Puncturing Wounds",
+   "es": "Heridas punzantes",
+   "verificado": true
+  },
+  {
+   "en": "Purge",
+   "es": "Purgar",
+   "verificado": true
+  },
+  {
+   "en": "Purification",
+   "es": "Purificación",
+   "verificado": true
+  },
+  {
+   "en": "Purifying Power",
+   "es": "Poder purificador",
+   "verificado": true
+  },
+  {
+   "en": "Pursuit of Justice",
+   "es": "Búsqueda de justicia",
+   "verificado": true
+  },
+  {
+   "en": "Pyroblast",
+   "es": "Piroexplosión",
+   "verificado": true
+  },
+  {
+   "en": "Pyroclasm",
+   "es": "Piroclasma",
+   "verificado": true
+  },
+  {
+   "en": "Quick Getaway",
+   "es": "Evasión rápida",
+   "verificado": true
+  },
+  {
+   "en": "Rage of the Farseer",
+   "es": "Ira del clarividente",
+   "verificado": true
+  },
+  {
+   "en": "Rain of Fire",
+   "es": "Lluvia de Fuego",
+   "verificado": true
+  },
+  {
+   "en": "Rake",
+   "es": "Arañazo",
+   "verificado": true
+  },
+  {
+   "en": "Ranged Weapon Specialization",
+   "es": "Especialización en armas a distancia",
+   "verificado": true
+  },
+  {
+   "en": "Rapid Fire",
+   "es": "Fuego rápido",
+   "verificado": true
+  },
+  {
+   "en": "Rapid Killing",
+   "es": "Matanza rápida",
+   "verificado": true
+  },
+  {
+   "en": "Rapid Recuperation",
+   "es": "Recuperación rápida",
+   "verificado": true
+  },
+  {
+   "en": "Raptor Strike",
+   "es": "Golpe de raptor",
+   "verificado": true
+  },
+  {
+   "en": "Ravage",
+   "es": "Devastar",
+   "verificado": true
+  },
+  {
+   "en": "Reckless Swings",
+   "es": "Golpes temerarios",
+   "verificado": true
+  },
+  {
+   "en": "Recklessness",
+   "es": "Temeridad",
+   "verificado": true
+  },
+  {
+   "en": "Reckoning",
+   "es": "La hora de la verdad",
+   "verificado": true
+  },
+  {
+   "en": "Redoubt",
+   "es": "Baluarte",
+   "verificado": true
+  },
+  {
+   "en": "Reflection",
+   "es": "Refracción",
+   "verificado": true
+  },
+  {
+   "en": "Regrowth",
+   "es": "Recrecimiento",
+   "verificado": true
+  },
+  {
+   "en": "Rejuvenation",
+   "es": "Rejuvenecimiento",
+   "verificado": true
+  },
+  {
+   "en": "Relentless Strikes",
+   "es": "Golpes despiadados",
+   "verificado": true
+  },
+  {
+   "en": "Remorseless Attacks",
+   "es": "Ataques implacables",
+   "verificado": true
+  },
+  {
+   "en": "Rend",
+   "es": "Desgarrar",
+   "verificado": true
+  },
+  {
+   "en": "Rend and Tear",
+   "es": "Desgarrar y rasgar",
+   "verificado": true
+  },
+  {
+   "en": "Renew",
+   "es": "Renovar",
+   "verificado": true
+  },
+  {
+   "en": "Renewed Hope",
+   "es": "Esperanza renovada",
+   "verificado": true
+  },
+  {
+   "en": "Repentance",
+   "es": "Arrepentimiento",
+   "verificado": true
+  },
+  {
+   "en": "Resourcefulness",
+   "es": "Ingenio",
+   "verificado": true
+  },
+  {
+   "en": "Restorative Totems",
+   "es": "Tótens restauradores",
+   "verificado": true
+  },
+  {
+   "en": "Retribution Aura",
+   "es": "Aura de castigo",
+   "verificado": true
+  },
+  {
+   "en": "Revenge",
+   "es": "Revancha",
+   "verificado": true
+  },
+  {
+   "en": "Reverberation",
+   "es": "Reverberación",
+   "verificado": true
+  },
+  {
+   "en": "Reverence",
+   "es": "Reverencia",
+   "verificado": true
+  },
+  {
+   "en": "Revive Pet",
+   "es": "Revivir mascota",
+   "verificado": true
+  },
+  {
+   "en": "Righteous Fury",
+   "es": "Furia justa",
+   "verificado": true
+  },
+  {
+   "en": "Rip",
+   "es": "Destripar",
+   "verificado": true
+  },
+  {
+   "en": "Riposte",
+   "es": "Estocada",
+   "verificado": true
+  },
+  {
+   "en": "Riptide",
+   "es": "Mareas vivas",
+   "verificado": true
+  },
+  {
+   "en": "Ruin",
+   "es": "Ruina",
+   "verificado": true
+  },
+  {
+   "en": "Rupture",
+   "es": "Ruptura",
+   "verificado": true
+  },
+  {
+   "en": "Ruthlessness",
+   "es": "Crueldad",
+   "verificado": true
+  },
+  {
+   "en": "Sacred Arbiter",
+   "es": "Enjuiciador Sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Sacred Duty",
+   "es": "Deber sagrado",
+   "verificado": true
+  },
+  {
+   "en": "Sanctified Judgement",
+   "es": "Sentencia santificada",
+   "verificado": true
+  },
+  {
+   "en": "Sap",
+   "es": "Zapar",
+   "verificado": true
+  },
+  {
+   "en": "Savage Fury",
+   "es": "Furia salvaje",
+   "verificado": true
+  },
+  {
+   "en": "Savage Strikes",
+   "es": "Golpes salvajes",
+   "verificado": true
+  },
+  {
+   "en": "Scatter Shot",
+   "es": "Disparo disperso",
+   "verificado": true
+  },
+  {
+   "en": "Scorch",
+   "es": "Chamuscar",
+   "verificado": true
+  },
+  {
+   "en": "Seal Fate",
+   "es": "Sello del destino",
+   "verificado": true
+  },
+  {
+   "en": "Seal of Command",
+   "es": "Sello de orden",
+   "verificado": true
+  },
+  {
+   "en": "Seal of Righteousness",
+   "es": "Sello de rectitud",
+   "verificado": true
+  },
+  {
+   "en": "Seal of the Crusader",
+   "es": "Sello del Cruzado",
+   "verificado": true
+  },
+  {
+   "en": "Searing Light",
+   "es": "Luz abrasadora",
+   "verificado": true
+  },
+  {
+   "en": "Searing Pain",
+   "es": "Dolor abrasador",
+   "verificado": true
+  },
+  {
+   "en": "Searing Totem",
+   "es": "Tótem abrasador",
+   "verificado": true
+  },
+  {
+   "en": "Serpent Sting",
+   "es": "Aguijón de serpiente",
+   "verificado": true
+  },
+  {
+   "en": "Serrated Blades",
+   "es": "Espadas dentadas",
+   "verificado": true
+  },
+  {
+   "en": "Setup",
+   "es": "Establecer",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Bolt",
+   "es": "Descarga de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Focus",
+   "es": "Enfoque de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Mastery",
+   "es": "Maestría de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Protection",
+   "es": "Protección de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Reach",
+   "es": "Alcance de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Trance",
+   "es": "Trance de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Weaving",
+   "es": "Tejido de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Word: Death",
+   "es": "Palabra de las Sombras: muerte",
+   "verificado": true
+  },
+  {
+   "en": "Shadow Word: Pain",
+   "es": "Palabra de las Sombras: dolor",
+   "verificado": true
+  },
+  {
+   "en": "Shadow and Flame",
+   "es": "Sombras y llamas",
+   "verificado": true
+  },
+  {
+   "en": "Shadowburn",
+   "es": "Quemadura de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadowform",
+   "es": "Forma de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shadowmeld",
+   "es": "Fusión de las Sombras",
+   "verificado": true
+  },
+  {
+   "en": "Shamanistic Focus",
+   "es": "Enfoque chamanístico",
+   "verificado": true
+  },
+  {
+   "en": "Sharpened Claws",
+   "es": "Garras afiladas",
+   "verificado": true
+  },
+  {
+   "en": "Shatter",
+   "es": "Trizar",
+   "verificado": true
+  },
+  {
+   "en": "Shield Bash",
+   "es": "Azote de escudo",
+   "verificado": true
+  },
+  {
+   "en": "Shield Block",
+   "es": "Bloquear con escudo",
+   "verificado": true
+  },
+  {
+   "en": "Shield Slam",
+   "es": "Embate con escudo",
+   "verificado": true
+  },
+  {
+   "en": "Shield Specialization",
+   "es": "Especialización en escudos",
+   "verificado": true
+  },
+  {
+   "en": "Shield Wall",
+   "es": "Muro de escudo",
+   "verificado": true
+  },
+  {
+   "en": "Shieldsworn",
+   "es": "Juramento de escudo",
+   "verificado": true
+  },
+  {
+   "en": "Shifting Power",
+   "es": "Poder cambiante",
+   "verificado": true
+  },
+  {
+   "en": "Shred",
+   "es": "Triturar",
+   "verificado": true
+  },
+  {
+   "en": "Shredding Attacks",
+   "es": "Ataques trituradores",
+   "verificado": true
+  },
+  {
+   "en": "Silence",
+   "es": "Silencio",
+   "verificado": true
+  },
+  {
+   "en": "Silent Resolve",
+   "es": "Resolución silenciosa",
+   "verificado": true
+  },
+  {
+   "en": "Sinister Strike",
+   "es": "Golpe siniestro",
+   "verificado": true
+  },
+  {
+   "en": "Siphon Life",
+   "es": "Succionar vida",
+   "verificado": true
+  },
+  {
+   "en": "Slam",
+   "es": "Embate",
+   "verificado": true
+  },
+  {
+   "en": "Slice and Dice",
+   "es": "Hacer picadillo",
+   "verificado": true
+  },
+  {
+   "en": "Slow Fall",
+   "es": "Caída lenta",
+   "verificado": true
+  },
+  {
+   "en": "Smite",
+   "es": "Acometida",
+   "verificado": true
+  },
+  {
+   "en": "Sniper Shot",
+   "es": "Disparo de francotirador",
+   "verificado": true
+  },
+  {
+   "en": "Soul Fire",
+   "es": "Fuego de alma",
+   "verificado": true
+  },
+  {
+   "en": "Soul Harvest",
+   "es": "Cosecha de almas",
+   "verificado": true
+  },
+  {
+   "en": "Soul Link",
+   "es": "Vínculo de alma",
+   "verificado": true
+  },
+  {
+   "en": "Soul Siphon",
+   "es": "Succión de alma",
+   "verificado": true
+  },
+  {
+   "en": "Soul Warding",
+   "es": "Amparo de alma",
+   "verificado": true
+  },
+  {
+   "en": "Spearing Strike",
+   "es": "Lanzazo",
+   "verificado": true
+  },
+  {
+   "en": "Spell Warding",
+   "es": "Custodia de hechizos",
+   "verificado": true
+  },
+  {
+   "en": "Spirit Bond",
+   "es": "Vínculo de espíritu",
+   "verificado": true
+  },
+  {
+   "en": "Spirit Tap",
+   "es": "Transfusión de espíritu",
+   "verificado": true
+  },
+  {
+   "en": "Spirit Weapons",
+   "es": "Armas de espíritu",
+   "verificado": true
+  },
+  {
+   "en": "Spirit of Redemption",
+   "es": "Espíritu de redención",
+   "verificado": true
+  },
+  {
+   "en": "Spiritual Focus",
+   "es": "Enfoque espiritual",
+   "verificado": true
+  },
+  {
+   "en": "Spiritual Guidance",
+   "es": "Guía espiritual",
+   "verificado": true
+  },
+  {
+   "en": "Spiritual Healing",
+   "es": "Curación espiritual",
+   "verificado": true
+  },
+  {
+   "en": "Sprint",
+   "es": "Correr",
+   "verificado": true
+  },
+  {
+   "en": "Starfire",
+   "es": "Fuego estelar",
+   "verificado": true
+  },
+  {
+   "en": "Starlight Wrath",
+   "es": "Cólera mejorada",
+   "verificado": true
+  },
+  {
+   "en": "Stealth",
+   "es": "Sigilo",
+   "verificado": true
+  },
+  {
+   "en": "Stoicism",
+   "es": "Estoicismo",
+   "verificado": true
+  },
+  {
+   "en": "Stoneform",
+   "es": "Petraforma",
+   "verificado": true
+  },
+  {
+   "en": "Stormstrike",
+   "es": "Golpe de tormenta",
+   "verificado": true
+  },
+  {
+   "en": "Strength of Earth Totem",
+   "es": "Tótem Fuerza de la tierra",
+   "verificado": true
+  },
+  {
+   "en": "Strider Kick",
+   "es": "Patada de zancudo",
+   "verificado": true
+  },
+  {
+   "en": "Subtlety",
+   "es": "Sutileza",
+   "verificado": true
+  },
+  {
+   "en": "Summon Hawk",
+   "es": "Invocar halcón",
+   "verificado": true
+  },
+  {
+   "en": "Sunder Armor",
+   "es": "Hender armadura",
+   "verificado": true
+  },
+  {
+   "en": "Suppression",
+   "es": "Supresión",
+   "verificado": true
+  },
+  {
+   "en": "Surefooted",
+   "es": "Pies de plomo",
+   "verificado": true
+  },
+  {
+   "en": "Survival Tactics",
+   "es": "Tácticas de supervivencia",
+   "verificado": true
+  },
+  {
+   "en": "Survivalist",
+   "es": "Sobrevividor",
+   "verificado": true
+  },
+  {
+   "en": "Survivalist's Discipline",
+   "es": "Disciplina de superviviente",
+   "verificado": true
+  },
+  {
+   "en": "Sweeping Strikes",
+   "es": "Golpes de barrido",
+   "verificado": true
+  },
+  {
+   "en": "Swift Judgement",
+   "es": "Juicio presto",
+   "verificado": true
+  },
+  {
+   "en": "Swiftmend",
+   "es": "Arreglo rápido",
+   "verificado": true
+  },
+  {
+   "en": "Swipe",
+   "es": "Flagelo",
+   "verificado": true
+  },
+  {
+   "en": "Talented",
+   "es": "Talentoso",
+   "verificado": true
+  },
+  {
+   "en": "Templar's Bulwark",
+   "es": "Baluarte de templario",
+   "verificado": true
+  },
+  {
+   "en": "Thick Hide",
+   "es": "Pellejo grueso",
+   "verificado": true
+  },
+  {
+   "en": "Thorns",
+   "es": "Espinas",
+   "verificado": true
+  },
+  {
+   "en": "Thrill of Adventure",
+   "es": "Emoción de la aventura",
+   "verificado": true
+  },
+  {
+   "en": "Thunder Clap",
+   "es": "Trueno",
+   "verificado": true
+  },
+  {
+   "en": "Thundering Strikes",
+   "es": "Golpes de trueno",
+   "verificado": true
+  },
+  {
+   "en": "Tidal Focus",
+   "es": "Enfoque de las mareas",
+   "verificado": true
+  },
+  {
+   "en": "Tidal Mastery",
+   "es": "Maestría de las mareas",
+   "verificado": true
+  },
+  {
+   "en": "Totemic Focus",
+   "es": "Enfoque totémico",
+   "verificado": true
+  },
+  {
+   "en": "Toughness",
+   "es": "Dureza",
+   "verificado": true
+  },
+  {
+   "en": "Tranquil Spirit",
+   "es": "Espíritu sosegado",
+   "verificado": true
+  },
+  {
+   "en": "Tranquility",
+   "es": "Tranquilidad",
+   "verificado": true
+  },
+  {
+   "en": "Travel Form",
+   "es": "Forma de viaje",
+   "verificado": true
+  },
+  {
+   "en": "Tremor Totem",
+   "es": "Tótem de tremor",
+   "verificado": true
+  },
+  {
+   "en": "Trial by Fire",
+   "es": "Prueba de fuego",
+   "verificado": true
+  },
+  {
+   "en": "Trueshot Aura",
+   "es": "Aura de disparo certero",
+   "verificado": true
+  },
+  {
+   "en": "Turn Evil",
+   "es": "Ahuyentar el mal",
+   "verificado": true
+  },
+  {
+   "en": "Twilight Focus",
+   "es": "Enfoque crepuscular",
+   "verificado": true
+  },
+  {
+   "en": "Twin Disciplines",
+   "es": "Disciplinas gemelas",
+   "verificado": true
+  },
+  {
+   "en": "Two-Handed Weapon Specialization",
+   "es": "Especialización en armas de dos manos",
+   "verificado": true
+  },
+  {
+   "en": "Unbridled Wrath",
+   "es": "Cólera desbocada",
+   "verificado": true
+  },
+  {
+   "en": "Unholy Power",
+   "es": "Poder profano",
+   "verificado": true
+  },
+  {
+   "en": "Unleashed Fury",
+   "es": "Furia desatada",
+   "verificado": true
+  },
+  {
+   "en": "Unsealed Wrath",
+   "es": "Cólera desellada",
+   "verificado": true
+  },
+  {
+   "en": "Unyielding Faith",
+   "es": "Fe implacable",
+   "verificado": true
+  },
+  {
+   "en": "Vampiric Embrace",
+   "es": "Unirse a vampírica",
+   "verificado": true
+  },
+  {
+   "en": "Vanguard",
+   "es": "Vanguardia",
+   "verificado": true
+  },
+  {
+   "en": "Vanish",
+   "es": "Esfumar",
+   "verificado": true
+  },
+  {
+   "en": "Vengeance",
+   "es": "Venganza",
+   "verificado": true
+  },
+  {
+   "en": "Venom",
+   "es": "Veneno",
+   "verificado": true
+  },
+  {
+   "en": "Vigor",
+   "es": "Vigor",
+   "verificado": true
+  },
+  {
+   "en": "Vile Poisons",
+   "es": "Venenos inmundos",
+   "verificado": true
+  },
+  {
+   "en": "Vindication",
+   "es": "Reivindicación",
+   "verificado": true
+  },
+  {
+   "en": "Volley",
+   "es": "Lluvia",
+   "verificado": true
+  },
+  {
+   "en": "Wand Specialization",
+   "es": "Especialización en varitas",
+   "verificado": true
+  },
+  {
+   "en": "Water Shield",
+   "es": "Escudo de agua",
+   "verificado": true
+  },
+  {
+   "en": "Weakened Soul",
+   "es": "Alma debilitada",
+   "verificado": true
+  },
+  {
+   "en": "Weapon Expertise",
+   "es": "Experiencia con armas",
+   "verificado": true
+  },
+  {
+   "en": "Weaponmaster",
+   "es": "Maestro de armas",
+   "verificado": true
+  },
+  {
+   "en": "Well Rested",
+   "es": "Bien descansado",
+   "verificado": true
+  },
+  {
+   "en": "Whirlwind",
+   "es": "Huracán",
+   "verificado": true
+  },
+  {
+   "en": "Wild Growth",
+   "es": "Crecimiento salvaje",
+   "verificado": true
+  },
+  {
+   "en": "Windfury Totem",
+   "es": "Tótem Viento Furioso",
+   "verificado": true
+  },
+  {
+   "en": "Wing Clip",
+   "es": "Cortar alas",
+   "verificado": true
+  },
+  {
+   "en": "Winter's Chill",
+   "es": "Escalofrío del invierno",
+   "verificado": true
+  },
+  {
+   "en": "Wrack",
+   "es": "Arruinar",
+   "verificado": true
+  },
+  {
+   "en": "Wrath",
+   "es": "Cólera",
+   "verificado": true
+  }
+ ]
 }

@@ -84,8 +84,11 @@ def especs(arboles, c):
     ids = [b["id"] for *_, b in bs]
     rutas = set(c["leveo"]) | {b["id"] for *_, b in bs if "tramos" in b}
     tarjetas = {f"{s}:{x.get('spec') or x.get('nombre')}" for s, l in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])) for x in l}
+    for x in [*c["pve60"], *c["pvp_bg"]["builds"], *c["pvp_mundo"]["builds"]]:
+        if "equivale" in x and x["equivale"] not in ids:
+            casos.append((f"tarjeta {x.get('spec') or x['nombre']}", [f"equivale apunta a {x['equivale']}, que no existe"]))
     for e, m, b in bs:
-        err = []
+        err = [] if {"arbol", "ruta", "tramos"} & set(b) else ["no tiene árbol, ruta ni tramos: no saldría la calculadora"]
         if ids.count(b["id"]) > 1: err.append("id repetido")
         if "ruta" in b and b["ruta"] not in rutas: err.append(f"no existe la ruta {b['ruta']}")
         err += [f"no existe la tarjeta {t}" for t in b.get("tarjetas", []) if t not in tarjetas]

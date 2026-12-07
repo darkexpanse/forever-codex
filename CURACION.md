@@ -63,9 +63,12 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 
 ## Páginas de especialización (`especs`)
 
-- Druida, sacerdote y cazador ya las tienen; faltan las otras 6 clases, con el mismo esquema. La pestaña sale sola cuando la clase tiene `especs`.
+- Las 9 clases las tienen. **Todos los modos llevan `arbol`, `ruta` o `tramos`**, también BG y mundo: así sale la calculadora en todos. El comprobador falla si falta.
 - Cada especialización lleva `resumen`, `stats`, `errores` y `modos` (`leveo`, `mazmorras`, `raid`, `bg`, `mundo`). Cada modo es una lista de builds con `id` único, `titulo`, `fuente` y lo que haya de: `puntos`, `arbol` (51 puntos), `tramos` (ruta punto a punto), `ruta` (`pve`, `pvp` o el `id` de una build con `tramos`), `tarjetas` (`"pvp_bg:Nombre exacto"`), `apertura`, `prioridad`, `area`, `nota`, `aviso` y `hueco`.
 - `tarjetas` enlaza con las tarjetas de PvE y PvP por su nombre: si renombras una, cambia también el enlace. El comprobador avisa.
 - Si no hay fuente, se pone `hueco` y se dice. Lo que sea criterio propio se marca en `fuente` como «criterio de Codex» y se sustituye en cuanto haya fuente.
 - Los árboles y prioridades de PvE salen de los presets de wowsims (`ui/specs/<clase>/`). Las bandas abren el 10 dic: a partir de ahí, contrasta `raid` con registros y guías de gente que las haya jugado y quita los avisos de simulación.
-- Huecos prioritarios: ruta de leveo de Equilibrio, Disciplina, Sagrado, Puntería y Supervivencia (Timesaver publica una por especialización en `timesaver.gg/guides/wow-forever/<clase>/<spec>`), y los 51 puntos de las builds de PvP.
+- **De dónde sacar los 51 puntos:** los enlaces «Open in calculator» de Timesaver (`timesaver.gg/tools/wow-forever/talent-calculator/<clase>`, parámetro `b=`) y los de Wowhead en las guías de Skill Capped llevan un dígito por talento, árbol a árbol, en el orden de `arboles.json` (fila y columna). Rankedboost los trae en los datos de su página. Hay que leerlos con navegador.
+- Las tarjetas de PvE y PvP llevan `arbol` con `arbol_de` (de qué fuente salen los 51 puntos y qué cambia) o, si nadie los publica, `equivale` con el `id` de la build parecida. Si cambias el reparto de una tarjeta, cambia también su `arbol`.
+- Prioridad ahora: sustituir los «criterio de Codex» de PvP por lo que publiquen jugadores de 60, y el orden de leveo de Equilibrio, Puntería, Arcano y Fuego (el reparto es de fuente; el orden, de Codex).
+- Escribe los talentos y habilidades con su nombre en inglés: la web los enseña en castellano con `glosario.json`, sacado de Wowhead en español. Si aparece uno nuevo, añádelo ahí.

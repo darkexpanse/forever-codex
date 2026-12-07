@@ -363,7 +363,29 @@
       "clave": "Light's Vigil, Illumination, Holy Power, Infusion of Light, Oath of Light, Boundless Light, Purifying Power 2/2, Divine Intellect, Benediction, Conviction, Sanctified Judgement",
       "por_que": "Todo el árbol Sagrado y el resto en maná y en abaratar hechizos. Es el reparto más usado a 60 (31 % de los paladines Sagrados). Muy parecidas: 32/7/12 (Warcraft Tavern) y 31/8/12 (Timesaver). En mazmorra, 34/5/12 añade daño entre grupos.",
       "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · Timesaver (4 dic) · uso: aotc.gg",
-      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "arbol": {
+        "Spiritual Focus": 5,
+        "Healing Light": 3,
+        "Reverence": 2,
+        "Purifying Power": 1,
+        "Divine Favor": 1,
+        "Illumination": 5,
+        "Divine Precision": 2,
+        "Infusion of Light": 2,
+        "Oath of Light": 1,
+        "Holy Shock": 1,
+        "Boundless Light": 2,
+        "Holy Power": 5,
+        "Light's Vigil": 1,
+        "Divine Intellect": 5,
+        "Sacred Duty": 2,
+        "Benediction": 5,
+        "Conviction": 3,
+        "Sanctified Judgement": 3,
+        "Pursuit of Justice": 2
+      },
+      "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Purifying Power"
     },
     {
       "spec": "Sagrado (alternativa defensiva)",
@@ -372,7 +394,8 @@
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
       "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost",
-      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "equivale": "pal3"
     },
     {
       "spec": "Protección",
@@ -381,7 +404,29 @@
       "clave": "Shieldsworn, Holy Shield, Anticipation 5/5, Toughness 3/5, Iron Creed, Improved Righteous Fury, Templar's Bulwark, Reckoning, Sacred Arbiter, Sanctified Judgement, Improved Judgement, Pursuit of Justice",
       "por_que": "Defensa y amenaza de Protección, con Reprensión para el maná y la velocidad. Es el reparto más usado a 60 (58 % de los paladines Protección). En mazmorra, 0/32/19 cambia Anticipation por Guardian's Favor y Vindication.",
       "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · uso: aotc.gg",
-      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño)."
+      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
+      "arbol": {
+        "Redoubt": 5,
+        "Precision": 3,
+        "Sacred Duty": 2,
+        "Templar's Bulwark": 1,
+        "Shield Specialization": 2,
+        "Toughness": 3,
+        "Swift Judgement": 1,
+        "Improved Righteous Fury": 3,
+        "Anticipation": 5,
+        "Holy Shield": 1,
+        "Reckoning": 5,
+        "Iron Creed": 3,
+        "Shieldsworn": 1,
+        "Deflection": 5,
+        "Improved Judgement": 2,
+        "Conviction": 3,
+        "Sanctified Judgement": 3,
+        "Pursuit of Justice": 2,
+        "Sacred Arbiter": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     },
     {
       "spec": "Protección (árbol completo)",
@@ -390,7 +435,27 @@
       "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
       "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost · Metammo casi igual: 0/43/8",
-      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño)."
+      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
+      "arbol": {
+        "Divine Intellect": 5,
+        "Templar's Bulwark": 1,
+        "Redoubt": 5,
+        "Reckoning": 5,
+        "Holy Shield": 1,
+        "Toughness": 5,
+        "Sacred Duty": 2,
+        "Improved Righteous Fury": 3,
+        "Anticipation": 5,
+        "Precision": 3,
+        "Stoicism": 2,
+        "Benediction": 2,
+        "Deflection": 5,
+        "Shield Specialization": 2,
+        "Shieldsworn": 1,
+        "Swift Judgement": 1,
+        "Iron Creed": 3
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Reprensión",
@@ -399,7 +464,28 @@
       "clave": "Unsealed Wrath, Holy Conduit 2/2, Precision 3/3, Conviction 3/3, Vengeance 3/3, Champion of the Light 5/5, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Improved Seals 5/5",
       "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño. Lo llevan el 69 % de los paladines Reprensión a 60. En mazmorra, Conquest Capped usa 16/4/31 con Reverence y Purifying Power.",
       "fuente": "Rankedboost · Conquest Capped (1 dic): mismo 12/8/31 · Metammo casi igual: 10/8/33 · uso: aotc.gg",
-      "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico. Desde el 3 dic Sanctified Judgements ya no devuelve maná de más con Benediction, y Eye for an Eye golpea a quien te pega (Blizzard)."
+      "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico. Desde el 3 dic Sanctified Judgements ya no devuelve maná de más con Benediction, y Eye for an Eye golpea a quien te pega (Blizzard).",
+      "arbol": {
+        "Divine Strength": 5,
+        "Improved Seals": 5,
+        "Holy Conduit": 2,
+        "Divine Intellect": 5,
+        "Precision": 3,
+        "Benediction": 5,
+        "Improved Judgement": 2,
+        "Conviction": 3,
+        "Sanctified Judgement": 3,
+        "Unyielding Faith": 1,
+        "Seal of Command": 1,
+        "Pursuit of Justice": 2,
+        "Sacred Arbiter": 1,
+        "Two-Handed Weapon Specialization": 3,
+        "Repentance": 1,
+        "Vengeance": 3,
+        "Champion of the Light": 5,
+        "Unsealed Wrath": 1
+      },
+      "arbol_de": "Timesaver (dic) y wowsims (simulador, 7 dic)"
     }
   ],
   "pvp_bg": {
@@ -411,7 +497,29 @@
         "clave": "Stoicism 2/2, Holy Shock, Illumination 5/5, Spiritual Focus 5/5, Improved Hammer of Justice 3/3, Divine Precision 2/2",
         "por_que": "Seguir curando bajo presión: silencios y stuns más cortos sobre ti, lanzamientos protegidos, y el stun y Blessing of Protection vuelven antes.",
         "fuente": "Rankedboost",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "arbol": {
+          "Holy Shock": 1,
+          "Divine Precision": 2,
+          "Divine Favor": 1,
+          "Purifying Power": 2,
+          "Illumination": 5,
+          "Oath of Light": 1,
+          "Divine Intellect": 5,
+          "Healing Light": 3,
+          "Spiritual Focus": 5,
+          "Templar's Bulwark": 1,
+          "Redoubt": 2,
+          "Toughness": 5,
+          "Sacred Duty": 2,
+          "Improved Hammer of Justice": 3,
+          "Anticipation": 5,
+          "Guardian's Favor": 2,
+          "Stoicism": 2,
+          "Reverence": 2,
+          "Infusion of Light": 2
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Sagrado (Kargoz)",
@@ -419,7 +527,8 @@
         "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
         "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
         "fuente": "Kargoz (Mobalytics, 13 oct)",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "equivale": "pal4"
       },
       {
         "nombre": "Sagrado PvP (Conquest Capped)",
@@ -427,7 +536,8 @@
         "clave": "Holy Shield, Templar's Bulwark, Shield Specialization, Improved Righteous Fury, Guardian's Favor, Improved Hammer of Justice",
         "por_que": "Sanador con escudo que aguanta el foco; deja fuera Light's Vigil. Para grupos pequeños y mundo, la misma guía usa 30/0/21 con Repentance y Pursuit of Justice. Ojo: los Sagrados del top 100 por muertes en BG llevan sobre todo el reparto de PvE (31/7/13, 28 %; 32/7/12, 22 %).",
         "fuente": "Kir (Conquest Capped, 6 dic) · uso: aotc.gg",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %."
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %.",
+        "equivale": "pal4"
       },
       {
         "nombre": "Reprensión PvP",
@@ -435,7 +545,28 @@
         "clave": "Unsealed Wrath, Repentance, Seal of Command, Pursuit of Justice 2/2, Champion of the Light 5/5, Vengeance 3/3, Improved Seals 5/5, Holy Conduit 2/2, Divine Intellect 5/5, Precision 3/3",
         "por_que": "El mismo reparto que en PvE, y el más usado a 60: 53 % del top 100 de Reprensión en BG según aotc.gg y 57 % según Timesaver. Más daño que 9/11/31, pero con menos herramientas para proteger.",
         "fuente": "Timesaver (consultada el 6 dic) · uso: aotc.gg",
-        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard)."
+        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard).",
+        "arbol": {
+          "Divine Strength": 5,
+          "Improved Seals": 5,
+          "Holy Conduit": 2,
+          "Divine Intellect": 5,
+          "Precision": 3,
+          "Benediction": 5,
+          "Improved Judgement": 2,
+          "Conviction": 3,
+          "Sanctified Judgement": 3,
+          "Unyielding Faith": 1,
+          "Seal of Command": 1,
+          "Pursuit of Justice": 2,
+          "Sacred Arbiter": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Repentance": 1,
+          "Vengeance": 3,
+          "Champion of the Light": 5,
+          "Unsealed Wrath": 1
+        },
+        "arbol_de": "Timesaver (dic) y wowsims (simulador, 7 dic)"
       },
       {
         "nombre": "Reprensión PvP (Skill Capped)",
@@ -443,7 +574,29 @@
         "clave": "Unsealed Wrath, Repentance, Seal of Command, Sacred Arbiter, Improved Seals, Templar's Bulwark, Guardian's Favor, Vengeance, Pursuit of Justice, Sanctified Judgement",
         "por_que": "Cuida a tu sanador y quita polimorfias y miedos; Repentance para tomar nodos. Unsealed Wrath guarda hasta 3 cargas de tu Seal y las cobras al cambiar de Seal. La llevan el 4 % del top 100 en BG.",
         "fuente": "Skill Capped (19 nov) · Conquest Capped (1 dic): mismo reparto para mundo y duelos · uso: aotc.gg",
-        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard)."
+        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard).",
+        "arbol": {
+          "Divine Strength": 5,
+          "Improved Seals": 4,
+          "Divine Intellect": 5,
+          "Precision": 3,
+          "Guardian's Favor": 2,
+          "Templar's Bulwark": 1,
+          "Benediction": 5,
+          "Improved Judgement": 2,
+          "Conviction": 3,
+          "Sanctified Judgement": 3,
+          "Unyielding Faith": 1,
+          "Seal of Command": 1,
+          "Pursuit of Justice": 2,
+          "Sacred Arbiter": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Repentance": 1,
+          "Vengeance": 3,
+          "Champion of the Light": 5,
+          "Unsealed Wrath": 1
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       },
       {
         "nombre": "Shockadin",
@@ -451,7 +604,31 @@
         "clave": "Holy Shock, Divine Favor, Divine Precision 2/2, Oath of Light, Purifying Power 2/2, Improved Seals 5/5, Seal of Command, Repentance, Vengeance 3/3, Champion of the Light 5/5",
         "por_que": "Ráfaga con Holy Shock a cambio de Unsealed Wrath. La llevan unos 10-11 del top 100 de Reprensión; frente a 12/8/31 matan menos por cada muerte propia (mediana 8,2 contra 9,7) pero ganan más (61 % contra 56 %). Conquest Capped usa 23/0/28.",
         "fuente": "Timesaver (5 dic) · Conquest Capped (1 dic) · uso: aotc.gg",
-        "aviso": "Muestra pequeña: la propia Timesaver avisa de que no demuestra que sea más fuerte."
+        "aviso": "Muestra pequeña: la propia Timesaver avisa de que no demuestra que sea más fuerte.",
+        "arbol": {
+          "Divine Strength": 5,
+          "Reverence": 2,
+          "Improved Seals": 5,
+          "Purifying Power": 2,
+          "Divine Favor": 1,
+          "Holy Conduit": 2,
+          "Divine Precision": 2,
+          "Oath of Light": 1,
+          "Holy Shock": 1,
+          "Benediction": 5,
+          "Improved Judgement": 2,
+          "Conviction": 3,
+          "Sanctified Judgement": 3,
+          "Seal of Command": 1,
+          "Pursuit of Justice": 2,
+          "Sacred Arbiter": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Turn Evil": 1,
+          "Repentance": 1,
+          "Vengeance": 3,
+          "Champion of the Light": 5
+        },
+        "arbol_de": "Timesaver (dic)"
       }
     ],
     "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo. Skill Capped (19 nov): Sagrado y Reprensión en B; su build de Sagrado a 60 aún no está publicada. Conquest Capped (5 dic, partidas a 60): Reprensión A, Sagrado y Protección B."
@@ -465,14 +642,58 @@
         "clave": "La build Sagrado PvP",
         "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
         "fuente": "Rankedboost · Leprestore",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "arbol": {
+          "Holy Shock": 1,
+          "Divine Precision": 2,
+          "Divine Favor": 1,
+          "Purifying Power": 2,
+          "Illumination": 5,
+          "Oath of Light": 1,
+          "Divine Intellect": 5,
+          "Healing Light": 3,
+          "Spiritual Focus": 5,
+          "Templar's Bulwark": 1,
+          "Redoubt": 2,
+          "Toughness": 5,
+          "Sacred Duty": 2,
+          "Improved Hammer of Justice": 3,
+          "Anticipation": 5,
+          "Guardian's Favor": 2,
+          "Stoicism": 2,
+          "Reverence": 2,
+          "Infusion of Light": 2
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Reprensión para mundo y duelos",
         "puntos": "9 / 11 / 31",
         "clave": "Unsealed Wrath, Repentance, Pursuit of Justice 2/2, Templar's Bulwark, Guardian's Favor, Precision, Divine Strength, Improved Seals",
         "por_que": "Para ir solo: daño de Reprensión completo con escudo de emergencia y Blessing of Protection más a menudo.",
-        "fuente": "Dmitro (Conquest Capped, 1 dic) · Skill Capped (19 nov): mismo 9/11/31"
+        "fuente": "Dmitro (Conquest Capped, 1 dic) · Skill Capped (19 nov): mismo 9/11/31",
+        "arbol": {
+          "Divine Strength": 5,
+          "Improved Seals": 4,
+          "Divine Intellect": 5,
+          "Precision": 3,
+          "Guardian's Favor": 2,
+          "Templar's Bulwark": 1,
+          "Benediction": 5,
+          "Improved Judgement": 2,
+          "Conviction": 3,
+          "Sanctified Judgement": 3,
+          "Unyielding Faith": 1,
+          "Seal of Command": 1,
+          "Pursuit of Justice": 2,
+          "Sacred Arbiter": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Repentance": 1,
+          "Vengeance": 3,
+          "Champion of the Light": 5,
+          "Unsealed Wrath": 1
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       }
     ],
     "consejos": [
@@ -730,6 +951,20 @@
       "fecha": "2026-12-05",
       "url": "https://www.aotc.gg/forever/paladin/retribution/pvp",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/paladin",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -788,5 +1023,914 @@
         "para": "Aturdir al sanador enemigo."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "sagrado",
+      "nombre": "Sagrado",
+      "resumen": "Sanador que aguanta: críticos que devuelven maná, Holy Shock y bendiciones.",
+      "stats": "Poder de sanación, Intelecto y Crítico (las curas críticas devuelven maná).",
+      "errores": [
+        "Guardar Divine Favor demasiado.",
+        "Divine Shield al primer golpe.",
+        "Olvidar Blessing of Freedom en tu compañero."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "pal1",
+            "titulo": "Leveo sanando mazmorras",
+            "puntos": "31 / 8 / 12",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Spiritual Focus 1→5 · Reverence 1→2 · Healing Light 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Spiritual Focus",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Reverence",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Healing Light",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Divine Favor 1 · Illumination 1→4 · Oath of Light 1 · Illumination 5 · Infusion of Light 1→2 · Purifying Power 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Divine Favor",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-24",
+                    "talento": "Illumination",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Oath of Light",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Illumination",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-28",
+                    "talento": "Infusion of Light",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Purifying Power",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Holy Shock 1 · Boundless Light 1→2 · Purifying Power 2 · Holy Conduit 1 · Holy Power 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Holy Shock",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Boundless Light",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33",
+                    "talento": "Purifying Power",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34",
+                    "talento": "Holy Conduit",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Holy Power",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Light's Vigil 1 · Benediction 1→5 · Conviction 1→3 · Sanctified Judgement 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Light's Vigil",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Benediction",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Conviction",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Sanctified Judgement",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Sanctified Judgement 2 · Pursuit of Justice 1→2 · Divine Intellect 1→5 · Guardian's Favor 1→2 · Sacred Duty 1",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Sanctified Judgement",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Pursuit of Justice",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-57",
+                    "talento": "Divine Intellect",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Guardian's Favor",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Sacred Duty",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Flash of Light para lo normal, Holy Light para lo gordo."
+            ],
+            "nota": "Para subir solo, Reprensión.",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "pal2",
+            "titulo": "Sanar mazmorras",
+            "puntos": "34 / 5 / 12",
+            "arbol": {
+              "Spiritual Focus": 5,
+              "Healing Light": 3,
+              "Reverence": 2,
+              "Divine Favor": 1,
+              "Illumination": 5,
+              "Holy Conduit": 2,
+              "Divine Precision": 2,
+              "Infusion of Light": 2,
+              "Oath of Light": 1,
+              "Consecrated Ground": 2,
+              "Holy Shock": 1,
+              "Boundless Light": 2,
+              "Holy Power": 5,
+              "Light's Vigil": 1,
+              "Divine Intellect": 5,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Pursuit of Justice": 2
+            },
+            "prioridad": [
+              "Flash of Light al tanque.",
+              "Holy Shock en emergencias.",
+              "Holy Light para golpes grandes.",
+              "Pega algo entre grupos: este reparto suma daño."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "pal3",
+            "titulo": "Sanar en banda",
+            "puntos": "31 / 7 / 13",
+            "arbol": {
+              "Spiritual Focus": 5,
+              "Healing Light": 3,
+              "Reverence": 2,
+              "Purifying Power": 1,
+              "Divine Favor": 1,
+              "Illumination": 5,
+              "Divine Precision": 2,
+              "Infusion of Light": 2,
+              "Oath of Light": 1,
+              "Holy Shock": 1,
+              "Boundless Light": 2,
+              "Holy Power": 5,
+              "Light's Vigil": 1,
+              "Divine Intellect": 5,
+              "Sacred Duty": 2,
+              "Benediction": 5,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2
+            },
+            "prioridad": [
+              "Flash of Light constante a los tanques.",
+              "Divine Favor + Holy Light en el golpe gordo.",
+              "Holy Shock en movimiento.",
+              "Bendiciones y Judgement of Wisdom o Light en el jefe."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "Árbol: Timesaver (dic) · Conquest Capped: mismo reparto · Juego: criterio de Codex"
+          }
+        ],
+        "bg": [
+          {
+            "id": "pal4",
+            "titulo": "Campos de batalla",
+            "puntos": "31 / 7 / 13",
+            "arbol": {
+              "Spiritual Focus": 5,
+              "Healing Light": 3,
+              "Reverence": 2,
+              "Purifying Power": 1,
+              "Divine Favor": 1,
+              "Illumination": 5,
+              "Divine Precision": 2,
+              "Infusion of Light": 2,
+              "Oath of Light": 1,
+              "Holy Shock": 1,
+              "Boundless Light": 2,
+              "Holy Power": 5,
+              "Light's Vigil": 1,
+              "Divine Intellect": 5,
+              "Sacred Duty": 2,
+              "Benediction": 5,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2
+            },
+            "prioridad": [
+              "Cura con Flash of Light y Holy Shock.",
+              "Blessing of Freedom al portador.",
+              "Hammer of Justice al que te corte.",
+              "Blessing of Protection contra cuerpo a cuerpo."
+            ],
+            "nota": "Es el reparto más usado por los Sagrados del top 100 en BG.",
+            "fuente": "Timesaver (dic) · uso: aotc.gg · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "pal5",
+            "titulo": "En pareja",
+            "puntos": "31 / 7 / 13",
+            "arbol": {
+              "Spiritual Focus": 5,
+              "Healing Light": 3,
+              "Reverence": 2,
+              "Purifying Power": 1,
+              "Divine Favor": 1,
+              "Illumination": 5,
+              "Divine Precision": 2,
+              "Infusion of Light": 2,
+              "Oath of Light": 1,
+              "Holy Shock": 1,
+              "Boundless Light": 2,
+              "Holy Power": 5,
+              "Light's Vigil": 1,
+              "Divine Intellect": 5,
+              "Sacred Duty": 2,
+              "Benediction": 5,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2
+            },
+            "prioridad": [
+              "Mantén vivo a tu compañero: vosotros ganáis los dos contra dos.",
+              "Divine Shield solo cuando vayan a matarte."
+            ],
+            "nota": "Solo matas poco. No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 24/27/0.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proteccion",
+      "nombre": "Protección",
+      "resumen": "Tanque de escudo con mucha amenaza en grupo gracias a Consecration.",
+      "stats": "Defensa, bloqueo y Aguante.",
+      "errores": [
+        "Olvidar Righteous Fury.",
+        "Consecration sin maná para Holy Shield.",
+        "Romper control con Consecration."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "pal6",
+            "titulo": "Leveo tanqueando",
+            "puntos": "7 / 31 / 13",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Redoubt 1→5 · Sacred Duty 1→2 · Guardian's Favor 1→2 · Divine Intellect 1",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Redoubt",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Sacred Duty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-18",
+                    "talento": "Guardian's Favor",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "19",
+                    "talento": "Divine Intellect",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Shield Specialization 1→2 · Templar's Bulwark 1 · Divine Intellect 2→3 · Swift Judgement 1 · Improved Righteous Fury 1→3 · Divine Intellect 4",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Shield Specialization",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22",
+                    "talento": "Templar's Bulwark",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Divine Intellect",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Swift Judgement",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-28",
+                    "talento": "Improved Righteous Fury",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Divine Intellect",
+                    "rango": "4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Holy Shield 1 · Reckoning 1→4 · Iron Creed 1→3 · Reckoning 5 · Divine Intellect 5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Holy Shield",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-34",
+                    "talento": "Reckoning",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-37",
+                    "talento": "Iron Creed",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38",
+                    "talento": "Reckoning",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Divine Intellect",
+                    "rango": "5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Shieldsworn 1 · Deflection 1→5 · Conviction 1→3 · Benediction 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Shieldsworn",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Deflection",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Conviction",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Benediction",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Benediction 2 · Pursuit of Justice 1→2 · Divine Strength 1→5 · Reverence 1→2 · Benediction 3",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Benediction",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Pursuit of Justice",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-57",
+                    "talento": "Divine Strength",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Reverence",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Benediction",
+                    "rango": "3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Righteous Fury, Judgement y Consecration.",
+              "Holy Shield desde el 30."
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "pal7",
+            "titulo": "Tanquear grupos",
+            "puntos": "0 / 32 / 19",
+            "arbol": {
+              "Redoubt": 5,
+              "Precision": 3,
+              "Guardian's Favor": 2,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Shield Specialization": 2,
+              "Toughness": 3,
+              "Swift Judgement": 1,
+              "Improved Righteous Fury": 3,
+              "Holy Shield": 1,
+              "Reckoning": 5,
+              "Iron Creed": 3,
+              "Shieldsworn": 1,
+              "Deflection": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Vindication": 3,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1
+            },
+            "apertura": [
+              "Righteous Fury puesta siempre."
+            ],
+            "prioridad": [
+              "Consecration al juntar el grupo.",
+              "Holy Shield.",
+              "Judgement y Holy Strike al que más pegue."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "pal8",
+            "titulo": "Tanquear un jefe",
+            "puntos": "0 / 35 / 16",
+            "arbol": {
+              "Redoubt": 5,
+              "Precision": 3,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Shield Specialization": 2,
+              "Toughness": 3,
+              "Swift Judgement": 1,
+              "Improved Righteous Fury": 3,
+              "Anticipation": 5,
+              "Holy Shield": 1,
+              "Reckoning": 5,
+              "Iron Creed": 3,
+              "Shieldsworn": 1,
+              "Deflection": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1
+            },
+            "apertura": [
+              "Righteous Fury, Retribution Aura y Seal of the Crusader."
+            ],
+            "prioridad": [
+              "Judgement y Swift Judgement.",
+              "Seal of Fury siempre activo.",
+              "Consecration.",
+              "Holy Shield.",
+              "Holy Strike.",
+              "Exorcism."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00). Los ajustes anunciados para el 7 dic dan más amenaza y menos daño.",
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "pal9",
+            "titulo": "Defender nodos",
+            "puntos": "0 / 35 / 16",
+            "arbol": {
+              "Redoubt": 5,
+              "Precision": 3,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Shield Specialization": 2,
+              "Toughness": 3,
+              "Swift Judgement": 1,
+              "Improved Righteous Fury": 3,
+              "Anticipation": 5,
+              "Holy Shield": 1,
+              "Reckoning": 5,
+              "Iron Creed": 3,
+              "Shieldsworn": 1,
+              "Deflection": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1
+            },
+            "prioridad": [
+              "Aguanta la bandera con Holy Shield y Consecration.",
+              "Hammer of Justice al que capture.",
+              "Bendiciones a los tuyos."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "pal10",
+            "titulo": "Mundo",
+            "puntos": "0 / 35 / 16",
+            "arbol": {
+              "Redoubt": 5,
+              "Precision": 3,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Shield Specialization": 2,
+              "Toughness": 3,
+              "Swift Judgement": 1,
+              "Improved Righteous Fury": 3,
+              "Anticipation": 5,
+              "Holy Shield": 1,
+              "Reckoning": 5,
+              "Iron Creed": 3,
+              "Shieldsworn": 1,
+              "Deflection": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1
+            },
+            "prioridad": [
+              "Desgasta a los cuerpo a cuerpo: cada bloqueo les hace daño.",
+              "Cúrate tras Hammer of Justice."
+            ],
+            "nota": "Matas despacio. No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reprension",
+      "nombre": "Reprensión",
+      "resumen": "Arma a dos manos, sellos y Judgement. El leveo del paladín.",
+      "stats": "Por punto: Golpe hasta el 8 % > Pericia > Celeridad > Crítico > Fuerza > poder con hechizos y Agilidad.",
+      "errores": [
+        "Judgement sin sello nuevo detrás.",
+        "Gastar maná en Consecration con un solo enemigo y poco maná.",
+        "Perseguir sin Blessing of Freedom."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "pal11",
+            "titulo": "Leveo PvE y PvP de mundo",
+            "ruta": "pve",
+            "prioridad": [
+              "Sello, Judgement y vuelve a poner sello.",
+              "Holy Strike.",
+              "Hammer of Wrath para rematar."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "pal12",
+            "titulo": "Grupos",
+            "puntos": "12 / 8 / 31",
+            "arbol": {
+              "Divine Strength": 5,
+              "Improved Seals": 5,
+              "Holy Conduit": 2,
+              "Divine Intellect": 5,
+              "Precision": 3,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Unyielding Faith": 1,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5,
+              "Unsealed Wrath": 1
+            },
+            "prioridad": [
+              "Judgement y Holy Strike."
+            ],
+            "area": [
+              "Consecration cuando el tanque los tenga."
+            ],
+            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "pal13",
+            "titulo": "Un objetivo",
+            "puntos": "12 / 8 / 31",
+            "arbol": {
+              "Divine Strength": 5,
+              "Improved Seals": 5,
+              "Holy Conduit": 2,
+              "Divine Intellect": 5,
+              "Precision": 3,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Unyielding Faith": 1,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5,
+              "Unsealed Wrath": 1
+            },
+            "apertura": [
+              "Judgement al acercarte y sello nuevo."
+            ],
+            "prioridad": [
+              "Judgement.",
+              "Hammer of Wrath cuando se pueda.",
+              "Holy Strike.",
+              "Alterna Seal of Fury y Seal of Righteousness para cobrar Unsealed Wrath.",
+              "Consecration y Exorcism con más del 10 % de maná."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "pal14",
+            "titulo": "Campos de batalla",
+            "puntos": "12 / 8 / 31",
+            "arbol": {
+              "Divine Strength": 5,
+              "Improved Seals": 5,
+              "Holy Conduit": 2,
+              "Divine Intellect": 5,
+              "Precision": 3,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Unyielding Faith": 1,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5,
+              "Unsealed Wrath": 1
+            },
+            "prioridad": [
+              "Hammer of Justice y descarga.",
+              "Cuida a tu sanador: Freedom, Protection y disipar.",
+              "Repentance para tomar nodos."
+            ],
+            "nota": "El más usado a 60 en BG.",
+            "fuente": "Timesaver (dic) · uso: aotc.gg"
+          },
+          {
+            "id": "pal15",
+            "titulo": "Shockadin",
+            "puntos": "21 / 0 / 30",
+            "arbol": {
+              "Divine Strength": 5,
+              "Reverence": 2,
+              "Improved Seals": 5,
+              "Purifying Power": 2,
+              "Divine Favor": 1,
+              "Holy Conduit": 2,
+              "Divine Precision": 2,
+              "Oath of Light": 1,
+              "Holy Shock": 1,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Turn Evil": 1,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5
+            },
+            "prioridad": [
+              "Ráfaga con Holy Shock y Judgement tras Hammer of Justice."
+            ],
+            "nota": "Muestra pequeña: no demuestra que sea más fuerte.",
+            "fuente": "Timesaver (dic)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "pal16",
+            "titulo": "Mundo y duelos",
+            "puntos": "9 / 11 / 31",
+            "arbol": {
+              "Divine Strength": 5,
+              "Improved Seals": 4,
+              "Divine Intellect": 5,
+              "Precision": 3,
+              "Guardian's Favor": 2,
+              "Templar's Bulwark": 1,
+              "Benediction": 5,
+              "Improved Judgement": 2,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Unyielding Faith": 1,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5,
+              "Unsealed Wrath": 1
+            },
+            "apertura": [
+              "Hammer of Justice, Judgement y Holy Strike."
+            ],
+            "prioridad": [
+              "Cambia de sello para cobrar las cargas de Unsealed Wrath.",
+              "Repentance para curarte o irte.",
+              "Divine Shield para rematar o salvarte."
+            ],
+            "fuente": "Skill Capped (19 nov) · Conquest Capped: mismo reparto"
+          }
+        ]
+      }
+    }
+  ]
 }

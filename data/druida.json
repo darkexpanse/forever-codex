@@ -381,7 +381,30 @@
       "clave": "Primal Bite, Heart of the Wild 5/5, Predatory Strikes 3/3, Savage Fury 2/2, Blood Frenzy 2/2, Natural Reaction 5/5, Rend and Tear 5/5, Furor 5/5, Nature's Majesty 2/2",
       "por_que": "Una sola build para tanquear en oso o pegar en gato. Blood Frenzy da ira y puntos de combo; Natural Reaction, esquiva. Warcraft Tavern recomienda una casi igual (9/37/5), con Lacerate, Predatory Discipline, Leader of the Pack y Shifting Power.",
       "fuente": "Rankedboost · Warcraft Tavern",
-      "aviso": "Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza."
+      "aviso": "Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza.",
+      "arbol": {
+        "Genesis": 5,
+        "Nature's Majesty": 2,
+        "Ferocity": 5,
+        "Furor": 5,
+        "Feral Instinct": 3,
+        "Thick Hide": 2,
+        "Feral Swiftness": 2,
+        "Feral Charge": 1,
+        "Sharpened Claws": 2,
+        "Blood Frenzy": 2,
+        "Savage Fury": 2,
+        "Lacerate": 1,
+        "Natural Instinct": 2,
+        "Predatory Discipline": 1,
+        "Predatory Strikes": 3,
+        "Rend and Tear": 5,
+        "Leader of the Pack": 1,
+        "Primal Bite": 1,
+        "Heart of the Wild": 5,
+        "Shifting Power": 1
+      },
+      "arbol_de": "Rankedboost (21 nov); mismo reparto, pero cambia Natural Reaction"
     },
     {
       "spec": "Oso tanque de amenaza",
@@ -390,7 +413,29 @@
       "clave": "Lacerate, Primal Bite, Thick Hide 3/3, Genesis 5/5, Nature's Majesty 2/2, Nature's Reach 2/2, Heart of the Wild 5/5, Naturalist 5/5",
       "por_que": "Más daño y amenaza a cambio de no coger Natural Reaction, que Method desaconseja (antes de anunciarse su subida). Method usa este reparto para el oso puro y 8/33/10 para alternar oso y gato. Con la amenaza ya recortada, SixtySim también llega a 9/32/10, pero es simulación. Si prefieres esquivar más, la de abajo.",
       "fuente": "Method (Perseis, 1 dic; reparto vía ReadyCheck, 5 dic) · Conquest Capped (Sibop, 1 dic) · SixtySim (simulación, 6 dic)",
-      "aviso": "Sin verificar en juego. Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza."
+      "aviso": "Sin verificar en juego. Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza.",
+      "arbol": {
+        "Genesis": 5,
+        "Nature's Majesty": 2,
+        "Nature's Reach": 2,
+        "Ferocity": 5,
+        "Feral Swiftness": 2,
+        "Feral Instinct": 3,
+        "Thick Hide": 3,
+        "Savage Fury": 2,
+        "Feral Charge": 1,
+        "Sharpened Claws": 2,
+        "Predatory Strikes": 3,
+        "Lacerate": 1,
+        "Blood Frenzy": 1,
+        "Leader of the Pack": 1,
+        "Natural Instinct": 2,
+        "Rend and Tear": 5,
+        "Primal Bite": 1,
+        "Heart of the Wild": 5,
+        "Naturalist": 5
+      },
+      "arbol_de": "wowsims (simulador, 7 dic)"
     },
     {
       "spec": "Oso tanque de esquiva (Rankedboost)",
@@ -399,7 +444,27 @@
       "clave": "Primal Bite, Naturalist 5/5, Natural Reaction 5/5, Rend and Tear 5/5, Feral Instinct 3/3, Shredding Attacks 3/3, Heart of the Wild 5/5, Furor 5/5",
       "por_que": "Amenaza con sangrados y Primal Bite; ganas ira al esquivar. Stats: Defensa a 440 (no te critican los jefes), Esquiva, Armadura, Aguante.",
       "fuente": "Rankedboost · Warcraft Tavern (stats)",
-      "aviso": "Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza."
+      "aviso": "Anunciado para el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza.",
+      "arbol": {
+        "Naturalist": 5,
+        "Ferocity": 5,
+        "Furor": 5,
+        "Feral Instinct": 3,
+        "Feral Charge": 1,
+        "Shredding Attacks": 3,
+        "Sharpened Claws": 2,
+        "Blood Frenzy": 2,
+        "Savage Fury": 2,
+        "Lacerate": 1,
+        "Natural Instinct": 2,
+        "Predatory Strikes": 3,
+        "Rend and Tear": 5,
+        "Natural Reaction": 5,
+        "Leader of the Pack": 1,
+        "Primal Bite": 1,
+        "Heart of the Wild": 5
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Gato DPS",
@@ -407,7 +472,27 @@
       "puntos": "9 / 32 / 10",
       "clave": "Shifting Power, Naturalist 5/5, Nature's Majesty 2/2, Savage Fury 2/2, Ferocity 5/5, Blood Frenzy 2/2, Rend and Tear 5/5, Shredding Attacks 3/3, Leader of the Pack",
       "por_que": "Daño sostenido detrás del jefe. Shifting Power convierte maná en energía. Stats: Golpe al 9 % (Nature's Reach da 4 %) > Pericia > Crítico > Agilidad. Si el equipo ya te da el golpe, Conquest Capped quita Nature's Reach y pasa a 7/34/10. Metammo (21 nov) propone 12/39/0, sin nada en Restauración.",
-      "fuente": "Rankedboost · Warcraft Tavern · Conquest Capped (Sibop, 1 dic), Method (vía ReadyCheck, 5 dic) y Timesaver (5 dic): 9/32/10"
+      "fuente": "Rankedboost · Warcraft Tavern · Conquest Capped (Sibop, 1 dic), Method (vía ReadyCheck, 5 dic) y Timesaver (5 dic): 9/32/10",
+      "arbol": {
+        "Naturalist": 5,
+        "Genesis": 5,
+        "Nature's Majesty": 2,
+        "Nature's Reach": 2,
+        "Ferocity": 5,
+        "Furor": 5,
+        "Shredding Attacks": 3,
+        "Sharpened Claws": 2,
+        "Blood Frenzy": 2,
+        "Savage Fury": 2,
+        "Natural Instinct": 2,
+        "Predatory Discipline": 1,
+        "Predatory Strikes": 3,
+        "Rend and Tear": 5,
+        "Leader of the Pack": 1,
+        "Heart of the Wild": 5,
+        "Shifting Power": 1
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Equilibrio",
@@ -416,7 +501,27 @@
       "clave": "Starlight Wrath 5/5, Moon and Stars 2/2, Vengeance 5/5, Eclipse 3/3, Genesis 5/5, Dreamstate 5/5, Moonkin Form · Restauración: Naturalist 5/5, Nature's Focus 5/5, Reflection 3/3, Subtlety 2/3",
       "por_que": "Build ya hecha tras el rehecho del 25 nov: Improved Starfire se queda fuera en banda, Eclipse da +20 % de crítico a Wrath y Moonkin Form +10 % de daño Arcano y Naturaleza. Para mazmorras, Conquest Capped propone 38/0/13: Improved Starfire 2/2 y Heart of the Wild 5/5 en lugar de Nature's Focus y Subtlety. NeverFF coincide en 36/0/15 pero cambia Nature's Focus por Heart of the Wild y no coge Dreamstate. Otra opción para banda es 35/0/16, con Dreamstate 4/5 y Subtlety 3/3 (menos amenaza): la dan Wowhead y Timesaver, que en mazmorras coinciden en 38/0/13 pero con Improved Entangling Roots 3/3, Overgrowth 2/2 e Improved Starfire 2/2. Las simulaciones de wowsims (25 nov) dan al rehecho un +3 % de daño medio.",
       "fuente": "Conquest Capped (Sibop, 26 nov) · NeverFF (mismo reparto) · Wowhead (DrWonder, 26 nov) y Timesaver (5 dic): 35/0/16 · Blizzard (25 nov)",
-      "aviso": "Sin verificar en juego: es teoría posterior al hotfix del 25 nov. Las builds de Rankedboost, Metammo y Leprestore con Moonfury o Improved Starfire 5/5 ya no son válidas."
+      "aviso": "Sin verificar en juego: es teoría posterior al hotfix del 25 nov. Las builds de Rankedboost, Metammo y Leprestore con Moonfury o Improved Starfire 5/5 ya no son válidas.",
+      "arbol": {
+        "Reflection": 3,
+        "Naturalist": 5,
+        "Starlight Wrath": 5,
+        "Genesis": 5,
+        "Moonglow": 3,
+        "Nature's Majesty": 2,
+        "Nature's Splendor": 1,
+        "Nature's Reach": 2,
+        "Insect Swarm": 1,
+        "Moon and Stars": 2,
+        "Vengeance": 5,
+        "Nature's Grace": 1,
+        "Eclipse": 3,
+        "Dreamstate": 5,
+        "Moonkin Form": 1,
+        "Nature's Focus": 5,
+        "Heart of the Wild": 2
+      },
+      "arbol_de": "Rankedboost (21 nov); mismo reparto, pero cambia Subtlety"
     },
     {
       "spec": "Restauración",
@@ -424,7 +529,27 @@
       "puntos": "11 / 0 / 40",
       "clave": "Wild Growth, Nature's Splendor, Improved Regrowth 5/5, Gift of Nature 5/5, Genesis 5/5, Living Spirit 3/3, Improved Rejuvenation 3/3, Bloom, Reflection 3/3",
       "por_que": "Curas en el tiempo más largas que rematan con una cura final; Wild Growth para el grupo (y desde el 13 nov cura el doble).",
-      "fuente": "Rankedboost · Metammo (21 nov) · Leprestore (6 nov) · Method (vía ReadyCheck, 5 dic): las cuatro dan 11/0/40"
+      "fuente": "Rankedboost · Metammo (21 nov) · Leprestore (6 nov) · Method (vía ReadyCheck, 5 dic): las cuatro dan 11/0/40",
+      "arbol": {
+        "Genesis": 5,
+        "Moonglow": 3,
+        "Nature's Majesty": 2,
+        "Nature's Splendor": 1,
+        "Heart of the Wild": 5,
+        "Naturalist": 5,
+        "Reflection": 3,
+        "Gift of Nature": 5,
+        "Bloom": 1,
+        "Tranquil Spirit": 5,
+        "Improved Rejuvenation": 3,
+        "Swiftmend": 1,
+        "Nature's Swiftness": 1,
+        "Living Spirit": 3,
+        "Improved Tranquility": 2,
+        "Improved Regrowth": 5,
+        "Wild Growth": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     }
   ],
   "pvp_bg": {
@@ -435,28 +560,94 @@
         "puntos": "7 / 31 / 13",
         "clave": "Shifting Power, Feral Charge, Leader of the Pack, Furor, Genesis, Heart of the Wild, Naturalist, Natural Shapeshifter",
         "por_que": "Cambiar de forma rompe raíces y frenos; Feral Charge en gato y en oso. Para duelos, 0/35/16 con Swiftmend; para llevar la bandera, 0/30/21 con Natural Reaction, Thick Hide, Nature's Swiftness y Bloom. Conquest Capped da el mismo 0/30/21 para la bandera y, para BG, un 7/23/21 con más curación (Swiftmend, Nature's Swiftness, Reflection 3/3).",
-        "fuente": "Skill Capped (29 nov) · Conquest Capped (Dmitro, 1 dic): bandera y variante de BG"
+        "fuente": "Skill Capped (29 nov) · Conquest Capped (Dmitro, 1 dic): bandera y variante de BG",
+        "arbol": {
+          "Genesis": 5,
+          "Nature's Reach": 2,
+          "Ferocity": 2,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 3,
+          "Predatory Discipline": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Rend and Tear": 5,
+          "Shifting Power": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Natural Shapeshifter": 3
+        },
+        "arbol_de": "Conquest Capped (Dmitro, 1 dic)"
       },
       {
         "nombre": "Resto general (Skill Capped)",
         "puntos": "21 / 0 / 30",
         "clave": "Nature's Swiftness, Swiftmend, Bloom, Improved Regrowth 5/5, Insect Swarm, Nature's Grace, Nature's Reach",
         "por_que": "La build para empezar: curas instantáneas de emergencia y algo de presión con Insect Swarm. Variantes: Restokin 34/0/17 para duelos y Resto/Feral 11/23/17.",
-        "fuente": "Skill Capped (29 nov)"
+        "fuente": "Skill Capped (29 nov)",
+        "arbol": {
+          "Starlight Wrath": 4,
+          "Genesis": 5,
+          "Moonglow": 3,
+          "Moon and Stars": 2,
+          "Nature's Majesty": 2,
+          "Nature's Reach": 2,
+          "Nature's Splendor": 1,
+          "Insect Swarm": 1,
+          "Nature's Grace": 1,
+          "Nature's Focus": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Improved Rejuvenation": 3,
+          "Swiftmend": 1,
+          "Nature's Swiftness": 1,
+          "Living Spirit": 3,
+          "Improved Regrowth": 5
+        },
+        "arbol_de": "Skill Capped (29 nov)"
       },
       {
         "nombre": "Resto PvP",
         "puntos": "0 / 11 / 40",
         "clave": "Feral Charge, Furor 5/5, Natural Shapeshifter 3/3, Feral Swiftness 2/2, Brutal Impact 2/2, Wild Growth, Improved Regrowth 5/5, Heart of the Wild 5/5",
         "por_que": "Cambiar de forma rompe polimorfias y frenos; Feral Charge y Bash para interrumpir. Desde el 10 nov, Nature's Swiftness hace instantáneo también Wild Growth.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "arbol": {
+          "Wild Growth": 1,
+          "Living Spirit": 3,
+          "Swiftmend": 1,
+          "Improved Regrowth": 5,
+          "Improved Rejuvenation": 3,
+          "Gift of Nature": 5,
+          "Subtlety": 2,
+          "Bloom": 1,
+          "Natural Shapeshifter": 3,
+          "Nature's Swiftness": 1,
+          "Naturalist": 5,
+          "Furor": 5,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Feral Swiftness": 2,
+          "Feral Charge": 1,
+          "Nature's Focus": 5,
+          "Heart of the Wild": 5
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Resto híbrido (Kargoz)",
         "puntos": "Resto > Feral > Equilibrio",
         "clave": "Swiftmend, Nature's Swiftness, Wild Growth, Feral Charge, Reflection, Barkskin, Gift of the Earthmother",
         "por_que": "Gift of the Earthmother quita 0,5 s al tiempo global de Rejuvenation, Swiftmend y Wild Growth. Raíces ya funcionan en interiores.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct)",
+        "equivale": "resto-bg"
       }
     ],
     "tiers": "Leprestore (19 oct): resto en BG premade A; resto/feral en duelos B. Debilidades: sin Cyclone y feral sin reducción de curación tipo Golpe mortal."
@@ -469,7 +660,30 @@
         "puntos": "≈ 7 / 39 / 5 (el híbrido de PvE)",
         "clave": "Feral Charge, Brutal Impact, Primal Bite, Leader of the Pack, Heart of the Wild",
         "por_que": "Abres en sigilo, aturdes con Pounce y rematas; si va mal, forma de viaje y te vas.",
-        "fuente": "Rankedboost (Hybrid) · Leprestore"
+        "fuente": "Rankedboost (Hybrid) · Leprestore",
+        "arbol": {
+          "Genesis": 5,
+          "Nature's Majesty": 2,
+          "Ferocity": 5,
+          "Furor": 5,
+          "Feral Instinct": 3,
+          "Thick Hide": 2,
+          "Feral Swiftness": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Blood Frenzy": 2,
+          "Savage Fury": 2,
+          "Lacerate": 1,
+          "Natural Instinct": 2,
+          "Predatory Discipline": 1,
+          "Predatory Strikes": 3,
+          "Rend and Tear": 5,
+          "Leader of the Pack": 1,
+          "Primal Bite": 1,
+          "Heart of the Wild": 5,
+          "Shifting Power": 1
+        },
+        "arbol_de": "Rankedboost (21 nov); mismo reparto, pero cambia Brutal Impact"
       },
       {
         "nombre": "Gato de mundo (Conquest Capped)",
@@ -477,21 +691,67 @@
         "clave": "Shifting Power, Feral Charge, Leader of the Pack, Furor, Rend and Tear 5/5, Feral Instinct 3/3, Nature's Reach 2/2",
         "por_que": "Todo a matar rápido desde sigilo; no lleva talentos de curación, así que si la apertura falla toca irse.",
         "fuente": "Conquest Capped (Dmitro, 1 dic)",
-        "aviso": "Alternativa de una sola fuente, sin verificar en juego."
+        "aviso": "Alternativa de una sola fuente, sin verificar en juego.",
+        "equivale": "feral-mundo"
       },
       {
         "nombre": "Resto/feral de supervivencia",
         "puntos": "0 / 11 / 40",
         "clave": "La build de resto PvP",
         "por_que": "Para ir con amigos: los mantienes vivos y nadie te atrapa.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "arbol": {
+          "Wild Growth": 1,
+          "Living Spirit": 3,
+          "Swiftmend": 1,
+          "Improved Regrowth": 5,
+          "Improved Rejuvenation": 3,
+          "Gift of Nature": 5,
+          "Subtlety": 2,
+          "Bloom": 1,
+          "Natural Shapeshifter": 3,
+          "Nature's Swiftness": 1,
+          "Naturalist": 5,
+          "Furor": 5,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Feral Swiftness": 2,
+          "Feral Charge": 1,
+          "Nature's Focus": 5,
+          "Heart of the Wild": 5
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Tri-spec (Skill Capped)",
         "puntos": "16 / 11 / 24",
         "clave": "Insect Swarm, Feral Charge, Nature's Swiftness, Swiftmend, Bloom",
         "por_que": "La que Skill Capped propone para duelos y mundo: un poco de todo para curarte, perseguir y huir.",
-        "fuente": "Skill Capped (29 nov)"
+        "fuente": "Skill Capped (29 nov)",
+        "arbol": {
+          "Genesis": 5,
+          "Moonglow": 3,
+          "Moon and Stars": 2,
+          "Nature's Majesty": 2,
+          "Nature's Reach": 2,
+          "Nature's Splendor": 1,
+          "Insect Swarm": 1,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Feral Charge": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Improved Rejuvenation": 2,
+          "Swiftmend": 1,
+          "Nature's Swiftness": 1,
+          "Living Spirit": 3
+        },
+        "arbol_de": "Skill Capped (29 nov)"
       }
     ],
     "consejos": [
@@ -762,6 +1022,13 @@
       "fecha": "2026-12-07",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/druid",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -990,27 +1257,76 @@
         "bg": [
           {
             "id": "feral-bg",
-            "titulo": "Campos de batalla y bandera",
-            "tarjetas": [
-              "pvp_bg:Feral PvP (Skill Capped)"
-            ],
+            "titulo": "Campos de batalla",
             "prioridad": [
               "Busca lanzadores y sanadores solos; evita meterte en el montón.",
               "Abre con un aturdimiento desde sigilo, sangrados y Ferocious Bite.",
               "Con la bandera: oso. Cada cambio de forma te quita raíces y frenos.",
               "Faerie Fire a pícaros y druidas para que no vuelvan al sigilo."
             ],
-            "fuente": "Conquest Capped (Dmitro, 1 dic) · Skill Capped (29 nov)"
+            "fuente": "Conquest Capped (Dmitro, 1 dic) · Skill Capped (29 nov)",
+            "puntos": "7 / 31 / 13",
+            "arbol": {
+              "Genesis": 5,
+              "Nature's Reach": 2,
+              "Ferocity": 2,
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 3,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Rend and Tear": 5,
+              "Shifting Power": 1,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Natural Shapeshifter": 3
+            }
+          },
+          {
+            "id": "feral-fc",
+            "titulo": "Portador de bandera",
+            "puntos": "0 / 30 / 21",
+            "arbol": {
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Thick Hide": 3,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 2,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Natural Reaction": 5,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 2,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1
+            },
+            "prioridad": [
+              "Corre en oso; cambia de forma para soltarte de raíces y frenos.",
+              "Nature's Swiftness para una cura gorda o unas raíces instantáneas.",
+              "Swiftmend para remontar."
+            ],
+            "fuente": "Skill Capped (29 nov)"
           }
         ],
         "mundo": [
           {
             "id": "feral-mundo",
             "titulo": "Cazar en solitario",
-            "tarjetas": [
-              "pvp_mundo:Feral cazador (para ir solo)",
-              "pvp_mundo:Gato de mundo (Conquest Capped)"
-            ],
             "apertura": [
               "Prowl, Pounce para aturdir, Rake y Shred."
             ],
@@ -1020,8 +1336,30 @@
               "Si falla la apertura: oso para aguantar la ráfaga o forma de viaje y a reiniciar.",
               "Contra pícaros y guerreros sufres más: solo con ventaja."
             ],
-            "nota": "Ravage y Pounce solo salen de Prowl, no de Shadowmeld.",
-            "fuente": "Conquest Capped (Dmitro, 1 dic) · orden de la apertura: Codex"
+            "nota": "Es la build de duelo de Skill Capped: daño feral completo y Swiftmend para remontar. Ravage y Pounce solo salen de Prowl, no de Shadowmeld.",
+            "fuente": "Árbol: Skill Capped (29 nov) · Juego: Conquest Capped (Dmitro, 1 dic) y Codex",
+            "puntos": "0 / 35 / 16",
+            "arbol": {
+              "Ferocity": 5,
+              "Furor": 3,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Shredding Attacks": 3,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 3,
+              "Lacerate": 1,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Rend and Tear": 5,
+              "Nature's Focus": 5,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Swiftmend": 1
+            }
           }
         ]
       }
@@ -1042,14 +1380,182 @@
           {
             "id": "eq-lv",
             "titulo": "Leveo",
-            "hueco": "No hay todavía una ruta punto a punto contrastada. Feral es más cómodo para subir; si quieres Equilibrio, usa el árbol de mazmorras como meta."
+            "puntos": "38 / 0 / 13",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Starlight Wrath 1→5 · Genesis 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Starlight Wrath",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Genesis",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Moonglow 1→3 · Moon and Stars 1→2 · Insect Swarm 1 · Nature's Majesty 1→2 · Nature's Splendor 1 · Nature's Reach 1",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Moonglow",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Moon and Stars",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Insect Swarm",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Nature's Majesty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28",
+                    "talento": "Nature's Splendor",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Nature's Reach",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Nature's Grace 1 · Nature's Reach 2 · Improved Entangling Roots 1→3 · Vengeance 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Nature's Grace",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Nature's Reach",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-34",
+                    "talento": "Improved Entangling Roots",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Vengeance",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Moonkin Form 1 · Improved Starfire 1→2 · Overgrowth 1→2 · Eclipse 1→3 · Nature's Focus 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Moonkin Form",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-42",
+                    "talento": "Improved Starfire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "43-44",
+                    "talento": "Overgrowth",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-47",
+                    "talento": "Eclipse",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Nature's Focus",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Nature's Focus 3→5 · Naturalist 1→5 · Reflection 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50-52",
+                    "talento": "Nature's Focus",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-57",
+                    "talento": "Naturalist",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Reflection",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Orden y prioridad: criterio de Codex",
+            "prioridad": [
+              "Raíces enredadoras si hace falta, Moonfire y Wrath.",
+              "Starfire con Eclipse."
+            ],
+            "nota": "El orden lo pone Codex, porque la fuente no lo publica. Feral sube más cómodo."
           }
         ],
         "mazmorras": [
           {
             "id": "eq-maz",
             "titulo": "Grupos",
-            "puntos": "33 / 0 / 18",
+            "puntos": "38 / 0 / 13",
             "arbol": {
               "Starlight Wrath": 5,
               "Genesis": 5,
@@ -1057,15 +1563,16 @@
               "Moon and Stars": 2,
               "Nature's Majesty": 2,
               "Nature's Reach": 2,
+              "Improved Entangling Roots": 3,
               "Nature's Splendor": 1,
               "Insect Swarm": 1,
               "Vengeance": 5,
+              "Improved Starfire": 2,
+              "Overgrowth": 2,
               "Nature's Grace": 1,
               "Eclipse": 3,
-              "Dreamstate": 2,
               "Moonkin Form": 1,
               "Nature's Focus": 5,
-              "Heart of the Wild": 5,
               "Naturalist": 5,
               "Reflection": 3
             },
@@ -1077,9 +1584,9 @@
               "5 o más enemigos: Hurricane.",
               "4 enemigos: primero Moonfire e Insect Swarm en todos, luego Hurricane."
             ],
-            "nota": "Para mazmorras, Conquest Capped y Timesaver prefieren 38/0/13.",
+            "nota": "Es la de control de Timesaver, la misma idea que el 38/0/13 de Conquest Capped.",
             "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
-            "fuente": "wowsims (simulador, 7 dic)"
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (7 dic)"
           }
         ],
         "raid": [
@@ -1124,27 +1631,69 @@
         "bg": [
           {
             "id": "eq-bg",
-            "titulo": "Restokin",
-            "puntos": "34 / 0 / 17",
-            "clave": "Moonkin Form, Insect Swarm, Nature's Reach, Swiftmend, Bloom",
+            "titulo": "Campos de batalla",
+            "puntos": "33 / 0 / 18",
             "prioridad": [
-              "Pensada para duelos y unos contra uno; para sanar en BG hay mejores opciones."
+              "Daño desde atrás: Moonfire e Insect Swarm a varios y Starfire con Eclipse.",
+              "Raíces al portador de la bandera.",
+              "Cúrate con Swiftmend."
             ],
-            "nota": "La fuente no detalla los 51 puntos ni una rotación de PvP.",
-            "fuente": "Skill Capped (29 nov)"
+            "nota": "Restauración aporta más en un grupo organizado.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
+            "arbol": {
+              "Starlight Wrath": 5,
+              "Genesis": 5,
+              "Moonglow": 3,
+              "Moon and Stars": 2,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Nature's Splendor": 1,
+              "Insect Swarm": 1,
+              "Vengeance": 5,
+              "Improved Starfire": 2,
+              "Nature's Grace": 1,
+              "Eclipse": 3,
+              "Moonkin Form": 1,
+              "Nature's Focus": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Swiftmend": 1
+            }
           }
         ],
         "mundo": [
           {
             "id": "eq-mundo",
-            "titulo": "Restokin en el mundo",
+            "titulo": "Restokin (duelos y mundo)",
             "puntos": "34 / 0 / 17",
-            "clave": "La misma build de BG",
             "prioridad": [
               "Raíces enredadoras para ganar distancia, Moonfire e Insect Swarm, y daño desde lejos.",
               "Swiftmend para remontar; formas para romper frenos."
             ],
-            "fuente": "Build: Skill Capped (29 nov) · Juego: criterio de Codex, sin probar"
+            "fuente": "Árbol: Skill Capped (29 nov) · Juego: criterio de Codex",
+            "arbol": {
+              "Starlight Wrath": 5,
+              "Genesis": 5,
+              "Moonglow": 3,
+              "Moon and Stars": 2,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Nature's Splendor": 1,
+              "Insect Swarm": 1,
+              "Vengeance": 5,
+              "Overgrowth": 1,
+              "Nature's Grace": 1,
+              "Dreamstate": 5,
+              "Moonkin Form": 1,
+              "Nature's Focus": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 2,
+              "Bloom": 1,
+              "Swiftmend": 1
+            }
           }
         ]
       }
@@ -1372,11 +1921,7 @@
         "bg": [
           {
             "id": "resto-bg",
-            "titulo": "Sanador y portador de bandera",
-            "tarjetas": [
-              "pvp_bg:Resto general (Skill Capped)",
-              "pvp_bg:Resto PvP"
-            ],
+            "titulo": "Sanador de grupo",
             "prioridad": [
               "Las curas en el tiempo, antes de que os peguen.",
               "Nature's Swiftness es tu botón de emergencia: no lo gastes pronto.",
@@ -1384,22 +1929,97 @@
               "Entra y sal de la base enemiga con Prowl para coger la bandera."
             ],
             "nota": "No puedes disipar magia: si polimorfan a un compañero, no lo sacas tú.",
+            "fuente": "Skill Capped (29 nov) · Timesaver: mismo árbol",
+            "puntos": "21 / 0 / 30",
+            "arbol": {
+              "Starlight Wrath": 4,
+              "Genesis": 5,
+              "Moonglow": 3,
+              "Moon and Stars": 2,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Nature's Splendor": 1,
+              "Insect Swarm": 1,
+              "Nature's Grace": 1,
+              "Nature's Focus": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 3,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1,
+              "Living Spirit": 3,
+              "Improved Regrowth": 5
+            }
+          },
+          {
+            "id": "resto-fc",
+            "titulo": "Portador de bandera",
+            "puntos": "0 / 30 / 21",
+            "arbol": {
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Thick Hide": 3,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 2,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Natural Reaction": 5,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 2,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1
+            },
+            "prioridad": [
+              "Entra con Prowl, coge la bandera y corre en oso.",
+              "Nature's Swiftness y Swiftmend para remontar."
+            ],
             "fuente": "Skill Capped (29 nov)"
           }
         ],
         "mundo": [
           {
             "id": "resto-mundo",
-            "titulo": "En pareja o grupo pequeño",
-            "tarjetas": [
-              "pvp_mundo:Tri-spec (Skill Capped)",
-              "pvp_mundo:Resto/feral de supervivencia"
-            ],
+            "titulo": "Tri-spec",
             "prioridad": [
               "Cúrate en movimiento con Rejuvenation y Swiftmend.",
               "Feral Charge o raíces para cortar al que persigue a tu pareja."
             ],
-            "fuente": "Builds: Skill Capped y Rankedboost · Juego: criterio de Codex"
+            "fuente": "Árbol: Skill Capped (29 nov) · Juego: criterio de Codex",
+            "puntos": "16 / 11 / 24",
+            "arbol": {
+              "Genesis": 5,
+              "Moonglow": 3,
+              "Moon and Stars": 2,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Nature's Splendor": 1,
+              "Insect Swarm": 1,
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Thick Hide": 1,
+              "Feral Charge": 1,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 2,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1,
+              "Living Spirit": 3
+            }
           }
         ]
       }

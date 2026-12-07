@@ -12,11 +12,11 @@ function talentosDe(cid){ // lista plana: el índice de cada talento es también
 const contar=(T,orden)=>{const r=T.map(()=>0);orden.forEach(i=>r[i]++);return r};
 function pega(T,r,i){ // por qué no se puede poner un punto en i ("" si se puede)
   const t=T[i];
-  if(r[i]>=t.max) return `${t.n} ya está al máximo.`;
+  if(r[i]>=t.max) return `${nom(t.n)} ya está al máximo.`;
   const arriba=T.reduce((s,q,j)=>s+(q.a===t.a&&q.f<t.f?r[j]:0),0);
-  if(arriba<5*t.f) return `${t.n} pide ${5*t.f} puntos en las filas de arriba (llevas ${arriba}).`;
+  if(arriba<5*t.f) return `${nom(t.n)} pide ${5*t.f} puntos en las filas de arriba (llevas ${arriba}).`;
   if(t.pre){const j=T.findIndex(q=>q.a===t.a&&q.f===t.pre[0]&&q.c===t.pre[1]);
-    if(r[j]<T[j].max) return `${t.n} pide antes ${T[j].n} al máximo.`;}
+    if(r[j]<T[j].max) return `${nom(t.n)} pide antes ${nom(T[j].n)} al máximo.`;}
   return "";
 }
 function legal(T,orden){const r=T.map(()=>0);return orden.length<=51&&orden.every(i=>T[i]&&!pega(T,r,i)&&++r[i])}
@@ -40,9 +40,9 @@ function rutasDe(cid){
   const c=state.clases[cid];
   const R=[["pve","Leveo PvE",c.leveo.pve.titulo],["pvp","Leveo PvP de mundo",c.leveo.pvp.titulo]].map(([id,n,t])=>({id,n,t,L:c.leveo[id]}));
   [["r","PvE 60",c.pve60],["b","BG",c.pvp_bg.builds],["m","Mundo",c.pvp_mundo.builds]].forEach(([p,n,bs])=>bs.forEach((b,i)=>{
-    if(b.arbol) R.push({id:p+i,n:`${n}: ${b.spec||b.nombre}`,t:`${b.spec||b.nombre} (${b.puntos})`,B:b})}));
+    if(b.arbol) R.push({id:p+i,g:"Otras builds",n:`${n}: ${b.spec||b.nombre} (${b.puntos})`,t:`${b.spec||b.nombre} (${b.puntos})`,B:b})}));
   for(const e of c.especs||[]) for(const [m,l] of Object.entries(e.modos)) for(const b of l){
-    const ya=b.arbol&&R.find(r=>r.B&&JSON.stringify(r.B.arbol)===JSON.stringify(b.arbol));
+    const ya=b.arbol&&R.find(r=>r.B&&r.g!=="Otras builds"&&JSON.stringify(r.B.arbol)===JSON.stringify(b.arbol));
     if(b.tramos) R.push({id:b.id,g:e.nombre,n:`${b.titulo} (${b.puntos})`,t:b.titulo,L:b});
     else if(b.arbol) R.push({id:b.id,g:e.nombre,n:`${MODOS[m]}: ${b.titulo} (${b.puntos})`,t:b.titulo,B:b,oculta:!!ya});
   }
@@ -118,7 +118,7 @@ function tocar(i,quitar){
     const s=o.filter((_,j)=>j!==k);
     if(!legal(T,s)){ // quizá solo falla el orden: se prueba a recolocar los mismos puntos
       const r=contar(T,s), s2=ordenBuild(T,Object.fromEntries(T.map((t,j)=>[t.n,r[j]])));
-      if(s2.length!==s.length){calc.msg=`No puedes quitar ${T[i].n}: otros talentos dependen de ese punto.`;refrescar();return}
+      if(s2.length!==s.length){calc.msg=`No puedes quitar ${nom(T[i].n)}: otros talentos dependen de ese punto.`;refrescar();return}
       calc.orden=s2;
     } else calc.orden=s;
     calc.ruta="x";
@@ -148,6 +148,7 @@ function flechas(T,r,a){
     return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="${on?"on":""}" marker-end="url(#fl${on?1:0})"/>`}).join("");
 }
 const nombreEs=n=>{const g=glosMap[n];return g&&g.es!==n?g.es:""};
+const nom=n=>state.idioma==="en"?n:nombreEs(n)||n;
 function pintarCalc(){
   if(!state.arboles) return `<p>No se han podido cargar los árboles de talentos. Recarga la página.</p>`;
   if(calc.clase!==state.clase) abrirCalc();
@@ -183,15 +184,15 @@ function refrescar(){
   const T=talentosDe(calc.clase), v=visibles(), r=contar(T,v), disp=Math.max(0,calc.nivel-9), R=rutasDe(calc.clase);
   const sig=calc.orden[v.length], ult=v.length===disp?v[v.length-1]:undefined, ruta=R.find(x=>x.id===calc.ruta);
   const ops=l=>l.map(x=>`<option value="${x.id}"${x.id===calc.ruta?" selected":""}>${esc(x.n)}</option>`).join("");
-  $("#crutas").innerHTML=`<label>Build <select onchange="elegirRuta(this.value)">${calc.ruta==="x"?`<option value="x" selected>Tu build</option>`:""}${ops(R.filter(x=>!x.g))}${[...new Set(R.map(x=>x.g).filter(Boolean))].map(g=>`<optgroup label="${esc(g)}">${ops(R.filter(x=>x.g===g&&(!x.oculta||x.id===calc.ruta)))}</optgroup>`).join("")}</select></label>`;
+  $("#crutas").innerHTML=`<label>Build <select onchange="elegirRuta(this.value)">${calc.ruta==="x"?`<option value="x" selected>Tu build</option>`:""}${ops(R.filter(x=>!x.g))}${[...new Set(R.map(x=>x.g).filter(Boolean))].sort((p,q)=>(p==="Otras builds")-(q==="Otras builds")).map(g=>`<optgroup label="${esc(g)}">${ops(R.filter(x=>x.g===g&&(!x.oculta||x.id===calc.ruta)))}</optgroup>`).join("")}</select></label>`;
   $("#cnum").textContent=calc.nivel; $("#cniv").value=calc.nivel; $("#cniv").setAttribute("aria-valuetext",`Nivel ${calc.nivel}`);
   const pl=$("#cplay"); pl.textContent=calc.timer?"❚❚":"▶"; pl.setAttribute("aria-label",calc.timer?"Parar":"Ver cómo se llena del 10 al 60");
   $("#cquitar").setAttribute("aria-selected",calc.quitar); $("#cquitar").setAttribute("aria-pressed",calc.quitar);
   const rep=[0,0,0]; T.forEach((t,i)=>rep[t.a]+=r[i]);
   let s=`<b class="rep">${rep.join(" / ")}</b> `;
-  if(calc.nivel<10) s+=`Los talentos empiezan a nivel 10. ${sig!==undefined?`El primero será <b>${esc(T[sig].n)}</b>.`:""}`;
+  if(calc.nivel<10) s+=`Los talentos empiezan a nivel 10. ${sig!==undefined?`El primero será <b>${esc(nom(T[sig].n))}</b>.`:""}`;
   else if(v.length<disp) s+=`Te ${disp-v.length===1?"queda 1 punto":`quedan ${disp-v.length} puntos`} por poner.`;
-  else s+=(ult!==undefined?`Ahora: <b>${esc(T[ult].n)} ${r[ult]}/${T[ult].max}</b>. `:"")+(sig!==undefined?`A nivel ${calc.nivel+1}: <b>${esc(T[sig].n)} ${r[sig]+1}/${T[sig].max}</b>.`:calc.nivel===60?"Build completa.":"");
+  else s+=(ult!==undefined?`Ahora: <b>${esc(nom(T[ult].n))} ${r[ult]}/${T[ult].max}</b>. `:"")+(sig!==undefined?`A nivel ${calc.nivel+1}: <b>${esc(nom(T[sig].n))} ${r[sig]+1}/${T[sig].max}</b>.`:calc.nivel===60?"Build completa.":"");
   if(calc.msg) s+=`<div class="cmsg">${esc(calc.msg)}</div>`;
   else if(tactil&&calc.sel!==null){const t=T[calc.sel];s+=`<div class="cinfo">${esc(t.n)}${nombreEs(t.n)?` (${esc(nombreEs(t.n))})`:""} · <a href="https://www.wowhead.com/forever/es/spell=${t.id}" target="_blank" rel="noopener">qué hace</a></div>`}
   $("#csig").innerHTML=s;
@@ -203,6 +204,6 @@ function refrescar(){
   // lista: agrupa puntos seguidos del mismo talento
   const g=[],ac=T.map(()=>0); calc.orden.forEach((i,k)=>{ac[i]++;const u=g[g.length-1]; if(u&&u.i===i){u.b=k+10;u.r2=ac[i]}else g.push({i,a:k+10,b:k+10,r1:ac[i],r2:ac[i]})});
   $("#clista").innerHTML=(ruta?.B?`<p class="small">Es una build de nivel 60: el reparto es el de la fuente, pero el orden lo calcula la web.</p>`:"")+
-    `<ol class="clis">${g.map(x=>`<li class="${calc.nivel>x.b?"ya":calc.nivel>=x.a?"aqui":""}"><button onclick="parar();ponNivel(${x.b})"><span class="dl">${x.a===x.b?x.a:x.a+"-"+x.b}</span><span>${esc(T[x.i].n)}${nombreEs(T[x.i].n)?` <span class="es">(${esc(nombreEs(T[x.i].n))})</span>`:""}</span><span class="dr">${x.r1===x.r2?x.r2:x.r1+"→"+x.r2}/${T[x.i].max}</span></button></li>`).join("")}</ol>`;
+    `<ol class="clis">${g.map(x=>`<li class="${calc.nivel>x.b?"ya":calc.nivel>=x.a?"aqui":""}"><button onclick="parar();ponNivel(${x.b})"><span class="dl">${x.a===x.b?x.a:x.a+"-"+x.b}</span><span>${tx(T[x.i].n)}</span><span class="dr">${x.r1===x.r2?x.r2:x.r1+"→"+x.r2}/${T[x.i].max}</span></button></li>`).join("")}</ol>`;
   clearTimeout(calc.h);calc.h=setTimeout(()=>{if(state.sec==="calc") history.replaceState(null,"",hashCalc())},250);
 }

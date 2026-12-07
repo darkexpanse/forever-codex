@@ -392,7 +392,28 @@
       "puntos": "31 / 20 / 0",
       "clave": "Power Infusion, Renewed Hope 5/5, Improved Power Word: Shield 3/3, Divine Aegis 3/3, Soul Warding, Holy Reach",
       "por_que": "Escudos que vuelven antes y cuestan menos; las curas críticas sobre escudados los hacen más duros. Leprestore (5 nov) propone 33/18/0 con Renewed Hope 5/5 y Mental Strength 5/5.",
-      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 31/20/0 en banda"
+      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 31/20/0 en banda",
+      "arbol": {
+        "Penance": 1,
+        "Renewed Hope": 5,
+        "Power Infusion": 1,
+        "Mental Strength": 5,
+        "Soul Warding": 1,
+        "Divine Aegis": 3,
+        "Mental Agility": 3,
+        "Meditation": 3,
+        "Inner Focus": 1,
+        "Improved Power Word: Shield": 3,
+        "Twin Disciplines": 5,
+        "Searing Light": 2,
+        "Holy Reach": 1,
+        "Inspiration": 3,
+        "Holy Nova": 1,
+        "Divine Fury": 5,
+        "Twilight Focus": 3,
+        "Holy Specialization": 5
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Sagrado",
@@ -400,7 +421,8 @@
       "puntos": "18 / 33 / 0",
       "clave": "Spiritual Guidance 5/5, Spiritual Healing 3/3, Divine Fury 5/5, Improved Healing 3/3, Litany of Light 2/2, Prayer of Mending, Inner Focus, Spirit of Redemption",
       "por_que": "Curación bruta. Si te falta maná, Icy Veins mueve los puntos de Improved PW: Shield y Soul Warding a Mental Strength. Conquest Capped (1 dic) carga más Sagrado: 16/35/0 en banda y 21/30/0 en mazmorras.",
-      "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34) · Metammo (19/32/0)"
+      "fuente": "Warcraft Tavern (18/33/0) · Icy Veins (Rainy, 31 oct) · Rankedboost (variante 17/34) · Metammo (19/32/0)",
+      "equivale": "sag-raid"
     },
     {
       "spec": "Sombras",
@@ -409,7 +431,27 @@
       "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
       "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar. Para mazmorras, Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5.",
       "fuente": "Rankedboost · Conquest Capped (Sibop, 5 dic): 15/3/33, sin cambios tras los ajustes anunciados · Metammo (21 nov) casi igual: 14/3/34",
-      "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %). Sin confirmar: MythicSim, citado por Kami Labs (6 dic), dice que en el juego Improved Mind Flay marca un 35 %."
+      "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %). Sin confirmar: MythicSim, citado por Kami Labs (6 dic), dice que en el juego Improved Mind Flay marca un 35 %.",
+      "arbol": {
+        "Twin Disciplines": 5,
+        "Silent Resolve": 3,
+        "Mental Strength": 4,
+        "Meditation": 3,
+        "Twilight Focus": 3,
+        "Shadow Focus": 5,
+        "Improved Mind Blast": 4,
+        "Improved Shadow Word: Pain": 2,
+        "Shadow Reach": 2,
+        "Mind Flay": 1,
+        "Improved Mind Flay": 2,
+        "Dark Inspiration": 5,
+        "Vampiric Embrace": 1,
+        "Shadow Weaving": 3,
+        "Devouring Contagion": 2,
+        "Darkness": 5,
+        "Shadowform": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     },
     {
       "spec": "Smite (Disciplina de daño)",
@@ -418,7 +460,8 @@
       "clave": "Power in Light, Holy Precision, Penance",
       "por_que": "Forever añade talentos que hacen viable el sacerdote de Smite, algo que nunca cuajó en Classic. SixtySim prueba 31/17/3 en peleas de 1 min y 19/25/7 en las de 2-3 min, pero en su simulación de 1 min queda última de 24 especializaciones de daño.",
       "fuente": "Mobalytics (<Progress>) · SixtySim (simulación, 6 dic)",
-      "aviso": "Exótico: build sin consenso todavía."
+      "aviso": "Exótico: build sin consenso todavía.",
+      "equivale": "disc-lv"
     }
   ],
   "pvp_bg": {
@@ -429,7 +472,32 @@
         "puntos": "31 / 20 / 0",
         "clave": "Power Infusion, Penance, Inner Focus, Soul Warding, Renewed Hope, Divine Aegis, Martyrdom, Holy Binding, Spell Warding, Blessed Recovery",
         "por_que": "Recomendada: Skill Capped y Leprestore (5 nov) dan el mismo reparto. Penance cura y pega, y Power Infusion va al mejor DPS del centro. Variante para curar en equipo: 26/25/0 con Holy Nova y Divine Fury.",
-        "fuente": "Skill Capped (19 nov) · Leprestore (5 nov)"
+        "fuente": "Skill Capped (19 nov) · Leprestore (5 nov)",
+        "arbol": {
+          "Twin Disciplines": 5,
+          "Mental Strength": 3,
+          "Martyrdom": 2,
+          "Mental Agility": 3,
+          "Inner Focus": 1,
+          "Improved Power Word: Shield": 3,
+          "Meditation": 1,
+          "Improved Inner Fire": 1,
+          "Improved Mana Burn": 1,
+          "Soul Warding": 1,
+          "Penance": 1,
+          "Renewed Hope": 5,
+          "Divine Aegis": 3,
+          "Power Infusion": 1,
+          "Twilight Focus": 3,
+          "Improved Renew": 2,
+          "Spell Warding": 5,
+          "Divine Fury": 1,
+          "Blessed Recovery": 3,
+          "Inspiration": 2,
+          "Improved Healing": 3,
+          "Holy Binding": 1
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       },
       {
         "nombre": "Sombras PvP (Skill Capped)",
@@ -437,7 +505,32 @@
         "clave": "Shadowform, Silence, Mind Flay, Vampiric Embrace, Blackout, Improved Psychic Scream, Early Demise, Inner Focus, Silent Resolve, Martyrdom",
         "por_que": "Silence al sanador cuando vais a matar y Vampiric Embrace cura al grupo. Híbrido Disc/Sombras 25/3/23 si prefieres Penance a Shadowform. Desde el 23 nov puedes usar Chastise en Shadowform. Skill Capped (1 dic) añade una variante 25/3/23; Conquest Capped propone 15/3/33 para BG y 17/3/31 contra cuerpo a cuerpo.",
         "fuente": "Skill Capped (1 dic) · Conquest Capped (Dmitro, 30 nov): 15/3/33",
-        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
+        "arbol": {
+          "Twin Disciplines": 5,
+          "Silent Resolve": 3,
+          "Mental Strength": 3,
+          "Martyrdom": 2,
+          "Mental Agility": 3,
+          "Inner Focus": 1,
+          "Meditation": 1,
+          "Shadow Focus": 3,
+          "Blackout": 5,
+          "Improved Mind Blast": 3,
+          "Improved Shadow Word: Pain": 2,
+          "Shadow Reach": 2,
+          "Improved Psychic Scream": 2,
+          "Mind Flay": 1,
+          "Dark Inspiration": 1,
+          "Vampiric Embrace": 1,
+          "Shadow Weaving": 3,
+          "Silence": 1,
+          "Devouring Contagion": 1,
+          "Early Demise": 2,
+          "Darkness": 5,
+          "Shadowform": 1
+        },
+        "arbol_de": "Skill Capped (1 dic)"
       },
       {
         "nombre": "Disciplina/Sombras (Rankedboost)",
@@ -445,14 +538,38 @@
         "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2",
         "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.",
         "fuente": "Rankedboost (alternativa: más presión, menos curación)",
-        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+        "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
+        "arbol": {
+          "Mind Flay": 1,
+          "Improved Psychic Scream": 2,
+          "Shadow Reach": 2,
+          "Improved Shadow Word: Pain": 2,
+          "Improved Mind Blast": 5,
+          "Blackout": 5,
+          "Penance": 1,
+          "Renewed Hope": 5,
+          "Power Infusion": 1,
+          "Improved Mana Burn": 2,
+          "Soul Warding": 1,
+          "Divine Aegis": 3,
+          "Improved Inner Fire": 3,
+          "Mental Agility": 3,
+          "Inner Focus": 1,
+          "Martyrdom": 2,
+          "Improved Power Word: Shield": 3,
+          "Silent Resolve": 3,
+          "Twin Disciplines": 5,
+          "Shadow Focus": 1
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Sagrado/Disciplina (Kargoz)",
         "puntos": "Sagrado > Disciplina > Sombras",
         "clave": "Prayer of Mending, Inner Focus, Meditation, Power Word: Shield, Psychic Scream, Dispel Magic, Mana Burn",
         "por_que": "Mucha curación bajo presión sostenida y utilidad ofensiva (disipar, quemar maná). Mind Vision para explorar en Garganta y Arathi.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct)",
+        "equivale": "sag-bg"
       }
     ],
     "tiers": "Leprestore (19 oct): Disciplina S en duelos y premades, B en mundo. Debilidades: sin Pain Suppression ni Mass Dispel, y sin temple contra ráfagas de guerrero y pícaro: el posicionamiento lo es todo."
@@ -466,7 +583,27 @@
         "clave": "Shadowform, Blackout, Vampiric Embrace",
         "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos. Hozitojones dice que es el reparto con el que juega PvP a 60 (sus talentos exactos solo salen en el vídeo).",
         "fuente": "Rankedboost (Shadow DPS) · Hozitojones (YouTube, 21 nov): 15/3/33",
-        "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+        "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
+        "arbol": {
+          "Twin Disciplines": 5,
+          "Silent Resolve": 3,
+          "Mental Strength": 4,
+          "Meditation": 3,
+          "Twilight Focus": 3,
+          "Shadow Focus": 5,
+          "Improved Mind Blast": 4,
+          "Improved Shadow Word: Pain": 2,
+          "Shadow Reach": 2,
+          "Mind Flay": 1,
+          "Improved Mind Flay": 2,
+          "Dark Inspiration": 5,
+          "Vampiric Embrace": 1,
+          "Shadow Weaving": 3,
+          "Devouring Contagion": 2,
+          "Darkness": 5,
+          "Shadowform": 1
+        },
+        "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Blackout"
       },
       {
         "nombre": "Sombras de duelo y solitario (Hydra)",
@@ -474,14 +611,59 @@
         "clave": "Shadowform, Silence, Blackout 5/5, Darkness 5/5, Shadow Focus 4/5, Improved Psychic Scream 2/2, Improved Mind Flay 2/2, Shadow Weaving 3/3, Twilight Focus 3/3, Meditation 3/3, Inner Focus",
         "por_que": "Pones Shadow Word: Pain y Devouring Plague a 25-30 m y rematas con Mind Blast y Shadow Word: Death; ponte el escudo antes, porque Shadow Word: Death te devuelve parte del daño.",
         "fuente": "Hydra (Hydramist, Mobalytics, 20 nov)",
-        "aviso": "Alternativa de un creador, sin verificar a 60. Un comentario de la guía duda de si las etiquetas de BG y solitario están cambiadas. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+        "aviso": "Alternativa de un creador, sin verificar a 60. Un comentario de la guía duda de si las etiquetas de BG y solitario están cambiadas. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
+        "arbol": {
+          "Twin Disciplines": 5,
+          "Silent Resolve": 3,
+          "Mental Strength": 2,
+          "Inner Focus": 1,
+          "Meditation": 3,
+          "Twilight Focus": 3,
+          "Shadow Focus": 5,
+          "Improved Mind Blast": 4,
+          "Improved Shadow Word: Pain": 2,
+          "Shadow Reach": 2,
+          "Mind Flay": 1,
+          "Improved Mind Flay": 2,
+          "Dark Inspiration": 5,
+          "Vampiric Embrace": 1,
+          "Shadow Weaving": 3,
+          "Silence": 1,
+          "Devouring Contagion": 2,
+          "Darkness": 5,
+          "Shadowform": 1
+        },
+        "arbol_de": "wowsims (simulador, 7 dic); mismo reparto, pero cambia Blackout, Shadow Focus, Improved Psychic Scream"
       },
       {
         "nombre": "Disciplina de desgaste",
         "puntos": "33 / 0 / 18",
         "clave": "La build Disciplina PvP",
         "por_que": "Escudo, Penance y Psychic Scream; ganas cuando el otro se queda sin recursos.",
-        "fuente": "Rankedboost · Leprestore"
+        "fuente": "Rankedboost · Leprestore",
+        "arbol": {
+          "Mind Flay": 1,
+          "Improved Psychic Scream": 2,
+          "Shadow Reach": 2,
+          "Improved Shadow Word: Pain": 2,
+          "Improved Mind Blast": 5,
+          "Blackout": 5,
+          "Penance": 1,
+          "Renewed Hope": 5,
+          "Power Infusion": 1,
+          "Improved Mana Burn": 2,
+          "Soul Warding": 1,
+          "Divine Aegis": 3,
+          "Improved Inner Fire": 3,
+          "Mental Agility": 3,
+          "Inner Focus": 1,
+          "Martyrdom": 2,
+          "Improved Power Word: Shield": 3,
+          "Silent Resolve": 3,
+          "Twin Disciplines": 5,
+          "Shadow Focus": 1
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       }
     ],
     "consejos": [
@@ -744,6 +926,13 @@
       "fecha": "2026-12-07",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/priest",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -825,25 +1014,196 @@
           {
             "id": "disc-lv",
             "titulo": "Leveo",
-            "hueco": "No hay todavía una ruta de 10 a 60 punto a punto contrastada. Para subir solo, Sombras mata más rápido.",
             "prioridad": [
               "Escudo puesto si el maná lo permite.",
               "Abre con Smite y pon Shadow Word: Pain.",
               "Penance en cuanto la tengas, para pegar o para curarte.",
               "Remata con la varita."
             ],
-            "fuente": "Warcraft Tavern (Priest Leveling)"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Warcraft Tavern",
+            "puntos": "36 / 15 / 0",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Wand Specialization 1→2 · Twin Disciplines 1→3 · Holy Precision 1 · Twin Disciplines 4→5 · Mental Strength 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-11",
+                    "talento": "Wand Specialization",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "12-14",
+                    "talento": "Twin Disciplines",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15",
+                    "talento": "Holy Precision",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "16-17",
+                    "talento": "Twin Disciplines",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Mental Strength",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Inner Focus 1 · Meditation 1→3 · Improved Power Word: Shield 1→3 · Soul Warding 1 · Mental Agility 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Inner Focus",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Meditation",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24-26",
+                    "talento": "Improved Power Word: Shield",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27",
+                    "talento": "Soul Warding",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Mental Agility",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Penance 1 · Renewed Hope 1→5 · Divine Aegis 1→3 · Mental Agility 3",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Penance",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-35",
+                    "talento": "Renewed Hope",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-38",
+                    "talento": "Divine Aegis",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Mental Agility",
+                    "rango": "3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Power Infusion 1 · Holy Specialization 1→5 · Divine Fury 1→4",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Power Infusion",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Holy Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-49",
+                    "talento": "Divine Fury",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Divine Fury 5 · Twilight Focus 1→3 · Power in Light 1→5 · Improved Renew 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Divine Fury",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-53",
+                    "talento": "Twilight Focus",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-58",
+                    "talento": "Power in Light",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Improved Renew",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "nota": "Pensada para sanar y pegar en grupo. Para subir solo, Sombras mata más rápido."
           }
         ],
         "mazmorras": [
           {
             "id": "disc-maz",
             "titulo": "Sanar mazmorras",
-            "puntos": "31 / 20 / 0",
+            "puntos": "33 / 18 / 0",
             "arbol": {
+              "Wand Specialization": 2,
               "Twin Disciplines": 5,
+              "Holy Precision": 1,
               "Mental Strength": 5,
-              "Mental Agility": 3,
+              "Mental Agility": 2,
               "Inner Focus": 1,
               "Improved Power Word: Shield": 3,
               "Meditation": 3,
@@ -852,13 +1212,12 @@
               "Renewed Hope": 5,
               "Divine Aegis": 3,
               "Power Infusion": 1,
-              "Twilight Focus": 3,
-              "Improved Renew": 3,
+              "Improved Renew": 1,
               "Holy Specialization": 5,
-              "Divine Fury": 2,
+              "Divine Fury": 5,
+              "Holy Nova": 1,
               "Inspiration": 3,
-              "Improved Healing": 3,
-              "Holy Binding": 1
+              "Improved Healing": 3
             },
             "apertura": [
               "Power Word: Fortitude e Inner Fire; escudo al tanque justo antes de entrar."
@@ -873,8 +1232,7 @@
             "area": [
               "Varios muy heridos: Prayer of Healing."
             ],
-            "aviso": "El árbol es el de pruebas del simulador; el reparto coincide con Rankedboost y Conquest Capped.",
-            "fuente": "wowsims (simulador, 7 dic) · Icy Veins (3 nov)"
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (7 dic) e Icy Veins (3 nov)"
           }
         ],
         "raid": [
@@ -915,9 +1273,6 @@
           {
             "id": "disc-bg",
             "titulo": "Sanador de centro",
-            "tarjetas": [
-              "pvp_bg:Disciplina PvP (Skill Capped)"
-            ],
             "prioridad": [
               "Cura la pelea del centro y disipa rápido: Dispel Magic quita dos efectos de golpe.",
               "Power Infusion al mejor lanzador.",
@@ -925,16 +1280,38 @@
               "Fear Ward puesto antes de pelear."
             ],
             "nota": "No lleves la bandera: te falta movilidad. El daño que te devuelve Shadow Word: Death puede sacarte de una polimorfia.",
-            "fuente": "Skill Capped (19 nov)"
+            "fuente": "Skill Capped (19 nov)",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 3,
+              "Martyrdom": 2,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 1,
+              "Improved Inner Fire": 1,
+              "Improved Mana Burn": 1,
+              "Soul Warding": 1,
+              "Penance": 1,
+              "Renewed Hope": 5,
+              "Divine Aegis": 3,
+              "Power Infusion": 1,
+              "Twilight Focus": 3,
+              "Improved Renew": 2,
+              "Spell Warding": 5,
+              "Divine Fury": 1,
+              "Blessed Recovery": 3,
+              "Inspiration": 2,
+              "Improved Healing": 3,
+              "Holy Binding": 1
+            }
           }
         ],
         "mundo": [
           {
             "id": "disc-mundo",
-            "titulo": "Desgaste",
-            "tarjetas": [
-              "pvp_mundo:Disciplina de desgaste"
-            ],
+            "titulo": "Control con Silence",
             "apertura": [
               "Escudo antes de que te vean, Shadow Word: Pain y Penance."
             ],
@@ -943,8 +1320,34 @@
               "Mana Burn a los que dependen del maná.",
               "Renueva el escudo en cuanto puedas."
             ],
-            "nota": "Solo cuesta matar: brilla con alguien al lado que pegue.",
-            "fuente": "Build: Rankedboost y Leprestore · Juego: criterio de Codex"
+            "nota": "Cambia curación por Silence, Blackout y Mana Burn mejorado: la versión que mejor se defiende sola.",
+            "fuente": "Árbol: Skill Capped (19 nov) · Juego: criterio de Codex",
+            "puntos": "25 / 3 / 23",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Holy Precision": 1,
+              "Martyrdom": 1,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 3,
+              "Improved Inner Fire": 2,
+              "Improved Mana Burn": 2,
+              "Penance": 1,
+              "Twilight Focus": 3,
+              "Shadow Focus": 4,
+              "Blackout": 5,
+              "Improved Shadow Word: Pain": 2,
+              "Shadow Reach": 2,
+              "Improved Psychic Scream": 2,
+              "Mind Flay": 1,
+              "Dark Inspiration": 1,
+              "Vampiric Embrace": 1,
+              "Shadow Weaving": 3,
+              "Silence": 1,
+              "Devouring Contagion": 1
+            }
           }
         ]
       }
@@ -966,21 +1369,214 @@
           {
             "id": "sag-lv",
             "titulo": "Leveo",
-            "hueco": "No hay ruta punto a punto contrastada, y es la opción más lenta para subir solo. Súbete de Sombras y cambia al final, o con doble espec a 40."
+            "puntos": "14 / 32 / 5",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Wand Specialization 1→2 · Spirit Tap 1→5 · Twilight Focus 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-11",
+                    "talento": "Wand Specialization",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "12-16",
+                    "talento": "Spirit Tap",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Twilight Focus",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Improved Renew 1→3 · Twin Disciplines 1→3 · Mental Strength 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Improved Renew",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-25",
+                    "talento": "Twin Disciplines",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Mental Strength",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Mental Strength 5 · Meditation 1→3 · Divine Fury 1→4 · Holy Nova 1 · Inspiration 1",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Mental Strength",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Meditation",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-37",
+                    "talento": "Divine Fury",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38",
+                    "talento": "Holy Nova",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Inspiration",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Divine Fury 5 · Holy Specialization 1→2 · Searing Light 1→2 · Improved Healing 1→3 · Spirit of Redemption 1 · Litany of Light 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Divine Fury",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-42",
+                    "talento": "Holy Specialization",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "43-44",
+                    "talento": "Searing Light",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-47",
+                    "talento": "Improved Healing",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48",
+                    "talento": "Spirit of Redemption",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Litany of Light",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Litany of Light 2 · Spiritual Guidance 1→2 · Spiritual Healing 1→3 · Spiritual Guidance 3→4 · Prayer of Mending 1 · Spiritual Guidance 5 · Inner Focus 1",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Litany of Light",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Spiritual Guidance",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-55",
+                    "talento": "Spiritual Healing",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-57",
+                    "talento": "Spiritual Guidance",
+                    "rango": "3→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58",
+                    "talento": "Prayer of Mending",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59",
+                    "talento": "Spiritual Guidance",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Inner Focus",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "prioridad": [
+              "Smite y Shadow Word: Pain, y remata con la varita.",
+              "En mazmorras: Renew y Heal al tanque."
+            ],
+            "nota": "Es la opción más lenta para subir solo."
           }
         ],
         "mazmorras": [
           {
             "id": "sag-maz",
             "titulo": "Sanar mazmorras",
-            "puntos": "16 / 35 / 0",
+            "puntos": "21 / 30 / 0",
             "arbol": {
               "Twin Disciplines": 5,
               "Mental Strength": 5,
-              "Mental Agility": 2,
+              "Mental Agility": 3,
               "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
               "Meditation": 3,
-              "Twilight Focus": 3,
+              "Penance": 1,
               "Improved Renew": 3,
               "Holy Specialization": 5,
               "Divine Fury": 5,
@@ -989,9 +1585,8 @@
               "Holy Binding": 1,
               "Litany of Light": 2,
               "Spirit of Redemption": 1,
-              "Spiritual Guidance": 5,
-              "Spiritual Healing": 3,
-              "Prayer of Mending": 1
+              "Spiritual Guidance": 4,
+              "Spiritual Healing": 3
             },
             "apertura": [
               "Escudo al tanque antes de cada grupo y Prayer of Mending unos 2 s antes."
@@ -1004,8 +1599,8 @@
             "area": [
               "Tres o más heridos: Prayer of Healing."
             ],
-            "nota": "Aquí puedes usar rangos máximos: bebes entre grupos. Conquest Capped prefiere 21/30/0 para mazmorras, con Penance.",
-            "fuente": "Conquest Capped (Sibop, 1 dic) · árbol: wowsims (simulador, 7 dic)"
+            "nota": "Lleva Penance. Aquí puedes usar rangos máximos: bebes entre grupos.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: Conquest Capped (Sibop, 1 dic), mismo reparto"
           }
         ],
         "raid": [
@@ -1052,24 +1647,69 @@
           {
             "id": "sag-bg",
             "titulo": "Sanador de equipo",
-            "tarjetas": [
-              "pvp_bg:Sagrado/Disciplina (Kargoz)"
-            ],
             "puntos": "26 / 25 / 0",
-            "clave": "Penance, Inner Focus, Soul Warding, Meditation, Divine Fury, Holy Nova, Holy Binding, Improved Renew, Improved Healing, Spiritual Guidance, Blessed Recovery, Spirit of Redemption",
             "prioridad": [
               "Cura a varios a la vez y quédate detrás de los tuyos.",
               "Disipa y quema maná cuando haya calma."
             ],
             "nota": "Mala en unos contra uno.",
-            "fuente": "Skill Capped (19 nov) · Kargoz (13 oct)"
+            "fuente": "Skill Capped (19 nov)",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Holy Precision": 1,
+              "Martyrdom": 1,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 3,
+              "Improved Inner Fire": 3,
+              "Soul Warding": 1,
+              "Penance": 1,
+              "Renewed Hope": 1,
+              "Twilight Focus": 3,
+              "Improved Renew": 3,
+              "Divine Fury": 5,
+              "Holy Nova": 1,
+              "Blessed Recovery": 3,
+              "Inspiration": 1,
+              "Improved Healing": 3,
+              "Holy Binding": 1,
+              "Spirit of Redemption": 1,
+              "Spiritual Guidance": 4
+            }
           }
         ],
         "mundo": [
           {
             "id": "sag-mundo",
-            "titulo": "Mundo",
-            "hueco": "Ninguna fuente la recomienda para ir solo por el mundo. Usa Sombras, o Disciplina si vas en pareja."
+            "titulo": "En pareja",
+            "puntos": "19 / 32 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 5,
+              "Mental Agility": 2,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 3,
+              "Soul Warding": 1,
+              "Improved Renew": 3,
+              "Holy Specialization": 5,
+              "Divine Fury": 5,
+              "Inspiration": 3,
+              "Improved Healing": 3,
+              "Holy Binding": 1,
+              "Litany of Light": 2,
+              "Spirit of Redemption": 1,
+              "Spiritual Guidance": 5,
+              "Spiritual Healing": 3,
+              "Prayer of Mending": 1
+            },
+            "prioridad": [
+              "Cura a tu compañero y aléjate.",
+              "Psychic Scream para cortar la presión."
+            ],
+            "nota": "Ninguna fuente la recomienda para ir solo: usa Sombras, o Disciplina.",
+            "fuente": "Árbol: Timesaver (Holy PvP) · Juego: criterio de Codex"
           }
         ]
       }
@@ -1112,15 +1752,14 @@
           {
             "id": "som-maz",
             "titulo": "Grupos",
-            "puntos": "14 / 3 / 34",
+            "puntos": "13 / 0 / 38",
             "arbol": {
               "Twin Disciplines": 5,
               "Silent Resolve": 3,
               "Mental Strength": 2,
-              "Inner Focus": 1,
               "Meditation": 3,
-              "Twilight Focus": 3,
               "Shadow Focus": 5,
+              "Spirit Tap": 5,
               "Improved Mind Blast": 4,
               "Improved Shadow Word: Pain": 2,
               "Shadow Reach": 2,
@@ -1129,7 +1768,6 @@
               "Dark Inspiration": 5,
               "Vampiric Embrace": 1,
               "Shadow Weaving": 3,
-              "Silence": 1,
               "Devouring Contagion": 2,
               "Darkness": 5,
               "Shadowform": 1
@@ -1139,9 +1777,8 @@
               "Mind Blast y Mind Flay al objetivo del tanque.",
               "Shadow Word: Death para rematar."
             ],
-            "nota": "Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5 para mazmorras.",
-            "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
-            "fuente": "Árbol: wowsims (simulador, 7 dic) · prioridad en grupos: criterio de Codex"
+            "nota": "Con Spirit Tap 5/5 para no beber tanto.",
+            "fuente": "Árbol: Timesaver (dic), mismo reparto que Conquest Capped · Prioridad: criterio de Codex"
           }
         ],
         "raid": [
@@ -1190,26 +1827,44 @@
           {
             "id": "som-bg",
             "titulo": "Presión en el centro",
-            "tarjetas": [
-              "pvp_bg:Sombras PvP (Skill Capped)"
-            ],
             "prioridad": [
               "Vampiric Embrace siempre activo: cura a tu grupo.",
               "Silence al sanador cuando vayáis a matar.",
               "Disipa el control de los tuyos y los beneficios de los otros."
             ],
             "nota": "No lleves la bandera.",
-            "fuente": "Skill Capped (1 dic)"
+            "fuente": "Skill Capped (1 dic) · Timesaver: mismo árbol",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Mental Strength": 3,
+              "Martyrdom": 2,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Meditation": 1,
+              "Shadow Focus": 3,
+              "Blackout": 5,
+              "Improved Mind Blast": 3,
+              "Improved Shadow Word: Pain": 2,
+              "Shadow Reach": 2,
+              "Improved Psychic Scream": 2,
+              "Mind Flay": 1,
+              "Dark Inspiration": 1,
+              "Vampiric Embrace": 1,
+              "Shadow Weaving": 3,
+              "Silence": 1,
+              "Devouring Contagion": 1,
+              "Early Demise": 2,
+              "Darkness": 5,
+              "Shadowform": 1
+            }
           }
         ],
         "mundo": [
           {
             "id": "som-mundo",
             "titulo": "Duelo y solitario",
-            "tarjetas": [
-              "pvp_mundo:Sombras de duelo y solitario (Hydra)",
-              "pvp_mundo:Sombras de ráfaga"
-            ],
             "apertura": [
               "Escudo, y Shadow Word: Pain y Devouring Plague a 25-30 m."
             ],
@@ -1218,7 +1873,33 @@
               "Psychic Scream si te alcanzan.",
               "Remata con Mind Blast y Shadow Word: Death."
             ],
-            "fuente": "Hydra (Mobalytics, 20 nov) · huecos: criterio de Codex"
+            "fuente": "Árbol: Skill Capped (BG y duelos) · Juego: Hydra (Mobalytics, 20 nov) y Codex",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Mental Strength": 3,
+              "Martyrdom": 2,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Meditation": 1,
+              "Shadow Focus": 3,
+              "Blackout": 5,
+              "Improved Mind Blast": 3,
+              "Improved Shadow Word: Pain": 2,
+              "Shadow Reach": 2,
+              "Improved Psychic Scream": 2,
+              "Mind Flay": 1,
+              "Dark Inspiration": 1,
+              "Vampiric Embrace": 1,
+              "Shadow Weaving": 3,
+              "Silence": 1,
+              "Devouring Contagion": 1,
+              "Early Demise": 2,
+              "Darkness": 5,
+              "Shadowform": 1
+            },
+            "nota": "Hydra juega 14/3/34, pero no publica los 51 puntos."
           }
         ]
       }

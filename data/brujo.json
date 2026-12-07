@@ -386,7 +386,27 @@
       "puntos": "35 / 11 / 5",
       "clave": "Wrack, Demonic Sacrifice, Improved Shadow Bolt 5/5, Pandemic 3/3, Malevolence 5/5, Suppression 5/5, Improved Corruption 5/5, Soul Siphon 3/3, Shadow Mastery 5/5",
       "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas. Es el reparto más usado a 60 (42 % de los brujos de Aflicción); el segundo es 40/11/0 (23 %).",
-      "fuente": "Rankedboost · Conquest Capped (1 dic): mismo 35/11/5 · Metammo casi igual: 37/11/3 · uso: aotc.gg"
+      "fuente": "Rankedboost · Conquest Capped (1 dic): mismo 35/11/5 · Metammo casi igual: 37/11/3 · uso: aotc.gg",
+      "arbol": {
+        "Improved Life Tap": 2,
+        "Suppression": 5,
+        "Improved Corruption": 5,
+        "Improved Bane of Agony": 2,
+        "Amplify Curse": 1,
+        "Pandemic": 3,
+        "Malevolence": 5,
+        "Nightfall": 2,
+        "Siphon Life": 1,
+        "Soul Siphon": 3,
+        "Shadow Mastery": 5,
+        "Wrack": 1,
+        "Demonic Embrace": 5,
+        "Demonic Aegis": 2,
+        "Fel Vitality": 3,
+        "Demonic Sacrifice": 1,
+        "Improved Shadow Bolt": 5
+      },
+      "arbol_de": "wowsims (simulador, 7 dic)"
     },
     {
       "spec": "Demonología",
@@ -394,7 +414,28 @@
       "puntos": "2 / 31 / 18",
       "clave": "Demonic Pact, Agonizing Flames 3/3, Unholy Power 5/5, Master Demonologist 5/5, Demonic Knowledge 3/3, Decimation 2/2, Ruin 5/5, Improved Shadow Bolt 5/5, Bane 5/5",
       "por_que": "Shadow Bolt con la súcubo pegando al lado; muchos bonus dependen de que el demonio siga fuera. La llevan el 42 % de los brujos de Demonología a 60.",
-      "fuente": "Rankedboost · uso: aotc.gg"
+      "fuente": "Rankedboost · uso: aotc.gg",
+      "arbol": {
+        "Agonizing Flames": 3,
+        "Ruin": 5,
+        "Bane": 5,
+        "Improved Shadow Bolt": 5,
+        "Demonic Pact": 1,
+        "Master Demonologist": 5,
+        "Soul Link": 1,
+        "Demonic Knowledge": 3,
+        "Demonic Brand": 3,
+        "Decimation": 2,
+        "Master Summoner": 2,
+        "Demonic Energies": 2,
+        "Demonic Sacrifice": 1,
+        "Improved Sayaad": 3,
+        "Fel Vitality": 3,
+        "Unholy Power": 5,
+        "Improved Corruption": 1,
+        "Suppression": 1
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     },
     {
       "spec": "Destrucción",
@@ -402,7 +443,27 @@
       "puntos": "7 / 11 / 33",
       "clave": "Incinerate, Demonic Sacrifice, Suppression 5/5, Shadow and Flame 5/5, Aftermath 5/5, Fire and Brimstone 3/3, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3, Bane 5/5",
       "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible. Desde el 23 nov Intensity también funciona con Incinerate. Metammo (21 nov) va por 5/11/35. Es el reparto más usado a 60 (27 %). Warcraft Tavern (3 nov, simulaciones) prefiere 14/4/33 con la súcubo fuera en vez de sacrificarla.",
-      "fuente": "Rankedboost · Warcraft Tavern · uso: aotc.gg"
+      "fuente": "Rankedboost · Warcraft Tavern · uso: aotc.gg",
+      "arbol": {
+        "Incinerate": 1,
+        "Shadow and Flame": 5,
+        "Bane of Havoc": 1,
+        "Fire and Brimstone": 3,
+        "Agonizing Flames": 3,
+        "Conflagrate": 1,
+        "Ruin": 5,
+        "Shadowburn": 1,
+        "Aftermath": 5,
+        "Cataclysm": 3,
+        "Bane": 5,
+        "Demonic Sacrifice": 1,
+        "Demonic Aegis": 2,
+        "Fel Vitality": 3,
+        "Demonic Embrace": 5,
+        "Improved Corruption": 2,
+        "Suppression": 5
+      },
+      "arbol_de": "Rankedboost (21 nov)"
     }
   ],
   "pvp_bg": {
@@ -414,28 +475,73 @@
         "clave": "Demonic Pact, Soul Link, Demonic Sacrifice, Fel Domination, Master Demonologist, Demonic Knowledge, Decimation, Shadowburn, Molten Skin, Improved Corruption",
         "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador. La llevan el 11 % del top 100 de Demonología en BG.",
         "fuente": "Skill Capped (19 nov) · uso: aotc.gg",
-        "aviso": "Desde el 20 nov Demonic Aegis ya no se puede guardar en Demon Armor/Skin al quitar talentos."
+        "aviso": "Desde el 20 nov Demonic Aegis ya no se puede guardar en Demon Armor/Skin al quitar talentos.",
+        "arbol": {
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Demonic Embrace": 5,
+          "Unholy Power": 2,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 2,
+          "Improved Felhunter": 3,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Destructive Reach": 2,
+          "Bane": 3,
+          "Molten Skin": 5,
+          "Shadowburn": 1
+        },
+        "arbol_de": "Skill Capped (19 nov); mismo reparto, pero cambia Decimation"
       },
       {
         "nombre": "Soul Link / Siphon Life (Kargoz)",
         "puntos": "Híbrido Aflicción/Demonología",
         "clave": "Soul Link, Siphon Life, Fel Concentration, Amplify Curse, Curse of Exhaustion, Pandemic, Drain Life, Demonic Brand",
         "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte. En el top 100 de Demonología en BG, 20/31/0 es el reparto más usado (21 %) y 21/30/0 lo llevan el 10 %.",
-        "fuente": "Kargoz (Mobalytics, 13 oct) · Skill Capped (21/30/0, sin probar) · Metammo (20/31/0) · uso: aotc.gg"
+        "fuente": "Kargoz (Mobalytics, 13 oct) · Skill Capped (21/30/0, sin probar) · Metammo (20/31/0) · uso: aotc.gg",
+        "equivale": "war5"
       },
       {
         "nombre": "Aflicción PvP",
         "puntos": "35 / 11 / 5",
         "clave": "Wrack, Siphon Life, Amplify Curse, Pandemic 3/3, Malevolence 5/5, Soul Siphon 3/3, Shadow Mastery 5/5, Demonic Sacrifice, Demonic Embrace 5/5, Demonic Aegis 2/2, Improved Shadow Bolt 5/5",
         "por_que": "DoTs en varios objetivos y Fear; sacrificas al demonio, así que te quedas sin su disipar ni su corte. La llevan el 31 % del top 100 de Aflicción en BG. Alternativa 40/11/0 (22 %): sin Improved Shadow Bolt, con Grim Reach, Fel Concentration y Curse of Exhaustion.",
-        "fuente": "Timesaver (5 dic) · uso: aotc.gg"
+        "fuente": "Timesaver (5 dic) · uso: aotc.gg",
+        "arbol": {
+          "Improved Life Tap": 2,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Improved Bane of Agony": 2,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Shadow Mastery": 5,
+          "Wrack": 1,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Improved Shadow Bolt": 5
+        },
+        "arbol_de": "wowsims (simulador, 7 dic)"
       },
       {
         "nombre": "Destrucción PvP",
         "puntos": "0 / 13 / 38",
         "clave": "Shadow and Flame 5/5, Improved Sayaad 3/3, Molten Skin 5/5, Intensity 3/3, Pyroclasm 2/2, Aftermath 5/5, Ruin 5/5, Agonizing Flames 3/3, Fire and Brimstone 3/3, Bane 5/5",
         "por_que": "Sobrevivir y controlar: menos daño recibido, frenos y probabilidad de aturdir, y la súcubo más tiempo fuera.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "equivale": "war16"
       }
     ],
     "tiers": "Leprestore (beta 30): Soul Link S en duelos, A en premades, B en mundo. Debilidades: depende del demonio y sufre contra ráfagas coordinadas e interrupciones. Conquest Capped (5 dic, partidas a 60): Aflicción y Demonología A, Destrucción C por el maná."
@@ -449,7 +555,32 @@
         "clave": "Soul Link, Siphon Life, Curse of Exhaustion",
         "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
         "fuente": "Kargoz · Leprestore",
-        "aviso": "Sin verificar: el orden de talentos de Kargoz (20/31/0) no incluye Siphon Life. Si lo quieres, usa la 21/30/0 de abajo."
+        "aviso": "Sin verificar: el orden de talentos de Kargoz (20/31/0) no incluye Siphon Life. Si lo quieres, usa la 21/30/0 de abajo.",
+        "arbol": {
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Improved Drains": 3,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Improved Voidwalker": 3,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 1,
+          "Improved Felhunter": 3,
+          "Soul Link": 1,
+          "Demonic Knowledge": 1,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1
+        },
+        "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Siphon Life"
       },
       {
         "nombre": "SL/SL Demonología-Aflicción (Timesaver)",
@@ -457,7 +588,33 @@
         "clave": "Improved Corruption 5/5, Siphon Life, Soul Link, Master Demonologist 5/5, Demonic Embrace 5/5, Demonic Aegis 2/2",
         "por_que": "Variante de la de Kargoz con Demonic Aegis para reforzar Demon Armor. Manáfago de normal y Voidwalker contra cuerpo a cuerpo.",
         "fuente": "Timesaver (2 dic)",
-        "aviso": "El reparto 21/30/0 ya se juega a 60 (10 % del top 100 de Demonología en BG, aotc.gg), pero los rangos exactos de esta variante siguen sin verificar en juego. Timesaver la mantiene tras repasar los hotfixes el 5 dic, sin mencionar el arreglo de Demonic Aegis del 3 dic."
+        "aviso": "El reparto 21/30/0 ya se juega a 60 (10 % del top 100 de Demonología en BG, aotc.gg), pero los rangos exactos de esta variante siguen sin verificar en juego. Timesaver la mantiene tras repasar los hotfixes el 5 dic, sin mencionar el arreglo de Demonic Aegis del 3 dic.",
+        "arbol": {
+          "Suppression": 3,
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Improved Bane of Agony": 2,
+          "Amplify Curse": 1,
+          "Pandemic": 2,
+          "Malevolence": 2,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Siphon Life": 1,
+          "Demonic Embrace": 5,
+          "Unholy Power": 1,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Decimation": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 2,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Master Demonologist": 5
+        },
+        "arbol_de": "Timesaver (dic) (SL/SL 21/30/0)"
       }
     ],
     "consejos": [
@@ -655,6 +812,20 @@
       "fecha": "2026-12-02",
       "url": "https://www.aotc.gg/forever/warlock/destruction",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/warlock",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -713,5 +884,900 @@
         "para": "Que el demonio entre con tu primer DoT."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "afliccion",
+      "nombre": "Aflicción",
+      "resumen": "Daños en el tiempo, drenajes y abisario. El leveo del brujo.",
+      "stats": "Poder con hechizos > Golpe con hechizos > Aguante (Soul Link y Life Tap) > Intelecto.",
+      "errores": [
+        "Refrescar un daño en el tiempo antes de que se caiga.",
+        "Life Tap en mitad de una pelea de PvP.",
+        "Ignorar Shadow Trance: es un Shadow Bolt gratis e instantáneo."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war1",
+            "titulo": "Leveo",
+            "ruta": "pve",
+            "prioridad": [
+              "Manda al abisario, Corruption y Bane of Agony.",
+              "Drena o usa la varita para rematar.",
+              "Life Tap entre enemigos."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war2",
+            "titulo": "Grupos (SM/Ruin)",
+            "puntos": "30 / 0 / 21",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Improved Corruption": 5,
+              "Improved Bane of Agony": 1,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Malevolence": 5,
+              "Nightfall": 2,
+              "Siphon Life": 1,
+              "Shadow Mastery": 5,
+              "Improved Shadow Bolt": 5,
+              "Bane": 5,
+              "Cataclysm": 2,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Agonizing Flames": 3
+            },
+            "prioridad": [
+              "Corruption y Bane of Agony en todos los que vayan a durar.",
+              "Shadow Bolt con Shadow Trance.",
+              "Shadow Bolt de relleno."
+            ],
+            "area": [
+              "Con el grupo sujeto: Rain of Fire o Hellfire."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · Grupos: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war3",
+            "titulo": "Un objetivo",
+            "puntos": "35 / 11 / 5",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Improved Corruption": 5,
+              "Improved Bane of Agony": 2,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Malevolence": 5,
+              "Nightfall": 2,
+              "Siphon Life": 1,
+              "Soul Siphon": 3,
+              "Shadow Mastery": 5,
+              "Wrack": 1,
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Sacrifice": 1,
+              "Improved Shadow Bolt": 5
+            },
+            "apertura": [
+              "Shadow Bolt para que impacte al empezar."
+            ],
+            "prioridad": [
+              "Tu maldición asignada.",
+              "Corruption, Bane of Agony y Siphon Life puestos.",
+              "Shadow Bolt con Shadow Trance.",
+              "Canaliza Wrack de relleno.",
+              "Life Tap solo si te quedas sin maná."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war4",
+            "titulo": "Campos de batalla",
+            "puntos": "35 / 11 / 5",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Improved Corruption": 5,
+              "Improved Bane of Agony": 2,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Malevolence": 5,
+              "Nightfall": 2,
+              "Siphon Life": 1,
+              "Soul Siphon": 3,
+              "Shadow Mastery": 5,
+              "Wrack": 1,
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Sacrifice": 1,
+              "Improved Shadow Bolt": 5
+            },
+            "prioridad": [
+              "Daños en el tiempo en todo el mundo.",
+              "Fear al sanador o al que te pegue.",
+              "Death Coil cuando te alcancen."
+            ],
+            "nota": "Sacrificas al demonio: te quedas sin su disipar y su corte.",
+            "fuente": "Timesaver (dic) · uso: 31 % del top 100 de Aflicción en BG (aotc.gg)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war5",
+            "titulo": "SL/SL",
+            "puntos": "21 / 30 / 0",
+            "arbol": {
+              "Suppression": 3,
+              "Improved Corruption": 5,
+              "Grim Reach": 2,
+              "Improved Bane of Agony": 2,
+              "Amplify Curse": 1,
+              "Pandemic": 2,
+              "Malevolence": 2,
+              "Nightfall": 2,
+              "Curse of Exhaustion": 1,
+              "Siphon Life": 1,
+              "Demonic Embrace": 5,
+              "Unholy Power": 1,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Fel Domination": 1,
+              "Demonic Brand": 2,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5
+            },
+            "apertura": [
+              "Corruption y Bane of Agony de lejos."
+            ],
+            "prioridad": [
+              "Daños en el tiempo, Fear y drena.",
+              "Voidwalker contra cuerpo a cuerpo; manáfago contra lanzadores.",
+              "Con dos enemigos: Fear a uno y daños al otro."
+            ],
+            "fuente": "Timesaver (dic) (SL/SL 21/30/0)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demonologia",
+      "nombre": "Demonología",
+      "resumen": "El demonio es media vida tuya: Soul Link aguanta y Demonic Brand pega.",
+      "stats": "Poder con hechizos > Golpe con hechizos > Aguante (Soul Link y Life Tap) > Intelecto.",
+      "errores": [
+        "Ir sin demonio.",
+        "Dejar que tu demonio muera en área.",
+        "Gastar Fel Domination sin necesidad."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war6",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Demonio delante, daños en el tiempo y drena."
+            ],
+            "fuente": "Ruta: Kargoz e Icy Veins · Prioridad: criterio de Codex"
+          },
+          {
+            "id": "war7",
+            "titulo": "Leveo de Sombras",
+            "puntos": "15 / 36 / 0",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Unholy Power 1→5 · Demonic Energies 1→2 · Fel Vitality 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Unholy Power",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Demonic Energies",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Fel Vitality",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Improved Sayaad 1→3 · Master Summoner 1→2 · Demonic Brand 1→3 · Fel Domination 1 · Demonic Sacrifice 1",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Improved Sayaad",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Master Summoner",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25-27",
+                    "talento": "Demonic Brand",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28",
+                    "talento": "Fel Domination",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Demonic Sacrifice",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Soul Link 1 · Demonic Knowledge 1→3 · Improved Health Funnel 1 · Master Demonologist 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Soul Link",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Demonic Knowledge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34",
+                    "talento": "Improved Health Funnel",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Master Demonologist",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Demonic Pact 1 · Improved Corruption 1→5 · Suppression 1→4",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Demonic Pact",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Improved Corruption",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-49",
+                    "talento": "Suppression",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Demonic Embrace 1→5 · Improved Life Tap 1→2 · Pandemic 1→3 · Suppression 5",
+                "detalle": [
+                  {
+                    "niveles": "50-54",
+                    "talento": "Demonic Embrace",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-56",
+                    "talento": "Improved Life Tap",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-59",
+                    "talento": "Pandemic",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Suppression",
+                    "rango": "5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Corruption, Shadow Bolt y que pegue la súcubo."
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war8",
+            "titulo": "Grupos",
+            "puntos": "2 / 31 / 18",
+            "arbol": {
+              "Suppression": 1,
+              "Improved Corruption": 1,
+              "Improved Imp": 3,
+              "Unholy Power": 5,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Demonic Brand": 3,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5,
+              "Demonic Pact": 1,
+              "Bane": 5,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Agonizing Flames": 3
+            },
+            "prioridad": [
+              "Immolate y Corruption en los que duren.",
+              "Searing Pain para mantener Demonic Brand."
+            ],
+            "area": [
+              "3 o más enemigos cerca: Hellfire pegado al tanque."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war9",
+            "titulo": "Un objetivo (fuego)",
+            "puntos": "2 / 31 / 18",
+            "arbol": {
+              "Suppression": 1,
+              "Improved Corruption": 1,
+              "Improved Imp": 3,
+              "Unholy Power": 5,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Demonic Brand": 3,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5,
+              "Demonic Pact": 1,
+              "Bane": 5,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Agonizing Flames": 3
+            },
+            "apertura": [
+              "Soul Fire para que impacte al empezar y luego Immolate."
+            ],
+            "prioridad": [
+              "Tu maldición y Bane of Doom si va a durar más de un minuto.",
+              "Searing Pain para mantener Demonic Brand.",
+              "Immolate y Corruption puestos.",
+              "Soul Fire con Decimation.",
+              "Searing Pain de relleno.",
+              "Life Tap por debajo del 35 %."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          },
+          {
+            "id": "war10",
+            "titulo": "Un objetivo (sombras)",
+            "puntos": "2 / 31 / 18",
+            "arbol": {
+              "Suppression": 1,
+              "Improved Corruption": 1,
+              "Unholy Power": 5,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Improved Sayaad": 3,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Demonic Brand": 3,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5,
+              "Demonic Pact": 1,
+              "Improved Shadow Bolt": 5,
+              "Bane": 5,
+              "Ruin": 5,
+              "Agonizing Flames": 3
+            },
+            "apertura": [
+              "Shadow Bolt y Corruption."
+            ],
+            "prioridad": [
+              "Igual que la de fuego, con Shadow Bolt de relleno.",
+              "Corruption siempre puesta."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war11",
+            "titulo": "Campos de batalla",
+            "puntos": "7 / 33 / 11",
+            "arbol": {
+              "Improved Corruption": 5,
+              "Grim Reach": 2,
+              "Demonic Embrace": 5,
+              "Unholy Power": 2,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Fel Domination": 1,
+              "Demonic Brand": 2,
+              "Improved Felhunter": 3,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5,
+              "Demonic Pact": 1,
+              "Destructive Reach": 2,
+              "Bane": 3,
+              "Molten Skin": 5,
+              "Shadowburn": 1
+            },
+            "prioridad": [
+              "Reparte daños instantáneos.",
+              "Manáfago para quitar polimorfias a tu sanador.",
+              "Soul Link siempre activo."
+            ],
+            "fuente": "Skill Capped (19 nov)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war12",
+            "titulo": "Demonología y Aflicción",
+            "puntos": "18 / 33 / 0",
+            "arbol": {
+              "Improved Corruption": 5,
+              "Grim Reach": 2,
+              "Improved Drains": 3,
+              "Improved Bane of Agony": 1,
+              "Fel Concentration": 3,
+              "Amplify Curse": 1,
+              "Nightfall": 2,
+              "Curse of Exhaustion": 1,
+              "Demonic Embrace": 5,
+              "Unholy Power": 3,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Fel Domination": 1,
+              "Demonic Brand": 2,
+              "Improved Felhunter": 2,
+              "Soul Link": 1,
+              "Demonic Knowledge": 3,
+              "Master Demonologist": 5,
+              "Demonic Pact": 1
+            },
+            "apertura": [
+              "Corruption y Bane of Agony; demonio encima."
+            ],
+            "prioridad": [
+              "Aguanta con Soul Link y gana por desgaste.",
+              "Fear da la vuelta a las peleas de dos contra uno.",
+              "Death Coil para curarte y separar."
+            ],
+            "fuente": "Árbol: Skill Capped (19 nov) · Juego: Kargoz y criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "destruccion",
+      "nombre": "Destrucción",
+      "resumen": "Immolate, Conflagrate e Incinerate. Daño directo de fuego.",
+      "stats": "Poder con hechizos > Golpe con hechizos > Aguante (Soul Link y Life Tap) > Intelecto.",
+      "errores": [
+        "Conflagrate sin Immolate puesto.",
+        "Dejar caer Immolate: Incinerate pierde daño.",
+        "Sacar demasiada amenaza al abrir."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "war13",
+            "titulo": "Leveo",
+            "puntos": "10 / 7 / 34",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Bane 1→5 · Aftermath 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Bane",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Aftermath",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Shadowburn 1 · Cataclysm 1→3 · Ruin 1 · Conflagrate 1 · Unholy Power 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Shadowburn",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Cataclysm",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Ruin",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Conflagrate",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Unholy Power",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Unholy Power 5 · Demonic Energies 1→2 · Suppression 1→3 · Improved Life Tap 1→2 · Improved Drains 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Unholy Power",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Demonic Energies",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-35",
+                    "talento": "Suppression",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-37",
+                    "talento": "Improved Life Tap",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Improved Drains",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Improved Drains 3 · Agonizing Flames 1→3 · Ruin 2 · Bane of Havoc 1 · Fire and Brimstone 1→3 · Ruin 3",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Improved Drains",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Agonizing Flames",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44",
+                    "talento": "Ruin",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45",
+                    "talento": "Bane of Havoc",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Fire and Brimstone",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Ruin",
+                    "rango": "3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Shadow and Flame 1→5 · Incinerate 1 · Ruin 4→5 · Suppression 4→5 · Molten Skin 1",
+                "detalle": [
+                  {
+                    "niveles": "50-54",
+                    "talento": "Shadow and Flame",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Incinerate",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-57",
+                    "talento": "Ruin",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Suppression",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Molten Skin",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Demonio delante, Immolate, Conflagrate y Shadow Bolt.",
+              "Shadowburn para rematar."
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "war14",
+            "titulo": "Grupos",
+            "puntos": "14 / 4 / 33",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 3,
+              "Improved Corruption": 5,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Unholy Power": 4,
+              "Bane": 5,
+              "Cataclysm": 3,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Bane of Havoc": 1,
+              "Fire and Brimstone": 3,
+              "Shadow and Flame": 5,
+              "Incinerate": 1
+            },
+            "prioridad": [
+              "Bane of Havoc en el segundo enemigo y pega al primero.",
+              "Immolate, Conflagrate e Incinerate."
+            ],
+            "area": [
+              "3 o más enemigos cerca: Hellfire."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "war15",
+            "titulo": "Un objetivo",
+            "puntos": "14 / 4 / 33",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Improved Corruption": 3,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Unholy Power": 4,
+              "Bane": 5,
+              "Cataclysm": 3,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Bane of Havoc": 1,
+              "Fire and Brimstone": 3,
+              "Shadow and Flame": 5,
+              "Incinerate": 1
+            },
+            "apertura": [
+              "Soul Fire para que impacte al empezar y luego Immolate."
+            ],
+            "prioridad": [
+              "Tu maldición y Bane of Doom si va a durar más de un minuto.",
+              "Immolate siempre puesto.",
+              "Conflagrate.",
+              "Shadowburn.",
+              "Incinerate de relleno.",
+              "Life Tap por debajo del 35 %."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "war16",
+            "titulo": "Campos de batalla",
+            "puntos": "0 / 21 / 30",
+            "arbol": {
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Fel Domination": 1,
+              "Demonic Brand": 2,
+              "Soul Link": 1,
+              "Destructive Reach": 2,
+              "Bane": 5,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Intensity": 3,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Shadow and Flame": 5
+            },
+            "prioridad": [
+              "Daño desde atrás: Immolate, Conflagrate y Shadowburn son rápidos.",
+              "Fear y Death Coil para ganar tiempo."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "war17",
+            "titulo": "Mundo",
+            "puntos": "0 / 21 / 30",
+            "arbol": {
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Energies": 2,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Decimation": 2,
+              "Fel Domination": 1,
+              "Demonic Brand": 2,
+              "Soul Link": 1,
+              "Destructive Reach": 2,
+              "Bane": 5,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Intensity": 3,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Shadow and Flame": 5
+            },
+            "apertura": [
+              "Immolate de lejos."
+            ],
+            "prioridad": [
+              "Conflagrate y Shadowburn para rematar.",
+              "Fear si te alcanzan."
+            ],
+            "nota": "No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    }
+  ]
 }

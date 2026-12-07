@@ -447,7 +447,32 @@
       "clave": "Mutilate, Venom, Seal Fate 3/3, Relentless Strikes 5/5, Ruthlessness 3/3, Malice, Vile Poisons 3/5, Improved Poisons 2/5 · Puncturing Wounds, Aggression 3/3, Precision, Coup de Grace, Flawless Execution · Opportunity 1/5",
       "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos. Conquest Capped y Timesaver coinciden en el reparto. Alternativas: 33/18/0 si te toca Expose Armor (Conquest Capped), 36/13/2 (Rankedboost) y 41/10/0 con dagas (Metammo).",
       "fuente": "Conquest Capped (Sibop, 1 dic) · Timesaver (5 dic) · Rankedboost (36/13/2)",
-      "aviso": "Desde el 3 dic Relentless Strikes rinde según sus puntos reales (antes contaba siempre como 5/5): si no lo llevas a 5/5, ganas menos energía. Esta build lo lleva a 5/5. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Mutilate al 100 % y +50 % contra envenenados). Las guías no han cambiado esta build por ello. No probada en banda."
+      "aviso": "Desde el 3 dic Relentless Strikes rinde según sus puntos reales (antes contaba siempre como 5/5): si no lo llevas a 5/5, ganas menos energía. Esta build lo lleva a 5/5. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Mutilate al 100 % y +50 % contra envenenados). Las guías no han cambiado esta build por ello. No probada en banda.",
+      "arbol": {
+        "Malice": 5,
+        "Ruthlessness": 3,
+        "Improved Slice and Dice": 3,
+        "Vigor": 1,
+        "Blood Splatter": 1,
+        "Lethality": 2,
+        "Vile Poisons": 3,
+        "Cold Blood": 1,
+        "Improved Poisons": 2,
+        "Relentless Strikes": 5,
+        "Venom": 1,
+        "Seal Fate": 3,
+        "Mutilate": 1,
+        "Coup de Grace": 3,
+        "Efficient Strikes": 2,
+        "Puncturing Wounds": 3,
+        "Precision": 3,
+        "Endurance": 2,
+        "Composure": 2,
+        "Flawless Execution": 1,
+        "Aggression": 3,
+        "Opportunity": 1
+      },
+      "arbol_de": "Timesaver (dic) y wowsims (simulador, 7 dic)"
     },
     {
       "spec": "Combate",
@@ -456,7 +481,32 @@
       "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2",
       "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto. Desde el 20 nov Blade Flurry hace que Shank golpee a un segundo objetivo. Conquest Capped da 15/36/0 para mazmorras y 13/33/5 con dagas.",
       "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic) · Timesaver (5 dic) · Metammo (15/36/0) · Leprestore (18/33/0)",
-      "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Aggression a 10/20/30 %). Las guías aún no han tocado las builds."
+      "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Aggression a 10/20/30 %). Las guías aún no han tocado las builds.",
+      "arbol": {
+        "Coup de Grace": 3,
+        "Cold Blood": 1,
+        "Lethality": 2,
+        "Vigor": 2,
+        "Ruthlessness": 3,
+        "Malice": 5,
+        "Adrenaline Rush": 1,
+        "Weapon Expertise": 2,
+        "Hack and Slash": 5,
+        "Blade Flurry": 1,
+        "Aggression": 3,
+        "Riposte": 1,
+        "Endurance": 1,
+        "Precision": 3,
+        "Deflection": 3,
+        "Improved Slice and Dice": 3,
+        "Flash of Steel": 5,
+        "Efficient Strikes": 2,
+        "Composure": 1,
+        "Flawless Execution": 1,
+        "Lightning Reflexes": 1,
+        "Dual Wield Specialization": 2
+      },
+      "arbol_de": "Rankedboost (21 nov); mismo reparto, pero cambia Dual Wield Specialization"
     },
     {
       "spec": "Sutileza (PvE)",
@@ -465,7 +515,30 @@
       "clave": "Death Mark, Boot Knife 5/5, Hemorrhage, Preparation, Dirty Deeds 2/2, Camouflage 3/3 · Improved Slice and Dice 3/3, Ruthlessness 3/3, Blood Splatter · Precision",
       "por_que": "Sangrados (Garrote y Rupture siempre puestos) y Death Mark con 4 o más puntos de combo. Usa Shank y Premeditation en cuanto estén. Alternativas: 28/2/21 «Hemo Seal Fate», que se queda en Hemorrhage y baja por Asesinato (Relentless Strikes, Venom, Seal Fate), y 6/14/31 de <Progress>. Warcraft Tavern tiene además un estilo de críticos con Ambush.",
       "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (5 dic) · Method (Reholy, 30 nov: nombra Deathmark y Hemo Seal Fate) · Mobalytics (<Progress> Djexde, 4 nov: 6/14/31)",
-      "aviso": "Ninguna build probada en banda: abren el 9 dic. Desde el 3 dic Preparation reinicia Shank. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate."
+      "aviso": "Ninguna build probada en banda: abren el 9 dic. Desde el 3 dic Preparation reinicia Shank. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate.",
+      "arbol": {
+        "Malice": 5,
+        "Ruthlessness": 3,
+        "Improved Slice and Dice": 3,
+        "Blood Splatter": 1,
+        "Coup de Grace": 3,
+        "Efficient Strikes": 2,
+        "Precision": 3,
+        "Opportunity": 5,
+        "Dirty Deeds": 2,
+        "Camouflage": 3,
+        "Improved Ambush": 3,
+        "Initiative": 3,
+        "Premeditation": 1,
+        "Serrated Blades": 3,
+        "Elusiveness": 2,
+        "Ghostly Strike": 1,
+        "Preparation": 1,
+        "Hemorrhage": 1,
+        "Boot Knife": 5,
+        "Death Mark": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     }
   ],
   "pvp_bg": {
@@ -477,7 +550,35 @@
         "clave": "Preparation, Hemorrhage, Premeditation, Ghostly Strike, Initiative, Improved Ambush, Elusiveness, Dirty Deeds · Cold Blood, Blood Splatter, Improved Gouge · Improved Sprint",
         "por_que": "La mejor para BG y duelos según Skill Capped: abres con Premeditation e Initiative, Preparation te reinicia Vanish, Blind y Sprint, y Blood Splatter alarga Rupture y Garrote. Improved Sprint quita frenos. Es también la más usada a 60: 33 % de los 98 mejores Sutileza en BG de la clasificación de Timesaver (54 % de victorias de mediana).",
         "fuente": "Skill Capped (19 nov) · Timesaver (5 dic, datos de jugadores de 60)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote)."
+        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "arbol": {
+          "Improved Gouge": 3,
+          "Malice": 5,
+          "Improved Expose Armor": 2,
+          "Vigor": 2,
+          "Blood Splatter": 1,
+          "Lethality": 2,
+          "Cold Blood": 1,
+          "Coup de Grace": 3,
+          "Efficient Strikes": 2,
+          "Improved Sprint": 2,
+          "Master of Deception": 2,
+          "Opportunity": 3,
+          "Dirty Deeds": 2,
+          "Camouflage": 1,
+          "Improved Ambush": 3,
+          "Dirty Tricks": 2,
+          "Initiative": 3,
+          "Premeditation": 1,
+          "Serrated Blades": 3,
+          "Elusiveness": 2,
+          "Ghostly Strike": 1,
+          "Quick Getaway": 1,
+          "Heightened Senses": 2,
+          "Preparation": 1,
+          "Hemorrhage": 1
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       },
       {
         "nombre": "Backstab de BG",
@@ -485,7 +586,8 @@
         "clave": "Puncturing Wounds, Endurance, Improved Sprint · Preparation, Premeditation, Dirty Tricks, Quick Getaway (Skill Capped) · Malice, Murder, Relentless Strikes como obligatorios (Perplexity)",
         "por_que": "Más utilidad: Sap y Blind más baratos (Dirty Tricks), Sap a un objetivo más (Quick Getaway) y Backstab con más crítico. Mejor en BG que en 1 contra 1.",
         "fuente": "Perplexity (Mobalytics, 28 oct) · Skill Capped",
-        "aviso": "Desde el 3 dic Relentless Strikes ya no cuenta como 5/5 si tienes menos puntos, y Preparation reinicia Shank (Blizzard). Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %)."
+        "aviso": "Desde el 3 dic Relentless Strikes ya no cuenta como 5/5 si tienes menos puntos, y Preparation reinicia Shank (Blizzard). Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %).",
+        "equivale": "rog15"
       },
       {
         "nombre": "Sutileza PvP (Rankedboost)",
@@ -493,7 +595,31 @@
         "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
         "por_que": "Alternativa con Improved Kick, que silencia un momento al interrumpir.",
         "fuente": "Rankedboost (24 nov)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote)."
+        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "arbol": {
+          "Coup de Grace": 3,
+          "Malice": 5,
+          "Improved Sprint": 2,
+          "Improved Kick": 2,
+          "Endurance": 2,
+          "Precision": 3,
+          "Premeditation": 1,
+          "Dirty Deeds": 2,
+          "Preparation": 1,
+          "Heightened Senses": 2,
+          "Hemorrhage": 1,
+          "Improved Ambush": 3,
+          "Setup": 3,
+          "Serrated Blades": 3,
+          "Elusiveness": 2,
+          "Ghostly Strike": 1,
+          "Initiative": 3,
+          "Dirty Tricks": 2,
+          "Opportunity": 2,
+          "Master of Deception": 3,
+          "Lightning Reflexes": 5
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Hemorrhage (Metammo)",
@@ -501,7 +627,8 @@
         "clave": "Death Mark, Premeditation, Improved Ambush, Initiative, Preparation",
         "por_que": "Alternativa: Sutileza pura sin Combate, con Preparation para repetir los defensivos.",
         "fuente": "Metammo (21 nov)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote)."
+        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "equivale": "rog14"
       }
     ],
     "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades. Conquest Capped: A en PvP de mundo (S cazando). Debilidades: sin temple ni Cloak of Shadows; sufre contra magia sostenida, DoTs y daño en área. A 60, Conquest Capped (5 dic, BG en solitario): Sutileza S, Asesinato y Combate C. Timesaver (5 dic) coincide en Sutileza S, pero sube Asesinato a S y Combate a A contando ya las subidas anunciadas."
@@ -515,7 +642,35 @@
         "clave": "La build de BG y duelos",
         "por_que": "Preparation te da un segundo Vanish y un segundo Blind: ganas o te vas.",
         "fuente": "Skill Capped",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote)."
+        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "arbol": {
+          "Improved Gouge": 3,
+          "Malice": 5,
+          "Improved Expose Armor": 2,
+          "Vigor": 2,
+          "Blood Splatter": 1,
+          "Lethality": 2,
+          "Cold Blood": 1,
+          "Coup de Grace": 3,
+          "Efficient Strikes": 2,
+          "Improved Sprint": 2,
+          "Master of Deception": 2,
+          "Opportunity": 3,
+          "Dirty Deeds": 2,
+          "Camouflage": 1,
+          "Improved Ambush": 3,
+          "Dirty Tricks": 2,
+          "Initiative": 3,
+          "Premeditation": 1,
+          "Serrated Blades": 3,
+          "Elusiveness": 2,
+          "Ghostly Strike": 1,
+          "Quick Getaway": 1,
+          "Heightened Senses": 2,
+          "Preparation": 1,
+          "Hemorrhage": 1
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       },
       {
         "nombre": "Hemorrhage",
@@ -523,7 +678,8 @@
         "clave": "Hemorrhage y Setup, con Ghostly Strike en vez de Improved Ambush",
         "por_que": "Más daño sostenido si te cuesta conectar la apertura.",
         "fuente": "Perplexity (Mobalytics)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote)."
+        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "equivale": "rog16"
       }
     ],
     "consejos": [
@@ -753,6 +909,20 @@
       "fecha": "2026-12-05",
       "url": "https://timesaver.gg/guides/wow-forever/tier-list/pvp",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/rogue",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -821,5 +991,789 @@
         "para": "Solo activa el ataque automático si ya no estás en sigilo, para no romperlo al acercarte (idea de Perplexity; cambia Backstab por Hemorrhage o Mutilate según tu build)."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "asesinato",
+      "nombre": "Asesinato",
+      "resumen": "Venenos y Mutilate, con Seal Fate para los puntos de combo.",
+      "stats": "Por punto: Golpe > Pericia > Agilidad > Crítico > Celeridad > Fuerza. Dagas lentas (más de 1,8).",
+      "errores": [
+        "Mutilate sin veneno en el objetivo.",
+        "Dejar caer Slice and Dice.",
+        "Remates con menos de 4-5 puntos."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "rog1",
+            "titulo": "Leveo",
+            "puntos": "31 / 16 / 4",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Remorseless Attacks 1→2 · Efficient Strikes 1→2 · Coup de Grace 1→3 · Puncturing Wounds 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-11",
+                    "talento": "Remorseless Attacks",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "12-13",
+                    "talento": "Efficient Strikes",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "14-16",
+                    "talento": "Coup de Grace",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Puncturing Wounds",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Precision 1→3 · Malice 1→3 · Improved Slice and Dice 1→3 · Ruthlessness 1",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Precision",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-25",
+                    "talento": "Malice",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-28",
+                    "talento": "Improved Slice and Dice",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Ruthlessness",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Ruthlessness 2 · Malice 4→5 · Lethality 1→2 · Ruthlessness 3 · Cold Blood 1 · Endurance 1→2 · Deflection 1",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Ruthlessness",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Malice",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Lethality",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35",
+                    "talento": "Ruthlessness",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36",
+                    "talento": "Cold Blood",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "37-38",
+                    "talento": "Endurance",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Deflection",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Deflection 2 · Flawless Execution 1 · Improved Poisons 1→4 · Venom 1 · Relentless Strikes 1→3",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Deflection",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Flawless Execution",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-45",
+                    "talento": "Improved Poisons",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46",
+                    "talento": "Venom",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Relentless Strikes",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Relentless Strikes 4→5 · Seal Fate 1→3 · Improved Poisons 5 · Mutilate 1 · Opportunity 1→4",
+                "detalle": [
+                  {
+                    "niveles": "50-51",
+                    "talento": "Relentless Strikes",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-54",
+                    "talento": "Seal Fate",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Improved Poisons",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Mutilate",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-60",
+                    "talento": "Opportunity",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Abre desde sigilo, Sinister Strike o Backstab y remata con Eviscerate.",
+              "Mutilate llega tarde (56): hasta entonces Combate sube más rápido."
+            ],
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "rog2",
+            "titulo": "Mazmorras",
+            "puntos": "31 / 19 / 1",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 1,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Vile Poisons": 3,
+              "Cold Blood": 1,
+              "Improved Poisons": 2,
+              "Relentless Strikes": 5,
+              "Venom": 1,
+              "Seal Fate": 3,
+              "Mutilate": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Puncturing Wounds": 3,
+              "Precision": 3,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Opportunity": 1
+            },
+            "apertura": [
+              "Garrote o Ambush desde sigilo."
+            ],
+            "prioridad": [
+              "Slice and Dice, Mutilate y Eviscerate.",
+              "Cold Blood con Eviscerate."
+            ],
+            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "rog3",
+            "titulo": "Un objetivo",
+            "puntos": "31 / 19 / 1",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 1,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Vile Poisons": 3,
+              "Cold Blood": 1,
+              "Improved Poisons": 2,
+              "Relentless Strikes": 5,
+              "Venom": 1,
+              "Seal Fate": 3,
+              "Mutilate": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Puncturing Wounds": 3,
+              "Precision": 3,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Opportunity": 1
+            },
+            "apertura": [
+              "Garrote desde sigilo."
+            ],
+            "prioridad": [
+              "Slice and Dice siempre activo.",
+              "Rupture si va a durar.",
+              "Cold Blood + Eviscerate.",
+              "Mutilate para generar, con veneno puesto."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo reparto"
+          }
+        ],
+        "bg": [
+          {
+            "id": "rog4",
+            "titulo": "Seal Fate",
+            "puntos": "31 / 19 / 1",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 1,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Vile Poisons": 3,
+              "Cold Blood": 1,
+              "Improved Poisons": 2,
+              "Relentless Strikes": 5,
+              "Venom": 1,
+              "Seal Fate": 3,
+              "Mutilate": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Puncturing Wounds": 3,
+              "Precision": 3,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Opportunity": 1
+            },
+            "prioridad": [
+              "Cheap Shot, Mutilate, Kidney Shot, Mutilate y Cold Blood + Eviscerate.",
+              "Busca sanadores y lanzadores con poca tela."
+            ],
+            "nota": "Más ráfaga que Sutileza y menos escapes.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "rog5",
+            "titulo": "Mundo",
+            "puntos": "31 / 19 / 1",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 1,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Vile Poisons": 3,
+              "Cold Blood": 1,
+              "Improved Poisons": 2,
+              "Relentless Strikes": 5,
+              "Venom": 1,
+              "Seal Fate": 3,
+              "Mutilate": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Puncturing Wounds": 3,
+              "Precision": 3,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Opportunity": 1
+            },
+            "apertura": [
+              "Cheap Shot desde sigilo."
+            ],
+            "prioridad": [
+              "La misma cadena que en BG, contra uno solo.",
+              "Vanish si no muere en la primera cadena."
+            ],
+            "nota": "No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combate",
+      "nombre": "Combate",
+      "resumen": "Daño constante con dos armas. El leveo más rápido del pícaro.",
+      "stats": "Por punto: Pericia > Golpe > Agilidad > Celeridad y Crítico > Fuerza. Mano derecha lenta, izquierda rápida.",
+      "errores": [
+        "Dejar caer Slice and Dice.",
+        "Quedarte al máximo de energía.",
+        "Guardar Blade Flurry con dos enemigos delante."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "rog6",
+            "titulo": "Leveo",
+            "ruta": "pve",
+            "prioridad": [
+              "Sinister Strike, Slice and Dice y Eviscerate.",
+              "Riposte al parar un golpe.",
+              "Blade Flurry con dos enemigos."
+            ],
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "rog7",
+            "titulo": "Grupos",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Weapon Expertise": 2,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "prioridad": [
+              "Blade Flurry y Adrenaline Rush juntos en el grupo grande.",
+              "Slice and Dice y Sinister Strike."
+            ],
+            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "rog8",
+            "titulo": "Un objetivo",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Weapon Expertise": 2,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "apertura": [
+              "Ambush o Garrote desde sigilo. Blade Flurry y Adrenaline Rush con Slice and Dice activo."
+            ],
+            "prioridad": [
+              "Slice and Dice siempre activo.",
+              "Rupture si compensa.",
+              "Eviscerate con 5 puntos.",
+              "Sinister Strike para generar."
+            ],
+            "nota": "Con dagas, el simulador usa 13/33/5 y Backstab.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "rog9",
+            "titulo": "Campos de batalla",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Weapon Expertise": 2,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "prioridad": [
+              "Pelea donde haya dos juntos: Blade Flurry y Adrenaline Rush.",
+              "Kick y Gouge a los lanzadores."
+            ],
+            "nota": "Menos control que Sutileza.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "rog10",
+            "titulo": "Mundo",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Weapon Expertise": 2,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "apertura": [
+              "Cheap Shot, Sinister Strike, Kidney Shot."
+            ],
+            "prioridad": [
+              "Evasion y Riposte contra cuerpo a cuerpo.",
+              "Adrenaline Rush para cerrar la pelea.",
+              "Sprint o Vanish para irte."
+            ],
+            "nota": "No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sutileza",
+      "nombre": "Sutileza",
+      "resumen": "Sigilo, control y doble Vanish. La reina del PvP.",
+      "stats": "PvE por punto: Pericia > Golpe > Agilidad > Crítico > Celeridad. PvP: Agilidad > Crítico > poder de ataque > Aguante (Perplexity).",
+      "errores": [
+        "Abrir sin Vanish listo.",
+        "Encadenar aturdimientos con rendimientos decrecientes.",
+        "Pelear con daños en el tiempo encima: no puedes volver a sigilo."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "rog11",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Ambush o Cheap Shot, Hemorrhage y Eviscerate.",
+              "Sap al segundo enemigo antes de abrir."
+            ],
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "rog12",
+            "titulo": "Mazmorras",
+            "puntos": "12 / 8 / 31",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Blood Splatter": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Precision": 3,
+              "Opportunity": 5,
+              "Dirty Deeds": 2,
+              "Camouflage": 3,
+              "Improved Ambush": 3,
+              "Initiative": 3,
+              "Premeditation": 1,
+              "Serrated Blades": 3,
+              "Elusiveness": 2,
+              "Ghostly Strike": 1,
+              "Preparation": 1,
+              "Hemorrhage": 1,
+              "Boot Knife": 5,
+              "Death Mark": 1
+            },
+            "apertura": [
+              "Premeditation y Garrote."
+            ],
+            "prioridad": [
+              "Garrote y Rupture puestos.",
+              "Death Mark con 4 o más puntos de combo.",
+              "Hemorrhage para generar."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: Conquest Capped (5 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "rog13",
+            "titulo": "Un objetivo",
+            "puntos": "12 / 8 / 31",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Expose Armor": 2,
+              "Blood Splatter": 1,
+              "Lethality": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Precision": 3,
+              "Master of Deception": 2,
+              "Opportunity": 5,
+              "Dirty Deeds": 2,
+              "Camouflage": 1,
+              "Dirty Tricks": 2,
+              "Initiative": 3,
+              "Premeditation": 1,
+              "Serrated Blades": 3,
+              "Elusiveness": 2,
+              "Ghostly Strike": 1,
+              "Quick Getaway": 1,
+              "Preparation": 1,
+              "Hemorrhage": 1,
+              "Boot Knife": 5,
+              "Death Mark": 1
+            },
+            "apertura": [
+              "Premeditation y Garrote. Vanish y Preparation para repetir la apertura."
+            ],
+            "prioridad": [
+              "Death Mark con 4 o más puntos.",
+              "Rupture siempre puesta.",
+              "Slice and Dice.",
+              "Eviscerate con los puntos que sobren.",
+              "Ghostly Strike y Hemorrhage para generar."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: 12/8/31, casi igual"
+          }
+        ],
+        "bg": [
+          {
+            "id": "rog14",
+            "titulo": "Hemorrhage",
+            "puntos": "16 / 7 / 28",
+            "arbol": {
+              "Improved Gouge": 3,
+              "Malice": 5,
+              "Improved Expose Armor": 2,
+              "Vigor": 2,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Improved Sprint": 2,
+              "Master of Deception": 2,
+              "Opportunity": 3,
+              "Dirty Deeds": 2,
+              "Camouflage": 1,
+              "Improved Ambush": 3,
+              "Dirty Tricks": 2,
+              "Initiative": 3,
+              "Premeditation": 1,
+              "Serrated Blades": 3,
+              "Elusiveness": 2,
+              "Ghostly Strike": 1,
+              "Quick Getaway": 1,
+              "Heightened Senses": 2,
+              "Preparation": 1,
+              "Hemorrhage": 1
+            },
+            "apertura": [
+              "Premeditation y Cheap Shot."
+            ],
+            "prioridad": [
+              "Cadena: Cheap Shot, Hemorrhage, Kidney Shot y remate.",
+              "Blind o Sap al segundo.",
+              "Preparation te devuelve Vanish, Blind y Sprint."
+            ],
+            "fuente": "Skill Capped (19 nov) · Timesaver: mismo árbol, la más usada a 60"
+          },
+          {
+            "id": "rog15",
+            "titulo": "Backstab",
+            "puntos": "14 / 12 / 25",
+            "arbol": {
+              "Improved Gouge": 3,
+              "Malice": 5,
+              "Improved Expose Armor": 2,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Puncturing Wounds": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Master of Deception": 3,
+              "Opportunity": 3,
+              "Dirty Deeds": 2,
+              "Camouflage": 1,
+              "Improved Ambush": 3,
+              "Dirty Tricks": 2,
+              "Initiative": 3,
+              "Premeditation": 1,
+              "Elusiveness": 2,
+              "Quick Getaway": 2,
+              "Heightened Senses": 2,
+              "Preparation": 1
+            },
+            "prioridad": [
+              "Sap a dos objetivos y abre al tercero.",
+              "Backstab siempre por la espalda."
+            ],
+            "nota": "Mejor en BG que en uno contra uno.",
+            "fuente": "Skill Capped · Perplexity usa 12/16/23"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "rog16",
+            "titulo": "Mundo",
+            "puntos": "16 / 7 / 28",
+            "arbol": {
+              "Improved Gouge": 3,
+              "Malice": 5,
+              "Improved Expose Armor": 2,
+              "Vigor": 2,
+              "Blood Splatter": 1,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Improved Sprint": 2,
+              "Master of Deception": 2,
+              "Opportunity": 3,
+              "Dirty Deeds": 2,
+              "Camouflage": 1,
+              "Improved Ambush": 3,
+              "Dirty Tricks": 2,
+              "Initiative": 3,
+              "Premeditation": 1,
+              "Serrated Blades": 3,
+              "Elusiveness": 2,
+              "Ghostly Strike": 1,
+              "Quick Getaway": 1,
+              "Heightened Senses": 2,
+              "Preparation": 1,
+              "Hemorrhage": 1
+            },
+            "apertura": [
+              "Sap al acompañante, Premeditation y Cheap Shot."
+            ],
+            "prioridad": [
+              "Todo o nada: o vas con los enfriamientos listos, o esperas.",
+              "Gouge para reiniciar o irte.",
+              "Segundo Vanish gracias a Preparation."
+            ],
+            "fuente": "Árbol: Skill Capped · Juego: Perplexity (Mobalytics)"
+          }
+        ]
+      }
+    }
+  ]
 }

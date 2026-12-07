@@ -398,7 +398,29 @@
       "puntos": "32 / 16 / 3",
       "clave": "Arcane Power, Heating Up, Precision 3/3",
       "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga. Metammo (21 nov) carga más Arcano: 38/10/3 con Arcane Wrath y Presence of Mind. Lo llevan el 64 % de los magos arcanos de nivel 60.",
-      "fuente": "Rankedboost · Timesaver (5 dic): mismo 32/16/3 · uso: aotc.gg"
+      "fuente": "Rankedboost · Timesaver (5 dic): mismo 32/16/3 · uso: aotc.gg",
+      "arbol": {
+        "Improved Channeling": 5,
+        "Arcane Subtlety": 2,
+        "Arcane Concentration": 5,
+        "Missile Barrage": 2,
+        "Arcane Impact": 3,
+        "Arcane Blast": 1,
+        "Arcane Meditation": 3,
+        "Arcane Wrath": 1,
+        "Presence of Mind": 1,
+        "Arcane Mind": 5,
+        "Arcane Instability": 3,
+        "Arcane Power": 1,
+        "Incineration": 5,
+        "Accelerant": 2,
+        "Ignite": 5,
+        "Pyroblast": 1,
+        "Improved Fire Blast": 2,
+        "Heating Up": 1,
+        "Precision": 3
+      },
+      "arbol_de": "Timesaver (dic)"
     },
     {
       "spec": "Fuego",
@@ -406,7 +428,28 @@
       "puntos": "16 / 32 / 3",
       "clave": "Combustion, Arcane Meditation 1/3, Precision 3/3",
       "por_que": "Fireball y críticos que dejan daño en el tiempo, devuelven maná y aceleran Pyroblast. Combustion para la ráfaga.",
-      "fuente": "Rankedboost · Timesaver (5 dic): mismo 16/32/3, sin registros de banda aún · Metammo casi igual: 14/34/3"
+      "fuente": "Rankedboost · Timesaver (5 dic): mismo 16/32/3, sin registros de banda aún · Metammo casi igual: 14/34/3",
+      "arbol": {
+        "Improved Channeling": 5,
+        "Arcane Subtlety": 2,
+        "Arcane Concentration": 5,
+        "Missile Barrage": 2,
+        "Arcane Blast": 1,
+        "Arcane Meditation": 1,
+        "Incineration": 5,
+        "Accelerant": 5,
+        "Ignite": 5,
+        "Pyroblast": 1,
+        "Improved Fire Blast": 2,
+        "Improved Scorch": 3,
+        "Heating Up": 1,
+        "Master of Elements": 3,
+        "Critical Mass": 3,
+        "Fire Power": 3,
+        "Combustion": 1,
+        "Precision": 3
+      },
+      "arbol_de": "Timesaver (dic)"
     },
     {
       "spec": "Escarcha",
@@ -414,7 +457,8 @@
       "puntos": "19 / 0 / 32",
       "clave": "Winter's Chill 5/5, Arcane Meditation 3/3, Frost Channeling 3/3, Ice Shards 5/5, Shatter 3/3",
       "por_que": "Frostbolt repetible, poca amenaza y buen gasto de maná. Timesaver (5 dic) y Conquest Capped (1 dic) prefieren 18/0/33 con Winter's Chill 5/5 e Improved Cone of Cold 3/3; Timesaver mete Frost Channeling 2/3 y Conquest Capped prefiere Ice Block.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost",
+      "equivale": "mag13"
     }
   ],
   "pvp_bg": {
@@ -425,21 +469,69 @@
         "puntos": "17 / 0 / 34",
         "clave": "Ice Barrier, Improved Counterspell 2/2, Frostbite 3/3, Shatter 3/3, Frost Warding 2/2",
         "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos. Skill Capped añade Improved Counterspell (4 s de silencio) y el combo Frostbolt + Ice Lance con un proc de Fingers of Frost. Metammo (21 nov) va por 20/0/31 con Mana Shield. Es el reparto más usado a 60: 45 % del top 100 de magos de escarcha en BG.",
-        "fuente": "Rankedboost · Skill Capped (29 nov): mismo 17/0/34 · uso: aotc.gg"
+        "fuente": "Rankedboost · Skill Capped (29 nov): mismo 17/0/34 · uso: aotc.gg",
+        "arbol": {
+          "Ice Barrier": 1,
+          "Fingers of Frost": 2,
+          "Cold Snap": 1,
+          "Ice Lance": 1,
+          "Shatter": 3,
+          "Ice Block": 1,
+          "Arctic Reach": 2,
+          "Frostbite": 3,
+          "Improved Frost Nova": 2,
+          "Permafrost": 3,
+          "Ice Shards": 5,
+          "Precision": 3,
+          "Improved Frostbolt": 5,
+          "Frost Warding": 2,
+          "Arcane Resilience": 2,
+          "Improved Counterspell": 2,
+          "Arcane Geometry": 2,
+          "Arcane Concentration": 4,
+          "Magic Absorption": 2,
+          "Arcane Subtlety": 2,
+          "Improved Channeling": 1,
+          "Wand Specialization": 2
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Arcano PvP (PoM + Pyroblast)",
         "puntos": "32 / 16 / 3",
         "clave": "Arcane Power, Presence of Mind, Arcane Wrath, Arcane Blast, Arcane Mind 5/5, Arcane Instability 3/3, Ignite 5/5, Pyroblast, Heating Up, Precision 3/3",
         "por_que": "La mayor ráfaga del mago, a cambio de ir sin Ice Block, Ice Barrier ni Cold Snap y de gastar mucho maná. La usan el 69 % del top 100 de magos arcanos en BG. Venruki juega casi lo mismo: 32/17/2.",
-        "fuente": "Timesaver (5 dic) · Venruki (clip, 25 nov) · uso: aotc.gg"
+        "fuente": "Timesaver (5 dic) · Venruki (clip, 25 nov) · uso: aotc.gg",
+        "arbol": {
+          "Improved Channeling": 5,
+          "Arcane Subtlety": 2,
+          "Arcane Concentration": 5,
+          "Missile Barrage": 2,
+          "Arcane Impact": 3,
+          "Arcane Blast": 1,
+          "Arcane Meditation": 3,
+          "Arcane Wrath": 1,
+          "Presence of Mind": 1,
+          "Arcane Mind": 5,
+          "Arcane Instability": 3,
+          "Arcane Power": 1,
+          "Incineration": 5,
+          "Accelerant": 2,
+          "Ignite": 5,
+          "Pyroblast": 1,
+          "Improved Fire Blast": 2,
+          "Heating Up": 1,
+          "Precision": 3
+        },
+        "arbol_de": "Timesaver (dic)"
       },
       {
         "nombre": "Escarcha (Kargoz)",
         "puntos": "Escarcha",
         "clave": "Ice Lance, Frost Nova, Frostbite, Shatter, Fingers of Frost, Ice Block, Cold Snap, Ice Barrier",
         "por_que": "Control, defensas y la nueva ráfaga instantánea de Ice Lance.",
-        "fuente": "Kargoz (Mobalytics, 13 oct)"
+        "fuente": "Kargoz (Mobalytics, 13 oct)",
+        "equivale": "mag14"
       }
     ],
     "tiers": "Leprestore (beta 30): Escarcha A en duelos, premades y mundo. Avisa de que las builds de escarcha guardadas de antes no son fiables."
@@ -452,7 +544,30 @@
         "puntos": "17 / 0 / 34",
         "clave": "La build Escarcha PvP",
         "por_que": "Controla la distancia y decide tú cuándo empieza la pelea.",
-        "fuente": "Rankedboost · Leprestore"
+        "fuente": "Rankedboost · Leprestore",
+        "arbol": {
+          "Improved Channeling": 5,
+          "Arcane Subtlety": 2,
+          "Arcane Concentration": 4,
+          "Missile Barrage": 2,
+          "Arcane Geometry": 2,
+          "Improved Counterspell": 2,
+          "Improved Frostbolt": 5,
+          "Ice Shards": 5,
+          "Frostbite": 3,
+          "Improved Frost Nova": 1,
+          "Permafrost": 3,
+          "Ice Lance": 1,
+          "Arctic Reach": 2,
+          "Ice Block": 1,
+          "Shatter": 3,
+          "Improved Cone of Cold": 3,
+          "Cold Snap": 1,
+          "Fingers of Frost": 2,
+          "Winter's Chill": 3,
+          "Ice Barrier": 1
+        },
+        "arbol_de": "Skill Capped (29 nov)"
       }
     ],
     "consejos": [
@@ -629,6 +744,20 @@
       "fecha": "2026-12-07",
       "url": "https://www.aotc.gg/forever/mage/arcane",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/mage",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -692,5 +821,879 @@
         "para": "Pulsar una vez para entrar y otra para salir."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "arcano",
+      "nombre": "Arcano",
+      "resumen": "Acumulas Arcane Blast y sueltas Arcane Wrath y Arcane Missiles. La mayor ráfaga del mago.",
+      "stats": "Golpe con hechizos > Poder con hechizos > Crítico > Intelecto.",
+      "errores": [
+        "Quedarte sin maná por no parar Arcane Blast a tiempo.",
+        "Arcane Missiles sin Missile Barrage.",
+        "En PvP, gastar Presence of Mind sin tener al rival controlado."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "mag1",
+            "titulo": "Leveo",
+            "puntos": "35 / 5 / 11",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Channeling 1→5 · Arcane Subtlety 1→2 · Magic Absorption 1 · Arcane Concentration 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Channeling",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Arcane Subtlety",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17",
+                    "talento": "Magic Absorption",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Arcane Concentration",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Arcane Blast 1 · Arcane Concentration 3→5 · Missile Barrage 1 · Arcane Wrath 1 · Missile Barrage 2 · Arcane Geometry 1→2 · Arcane Impact 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Arcane Blast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Arcane Concentration",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Missile Barrage",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Arcane Wrath",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Missile Barrage",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-28",
+                    "talento": "Arcane Geometry",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Arcane Impact",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Presence of Mind 1 · Arcane Impact 2→3 · Arcane Meditation 1→3 · Arcane Mind 1→4",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Presence of Mind",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Arcane Impact",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-35",
+                    "talento": "Arcane Meditation",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-39",
+                    "talento": "Arcane Mind",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Arcane Power 1 · Arcane Mind 5 · Arcane Instability 1→3 · Incineration 1→5",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Arcane Power",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Arcane Mind",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-44",
+                    "talento": "Arcane Instability",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-49",
+                    "talento": "Incineration",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Improved Frostbolt 1→5 · Precision 1→3 · Frostbite 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50-54",
+                    "talento": "Improved Frostbolt",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-57",
+                    "talento": "Precision",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Frostbite",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Frostbolt para frenar, Arcane Blast y Arcane Missiles con Missile Barrage.",
+              "Frost Nova y distancia si te alcanzan."
+            ],
+            "nota": "El reparto final es de Maxroll; el orden lo pone Codex, porque la fuente no lo publica. Escarcha sube más cómodo.",
+            "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden y prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "mag2",
+            "titulo": "Grupos",
+            "puntos": "32 / 16 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 3,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "prioridad": [
+              "Arcane Wrath y Arcane Missiles con Missile Barrage al objetivo del tanque."
+            ],
+            "area": [
+              "Arcane Explosion pegado al tanque si tiene amenaza; Flamestrike de lejos."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · Grupos: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "mag3",
+            "titulo": "Un objetivo",
+            "puntos": "32 / 16 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 3,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "apertura": [
+              "Arcane Wrath para que salga justo al empezar."
+            ],
+            "prioridad": [
+              "Pyroblast con 3 de Heating Up.",
+              "Fire Blast en cuanto vuelva.",
+              "Arcane Missiles con Missile Barrage.",
+              "Presence of Mind con Arcane Wrath.",
+              "Arcane Blast hasta 4 acumulaciones.",
+              "Arcane Wrath.",
+              "Scorch si te falta maná."
+            ],
+            "nota": "Evocation por debajo del 10 % de maná.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic), Arcane Fire · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "mag4",
+            "titulo": "PoM Pyro",
+            "puntos": "32 / 16 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 3,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "prioridad": [
+              "Presence of Mind y Pyroblast a un objetivo controlado.",
+              "Fire Blast y Arcane Wrath para rematar.",
+              "Polymorph al sanador."
+            ],
+            "nota": "Sin Ice Block, Ice Barrier ni Cold Snap: quédate detrás de los tuyos.",
+            "fuente": "Timesaver (dic) · uso: 69 % del top 100 de arcanos en BG (aotc.gg)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "mag5",
+            "titulo": "PoM Pyro en el mundo",
+            "puntos": "32 / 16 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 3,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "apertura": [
+              "Polymorph, aléjate y Pyroblast."
+            ],
+            "prioridad": [
+              "Abre tú, con Arcane Power y Presence of Mind listos.",
+              "Si no muere, Frost Nova, Blink y fuera."
+            ],
+            "nota": "Con la ráfaga gastada eres muy blando. No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fuego",
+      "nombre": "Fuego",
+      "resumen": "Fireball, críticos que arden y Pyroblast acelerado con Heating Up.",
+      "stats": "Golpe con hechizos > Poder con hechizos > Crítico > Intelecto.",
+      "errores": [
+        "Perder las 5 acumulaciones de Scorch.",
+        "Lanzar Combustion sin las 5 acumulaciones puestas.",
+        "Pyroblast sin Heating Up en mitad de la pelea."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "mag6",
+            "titulo": "Leveo",
+            "puntos": "18 / 31 / 2",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Incineration 1→5 · Accelerant 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Incineration",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Accelerant",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Pyroblast 1 · Ignite 1→4 · Heating Up 1 · Ignite 5 · Flame Throwing 1→2 · Burning Soul 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Pyroblast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-24",
+                    "talento": "Ignite",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Heating Up",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Ignite",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-28",
+                    "talento": "Flame Throwing",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Burning Soul",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Burning Soul 2→3 · Improved Fire Blast 1→2 · Critical Mass 1→3 · Fire Power 1→3",
+                "detalle": [
+                  {
+                    "niveles": "30-31",
+                    "talento": "Burning Soul",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-33",
+                    "talento": "Improved Fire Blast",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-36",
+                    "talento": "Critical Mass",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "37-39",
+                    "talento": "Fire Power",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Combustion 1 · Improved Channeling 1→5 · Arcane Subtlety 1→2 · Arcane Concentration 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Combustion",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Improved Channeling",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-47",
+                    "talento": "Arcane Subtlety",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Arcane Concentration",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Arcane Concentration 3 · Arcane Blast 1 · Arcane Concentration 4→5 · Missile Barrage 1→2 · Arcane Meditation 1→3 · Precision 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Arcane Concentration",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51",
+                    "talento": "Arcane Blast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-53",
+                    "talento": "Arcane Concentration",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-55",
+                    "talento": "Missile Barrage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-58",
+                    "talento": "Arcane Meditation",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Precision",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Pyroblast o Fireball para abrir, Scorch y Fire Blast para rematar.",
+              "Blast Wave si se te echan encima."
+            ],
+            "nota": "El reparto final es de Maxroll; el orden lo pone Codex, porque la fuente no lo publica. Escarcha sube más cómodo.",
+            "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden y prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "mag7",
+            "titulo": "Grupos",
+            "puntos": "16 / 32 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Improved Scorch": 3,
+              "Heating Up": 1,
+              "Master of Elements": 3,
+              "Critical Mass": 3,
+              "Fire Power": 3,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "prioridad": [
+              "Pyroblast con 3 de Heating Up.",
+              "Fire Blast y Fireball al objetivo del tanque."
+            ],
+            "area": [
+              "Flamestrike y Blast Wave cuando el tanque los tenga sujetos."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · Grupos: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "mag8",
+            "titulo": "Un objetivo",
+            "puntos": "16 / 32 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Improved Scorch": 3,
+              "Heating Up": 1,
+              "Master of Elements": 3,
+              "Critical Mass": 3,
+              "Fire Power": 3,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "apertura": [
+              "Pyroblast para que impacte al empezar. Combustion con las 5 de Scorch puestas."
+            ],
+            "prioridad": [
+              "Pyroblast con 3 de Heating Up.",
+              "Fire Blast.",
+              "Scorch hasta 5 acumulaciones y que no caigan.",
+              "Una Arcane Blast para mantener su beneficio.",
+              "Arcane Missiles con Missile Barrage.",
+              "Fireball de relleno."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "mag9",
+            "titulo": "Campos de batalla",
+            "puntos": "16 / 32 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Improved Scorch": 3,
+              "Heating Up": 1,
+              "Master of Elements": 3,
+              "Critical Mass": 3,
+              "Fire Power": 3,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "prioridad": [
+              "Dispara desde atrás: Scorch y Fire Blast son difíciles de cortar.",
+              "Pyroblast instantáneo o acelerado cuando esté Heating Up.",
+              "Polymorph y Counterspell al sanador."
+            ],
+            "nota": "Escarcha aguanta mucho más.",
+            "fuente": "Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "mag10",
+            "titulo": "Mundo",
+            "puntos": "16 / 32 / 3",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Improved Scorch": 3,
+              "Heating Up": 1,
+              "Master of Elements": 3,
+              "Critical Mass": 3,
+              "Fire Power": 3,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "apertura": [
+              "Polymorph, Pyroblast."
+            ],
+            "prioridad": [
+              "Fire Blast y Scorch mientras te mueves.",
+              "Frost Nova y Blink para volver a coger distancia."
+            ],
+            "nota": "No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "escarcha",
+      "nombre": "Escarcha",
+      "resumen": "Control total: congelas, te alejas y rematas con Ice Lance. Leveo y PvP.",
+      "stats": "Golpe con hechizos > Poder con hechizos > Crítico > Intelecto.",
+      "errores": [
+        "Frost Nova y quedarte al lado.",
+        "Gastar las dos cargas de Fingers of Frost sin Ice Lance.",
+        "Usar Ice Block al primer susto."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "mag11",
+            "titulo": "Leveo PvE y PvP de mundo",
+            "ruta": "pve",
+            "prioridad": [
+              "Frostbolt de lejos, Frost Nova si llega, paso atrás e Ice Lance.",
+              "Con varios: Blizzard y Cone of Cold."
+            ],
+            "fuente": "Ruta: <Progress> (Mobalytics) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "mag12",
+            "titulo": "Grupos",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Wand Specialization": 2,
+              "Arcane Resilience": 3,
+              "Arcane Subtlety": 2,
+              "Magic Absorption": 2,
+              "Arcane Concentration": 5,
+              "Arcane Geometry": 1,
+              "Arcane Meditation": 3,
+              "Improved Frostbolt": 5,
+              "Precision": 3,
+              "Ice Shards": 5,
+              "Frostbite": 3,
+              "Improved Blizzard": 1,
+              "Ice Lance": 1,
+              "Shatter": 3,
+              "Improved Cone of Cold": 3,
+              "Cold Snap": 1,
+              "Fingers of Frost": 2,
+              "Winter's Chill": 5,
+              "Ice Barrier": 1
+            },
+            "prioridad": [
+              "Frostbolt al objetivo del tanque."
+            ],
+            "area": [
+              "3 o más enemigos: Cone of Cold, Ice Lance con Fingers of Frost y Blizzard.",
+              "Cold Snap para repetir Cone of Cold."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "mag13",
+            "titulo": "Un objetivo",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Wand Specialization": 2,
+              "Arcane Resilience": 3,
+              "Arcane Subtlety": 2,
+              "Magic Absorption": 2,
+              "Arcane Concentration": 5,
+              "Arcane Geometry": 1,
+              "Arcane Meditation": 3,
+              "Improved Frostbolt": 5,
+              "Precision": 3,
+              "Ice Shards": 5,
+              "Improved Blizzard": 1,
+              "Ice Lance": 1,
+              "Arctic Reach": 2,
+              "Ice Block": 1,
+              "Shatter": 3,
+              "Improved Cone of Cold": 3,
+              "Cold Snap": 1,
+              "Fingers of Frost": 2,
+              "Winter's Chill": 5,
+              "Ice Barrier": 1
+            },
+            "apertura": [
+              "Ice Barrier y Frostbolt antes de empezar."
+            ],
+            "prioridad": [
+              "Cone of Cold con 5 de Winter's Chill.",
+              "Ice Lance con la última carga de Fingers of Frost, mientras sale Frostbolt.",
+              "Ice Barrier para mantener Frigid Power.",
+              "Frostbolt de relleno."
+            ],
+            "nota": "Cold Snap si a Cone of Cold le quedan 7 s o más.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: 18/0/33, casi igual"
+          }
+        ],
+        "bg": [
+          {
+            "id": "mag14",
+            "titulo": "Campos de batalla",
+            "puntos": "17 / 0 / 34",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 4,
+              "Missile Barrage": 2,
+              "Arcane Geometry": 2,
+              "Improved Counterspell": 2,
+              "Improved Frostbolt": 5,
+              "Ice Shards": 5,
+              "Frostbite": 3,
+              "Improved Frost Nova": 1,
+              "Permafrost": 3,
+              "Ice Lance": 1,
+              "Arctic Reach": 2,
+              "Ice Block": 1,
+              "Shatter": 3,
+              "Improved Cone of Cold": 3,
+              "Cold Snap": 1,
+              "Fingers of Frost": 2,
+              "Winter's Chill": 3,
+              "Ice Barrier": 1
+            },
+            "prioridad": [
+              "Frostbolt + Ice Lance con Fingers of Frost.",
+              "Counterspell al sanador: 4 s de silencio con el talento.",
+              "Polymorph a un segundo objetivo.",
+              "Frena al portador de la bandera."
+            ],
+            "fuente": "Skill Capped (29 nov)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "mag15",
+            "titulo": "Mundo",
+            "puntos": "17 / 0 / 34",
+            "arbol": {
+              "Wand Specialization": 2,
+              "Arcane Resilience": 3,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 4,
+              "Missile Barrage": 2,
+              "Arcane Geometry": 2,
+              "Improved Counterspell": 2,
+              "Improved Frostbolt": 5,
+              "Ice Shards": 5,
+              "Frostbite": 3,
+              "Permafrost": 3,
+              "Ice Lance": 1,
+              "Arctic Reach": 2,
+              "Ice Block": 1,
+              "Shatter": 3,
+              "Improved Cone of Cold": 3,
+              "Cold Snap": 1,
+              "Fingers of Frost": 2,
+              "Winter's Chill": 4,
+              "Ice Barrier": 1
+            },
+            "apertura": [
+              "Abre tú: Frostbolt desde el máximo alcance."
+            ],
+            "prioridad": [
+              "Frost Nova, paso atrás e Ice Lance.",
+              "Ice Barrier siempre puesta.",
+              "Cold Snap para repetirlo todo.",
+              "Usa columnas contra cazadores y magos."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+          }
+        ]
+      }
+    }
+  ]
 }

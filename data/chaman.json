@@ -375,7 +375,8 @@
       "clave": "Lightning Mastery, Thundering Strikes 5/5, Ancestral Knowledge 4/5, Tidal Focus 5/5, Mindfulness 3/3, Water Shield, Totemic Focus 2/5",
       "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos. Para mazmorras, 32/11/8 con Ancestral Knowledge 5/5 y Shamanistic Focus, sin Water Shield (Timesaver la usa también en banda). Si el grupo va corto de maná, 31/4/16 con Mana Tide Totem. Rankedboost carga más Elemental: 35/5/11.",
       "fuente": "Conquest Capped (Sibop, 5 dic) · Tiqqle (Mobalytics, 25 oct): 31/9/11 · Timesaver (5 dic): 32/11/8 · Metammo (21 nov): 32/8/11 · Rankedboost: 35/5/11",
-      "aviso": "Sin verificar en juego: Tiqqle solo probó hasta el 30 en la beta. Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
+      "aviso": "Sin verificar en juego: Tiqqle solo probó hasta el 30 en la beta. Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min.",
+      "equivale": "sha3"
     },
     {
       "spec": "Mejora",
@@ -384,7 +385,29 @@
       "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon 5/5, Flurry 5/5, Ancestral Knowledge 3/5",
       "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock. Conquest Capped la reserva para cuando el equipo te dé un 8 % de golpe; hasta entonces, 17/32/2 con Maelstrom Weapon 3/5 y Tidal Focus 2/5. Para mazmorras, 17/26/8 con Tidal Focus 5/5 y Mindfulness 3/3 (más maná, sin Rage of the Farseer). Rankedboost va por 8/33/10, con Totemic Focus 5/5 y Elemental Devastation 3/3.",
       "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (5 dic) · Metammo (21 nov): 17/34/0 · Rankedboost: 8/33/10",
-      "aviso": "Sin verificar en juego. Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
+      "aviso": "Sin verificar en juego. Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación.",
+      "arbol": {
+        "Concussion": 5,
+        "Elemental Devastation": 3,
+        "Reverberation": 3,
+        "Call of Flame": 3,
+        "Elemental Focus": 1,
+        "Trial by Fire": 2,
+        "Thundering Strikes": 5,
+        "Ancestral Knowledge": 3,
+        "Mental Dexterity": 3,
+        "Elemental Weapons": 3,
+        "Shamanistic Focus": 1,
+        "Flurry": 5,
+        "Stormstrike": 1,
+        "Improved Ghost Wolf": 2,
+        "Spirit Weapons": 1,
+        "Mental Quickness": 2,
+        "Improved Stormstrike": 2,
+        "Maelstrom Weapon": 5,
+        "Rage of the Farseer": 1
+      },
+      "arbol_de": "Timesaver (dic)"
     },
     {
       "spec": "Restauración",
@@ -392,7 +415,25 @@
       "puntos": "0 / 10 / 41",
       "clave": "Riptide, Thundering Strikes 5/5, Purification 5/5, Healing Way 3/3",
       "por_que": "Healing Wave y curas críticas más fuertes; Riptide y Restorative Totems para curar al grupo. Para mazmorras, 0/17/34: Improved Ghost Wolf 2/2 (Ghost Wolf instantáneo y en interiores) y Guardian Totems 2/2 a cambio de Restorative Totems y 2 puntos de Tidal Focus. Timesaver usa ese reparto también en banda.",
-      "fuente": "Rankedboost · Metammo (21 nov) · Conquest Capped (Sibop, 1 dic): las tres dan 0/10/41 · Timesaver (5 dic): 0/17/34"
+      "fuente": "Rankedboost · Metammo (21 nov) · Conquest Capped (Sibop, 1 dic): las tres dan 0/10/41 · Timesaver (5 dic): 0/17/34",
+      "arbol": {
+        "Thundering Strikes": 5,
+        "Ancestral Knowledge": 5,
+        "Improved Healing Wave": 5,
+        "Tidal Focus": 5,
+        "Mindfulness": 3,
+        "Ancestral Healing": 3,
+        "Healing Focus": 3,
+        "Water Shield": 1,
+        "Tidal Mastery": 5,
+        "Restorative Totems": 5,
+        "Mana Tide Totem": 1,
+        "Healing Way": 3,
+        "Nature's Swiftness": 1,
+        "Purification": 5,
+        "Riptide": 1
+      },
+      "arbol_de": "Timesaver (0/10/41)"
     }
   ],
   "pvp_bg": {
@@ -404,7 +445,30 @@
         "clave": "Lightning Mastery, Toughness 3/5, Earthbound, Elemental Warding",
         "por_que": "Más alcance, lanzamientos protegidos y raíces con Earthbind Totem.",
         "fuente": "Rankedboost",
-        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
+        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min.",
+        "arbol": {
+          "Toughness": 3,
+          "Shamanistic Focus": 1,
+          "Improved Ghost Wolf": 2,
+          "Thundering Strikes": 5,
+          "Guardian Totems": 2,
+          "Ancestral Knowledge": 5,
+          "Earth's Grasp": 2,
+          "Lightning Mastery": 1,
+          "Lightning Overload": 3,
+          "Call of Thunder": 1,
+          "Elemental Reach": 2,
+          "Earthbound": 1,
+          "Eye of the Storm": 3,
+          "Elemental Warding": 3,
+          "Elemental Fury": 4,
+          "Elemental Focus": 1,
+          "Call of Flame": 3,
+          "Elemental Alacrity": 3,
+          "Concussion": 5,
+          "Convection": 1
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       },
       {
         "nombre": "Mejora PvP (Skill Capped)",
@@ -412,7 +476,27 @@
         "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon, Improved Stormstrike, Reverberation, Elemental Focus, Tidal Focus",
         "por_que": "Rage of the Farseer funciona como un Bloodlust propio y 5 cargas de Maelstrom Weapon dan un Lightning Bolt instantáneo y gratis. Purga buffs pronto y guarda Grounding Totem para el hechizo que importa.",
         "fuente": "Skill Capped (19 nov)",
-        "aviso": "Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
+        "aviso": "Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación.",
+        "arbol": {
+          "Concussion": 5,
+          "Reverberation": 5,
+          "Elemental Focus": 1,
+          "Thundering Strikes": 5,
+          "Ancestral Knowledge": 4,
+          "Mental Dexterity": 3,
+          "Elemental Weapons": 3,
+          "Shamanistic Focus": 1,
+          "Flurry": 5,
+          "Stormstrike": 1,
+          "Improved Ghost Wolf": 2,
+          "Spirit Weapons": 1,
+          "Mental Quickness": 2,
+          "Improved Stormstrike": 2,
+          "Maelstrom Weapon": 5,
+          "Rage of the Farseer": 1,
+          "Tidal Focus": 5
+        },
+        "arbol_de": "Skill Capped (19 nov)"
       }
     ],
     "tiers": "Leprestore (beta 30): Elemental B en duelos y mundo, Elemental/Restauración A en premades."
@@ -426,7 +510,30 @@
         "clave": "La build Elemental PvP",
         "por_que": "Raíces de tótem y ráfaga de rayos.",
         "fuente": "Rankedboost · Leprestore",
-        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
+        "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min.",
+        "arbol": {
+          "Toughness": 3,
+          "Shamanistic Focus": 1,
+          "Improved Ghost Wolf": 2,
+          "Thundering Strikes": 5,
+          "Guardian Totems": 2,
+          "Ancestral Knowledge": 5,
+          "Earth's Grasp": 2,
+          "Lightning Mastery": 1,
+          "Lightning Overload": 3,
+          "Call of Thunder": 1,
+          "Elemental Reach": 2,
+          "Earthbound": 1,
+          "Eye of the Storm": 3,
+          "Elemental Warding": 3,
+          "Elemental Fury": 4,
+          "Elemental Focus": 1,
+          "Call of Flame": 3,
+          "Elemental Alacrity": 3,
+          "Concussion": 5,
+          "Convection": 1
+        },
+        "arbol_de": "Rankedboost (21 nov)"
       }
     ],
     "consejos": [
@@ -582,6 +689,20 @@
       "fecha": "2026-12-05",
       "url": "https://timesaver.gg/guides/wow-forever/shaman/restoration/talents",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Talent calculator: builds de leveo, banda, mazmorra y PvP con los 51 puntos",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/shaman",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -640,5 +761,663 @@
         "para": "Interrumpir aunque estés lanzando."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "elemental",
+      "nombre": "Elemental",
+      "resumen": "Rayos a distancia con Lightning Overload y Elemental Mastery.",
+      "stats": "Por punto: Celeridad y Golpe > Poder con hechizos > Crítico > Intelecto. La penetración de hechizos también vale mucho.",
+      "errores": [
+        "Dejar caer Flame Shock.",
+        "Elemental Mastery sin Flame Shock puesto.",
+        "No reponer los tótems."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "sha1",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Lightning Bolt de lejos, Flame Shock y Earth Shock.",
+              "Earthbind Totem y distancia."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "sha2",
+            "titulo": "Grupos",
+            "puntos": "32 / 11 / 8",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Eye of the Storm": 3,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "prioridad": [
+              "Flame Shock en hasta 3 enemigos."
+            ],
+            "area": [
+              "Magma Totem, Chain Lightning y Fire Nova."
+            ],
+            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "sha3",
+            "titulo": "Un objetivo",
+            "puntos": "32 / 11 / 8",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Eye of the Storm": 3,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "apertura": [
+              "Water Shield y los cuatro tótems antes de empezar."
+            ],
+            "prioridad": [
+              "Tótems siempre puestos.",
+              "Elemental Mastery con Flame Shock activo.",
+              "Chain Lightning en cuanto vuelva.",
+              "Flame Shock siempre puesto.",
+              "Lightning Bolt de relleno."
+            ],
+            "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          }
+        ],
+        "bg": [
+          {
+            "id": "sha4",
+            "titulo": "Campos de batalla",
+            "puntos": "32 / 11 / 8",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Eye of the Storm": 3,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "prioridad": [
+              "Purge antes de la ráfaga.",
+              "Elemental Mastery y Chain Lightning al grupo.",
+              "Grounding Totem para el hechizo que importa.",
+              "Earth Shock para cortar."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "sha5",
+            "titulo": "Mundo",
+            "puntos": "32 / 11 / 8",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Eye of the Storm": 3,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "apertura": [
+              "Lightning Bolt al máximo alcance y Flame Shock."
+            ],
+            "prioridad": [
+              "Earthbind Totem entre tú y el que viene.",
+              "Frost Shock y distancia.",
+              "Cúrate si alargan la pelea."
+            ],
+            "nota": "No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 31/20/0.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mejora",
+      "nombre": "Mejora",
+      "resumen": "Arma, Stormstrike y choques. El leveo del chamán.",
+      "stats": "Por punto: Golpe hasta el 8 % > Pericia > Crítico > Celeridad > Intelecto y Fuerza > Agilidad.",
+      "errores": [
+        "Dejar caer los tótems.",
+        "Lightning Bolt sin cargas de Maelstrom Weapon.",
+        "Gastar Earth Shock si hace falta para cortar."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "sha6",
+            "titulo": "Leveo",
+            "ruta": "pve",
+            "prioridad": [
+              "Lightning Bolt para abrir, Stormstrike y Earth Shock.",
+              "Lightning Shield puesto."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "sha7",
+            "titulo": "Grupos",
+            "puntos": "17 / 26 / 8",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 3,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 2,
+              "Stormstrike": 1,
+              "Improved Ghost Wolf": 2,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "prioridad": [
+              "Flame Shock y Stormstrike."
+            ],
+            "area": [
+              "Magma Totem, Chain Lightning y Fire Nova."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "sha8",
+            "titulo": "Un objetivo",
+            "puntos": "17 / 34 / 0",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 3,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Improved Ghost Wolf": 2,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1
+            },
+            "apertura": [
+              "Water Shield y tótems: Windfury, Strength of Earth, Mana Spring y Magma."
+            ],
+            "prioridad": [
+              "Tótems puestos.",
+              "Flame Shock.",
+              "Stormstrike.",
+              "Earth Shock.",
+              "Lightning Bolt con cargas de Maelstrom Weapon.",
+              "Fire Nova en los huecos."
+            ],
+            "nota": "Con menos de un 8 % de golpe, Conquest Capped usa 17/32/2.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "sha9",
+            "titulo": "Campos de batalla",
+            "puntos": "11 / 35 / 5",
+            "arbol": {
+              "Concussion": 5,
+              "Reverberation": 5,
+              "Elemental Focus": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 4,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Improved Ghost Wolf": 2,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1,
+              "Tidal Focus": 5
+            },
+            "prioridad": [
+              "Purge pronto.",
+              "Rage of the Farseer para la ráfaga.",
+              "5 cargas de Maelstrom Weapon: Lightning Bolt gratis e instantáneo.",
+              "Grounding Totem para el hechizo que importa."
+            ],
+            "fuente": "Skill Capped (19 nov) · Timesaver: mismo árbol"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "sha10",
+            "titulo": "Mundo",
+            "puntos": "17 / 26 / 8",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 3,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 2,
+              "Stormstrike": 1,
+              "Improved Ghost Wolf": 2,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "apertura": [
+              "Ghost Wolf para llegar, Flame Shock y Stormstrike."
+            ],
+            "prioridad": [
+              "Frost Shock para no soltarlo.",
+              "Stormstrike y Earth Shock.",
+              "Cúrate con Earthbind Totem de por medio."
+            ],
+            "fuente": "Árbol: Timesaver (dic), variante 17/26/8 · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "restauracion",
+      "nombre": "Restauración",
+      "resumen": "Riptide, Chain Heal y tótems. Sanador de banda.",
+      "stats": "Poder de sanación y maná/5.",
+      "errores": [
+        "Chain Heal con un solo herido.",
+        "Guardar Mana Tide Totem hasta quedarte seco.",
+        "Olvidar Riptide."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "sha11",
+            "titulo": "Leveo sanando mazmorras",
+            "puntos": "0 / 10 / 41",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Tidal Focus 1→5 · Mindfulness 1→3 · Improved Healing Wave 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Tidal Focus",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Mindfulness",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Improved Healing Wave",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Water Shield 1 · Improved Healing Wave 3→5 · Ancestral Healing 1 · Mana Tide Totem 1 · Tidal Mastery 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Water Shield",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Improved Healing Wave",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Ancestral Healing",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Mana Tide Totem",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Tidal Mastery",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Tidal Mastery 5 · Nature's Swiftness 1 · Healing Way 1→3 · Purification 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Tidal Mastery",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Nature's Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-34",
+                    "talento": "Healing Way",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Purification",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Riptide 1 · Thundering Strikes 1→5 · Ancestral Healing 2→3 · Restorative Totems 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Riptide",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Thundering Strikes",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-47",
+                    "talento": "Ancestral Healing",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Restorative Totems",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Restorative Totems 3→5 · Healing Focus 1→3 · Ancestral Knowledge 1→5",
+                "detalle": [
+                  {
+                    "niveles": "50-52",
+                    "talento": "Restorative Totems",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-55",
+                    "talento": "Healing Focus",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-60",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Healing Wave al tanque y Lesser Healing Wave en apuros."
+            ],
+            "nota": "Para subir solo, Mejora.",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "sha12",
+            "titulo": "Sanar mazmorras",
+            "puntos": "0 / 17 / 34",
+            "arbol": {
+              "Earth's Grasp": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Guardian Totems": 2,
+              "Shamanistic Focus": 1,
+              "Improved Ghost Wolf": 2,
+              "Improved Healing Wave": 5,
+              "Tidal Focus": 3,
+              "Mindfulness": 3,
+              "Ancestral Healing": 3,
+              "Healing Focus": 3,
+              "Water Shield": 1,
+              "Tidal Mastery": 5,
+              "Mana Tide Totem": 1,
+              "Healing Way": 3,
+              "Nature's Swiftness": 1,
+              "Purification": 5,
+              "Riptide": 1
+            },
+            "prioridad": [
+              "Riptide en el tanque.",
+              "Healing Wave para lo normal.",
+              "Nature's Swiftness + Healing Wave si se muere."
+            ],
+            "area": [
+              "Varios heridos: Chain Heal."
+            ],
+            "nota": "Trae Ghost Wolf instantáneo y en interiores.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "sha13",
+            "titulo": "Sanar en banda",
+            "puntos": "0 / 10 / 41",
+            "arbol": {
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Improved Healing Wave": 5,
+              "Tidal Focus": 5,
+              "Mindfulness": 3,
+              "Ancestral Healing": 3,
+              "Healing Focus": 3,
+              "Water Shield": 1,
+              "Tidal Mastery": 5,
+              "Restorative Totems": 5,
+              "Mana Tide Totem": 1,
+              "Healing Way": 3,
+              "Nature's Swiftness": 1,
+              "Purification": 5,
+              "Riptide": 1
+            },
+            "apertura": [
+              "Water Shield y tótems puestos."
+            ],
+            "prioridad": [
+              "Riptide en cuanto vuelva.",
+              "Chain Heal al grupo dañado.",
+              "Healing Wave al tanque.",
+              "Mana Tide Totem hacia la mitad del maná."
+            ],
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "Árbol: Timesaver (0/10/41) · Rankedboost, Metammo y Conquest Capped: mismo reparto · Juego: criterio de Codex"
+          }
+        ],
+        "bg": [
+          {
+            "id": "sha14",
+            "titulo": "Campos de batalla",
+            "puntos": "0 / 17 / 34",
+            "arbol": {
+              "Earth's Grasp": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Guardian Totems": 2,
+              "Shamanistic Focus": 1,
+              "Improved Ghost Wolf": 2,
+              "Improved Healing Wave": 5,
+              "Tidal Focus": 3,
+              "Mindfulness": 3,
+              "Ancestral Healing": 3,
+              "Healing Focus": 3,
+              "Water Shield": 1,
+              "Tidal Mastery": 5,
+              "Mana Tide Totem": 1,
+              "Healing Way": 3,
+              "Nature's Swiftness": 1,
+              "Purification": 5,
+              "Riptide": 1
+            },
+            "prioridad": [
+              "Riptide y Lesser Healing Wave.",
+              "Grounding Totem y Tremor Totem según el rival.",
+              "Purge y Earth Shock cuando haya calma.",
+              "Nature's Swiftness para salvar a alguien."
+            ],
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "sha15",
+            "titulo": "En pareja",
+            "puntos": "0 / 17 / 34",
+            "arbol": {
+              "Earth's Grasp": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Guardian Totems": 2,
+              "Shamanistic Focus": 1,
+              "Improved Ghost Wolf": 2,
+              "Improved Healing Wave": 5,
+              "Tidal Focus": 3,
+              "Mindfulness": 3,
+              "Ancestral Healing": 3,
+              "Healing Focus": 3,
+              "Water Shield": 1,
+              "Tidal Mastery": 5,
+              "Mana Tide Totem": 1,
+              "Healing Way": 3,
+              "Nature's Swiftness": 1,
+              "Purification": 5,
+              "Riptide": 1
+            },
+            "prioridad": [
+              "Earthbind Totem para proteger a tu compañero.",
+              "Frost Shock y Purge mientras él pega."
+            ],
+            "nota": "No hay build de mundo publicada: es la de BG.",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    }
+  ]
 }
