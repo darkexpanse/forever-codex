@@ -275,6 +275,12 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "5532220115211301--50532001001": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "5532223115221301--5053": {
     "fuente": "Timesaver (dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -657,6 +663,18 @@
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
    },
+   "001x5 201x5 002x5 010x3 011x2 030x1 012x2 022x1 013x2 041x1 031x3 031x2 040x1 051x2 061x1 051x3 210x1 210x4 223x1 211x3 212x2 233x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x2 111x3 122x1 121x2 123x2 120x2 132x1 130x2 130x1 133x1 141x1 143x2 133x1 120x1 150x3 150x2 162x1 202x5 210x2 210x3 002x5 012x2 101x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "102x5 110x2 111x3 122x1 123x2 120x2 132x1 130x3 133x1 141x1 143x2 133x1 120x1 150x5 162x1 202x5 210x4 210x1 002x5 012x2 121x2 101x1": {
     "fuente": "Maxroll (3 nov) vía Timesaver, árboles comprobados el 13 nov",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -665,6 +683,18 @@
    "102x5 110x2 111x3 122x1 123x2 120x2 132x1 130x3 133x1 141x1 143x2 133x1 120x1 150x5 162x1 202x5 210x4 210x1 112x2 212x3 113x2 121x2 101x1": {
     "fuente": "Maxroll (orden) vía Timesaver · cambio de 51-57 de Codex con los talentos de Rankedboost (Feral Leveling) y Warcraft Tavern (Feral «Solo»)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x2 112x2 111x1 122x1 121x2 123x2 120x2 132x1 130x2 130x1 133x1 141x1 143x2 133x1 120x1 150x3 150x2 162x1 202x5 210x2 210x3 111x2 212x3 113x2 101x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x2 112x2 113x1 122x1 202x5 210x4 210x1 223x1 211x3 212x3 233x1 232x1 232x1 240x1 241x3 002x5 010x3 011x2 012x2 022x1 013x2 030x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
    "202x5 210x5 223x1 211x3 212x1 233x1 212x2 232x2 240x1 241x3 002x5 010x1 010x2 011x2 012x2 022x1 013x2 030x1 102x5 110x2 112x2 113x1 122x1": {

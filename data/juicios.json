@@ -416,7 +416,7 @@
    "id": "eq-mundo",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "druida/equilibrio/raid": {
@@ -444,14 +444,14 @@
    "id": "feral-lv",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "druida/feral/leveo_pvp": {
    "id": "feral-lvp",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "druida/feral/mazmorras": {
@@ -1750,6 +1750,551 @@
     {
      "n": "Deflection",
      "por": "relleno: en la misma fila, Improved Tracking da un 5 % de daño contra humanoides."
+    }
+   ]
+  },
+  "druida/feral-lv-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La ruta de fuente con Savage Fury 37 niveles antes.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Más daño en los golpes principales desde el 21."
+    ],
+    "movimiento": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "paradas": [
+     "fuerte",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Savage Fury",
+     "por": "más daño de Claw, Rake y Shred: lo que usas contra cada enemigo."
+    }
+   ]
+  },
+  "druida/feral-lvp-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El mismo árbol con el control y el daño adelantados.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Feral Charge a 20 y aturdimientos más largos desde el 18."
+    ],
+    "huida": [
+     "fuerte",
+     "Velocidad de felino a 16."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Savage Fury a 21-22."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Brutal Impact",
+     "por": "más duración de Bash y Pounce: gana la pelea que empieza mal."
+    }
+   ]
+  },
+  "druida/eq-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: Nature's Focus pasa del 45 al 15.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Con Nature's Focus puedes lanzar Entangling Roots o curarte mientras te pegan. Swiftmend sigue al final."
+    ],
+    "control": [
+     "correcta",
+     "Entangling Roots desde el principio, ahora sin que te la retrasen los golpes."
+    ],
+    "ritmo": [
+     "correcta",
+     "Moonkin Form se retrasa del 40 al 45."
+    ],
+    "pronto": [
+     "fuerte",
+     "Lo que te deja lanzar bajo presión está a nivel 19."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Focus",
+     "por": "que los golpes no te retrasen los hechizos: contra un cuerpo a cuerpo es la diferencia entre enraizarlo o no."
+    },
+    {
+     "n": "Dreamstate",
+     "por": "solo hace algo si lanzas Innervate a otro: subiendo solo no cuenta, por eso va de los últimos de Equilibrio."
+    }
+   ],
+   "orden": "A 20: Starlight Wrath y Nature's Focus. A 30: Genesis y Moonglow. A 40: Insect Swarm y Nature's Grace. Moonkin Form a 45."
+  },
+  "druida/resto-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: los 11 puntos de Feral van primero, no del 50 al 60.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Velocidad de felino a 15-16 y Feral Charge a 20; Swiftmend a 38 y Nature's Swiftness a 41."
+    ],
+    "control": [
+     "correcta",
+     "Feral Charge (inmoviliza y corta) y Bash más largo desde el 18."
+    ],
+    "ritmo": [
+     "correcta",
+     "Subes en felino con Furor en vez de matar con hechizos sin talentos."
+    ],
+    "pronto": [
+     "fuerte",
+     "A nivel 20 tienes todo lo de Feral que lleva la build."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Feral Swiftness",
+     "por": "30 % más rápido en felino: viajar, alcanzar y escapar."
+    },
+    {
+     "n": "Feral Charge",
+     "por": "antes llegaba al 60; ahora al 20."
+    },
+    {
+     "n": "Swiftmend",
+     "por": "se retrasa del 25 al 38: es el precio."
+    }
+   ],
+   "orden": "A 20: la parte de Feral entera. A 30: Heart of the Wild y Naturalist. A 40: Swiftmend. Del 45 al 60, Equilibrio. El orden anterior lo ponía una regla fija y dejaba Feral para el final."
+  },
+  "druida/eq-mundo-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La de Skill Capped sin los 5 puntos que solo valen en pareja.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Entangling Roots a dos objetivos y Starfire con posibilidad de aturdir."
+    ],
+    "remate": [
+     "fuerte",
+     "Vengeance y Eclipse."
+    ],
+    "solo": [
+     "correcta",
+     "Swiftmend y Nature's Focus, como la original."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Starfire",
+     "por": "un aturdimiento de 3 s que sale solo mientras haces daño."
+    },
+    {
+     "n": "Eclipse",
+     "por": "más crítico en Wrath y Starfire más rápido."
+    }
+   ]
+  },
+  "druida/feral-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Muy buena ruta, con un talento de daño colocado demasiado tarde.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Furor y la velocidad de felino desde el 16, pero Savage Fury (más daño de Claw, Rake y Shred) no llega hasta el 58."
+    ],
+    "paradas": [
+     "fuerte",
+     "Energía en lugar de maná: el felino casi no para, y Shifting Power a 40 convierte maná en energía."
+    ],
+    "movimiento": [
+     "fuerte",
+     "Feral Swiftness a 15-16: 30 % más rápido en felino."
+    ],
+    "seguridad": [
+     "correcta",
+     "Forma de oso y curas propias; Feral Charge a 20."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Savage Fury",
+     "por": "sube el daño de tus tres golpes principales y solo pide 10 puntos en Feral: puede estar a nivel 21."
+    },
+    {
+     "n": "Feral Instinct",
+     "por": "3 puntos a 17-19 que dan daño a Swipe y sigilo: para subir es de lo que menos aporta, pero hace falta algo para abrir la tercera fila."
+    },
+    {
+     "n": "Rend and Tear",
+     "por": "más daño a objetivos que sangran: el salto de los 30."
+    }
+   ],
+   "orden": "A 20: Furor, velocidad y Feral Charge. A 30: Predatory Strikes. A 40: Rend and Tear y Shifting Power. Mira la alternativa de IA: mismo árbol final, con Savage Fury a 21-22."
+  },
+  "druida/feral-lvp": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma ruta del leveo PvE con el final cambiado: las herramientas de PvP que añade llegan pasados los 50.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Velocidad de felino a 16, cambios de forma para soltar raíces y curas propias."
+    ],
+    "control": [
+     "correcta",
+     "Feral Charge a 20 (inmoviliza y corta el hechizo). Brutal Impact, que alarga Bash y Pounce, espera al 51-52."
+    ],
+    "ritmo": [
+     "correcta",
+     "Como la de PvE: Savage Fury llega al 58."
+    ],
+    "pronto": [
+     "correcta",
+     "Feral Charge y velocidad pronto; el aturdimiento largo, tarde."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Brutal Impact",
+     "por": "más duración de Bash y Pounce y Bash más a menudo: es de la segunda fila y puede estar a nivel 17."
+    },
+    {
+     "n": "Feral Charge",
+     "por": "a 20: inmoviliza e interrumpe 4 s desde oso."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: mismo árbol final, con Brutal Impact a 17-18 y Savage Fury a 21-22."
+  },
+  "druida/feral-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Feral de pelea con todo el daño y lo justo de utilidad.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Feral Charge y Bash y Pounce alargados con Brutal Impact."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Cambios de forma baratos (Natural Shapeshifter), sin Swiftmend ni Nature's Swiftness."
+    ],
+    "remate": [
+     "fuerte",
+     "Rend and Tear 5/5 y Natural Instinct: el daño de felino entero."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Feral Swiftness y Furor para cambiar de forma sin quedarte seco."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Rend and Tear",
+     "por": "más daño a todo lo que sangra: lo que te distingue del portador de bandera."
+    },
+    {
+     "n": "Nature's Reach",
+     "por": "aquí se coge por el golpe, no por el alcance."
+    }
+   ]
+  },
+  "druida/feral-fc": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Para llevar la bandera: aguanta y se cura, no mata.",
+   "notas": {
+    "supervivencia": [
+     "fuerte",
+     "Thick Hide 3/3, Natural Reaction 5/5, Swiftmend y Nature's Swiftness."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Feral Swiftness y cambios de forma baratos para soltar frenos."
+    ],
+    "remate": [
+     "floja",
+     "Sin Rend and Tear ni Shredding Attacks."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "una cura grande instantánea cuando te eligen."
+    },
+    {
+     "n": "Thick Hide",
+     "por": "más armadura en oso: lo que te mantiene vivo con la bandera."
+    }
+   ]
+  },
+  "druida/feral-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Build de duelo: daño feral completo y una cura instantánea para remontar.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Desde sigilo, con Pounce alargado por Brutal Impact."
+    ],
+    "huida": [
+     "fuerte",
+     "Velocidad de felino, cambiar de forma para soltar raíces y Swiftmend."
+    ],
+    "control": [
+     "correcta",
+     "Feral Charge, Bash y Pounce."
+    ],
+    "solo": [
+     "fuerte",
+     "Te curas tú: Swiftmend y Nature's Focus para que no te corten las curas."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Swiftmend",
+     "por": "cura instantánea sobre tu Rejuvenation o Regrowth: la razón de los 16 puntos en Restauración."
+    },
+    {
+     "n": "Nature's Focus",
+     "por": "que los golpes no te retrasen las curas ni Entangling Roots."
+    }
+   ]
+  },
+  "druida/eq-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden razonable para un lanzador: primero lanzar más rápido y más barato.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Starlight Wrath a 14; Vengeance y Moonkin Form no llegan hasta 35-40."
+    ],
+    "paradas": [
+     "correcta",
+     "Moonglow a 20-22 abarata los hechizos; aun así bebes más que un feral."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Improved Entangling Roots a 32-34: las raíces aguantan tu propio daño."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Starlight Wrath",
+     "por": "Wrath y Starfire más rápidos y Wrath a mitad de maná: se nota desde el primer punto."
+    },
+    {
+     "n": "Improved Entangling Roots",
+     "por": "enraizar y pegar sin romper la raíz: tu forma de no recibir golpes."
+    }
+   ],
+   "orden": "A 20: lanzas más rápido. A 30: Insect Swarm y maná. A 40: Vengeance y Moonkin Form. Feral sube más cómodo; si quieres Equilibrio, este orden vale."
+  },
+  "druida/eq-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Lechúcico de daño con una cura de emergencia.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Entangling Roots y la posibilidad de aturdir con Improved Starfire."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Armadura de Moonkin Form, Nature's Focus 5/5 y Swiftmend."
+    ],
+    "remate": [
+     "fuerte",
+     "Vengeance 5/5 y Eclipse."
+    ],
+    "equipo": [
+     "fuerte",
+     "El aura de crítico de Moonkin Form para tu grupo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Starfire",
+     "por": "Starfire puede aturdir 3 s."
+    },
+    {
+     "n": "Swiftmend",
+     "por": "la cura instantánea que te da tiempo a salir."
+    }
+   ]
+  },
+  "druida/eq-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Buena build de Skill Capped, pero lleva 5 puntos que jugando solo no hacen nada.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Alcance ampliado con Nature's Reach."
+    ],
+    "huida": [
+     "correcta",
+     "Swiftmend y Nature's Focus."
+    ],
+    "control": [
+     "correcta",
+     "Entangling Roots a un objetivo más con Overgrowth."
+    ],
+    "solo": [
+     "floja",
+     "Dreamstate 5/5 solo actúa cuando lanzas Innervate a otra persona."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Dreamstate",
+     "por": "«cuando lanzas Innervate a otro, tú también lo recibes»: en duelo o cazando solo son 5 puntos sin efecto. En pareja sí rinden."
+    }
+   ],
+   "orden": "Si juegas solo, mira la alternativa de IA: esos 5 puntos van a Improved Starfire y Eclipse."
+  },
+  "druida/resto-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Es una ruta para subir sanando mazmorras, y para eso está bien ordenada.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Swiftmend a 25, Nature's Swiftness a 33 y Wild Growth a 40."
+    ],
+    "ritmo": [
+     "floja",
+     "Sin talentos de daño: matando solo es la más lenta del druida."
+    ],
+    "paradas": [
+     "correcta",
+     "Reflection a 34-36."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Swiftmend",
+     "por": "tu primera cura instantánea, a nivel 25."
+    },
+    {
+     "n": "Naturalist",
+     "por": "Healing Touch más rápido, y también algo más de daño."
+    }
+   ],
+   "orden": "A 20: Heart of the Wild y Naturalist. A 30: Swiftmend. A 40: Wild Growth. Si vas a subir con misiones, usa la ruta de Feral."
+  },
+  "druida/resto-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sanador de grupo con alcance y curas instantáneas.",
+   "notas": {
+    "equipo": [
+     "fuerte",
+     "Curas periódicas, Swiftmend, Nature's Swiftness e Improved Regrowth."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Nature's Focus 5/5 y cambios de forma baratos para soltar frenos."
+    ],
+    "control": [
+     "floja",
+     "No disipas magia y solo aportas Entangling Roots."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "la cura grande instantánea que salva a tu compañero o a ti."
+    },
+    {
+     "n": "Nature's Reach",
+     "por": "más alcance para Insect Swarm y Entangling Roots sin acercarte."
+    }
+   ]
+  },
+  "druida/resto-fc": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de portador que Feral: aguantar y correr.",
+   "notas": {
+    "supervivencia": [
+     "fuerte",
+     "Thick Hide, Natural Reaction, Swiftmend y Nature's Swiftness."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Feral Swiftness y cambios de forma baratos."
+    ],
+    "equipo": [
+     "floja",
+     "Con la bandera no sanas al grupo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Natural Reaction",
+     "por": "más esquiva con la bandera encima."
+    }
+   ]
+  },
+  "druida/resto-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Un poco de cada árbol: difícil de matar y de alcanzar.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Velocidad de felino, Feral Charge, Swiftmend y Nature's Swiftness."
+    ],
+    "control": [
+     "correcta",
+     "Feral Charge, Bash alargado y Entangling Roots con más alcance."
+    ],
+    "solo": [
+     "fuerte",
+     "Curas instantáneas y Reflection para no quedarte sin maná."
+    ],
+    "remate": [
+     "floja",
+     "Poco daño: ganas por desgaste."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "convierte una Healing Touch en instantánea."
+    },
+    {
+     "n": "Brutal Impact",
+     "por": "Bash más largo y más a menudo."
     }
    ]
   }
