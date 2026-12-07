@@ -127,7 +127,7 @@ function pintarCalc(){
   </div>
   <div class="cacc"><button class="stab" id="cquitar" onclick="calc.quitar=!calc.quitar;refrescar()">Quitar puntos</button>
     <button class="stab" onclick="vaciar()">Empezar de cero</button><button class="stab" onclick="copiarEnlace()">Copiar enlace</button>
-    <span class="small">${tactil?"Toca un talento para poner un punto.":"Clic pone un punto, clic derecho lo quita."} Si tocas una ruta, sigues tú desde el nivel que estés viendo.</span></div>
+    <span class="small">${tactil?"Toca un talento para poner un punto.":"Clic pone un punto, clic derecho lo quita. Pasa el ratón para ver qué hace (rango 1)."} Si tocas una ruta, sigues tú desde el nivel que estés viendo.</span></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${[0,1].map(k=>`<marker id="fl${k}" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="${k?"#f0d48c":"#5b5145"}"/></marker>`).join("")}</defs></svg>
   <div class="arboles" id="carb">${esqueleto()}</div>
   <h3>Orden punto a punto</h3><div id="clista"></div>
@@ -137,8 +137,8 @@ function esqueleto(){ // se crea una vez; refrescar() solo cambia clases y núme
   const T=talentosDe(calc.clase);
   return state.arboles.clases[calc.clase].map((a,k)=>`<section class="arbol"><header><b>${esc(a.nombre)}</b><span id="cpt${k}"></span></header>
     <div class="malla" style="width:${ANCHO}px;height:${ALTO}px"><svg id="cfl${k}" width="${ANCHO}" height="${ALTO}" aria-hidden="true"></svg>
-    ${T.map((t,i)=>t.a!==k?"":`<button class="tal" id="tal${i}" style="left:${t.c*PASO}px;top:${t.f*PASO}px" onclick="tocar(${i})" oncontextmenu="tocar(${i},true);return false"
-      ${tactil?"":`data-wowhead="spell=${t.id}&domain=es.forever&dataEnv=16"`}><i>${esc(t.n.split(/[ -]/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join("").slice(0,3))}</i>${t.ico?`<img src="https://wow.zamimg.com/images/wow/icons/large/${esc(t.ico)}.jpg" alt="" draggable="false" onerror="this.remove()">`:""}<span class="rg"></span></button>`).join("")}
+    ${T.map((t,i)=>t.a!==k?"":`<a class="tal" role="button" id="tal${i}" href="https://www.wowhead.com/forever/es/spell=${t.id}" draggable="false" style="left:${t.c*PASO}px;top:${t.f*PASO}px" onclick="tocar(${i});return false" oncontextmenu="tocar(${i},true);return false"
+      ${tactil?"":`data-wowhead="spell=${t.id}&domain=es.forever&dataEnv=16"`}><i>${esc(t.n.split(/[ -]/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join("").slice(0,3))}</i>${t.ico?`<img src="https://wow.zamimg.com/images/wow/icons/large/${esc(t.ico)}.jpg" alt="" draggable="false" onerror="this.remove()">`:""}<span class="rg"></span></a>`).join("")}
     </div></section>`).join("");
 }
 function refrescar(){
