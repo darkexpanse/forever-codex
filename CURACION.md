@@ -53,3 +53,10 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - **Mascotas:** confirma los tiempos de aparición y las velocidades de ataque que vengan de la beta.
 - **Consumibles:** comprueba si los cachivaches de ingeniería funcionan en el mundo de Forever.
 - **Raciales:** aplica cualquier ajuste nuevo de Blizzard.
+
+## Calculadora y comprobador (obligatorio antes de cada push)
+
+- **Antes de cada commit que toque `data/`**, ejecuta `python3 tools/comprobar.py`. Si no sale «Todo correcto», arréglalo o deja la build como estaba: no se publica una ruta que el juego no permite.
+- `data/arboles.json` son los árboles de talentos que pinta la calculadora (`calc.js`). No lo edites a mano. En cada revisión completa, y siempre que un parche mueva, añada o quite talentos, regenéralo con `tools/actualizar_arboles.py` (las instrucciones están al principio del archivo) y vuelve a pasar el comprobador.
+- Los nombres de talento de `detalle` y `arbol` tienen que coincidir con los de `arboles.json`.
+- **Builds de 60 completas:** cuando una fuente publique los 51 puntos, añade a la tarjeta `"arbol": {"Talento": rango, …}` con el reparto entero. Así sale en la calculadora. Si la fuente no da los 51, no rellenes los que faltan: deja la tarjeta sin `arbol`. Completar las que faltan es prioridad en cada revisión.

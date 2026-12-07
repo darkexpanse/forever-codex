@@ -208,7 +208,7 @@
       "titulo": "Bestias + trampas — PvP de mundo (Icy Veins)",
       "puntos_final": "31 / 3 / 17",
       "idea": "Icy Veins tiene una build de Bestias pensada justo para «PvP / mundo / leveo»: el árbol de Bestias entero (Bestial Wrath), Hawk Eye 3 (+6 m de alcance) y 17 en Supervivencia para las trampas: Clever Traps, Survival Tactics, Entrapment (cada trampa enraíza a todos 5 s) y Deterrence. Hasta 43 sigues el mismo orden de Maxroll que el leveo PvE.",
-      "fuente": "Icy Veins (BM PvP / World / Leveling, 31 oct) · Maxroll (orden 10-43) vía Timesaver · Rankedboost (Survival PvP, relleno ✱)",
+      "fuente": "Icy Veins (BM PvP / World / Leveling, 31 oct) · Maxroll (orden 10-43) vía Timesaver · relleno ✱ de Codex (Deflection también está en la Survival PvP de Rankedboost)",
       "tramos": [
         {
           "niveles": "10-19",
@@ -320,7 +320,7 @@
         },
         {
           "niveles": "40-49",
-          "talentos": "Bestial Wrath 1 · Hawk Eye 1→3 · Surefooted 1→3 · Survival Tactics 1→2 · Clever Traps 1",
+          "talentos": "Bestial Wrath 1 · Hawk Eye 1→3 · Deflection 1→5 · Entrapment 1",
           "detalle": [
             {
               "niveles": "40",
@@ -335,64 +335,58 @@
               "codex": false
             },
             {
-              "niveles": "44-46",
-              "talento": "Surefooted",
-              "rango": "1→3",
+              "niveles": "44-48",
+              "talento": "Deflection",
+              "rango": "1→5",
               "codex": true
             },
             {
-              "niveles": "47-48",
-              "talento": "Survival Tactics",
+              "niveles": "49",
+              "talento": "Entrapment",
+              "rango": "1",
+              "codex": false
+            }
+          ],
+          "por_que": "",
+          "nota": "Desde 44 vas a Supervivencia. Corregido el 7 dic: el orden anterior no se podía poner en el juego, porque la primera fila de Supervivencia necesita 5 puntos. Icy Veins nombra los talentos clave pero no el relleno: los ✱ (Deflection y Surefooted) los pone Codex. Si prefieres daño contra lo que rastreas, cambia Deflection por Improved Tracking."
+        },
+        {
+          "niveles": "50-60",
+          "talentos": "Entrapment 2→5 · Clever Traps 1→2 · Deterrence 1 · Surefooted 1→2 · Survival Tactics 1→2",
+          "detalle": [
+            {
+              "niveles": "50-53",
+              "talento": "Entrapment",
+              "rango": "2→5",
+              "codex": false
+            },
+            {
+              "niveles": "54-55",
+              "talento": "Clever Traps",
               "rango": "1→2",
               "codex": false
             },
             {
-              "niveles": "49",
-              "talento": "Clever Traps",
-              "rango": "1",
-              "codex": false
-            }
-          ],
-          "por_que": "",
-          "nota": "Desde 44 vas a Supervivencia. Icy Veins nombra los talentos clave pero no el relleno: los ✱ (Surefooted, Improved Wing Clip, Resourcefulness) son de la build Survival PvP de Rankedboost. Comprueba en el juego que cada fila se abre."
-        },
-        {
-          "niveles": "50-60",
-          "talentos": "Clever Traps 2 · Improved Wing Clip 1→3 · Entrapment 1→5 · Resourcefulness 1 · Deterrence 1",
-          "detalle": [
-            {
-              "niveles": "50",
-              "talento": "Clever Traps",
-              "rango": "2",
-              "codex": false
-            },
-            {
-              "niveles": "51-53",
-              "talento": "Improved Wing Clip",
-              "rango": "1→3",
-              "codex": true
-            },
-            {
-              "niveles": "54-58",
-              "talento": "Entrapment",
-              "rango": "1→5",
-              "codex": false
-            },
-            {
-              "niveles": "59",
-              "talento": "Resourcefulness",
-              "rango": "1",
-              "codex": true
-            },
-            {
-              "niveles": "60",
+              "niveles": "56",
               "talento": "Deterrence",
               "rango": "1",
               "codex": false
+            },
+            {
+              "niveles": "57-58",
+              "talento": "Surefooted",
+              "rango": "1→2",
+              "codex": true
+            },
+            {
+              "niveles": "59-60",
+              "talento": "Survival Tactics",
+              "rango": "1→2",
+              "codex": false
             }
           ],
           "por_que": "",
-          "nota": "Sin verificar en juego."
+          "nota": "Comprobado contra los árboles del juego (wowsims, 7 dic). Sin probar en juego."
         }
       ]
     }
@@ -468,7 +462,28 @@
         "clave": "Hawk Eye 3/3, Lethal Attacks 5/5, Careful Aim 5/5, Rapid Killing 2/2, Lone Wolf, Trueshot Aura, Mortal Shots 4/5, Rapid Recuperation 2/2, Barrage 3/3, Scatter Shot · Improved Tracking 5/5, Entrapment 5/5, Survivalist 3/5, Clever Traps 2/2, Surefooted 3/3, Deterrence, Survival Tactics 1/2, Resourcefulness 2/2, Survivalist's Discipline 2/2",
         "por_que": "Alternativa en la línea del híbrido que pedía Kargoz: alcance y ráfaga con trampas que enraízan. La llevan 7 de los 100 mejores Puntería en BG (64 % de victorias de mediana); la variante 0/26/25 con Strider Kick, 10 (54 %). La Puntería pura 5/41/5 la llevan 28 (50 %).",
         "fuente": "Timesaver (5 dic)",
-        "aviso": "Muestra pequeña: las cifras no aíslan lo que aporta la build, y parte de esas partidas son anteriores al nerf del 4 dic."
+        "aviso": "Muestra pequeña: las cifras no aíslan lo que aporta la build, y parte de esas partidas son anteriores al nerf del 4 dic.",
+        "arbol": {
+          "Hawk Eye": 3,
+          "Lethal Attacks": 5,
+          "Careful Aim": 5,
+          "Rapid Killing": 2,
+          "Lone Wolf": 1,
+          "Trueshot Aura": 1,
+          "Mortal Shots": 4,
+          "Rapid Recuperation": 2,
+          "Barrage": 3,
+          "Scatter Shot": 1,
+          "Improved Tracking": 5,
+          "Entrapment": 5,
+          "Survivalist": 3,
+          "Clever Traps": 2,
+          "Surefooted": 3,
+          "Deterrence": 1,
+          "Survival Tactics": 1,
+          "Resourcefulness": 2,
+          "Survivalist's Discipline": 2
+        }
       }
     ],
     "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras). Ojo: el tier es anterior al nerf del 4 dic, que va justo contra la ráfaga en PvP. Después del nerf no hay acuerdo: Conquest Capped (5 dic, BG en solitario a 60) deja Puntería en S y Bestias y Supervivencia en A; Timesaver (5 dic) baja Bestias a A y Puntería a B, con Supervivencia en A."

@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Comprueba que las builds de la guía se pueden poner de verdad en el juego.
+
+Reglas: un punto por nivel desde el 10 (51 a nivel 60), 5 puntos por fila en las filas de
+arriba del mismo árbol, requisito al máximo y ningún talento por encima de su rango máximo.
+Revisa las rutas de leveo (en orden) y las builds que llevan `arbol` (reparto completo).
+Sale con código 1 si hay errores: no publiques hasta que salga «Todo correcto».
+"""
+import json, pathlib, re, sys
+
+DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
+leer = lambda n: json.loads((DATA / f"{n}.json").read_text(encoding="utf-8"))
+norm = lambda s: re.sub(r"[^a-z]", "", s.lower())
+nums = lambda s: [int(x) for x in re.findall(r"\d+", str(s))]
+
+
+class Build:
+    def __init__(self, arboles):
+        self.t = {norm(t["n"]): (i, t) for i, a in enumerate(arboles) for t in a["talentos"]}
+        self.pos = {(i, t["f"], t["c"]): k for k, (i, t) in self.t.items()}
+        self.r = dict.fromkeys(self.t, 0)
+
+    def total(self):
+        return sum(self.r.values())
+
+    def reparto(self):
+        return [sum(v for k, v in self.r.items() if self.t[k][0] == i) for i in range(3)]
+
+    def pega(self, k):
+        """Motivo por el que no se puede poner un punto en k, o None."""
+        i, t = self.t[k]
+        if self.r[k] >= t["max"]:
+            return f"pasa del máximo ({t['max']})"
+        arriba = sum(v for q, v in self.r.items() if self.t[q][0] == i and self.t[q][1]["f"] < t["f"])
+        if arriba < 5 * t["f"]:
+            return f"la fila {t['f'] + 1} pide {5 * t['f']} puntos encima y hay {arriba}"
+        if "pre" in t:
+            q = self.pos[(i, *t["pre"])]
+            if self.r[q] < self.t[q][1]["max"]:
+                return f"falta completar {self.t[q][1]['n']}"
+
+
+def ruta(arboles, L):
+    b, err = Build(arboles), []
+    for tramo in L["tramos"]:
+        for d in tramo.get("detalle", []):
+            k = norm(d["talento"])
+            if k not in b.t:
+                err.append(f"{d['talento']}: no existe en el árbol"); continue
+            ns, meta = nums(d["niveles"]), nums(d["rango"])[-1]
+            ini, n = 10 + b.total(), meta - b.r[k]
+            if n < 1 or ns[0] != ini or ns[-1] != ini + n - 1:
+                err.append(f"{d['talento']} ({d['niveles']}, {d['rango']}): los niveles no cuadran, tocaría empezar en {ini}")
+            for _ in range(n):
+                if p := b.pega(k):
+                    err.append(f"nivel {10 + b.total()}, {d['talento']}: {p}")
+                b.r[k] += 1
+    if b.total() != 51:
+        err.append(f"suma {b.total()} puntos, no 51")
+    if b.reparto() != nums(L["puntos_final"]):
+        err.append(f"el reparto real es {b.reparto()} y puntos_final dice {L['puntos_final']}")
+    return err
+
+
+def completa(arboles, x):
+    b, err = Build(arboles), []
+    falta = {}
+    for n, r in x["arbol"].items():
+        if norm(n) in b.t: falta[norm(n)] = r
+        else: err.append(f"{n}: no existe en el árbol")
+    while any(falta.values()):
+        k = next((k for k, v in falta.items() if v and not b.pega(k)), None)
+        if not k:
+            err += [f"{b.t[k][1]['n']}: {b.pega(k)}" for k, v in falta.items() if v]; break
+        b.r[k] += 1; falta[k] -= 1
+    if not err and (b.total() != 51 or b.reparto() != nums(x["puntos"])[:3]):
+        err.append(f"el reparto real es {b.reparto()} ({b.total()} puntos) y la tarjeta dice {x['puntos']}")
+    return err
+
+
+def main():
+    A, mal, n = leer("arboles")["clases"], 0, 0
+    for cid in leer("meta")["clases"]:
+        c = leer(cid)
+        casos = [(f"leveo {m}", ruta(A[cid], L)) for m, L in c["leveo"].items()]
+        for sec, bs in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])):
+            casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
+        for nombre, err in casos:
+            n += 1
+            if err:
+                mal += 1
+                print(f"✗ {cid} · {nombre}"); [print(f"    {e}") for e in err]
+    print(f"{mal} de {n} builds con errores" if mal else f"Todo correcto: {n} builds comprobadas")
+    return 1 if mal else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -425,14 +425,53 @@
         "puntos": "4 / 15 / 32",
         "clave": "Deflection 4/5 · Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5 · Shield Specialization 5/5, Anticipation 5/5, Improved Revenge 3/3, Last Stand, Master of Defense 2/2, Defiance 3/3, Vanguard, Improved Shield Wall 2/2, Concussion Blow, Focused Rage 3/3, Bastion 5/5, Shield Slam",
         "por_que": "Para aguantar nodos: el mismo reparto que en PvE. Es el más usado a 60: 30 % de los 70 mejores Protección en BG (53 % de victorias de mediana). Piercing Howl es el cambio más habitual.",
-        "fuente": "Timesaver (5 dic, datos de jugadores de 60)"
+        "fuente": "Timesaver (5 dic, datos de jugadores de 60)",
+        "arbol": {
+          "Deflection": 4,
+          "Cruelty": 5,
+          "Unbridled Wrath": 5,
+          "Enrage": 5,
+          "Shield Specialization": 5,
+          "Anticipation": 5,
+          "Improved Revenge": 3,
+          "Last Stand": 1,
+          "Master of Defense": 2,
+          "Defiance": 3,
+          "Vanguard": 1,
+          "Improved Shield Wall": 2,
+          "Concussion Blow": 1,
+          "Focused Rage": 3,
+          "Bastion": 5,
+          "Shield Slam": 1
+        }
       },
       {
         "nombre": "Furia PvP (Timesaver)",
         "puntos": "17 / 34 / 0",
         "clave": "Improved Heroic Strike 3/3, Improved Rend 3/3, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management, Deep Wounds 3/3, Impale 2/2 · Cruelty 5/5, Unbridled Wrath 5/5, Furious Precision 3/3, Enrage 4/5, Dual Wield Specialization 5/5, Reckless Swings, Improved Execute 2/2, Improved Berserker Rage 2/2, Death Wish, Improved Whirlwind 2/2, Flurry 3/3, Bloodthirst",
         "por_que": "La lleva el 52 % de los 100 mejores Furia en BG (52 % de victorias de mediana). Buena en peleas de grupo con sanador; sin Mortal Strike ni escape, floja sola.",
-        "fuente": "Timesaver (5 dic, datos de jugadores de 60)"
+        "fuente": "Timesaver (5 dic, datos de jugadores de 60)",
+        "arbol": {
+          "Improved Heroic Strike": 3,
+          "Improved Rend": 3,
+          "Improved Tactical Mastery": 3,
+          "Improved Overpower": 2,
+          "Anger Management": 1,
+          "Deep Wounds": 3,
+          "Impale": 2,
+          "Cruelty": 5,
+          "Unbridled Wrath": 5,
+          "Furious Precision": 3,
+          "Enrage": 4,
+          "Dual Wield Specialization": 5,
+          "Reckless Swings": 1,
+          "Improved Execute": 2,
+          "Improved Berserker Rage": 2,
+          "Death Wish": 1,
+          "Improved Whirlwind": 2,
+          "Flurry": 3,
+          "Bloodthirst": 1
+        }
       }
     ],
     "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento. A 60, las fuentes no coinciden con el orden de Kargoz: Conquest Capped (5 dic, BG en solitario) pone Protección B, Furia C y Armas D, aunque Armas es muy peligrosa con uno o dos sanadores detrás; Timesaver (5 dic) da Armas B y Furia C."
