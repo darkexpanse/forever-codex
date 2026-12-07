@@ -416,6 +416,12 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "-05322132313001531-50233000201": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "-55302102513521531-52": {
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
@@ -822,6 +828,12 @@
    "202x5 211x3 212x2 222x1 223x2 212x1 210x1 233x3 231x1 210x1 242x3 241x1 201x1 252x5 261x1 002x5 011x2 012x2 012x3 101x5 110x3": {
     "fuente": "Maxroll (4 nov) vía Timesaver",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 211x3 212x2 223x2 212x1 001x5 010x2 010x1 011x2 020x1 013x1 021x5 032x1 030x2 041x1 031x2 042x2 052x2 052x3 061x1 101x5 113x2": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    }
   },

@@ -787,7 +787,7 @@
    "id": "pal9",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "paladin/proteccion/leveo": {
@@ -815,7 +815,7 @@
    "id": "pal10",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "paladin/proteccion/raid": {
@@ -1314,6 +1314,8 @@
   "paladin/pal14": {
    "criterios": 1,
    "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La que lleva más de la mitad de los mejores.",
    "notas": {
     "control": [
      "correcta",
@@ -1342,6 +1344,8 @@
   "paladin/pal15": {
    "criterios": 1,
    "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ráfaga a distancia con Holy Shock a cambio de Unsealed Wrath.",
    "notas": {
     "control": [
      "correcta",
@@ -1349,7 +1353,7 @@
     ],
     "remate": [
      "fuerte",
-     "Holy Shock con Divine Favor: ráfaga instantánea y a distancia, a cambio de Unsealed Wrath."
+     "Holy Shock con Divine Favor: ráfaga instantánea y a distancia."
     ],
     "equipo": [
      "correcta",
@@ -4547,6 +4551,436 @@
      "por": "Conflagrate frena al objetivo."
     }
    ]
+  },
+  "paladin/pal5-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: los 13 puntos de Reprensión van primero.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Pursuit of Justice a 20-21 en lugar de a 53-54. El resto es lo que trae la clase."
+    ],
+    "control": [
+     "floja",
+     "Solo Hammer of Justice de base."
+    ],
+    "ritmo": [
+     "correcta",
+     "Conviction y sellos más baratos del 10 al 22; Holy Shock se retrasa del 30 al 43."
+    ],
+    "pronto": [
+     "correcta",
+     "La velocidad y el maná, antes del 22."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Pursuit of Justice",
+     "por": "15 % de velocidad a pie y montado, treinta niveles antes."
+    },
+    {
+     "n": "Holy Shock",
+     "por": "pasa del 30 al 43: es el precio."
+    }
+   ],
+   "orden": "A 20: Benediction, Conviction y velocidad. A 30: Spiritual Focus y Healing Light. A 40: Illumination. Holy Shock a 43. Los talentos de Sagrado de los primeros niveles solo mejoran curas; por eso van después."
+  },
+  "paladin/pal9-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Protección con el aturdimiento más a menudo y mejores bendiciones.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Hammer of Justice con menos reutilización."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Igual que la de fuente, sin los 20 de defensa."
+    ],
+    "equipo": [
+     "fuerte",
+     "Blessing of Protection y Blessing of Freedom mejoradas."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Hammer of Justice",
+     "por": "tu único control, disponible antes."
+    },
+    {
+     "n": "Guardian's Favor",
+     "por": "salvar al sanador un minuto antes y soltarlo de frenos 3 s más."
+    }
+   ]
+  },
+  "paladin/pal10-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Protección con el aturdimiento más a menudo y mejores bendiciones.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Hammer of Justice con menos reutilización."
+    ],
+    "huida": [
+     "fuerte",
+     "Igual que la de fuente; Blessing of Freedom dura más."
+    ],
+    "solo": [
+     "fuerte",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Hammer of Justice",
+     "por": "tu único control, disponible antes."
+    },
+    {
+     "n": "Guardian's Favor",
+     "por": "salvar al sanador un minuto antes y soltarlo de frenos 3 s más."
+    }
+   ]
+  },
+  "paladin/pal11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Reprensión de fuente: sube sin parar a beber.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Conviction a 17 y Seal of Command a 20; Vengeance a 30-32."
+    ],
+    "paradas": [
+     "fuerte",
+     "Benediction a 14 y Sanctified Judgement: los sellos y juicios casi se pagan solos."
+    ],
+    "movimiento": [
+     "fuerte",
+     "Pursuit of Justice a 21-22: 15 % más rápido a pie y montado."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Armadura de placas, curas y escudo divino de base."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Benediction",
+     "por": "instantáneos un 10 % más baratos: lo primero porque todo lo que pulsas es instantáneo."
+    },
+    {
+     "n": "Pursuit of Justice",
+     "por": "velocidad permanente: se nota en cada misión."
+    },
+    {
+     "n": "Seal of Command",
+     "por": "el sello de daño con arma a dos manos, a 20."
+    }
+   ],
+   "orden": "A 20: maná y Seal of Command. A 30: velocidad y Two-Handed Weapon Specialization. A 40: Vengeance, Repentance y Champion of the Light. No la cambio."
+  },
+  "paladin/pal11-p": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ruta: lo que da ya sirve contra jugadores.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Escudo divino y Blessing of Freedom de base; Pursuit of Justice a 21-22."
+    ],
+    "control": [
+     "correcta",
+     "Hammer of Justice de base y Repentance (6 s) a 33."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Igual que en PvE."
+    ],
+    "pronto": [
+     "correcta",
+     "La velocidad llega a 22; Repentance no puede llegar antes del 30."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Repentance",
+     "por": "6 s fuera de combate a un humanoide: para curarte o para huir."
+    },
+    {
+     "n": "Pursuit of Justice",
+     "por": "alcanzar y que no te alcancen."
+    }
+   ],
+   "orden": "A 20: Seal of Command. A 30: velocidad. A 40: Repentance y Vengeance. No la cambio."
+  },
+  "paladin/pal16": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Reprensión con dos botones defensivos de Protección.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin sigilo: Judgement, Hammer of Justice y descarga."
+    ],
+    "huida": [
+     "fuerte",
+     "Templar's Bulwark (absorbe tanto como tu vida máxima 8 s), escudo divino y Blessing of Freedom más largo."
+    ],
+    "control": [
+     "correcta",
+     "Hammer of Justice y Repentance."
+    ],
+    "solo": [
+     "fuerte",
+     "Curas propias y dos inmunidades."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Templar's Bulwark",
+     "por": "un escudo del tamaño de tu vida: una segunda barra."
+    },
+    {
+     "n": "Guardian's Favor",
+     "por": "Blessing of Protection vuelve un minuto antes y Blessing of Freedom dura 3 s más."
+    }
+   ]
+  },
+  "paladin/pal1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta para subir sanando mazmorras.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Illumination a 21-26 (maná de vuelta con los críticos) y Holy Shock a 30."
+    ],
+    "ritmo": [
+     "floja",
+     "Sin talentos de daño hasta Holy Shock."
+    ],
+    "paradas": [
+     "fuerte",
+     "Reverence e Illumination."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Illumination",
+     "por": "los críticos de cura devuelven maná."
+    },
+    {
+     "n": "Holy Shock",
+     "por": "cura o daño instantáneo, a 30."
+    }
+   ],
+   "orden": "A 20: Spiritual Focus y Healing Light. A 30: Illumination y Holy Shock. Para subir solo, Reprensión."
+  },
+  "paladin/pal4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sanador casi imposible de matar; no controla a nadie.",
+   "notas": {
+    "equipo": [
+     "fuerte",
+     "Holy Shock, Light's Vigil y Divine Favor."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Placas, escudo divino más a menudo con Sacred Duty y Spiritual Focus para lanzar mientras te pegan."
+    ],
+    "control": [
+     "floja",
+     "Hammer of Justice sin mejoras."
+    ],
+    "movilidad": [
+     "correcta",
+     "Pursuit of Justice."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Sacred Duty",
+     "por": "escudo divino un minuto antes."
+    },
+    {
+     "n": "Light's Vigil",
+     "por": "el siguiente Holy Shock sobre ese aliado cura a su grupo y no gasta reutilización."
+    }
+   ]
+  },
+  "paladin/pal5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma, y por eso solo vale acompañado.",
+   "notas": {
+    "apertura": [
+     "floja",
+     "No hace daño."
+    ],
+    "huida": [
+     "fuerte",
+     "Escudo divino más a menudo y Pursuit of Justice."
+    ],
+    "control": [
+     "floja",
+     "Hammer of Justice de base."
+    ],
+    "solo": [
+     "floja",
+     "No te matan, pero no matas."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Holy Shock",
+     "por": "tu único daño de talento."
+    }
+   ]
+  },
+  "paladin/pal6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta para subir tanqueando mazmorras.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Redoubt a 14, Templar's Bulwark a 22 y Holy Shield a 30."
+    ],
+    "ritmo": [
+     "correcta",
+     "Reckoning a 31-34 devuelve golpes; mejor con varios enemigos encima."
+    ],
+    "seguridad": [
+     "fuerte",
+     "La más segura del paladín."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Holy Shield",
+     "por": "30 % más de bloqueo y daño a quien te pega."
+    },
+    {
+     "n": "Reckoning",
+     "por": "ataques extra tras bloquear o recibir un crítico."
+    }
+   ],
+   "orden": "A 20: Redoubt y defensivos más frecuentes. A 30: Templar's Bulwark, Improved Righteous Fury y Holy Shield. A 40: Reckoning y Shieldsworn."
+  },
+  "paladin/pal10-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija es el correcto: Templar's Bulwark a 20 pesa más que adelantar Reprensión.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Templar's Bulwark a nivel 20 y Sacred Duty a 18-19: tus inmunidades vuelven un minuto antes."
+    ],
+    "control": [
+     "correcta",
+     "Hammer of Justice de base."
+    ],
+    "ritmo": [
+     "floja",
+     "Protección mata despacio hasta Holy Shield y Reckoning, a 30-38."
+    ],
+    "pronto": [
+     "fuerte",
+     "El mejor defensivo de la rama está a nivel 20."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Templar's Bulwark",
+     "por": "absorbe tanto como tu vida máxima durante 8 s."
+    },
+    {
+     "n": "Pursuit of Justice",
+     "por": "queda para el final (57-58): es lo que se sacrifica."
+    }
+   ],
+   "orden": "A 20: Redoubt, Sacred Duty y Templar's Bulwark. A 30: Improved Righteous Fury y Holy Shield. A 40: Reckoning y Shieldsworn. No lo cambio."
+  },
+  "paladin/pal9": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Aguanta mucho, pero lleva 5 puntos de defensa de tanque y deja fuera el control de la rama.",
+   "notas": {
+    "control": [
+     "floja",
+     "Hammer of Justice sin Improved Hammer of Justice."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Templar's Bulwark, Holy Shield, Improved Righteous Fury y Sacred Duty."
+    ],
+    "equipo": [
+     "correcta",
+     "Blessing of Protection y Blessing of Freedom sin Guardian's Favor."
+    ],
+    "remate": [
+     "floja",
+     "Poco daño."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Anticipation",
+     "por": "20 de defensa: contra jefes evita críticos; contra jugadores apenas cambia nada."
+    },
+    {
+     "n": "Iron Creed",
+     "por": "Holy Strike te reduce el daño un 15 % durante 6 s con Righteous Fury."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: Anticipation fuera; Improved Hammer of Justice y Guardian's Favor dentro."
+  },
+  "paladin/pal10": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma de campos de batalla.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Judgement y Hammer of Justice."
+    ],
+    "huida": [
+     "fuerte",
+     "Templar's Bulwark y escudo divino más a menudo."
+    ],
+    "control": [
+     "floja",
+     "Hammer of Justice sin mejoras."
+    ],
+    "solo": [
+     "fuerte",
+     "No te matan."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Anticipation",
+     "por": "defensa pensada para jefes."
+    }
+   ],
+   "orden": "Mira la alternativa de IA."
   }
  },
  "historial": [
