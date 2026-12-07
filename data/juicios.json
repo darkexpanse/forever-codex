@@ -661,7 +661,7 @@
    "id": "mag4",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "mago/arcano/leveo": {
@@ -689,7 +689,7 @@
    "id": "mag5",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "mago/arcano/raid": {
@@ -745,7 +745,7 @@
    "id": "mag9",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "mago/fuego/leveo": {
@@ -773,7 +773,7 @@
    "id": "mag10",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "mago/fuego/raid": {
@@ -3187,6 +3187,512 @@
     {
      "n": "Vanguard",
      "por": "Charge sin salir de Defensive Stance."
+    }
+   ],
+   "orden": "Mira la alternativa de IA."
+  },
+  "mago/mag4-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ráfaga, con un silencio.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Counterspell con 4 s de silencio."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "supervivencia": [
+     "floja",
+     "Sigue sin defensivos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Counterspell",
+     "por": "cortas la cura y además silencias 4 s: la ventana para la ráfaga."
+    }
+   ]
+  },
+  "mago/mag5-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ráfaga, con un silencio.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Counterspell con 4 s de silencio."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "huida": [
+     "floja",
+     "Sigue sin defensivos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Counterspell",
+     "por": "cortas la cura y además silencias 4 s: la ventana para la ráfaga."
+    }
+   ]
+  },
+  "mago/mag9-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Fuego con aturdimiento, freno en área y protección al lanzar.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Impact y Blast Wave."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Burning Soul; sigue sin escudos."
+    ],
+    "remate": [
+     "fuerte",
+     "Combustion, Ignite y Pyroblast, con un punto menos de Fire Power."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Blast Wave",
+     "por": "daño en área y 6 s de freno: te quita de encima a los cuerpo a cuerpo."
+    },
+    {
+     "n": "Burning Soul",
+     "por": "puedes seguir lanzando mientras te pegan."
+    },
+    {
+     "n": "Impact",
+     "por": "aturdimientos de 2 s que salen solos."
+    }
+   ]
+  },
+  "mago/mag10-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Fuego con aturdimiento, freno en área y protección al lanzar.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Impact y Blast Wave."
+    ],
+    "huida": [
+     "correcta",
+     "Blast Wave para despegarte; sin escudos."
+    ],
+    "remate": [
+     "fuerte",
+     "Combustion, Ignite y Pyroblast."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Blast Wave",
+     "por": "daño en área y 6 s de freno: te quita de encima a los cuerpo a cuerpo."
+    },
+    {
+     "n": "Burning Soul",
+     "por": "puedes seguir lanzando mientras te pegan."
+    },
+    {
+     "n": "Impact",
+     "por": "aturdimientos de 2 s que salen solos."
+    }
+   ]
+  },
+  "mago/mag11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La mejor forma de subir un mago: frena, congela y se protege.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Improved Frostbolt a 14 e Ice Lance con Shatter antes del 28: cada congelación es un crítico."
+    ],
+    "paradas": [
+     "correcta",
+     "Frost Channeling (15 % menos de maná) llega a 34-36."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Frostbite congela solo, Ice Block a 29 e Ice Barrier a 40."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Frostbite",
+     "por": "tus efectos de frío pueden congelar 5 s: control gratis y críticos con Shatter."
+    },
+    {
+     "n": "Ice Block",
+     "por": "10 s inmune: a 29."
+    },
+    {
+     "n": "Ice Barrier",
+     "por": "escudo y más daño de Escarcha, a 40."
+    }
+   ],
+   "orden": "A 20: Frostbolt rápido, Frostbite e Ice Lance. A 30: Ice Shards, Shatter e Ice Block. A 40: Cold Snap e Ice Barrier. No la cambio."
+  },
+  "mago/mag11-p": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ruta de Escarcha: ya es la mejor del mago para un servidor PvP.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Ice Block a 29, Cold Snap a 33 para repetirlo e Ice Barrier a 40."
+    ],
+    "control": [
+     "fuerte",
+     "Frostbite desde el 17 y todo el frenado de Escarcha."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Igual que en PvE."
+    ],
+    "pronto": [
+     "fuerte",
+     "Congelar a nivel 17 e inmunidad a 29."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Cold Snap",
+     "por": "reinicia Ice Block, Frost Nova e Ice Barrier: una segunda pelea."
+    },
+    {
+     "n": "Frostbite",
+     "por": "lo que te deja despegarte de un cuerpo a cuerpo."
+    }
+   ],
+   "orden": "A 20: Frostbite. A 30: Ice Block. A 40: Cold Snap e Ice Barrier. No la cambio."
+  },
+  "mago/mag14": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Escarcha con silencio: control y defensa completos.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Improved Counterspell (silencia 4 s), Frostbite, Permafrost y Fingers of Frost."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Ice Block, Ice Barrier y Cold Snap."
+    ],
+    "remate": [
+     "correcta",
+     "Shatter con Ice Lance y Cone of Cold mejorado."
+    ],
+    "movilidad": [
+     "correcta",
+     "Blink de base; frenas tanto que no hace falta más."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Counterspell",
+     "por": "cortar un hechizo y además 4 s de silencio."
+    },
+    {
+     "n": "Permafrost",
+     "por": "tus frenos duran más y frenan más."
+    }
+   ]
+  },
+  "mago/mag15": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Parecida a la de campos de batalla, con armadura en lugar de Improved Channeling.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin sigilo: abres frenando."
+    ],
+    "huida": [
+     "fuerte",
+     "Ice Block, Cold Snap, Ice Barrier y frenos."
+    ],
+    "control": [
+     "fuerte",
+     "Improved Counterspell, Frostbite y Permafrost."
+    ],
+    "solo": [
+     "fuerte",
+     "Escudos propios y Arcane Resilience contra cuerpo a cuerpo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Arcane Resilience",
+     "por": "armadura según tu Intelecto: contra pícaros y guerreros."
+    },
+    {
+     "n": "Wand Specialization",
+     "por": "relleno para abrir la segunda fila de Arcano; a 60 apenas se nota."
+    }
+   ]
+  },
+  "mago/mag1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden razonable; Arcano sube bien desde que tiene Arcane Blast.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Arcane Blast a 20 y Arcane Wrath a 25; antes del 20 casi todo es Arcane Missiles."
+    ],
+    "paradas": [
+     "fuerte",
+     "Arcane Concentration completa a 23 y Arcane Meditation a 33-35."
+    ],
+    "seguridad": [
+     "floja",
+     "Sin escudos ni congelaciones: si te llegan, sufres."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Channeling",
+     "por": "Arcane Missiles no se retrasa con los golpes: imprescindible si te pegan mientras canalizas."
+    },
+    {
+     "n": "Arcane Concentration",
+     "por": "hechizos gratis cada poco."
+    }
+   ],
+   "orden": "A 20: canalizar sin cortes y Arcane Blast. A 30: Presence of Mind. A 40: Arcane Mind y Arcane Power. Escarcha sube más cómodo."
+  },
+  "mago/mag5-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "dudosa",
+   "resumen": "El árbol no tiene nada defensivo: el orden no lo arregla.",
+   "notas": {
+    "huida": [
+     "floja",
+     "Ni Ice Block ni Ice Barrier ni Improved Counterspell en todo el árbol."
+    ],
+    "control": [
+     "floja",
+     "Solo lo que trae la clase de base."
+    ],
+    "ritmo": [
+     "correcta",
+     "Como el leveo de Arcano."
+    ],
+    "remate": [
+     "fuerte",
+     "Presence of Mind a 30 y Pyroblast a 52: la ráfaga llega tarde."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Presence of Mind",
+     "por": "un hechizo instantáneo: a 30 lo usas con Arcane Wrath; con Pyroblast, desde el 52."
+    }
+   ],
+   "orden": "El orden que pone la regla fija (Arcano entero y luego Fuego) es defendible y no lo cambio. Para subir en un servidor PvP, la ruta de Escarcha es claramente mejor: Ice Block a 29."
+  },
+  "mago/mag4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La más usada, pero es el reparto de banda: cambia regeneración de maná por nada de control.",
+   "notas": {
+    "control": [
+     "floja",
+     "No lleva Improved Counterspell; tiene 3 puntos en Arcane Meditation en esa misma fila."
+    ],
+    "supervivencia": [
+     "floja",
+     "Sin Ice Block, Ice Barrier ni Cold Snap."
+    ],
+    "remate": [
+     "fuerte",
+     "Presence of Mind con Pyroblast y Arcane Power."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Arcane Meditation",
+     "por": "regenerar maná mientras lanzas: útil en un combate de banda de minutos, poco en una pelea de 20 s."
+    },
+    {
+     "n": "Presence of Mind",
+     "por": "Pyroblast instantáneo: la ráfaga que da nombre a la build."
+    }
+   ],
+   "orden": "El 69 % del top 100 la lleva, pero es punto por punto la de raid. Mira la alternativa de IA con Improved Counterspell."
+  },
+  "mago/mag5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma: ráfaga enorme y nada para controlar ni para aguantar.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Arcane Power, Presence of Mind y Pyroblast."
+    ],
+    "huida": [
+     "floja",
+     "Sin defensivos de talento."
+    ],
+    "control": [
+     "floja",
+     "Sin Improved Counterspell."
+    ],
+    "remate": [
+     "fuerte",
+     "Si la ráfaga no mata, no hay segunda."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Arcane Power",
+     "por": "30 % más de daño 15 s."
+    }
+   ],
+   "orden": "Mira la alternativa de IA con Improved Counterspell."
+  },
+  "mago/mag6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden razonable para Fuego: crítico y lanzar más rápido, y luego Ignite.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Incineration y Accelerant a 19, Pyroblast a 20 para abrir e Ignite a 25."
+    ],
+    "paradas": [
+     "floja",
+     "Fuego gasta mucho maná y aquí nada lo alivia hasta Arcane Concentration, pasado el 46."
+    ],
+    "seguridad": [
+     "correcta",
+     "Burning Soul a 29-32 para que los golpes no te retrasen."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Accelerant",
+     "por": "Fireball más rápido."
+    },
+    {
+     "n": "Ignite",
+     "por": "cada crítico de Fuego quema un 40 % más."
+    }
+   ],
+   "orden": "A 20: crítico, Fireball rápido y Pyroblast. A 30: Ignite y Heating Up. A 40: Fire Power y Combustion. Escarcha sube más cómodo."
+  },
+  "mago/mag10-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "dudosa",
+   "resumen": "El árbol es el de banda: sin control ni protección. El orden no lo arregla.",
+   "notas": {
+    "huida": [
+     "floja",
+     "Nada defensivo en el árbol."
+    ],
+    "control": [
+     "floja",
+     "No lleva Impact ni Blast Wave."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Como el leveo de Fuego."
+    ],
+    "pronto": [
+     "floja",
+     "No hay herramientas de PvP que adelantar."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Scorch",
+     "por": "hace al objetivo vulnerable al Fuego: pensado para combates largos."
+    }
+   ],
+   "orden": "No cambio el orden. Para subir en un servidor PvP, usa la ruta de Escarcha."
+  },
+  "mago/mag9": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Es el reparto de banda: mucho daño y ninguna herramienta de PvP.",
+   "notas": {
+    "control": [
+     "floja",
+     "Sin Impact (aturde), sin Blast Wave (frena en área) y sin Improved Counterspell."
+    ],
+    "supervivencia": [
+     "floja",
+     "Sin Burning Soul: cualquier golpe te retrasa los hechizos."
+    ],
+    "remate": [
+     "fuerte",
+     "Combustion, Ignite y Pyroblast con Heating Up."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Master of Elements",
+     "por": "devuelve maná con los críticos: para combates largos."
+    },
+    {
+     "n": "Improved Scorch",
+     "por": "pide acumular Scorch sobre un objetivo que en un campo de batalla ya ha muerto o se ha ido."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: los puntos de maná y de Scorch pasan a Impact, Burning Soul y Blast Wave."
+  },
+  "mago/mag10": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma de campos de batalla, con las mismas carencias.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Pyroblast desde lejos."
+    ],
+    "huida": [
+     "floja",
+     "Nada."
+    ],
+    "control": [
+     "floja",
+     "Nada de talentos."
+    ],
+    "remate": [
+     "fuerte",
+     "Combustion."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Combustion",
+     "por": "críticos de Fuego encadenados."
     }
    ],
    "orden": "Mira la alternativa de IA."

@@ -1334,6 +1334,42 @@
             ],
             "nota": "Sin Ice Block, Ice Barrier ni Cold Snap: quédate detrás de los tuyos.",
             "fuente": "Timesaver (dic) · uso: 69 % del top 100 de arcanos en BG (aotc.gg)"
+          },
+          {
+            "id": "mag4-ia",
+            "titulo": "PoM Pyro con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Geometry": 1,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Improved Counterspell": 2,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "puntos": "32 / 16 / 3",
+            "prioridad": [
+              "Presence of Mind y Pyroblast a un objetivo controlado.",
+              "Fire Blast y Arcane Wrath para rematar.",
+              "Polymorph al sanador."
+            ],
+            "evidencia": "Es el reparto de Timesaver (32/16/3) con un cambio: los 3 puntos de Arcane Meditation van a Improved Counterspell (2) y Arcane Geometry (1). Arcane Meditation regenera maná mientras lanzas, que importa en un combate de banda; Improved Counterspell añade 4 s de silencio a tu corte, que es el control que le falta a la build. La ráfaga (Presence of Mind, Pyroblast, Arcane Power) queda igual.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [
@@ -1371,6 +1407,44 @@
             ],
             "nota": "Con la ráfaga gastada eres muy blando. No hay build de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "mag5-ia",
+            "titulo": "PoM Pyro con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Geometry": 1,
+              "Arcane Impact": 3,
+              "Arcane Blast": 1,
+              "Improved Counterspell": 2,
+              "Arcane Wrath": 1,
+              "Presence of Mind": 1,
+              "Arcane Mind": 5,
+              "Arcane Instability": 3,
+              "Arcane Power": 1,
+              "Incineration": 5,
+              "Accelerant": 2,
+              "Ignite": 5,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Precision": 3
+            },
+            "puntos": "32 / 16 / 3",
+            "apertura": [
+              "Polymorph, aléjate y Pyroblast."
+            ],
+            "prioridad": [
+              "Abre tú, con Arcane Power y Presence of Mind listos.",
+              "Si no muere, Frost Nova, Blink y fuera."
+            ],
+            "evidencia": "Es el reparto de Timesaver (32/16/3) con un cambio: los 3 puntos de Arcane Meditation van a Improved Counterspell (2) y Arcane Geometry (1). Arcane Meditation regenera maná mientras lanzas, que importa en un combate de banda; Improved Counterspell añade 4 s de silencio a tu corte, que es el control que le falta a la build. La ráfaga (Presence of Mind, Pyroblast, Arcane Power) queda igual.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
@@ -1876,6 +1950,41 @@
             ],
             "nota": "Escarcha aguanta mucho más.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "mag9-ia",
+            "titulo": "Fuego de PvP",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Impact": 3,
+              "Burning Soul": 3,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Critical Mass": 3,
+              "Blast Wave": 1,
+              "Fire Power": 2,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "puntos": "16 / 32 / 3",
+            "prioridad": [
+              "Dispara desde atrás: Scorch y Fire Blast son difíciles de cortar.",
+              "Pyroblast instantáneo o acelerado cuando esté Heating Up.",
+              "Polymorph y Counterspell al sanador."
+            ],
+            "evidencia": "Es el reparto de Timesaver (16/32/3) con siete puntos de Fuego cambiados: salen Improved Scorch (3), Master of Elements (3) y un punto de Fire Power; entran Impact (3: tus hechizos de Fuego pueden aturdir 2 s), Burning Soul (3: los golpes casi no te retrasan los hechizos) y Blast Wave (frena un 50 % a todos los que tengas alrededor). Lo que sale rinde en combates largos contra un jefe; lo que entra, cuando te pegan.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [
@@ -1912,6 +2021,43 @@
             ],
             "nota": "No hay build de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "mag10-ia",
+            "titulo": "Fuego de PvP",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Improved Channeling": 5,
+              "Arcane Subtlety": 2,
+              "Arcane Concentration": 5,
+              "Missile Barrage": 2,
+              "Arcane Blast": 1,
+              "Arcane Meditation": 1,
+              "Incineration": 5,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Impact": 3,
+              "Burning Soul": 3,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Critical Mass": 3,
+              "Blast Wave": 1,
+              "Fire Power": 2,
+              "Combustion": 1,
+              "Precision": 3
+            },
+            "puntos": "16 / 32 / 3",
+            "apertura": [
+              "Polymorph, Pyroblast."
+            ],
+            "prioridad": [
+              "Fire Blast y Scorch mientras te mueves.",
+              "Frost Nova y Blink para volver a coger distancia."
+            ],
+            "evidencia": "Es el reparto de Timesaver (16/32/3) con siete puntos de Fuego cambiados: salen Improved Scorch (3), Master of Elements (3) y un punto de Fire Power; entran Impact (3: tus hechizos de Fuego pueden aturdir 2 s), Burning Soul (3: los golpes casi no te retrasan los hechizos) y Blast Wave (frena un 50 % a todos los que tengas alrededor). Lo que sale rinde en combates largos contra un jefe; lo que entra, cuando te pegan.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
