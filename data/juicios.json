@@ -1201,7 +1201,9 @@
      "n": "Hawk Eye",
      "por": "más alcance: empiezas a disparar antes de que te alcancen."
     }
-   ]
+   ],
+   "veredicto": "buena",
+   "resumen": "Control y defensa completos a cambio de algo de daño: lo que pide un campo de batalla."
   },
   "cazador/mm-pura": {
    "criterios": 1,
@@ -1233,7 +1235,9 @@
      "n": "Ranged Weapon Specialization",
      "por": "daño plano a distancia; rinde siempre, pero no te salva cuando te eligen."
     }
-   ]
+   ],
+   "veredicto": "mejorable",
+   "resumen": "La más usada y la que más daño hace, pero sin control ni defensivos."
   },
   "picaro/rog14": {
    "criterios": 1,

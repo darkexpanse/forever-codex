@@ -85,16 +85,31 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 
 Codex no se limita a copiar builds: las mide donde se puede medir y las juzga con una rúbrica escrita donde no. Cada recomendación de la web dice de cuál de las dos cosas sale.
 
-**Qué se puede medir y qué no.** El simulador de wowsims mide daño a un objetivo, a nivel 60, con equipo previo a banda. Eso decide `raid` en las 19 especializaciones de daño que tienen preset (las de `tools/motor/escenarios.py`). No mide mazmorras con grupos de enemigos, leveo, PvP, sanadores ni tanques: ahí mandan las fuentes y, para ordenarlas, la rúbrica (`data/criterios.json`). Nunca se presenta un juicio como si fuera una medida.
+**Qué se puede medir y qué no.**
+
+- **Raid, daño a un objetivo:** las 19 especializaciones de daño con preset (las de `tools/motor/escenarios.py`), a nivel 60 y con equipo previo a banda.
+- **Mazmorras:** una tirada de cuatro enemigos de nivel 60 que dura 35 s, sin bufos ni consumibles de banda (`MAZMORRA` en `evidencia.py`). Solo se da por buena donde la rotación del preset usa área de verdad: el motor lo comprueba rotación por rotación (al menos un 20 % del daño fuera del primer enemigo y un 15 % más de daño con cuatro que con uno). Donde no, la web dice «no medida»; no escribas una cifra a mano.
+- **Tanques:** el simulador los ejecuta y da amenaza y daño recibido por segundo (probado con el preset de paladín Protección), pero el motor todavía no los ordena: son dos cifras que tiran en sentidos opuestos y falta decidir cómo se comparan. Los presets de guerrero Protección y de oso están en TypeScript y habría que transcribirlos como los demás.
+- **No se mide:** leveo (el simulador solo trabaja a nivel 60), PvP y sanadores. Ahí mandan las fuentes y la rúbrica (`data/criterios.json`). Nunca se presenta un juicio como si fuera una medida.
 
 ### Pasos (en este orden)
 
 1. `python3 tools/motor/preparar.py` (menos de un minuto; necesita github.com). Descarga el binario publicado `wowsimcli` y deja un clon de wowsims en esa misma versión en `~/ext` (o en `$CODEX_EXT`). Ese clon sirve también para `actualizar_arboles.py` y `actualizar_objetos.py`. No intentes compilar el simulador.
 2. `python3 tools/motor/evidencia.py sanidad` (unos 2 minutos). Comprueba que el puente da lo mismo que el simulador leyendo sus presets él solo, que todos los presets son legales y que la transcripción de los presets de TypeScript sigue al día. **Si falla, no midas ni cambies recomendaciones**: apúntalo en el resumen y sigue con el resto de la revisión.
-3. `python3 tools/motor/evidencia.py medir --pendientes`, en segundo plano. Solo mide lo que ha cambiado: versión del simulador, método, escenarios o builds de la guía. Todo de cero son unos 35 minutos con 2 núcleos; una clase (`medir cazador`), entre 2 y 8. Guarda `data/evidencia.json` después de cada especialización: si se corta, se vuelve a lanzar y sigue.
+3. `python3 tools/motor/evidencia.py medir --pendientes --minutos=20`, en segundo plano. Solo mide lo que ha cambiado: versión del simulador, método, escenarios o builds de la guía. Guarda `data/evidencia.json` después de cada especialización y, pasado el tiempo, no empieza otra: lo que falte se mide en la pasada siguiente con la misma orden. Después, `python3 tools/motor/evidencia.py mazmorras --pendientes --minutos=5` (todo de cero son unos 4 minutos).
+   - **Presupuesto.** Una versión nueva del simulador obliga a medirlo todo: unos 45 minutos con 2 núcleos (Destrucción sola, 7). No lo hagas en una pasada: 20 minutos por revisión y se termina en tres. La comprobación diaria de parches no mide nada; solo la revisión completa.
+   - Mientras una especialización esté a medias entre dos versiones, su evidencia es la antigua: `recomendar.py` no cambia nada de ella hasta que se mida, y en el resumen de la pasada dices cuáles quedan.
 4. `python3 tools/motor/recomendar.py --ver` para leer lo que va a cambiar, y luego sin `--ver`. Rehace las recomendaciones automáticas, publica o retira las builds del motor (`<espec>-preset` y `<espec>-ia`) y las sella.
 5. Lee `git diff data/` entero. Cada cambio de recomendación tiene que poder explicarse con una cifra de `data/evidencia.json` o con un juicio escrito.
 6. `python3 tools/comprobar.py` y `python3 tools/revisar_web.py`, como siempre.
+
+### «Cómo se juega» tiene que contar lo que se ha medido
+
+Con cada build el motor guarda lo que el simulador pulsa de verdad (`evidencia.json → uso`: usos por minuto y parte del daño de cada habilidad, y los efectos que mantiene). La web lo enseña debajo de la prioridad.
+
+- `comprobar.py` **falla** si una habilidad que el simulador usa 2 o más veces por minuto no sale en `apertura`, `prioridad`, `area` o `nota` de una build de raid medida. Arréglalo escribiendo la habilidad en la prioridad, mirando la rotación (`ui/specs/<clase>/…/apls/`) para saber cuándo se usa. Si es un efecto pasivo que nadie pulsa (un veneno, un sangrado), añádelo a `PASIVAS` en `comprobar.py`.
+- `comprobar.py` **avisa** si el texto manda usar algo que el simulador no usa nunca con esa build. Quítalo, o di en `nota` que el simulador no lo usa. Si es un bufo de antes del combate o un recurso de emergencia, va a `NO_SE_PULSAN`.
+- Las builds que añade el motor (`-preset`, `-ia`) no copian el texto de otra. Nacen con la lista de usos del simulador (`juego_auto`). En la misma pasada, escribe su `apertura` y `prioridad` a partir de esa lista y de la rotación, y pon `"juego_revisado": true`: así `recomendar.py` conserva tu texto mientras no cambie el reparto.
 
 Si `sanidad` o `medir` dicen que wowsims ha cambiado un preset de TypeScript (mago, pícaro, guerrero o druida feral), abre el archivo que nombran, compáralo con la función correspondiente de `escenarios.py`, corrige lo que haya cambiado y actualiza `TS_VISTO`. Si no lo ves claro, deja esa clase sin medir y dilo en el resumen.
 
@@ -102,8 +117,10 @@ Si `sanidad` o `medir` dicen que wowsims ha cambiado un preset de TypeScript (ma
 
 Orden de pruebas, de más a menos fuerte: **resultados reales** con muestra (registros de banda, porcentaje de victorias) > **simulación** > **consenso de fuentes** > **juicio de IA**. Está escrito en `data/criterios.json → orden_de_pruebas`.
 
-- **Raid, especializaciones de daño.** Se recomienda la build de la guía que más mide. Para quitarle el sitio a la actual, la nueva tiene que medir al menos un **0,3 %** más (así no baila por ruido).
-- **Preset de wowsims que nadie tenía en la guía.** Si mide un 0,3 % más que la mejor de la guía, el motor lo añade como `<espec>-preset`. Es una build de fuente (wowsims la publica) y puede ser la recomendada.
+- **Raid, especializaciones de daño.** Se recomienda la build de la guía que más mide, cada una jugada con su propio preset (equipo y rotación).
+- **Empates.** Menos de un **1 %** de diferencia con el mismo equipo y rotación, o menos de un **3 %** entre builds medidas con equipos distintos, es un empate: la web no pone estrella, enseña «≈ Empate» en las dos y las cifras. Entre empatadas no se cambia la que había.
+- **Preset de wowsims que nadie tenía en la guía.** Si mide un 1 % más que la mejor de la guía, el motor lo añade como `<espec>-preset`. Es una build de fuente (wowsims la publica) y puede ser la recomendada.
+- **Mazmorras.** La medida de mazmorra no cambia sola la recomendación: se cuenta en el motivo y, si una build de Raid mide un 3 % más en la misma tirada, la web lo avisa. Es una tirada suelta (no cuenta maná entre tiradas ni control), así que el cambio de build lo decides tú con un juicio escrito.
 - **Variante de IA** (`<espec>-ia`, origen `ia-sim`): la búsqueda cambia puntos de uno en uno a partir de la mejor build medida. Se confirma con 50 000 combates por build (dos semillas) y la ganancia tiene que ser al menos 4 veces su error.
   - menos de 0,3 %: no se publica;
   - de 0,3 % a 1 %, o si quita puntos de un talento que no cambia el daño medido (utilidad: el simulador no sabe lo que se pierde): se publica como **alternativa**, nunca como recomendada;
@@ -124,10 +141,12 @@ Orden de pruebas, de más a menos fuerte: **resultados reales** con muestra (reg
 ### Rúbrica y juicios (lo que no se puede simular)
 
 - `data/criterios.json` es la vara de medir de cada actividad: criterios, peso (clave, importante, secundario) y la regla para comparar. Si cambias un criterio o un peso, sube `version`: `comprobar.py` obligará a repasar todos los juicios manuales.
-- Un **juicio** se guarda en `data/juicios.json → builds → "<clase>/<id de build>"`: `criterios`, `fecha`, `notas` (por criterio: `fuerte`, `correcta` o `floja`, y una frase con el motivo) y `talentos` (talento a talento, una línea de por qué). Solo criterios de esa actividad y talentos que la build lleva: el comprobador lo mira.
-- Escribe solo lo que puedas sostener: qué hace el talento (Wowhead en español o el código de wowsims en `sim/<clase>/talents*.go`), una cifra de `evidencia.json` o lo que diga una fuente citada. Si no sabes qué hace un talento nuevo, míralo antes; no rellenes.
-- **En cada revisión completa**, escribe o repasa al menos **seis juicios**, por este orden: actividades con varias builds; builds con `hueco` o con «criterio de Codex» en la fuente; leveo PvE y leveo PvP de las especializaciones más jugadas; lo que tenga el juicio más antiguo. Después de un parche, repasa primero los de las clases tocadas.
-- Si al juzgar ves que una build de la guía es claramente peor que otra publicada por una fuente, añade la de la fuente y cambia la recomendación con su motivo. Si lo que ves mejor no lo publica nadie, es una propuesta `ia-juicio` (regla de arriba).
+- Un **juicio** se guarda en `data/juicios.json → builds → "<clase>/<id de build>"`: `criterios`, `fecha`, `veredicto` (`buena`, `mejorable` o `dudosa`), `resumen` (una frase), `notas` (por criterio: `fuerte`, `correcta` o `floja`, y el motivo), `talentos` (talento a talento, una línea de por qué), `orden` (en leveo: qué tienes a 20, 30 y 40, que importa más que el árbol final) y `sin_determinar` (talentos cuyo efecto no has podido confirmar). Solo criterios de esa actividad y talentos del árbol: el comprobador lo mira.
+- **Qué hace cada talento:** las descripciones del juego están en el clon de wowsims, en `assets/db_inputs/spell_store_inputs.json` (gzip; `Descriptions` por id de hechizo, con los valores en `Effects`; el id de cada talento está en `data/arboles.json`). El código de `sim/<clase>/talents*.go` dice cómo lo aplica el simulador. Ojo: algunos valores salen del rango 1 o a cero; no cites una cifra que no cuadre. Si no puedes determinar un efecto, dilo en `sin_determinar`; no rellenes.
+- Hoy están juzgadas las builds de leveo, leveo PvP, campos de batalla y mundo de las 27 especializaciones. **En cada revisión completa:** juzga toda build nueva de esas actividades; repasa los juicios de las clases que haya tocado un parche (un talento que cambia puede volver mala una build o innecesaria una alternativa); y, si sobra tiempo, los seis más antiguos.
+- **Corregir una build.** Si al juzgar ves una mejora concreta que puedes defender con lo que hace cada talento, escríbela como propuesta y pásala por `python3 tools/motor/ruta.py propuesta.json` (el formato está al principio del archivo): crea la build con origen `ia-juicio`, comprueba que se puede poner en el juego, la sella y guarda su juicio. `evidencia` tiene que decir exactamente qué cambia, por qué y qué se pierde. Si no ves mejora, di en el juicio que la build está bien; no inventes cambios para que parezca que has hecho algo.
+- **Rutas de leveo sin orden de fuente** («Orden: regla de Codex»): la regla fija es un orden mecánico. Puedes sustituirlo entero por un orden juzgado (misma id, mismo reparto final salvo que justifiques otro) con `ruta.py`; queda etiquetado como juicio de IA. Si el orden mecánico ya es el que pondrías, déjalo y explica por qué en el juicio.
+- Si al juzgar ves que una build de la guía es claramente peor que otra publicada por una fuente, añade la de la fuente y cambia la recomendación con su motivo.
 
 ## Repaso final (obligatorio antes de cada push)
 

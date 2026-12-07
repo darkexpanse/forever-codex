@@ -8,6 +8,7 @@ Object.assign(ETQ,{
 const TIPO_REC={simulacion:"sim",resultados:"fuente",consenso:"cons",juicio:"juicio",unica:"fuente"};
 const num=(n,d=0)=>n.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
 const pct=n=>(n>0?"+":n<0?"−":"")+num(Math.abs(n),Math.abs(n)<10?1:0)+" %";
+const minus=s=>s[0].toLowerCase()+s.slice(1);
 const recDe=(cid,e,m)=>state.juicios?.recomendaciones?.[`${cid}/${e}/${m}`];
 const evDe=(cid,e)=>state.ev?.especs?.[`${cid}/${e}`];
 const esIA=b=>/^ia-/.test(b?.origen||"");
@@ -50,21 +51,21 @@ function pintarPorque(c,x){
   let h=`<section class="espec"><p class="etqs">${esIA(x.b)?etq("ia",x.b.origen==="ia-sim"?"variante hecha por el motor de simulación":"propuesta por juicio"):etq("fuente",(x.b.arbol_de||x.b.fuente||"").replace(/^Árbol: |^Ruta: |^Build: /,"").split(" · ")[0])}
     ${med?etq("sim","daño a un objetivo, nivel 60"):""}${J?etq("juicio","rúbrica v"+J.criterios):""}</p>`;
   if(r?.empate&&[r.id,...r.empate].includes(x.id)) h+=`<div class="box"><b>≈ Empatada con otra build.</b> ${tx(r.motivo)}</div>`;
-  else if(r) h+=r.id===x.id&&r.tipo!=="unica"?`<div class="box"><b>★ Es la que recomienda Codex para ${esc(MODOS[modo].toLowerCase())}.</b> ${tx(r.motivo)}</div>`
+  else if(r) h+=r.id===x.id&&r.tipo!=="unica"?`<div class="box"><b>★ Es la que recomienda Codex para ${esc(minus(MODOS[modo]))}.</b> ${tx(r.motivo)}</div>`
     :r.tipo==="unica"&&!r.papeles&&rutasDe(cid).filter(y=>y.e===x.e&&y.m===modo).length<2?`<p>Es la única build de la guía para esto: no hay nada que comparar. ${tx(r.motivo||"")}</p>`
-    :`<div class="box">Para ${esc(MODOS[modo].toLowerCase())} Codex recomienda <b>«${esc(nombreBuild(cid,r.id))}»</b>. ${tx(r.motivo)}${(r.papeles||[]).filter(p=>p.id===x.id).map(p=>`<br><b>Esta es la recomendada ${esc(p.si.toLowerCase())}.</b>`).join("")}</div>`;
+    :`<div class="box">Para ${esc(minus(MODOS[modo]))} Codex recomienda <b>«${esc(nombreBuild(cid,r.id))}»</b>. ${tx(r.motivo)}${(r.papeles||[]).filter(p=>p.id===x.id).map(p=>`<br><b>Esta es la recomendada ${esc(p.si.toLowerCase())}.</b>`).join("")}</div>`;
   if(esIA(x.b)&&x.b.evidencia) h+=`<p>${tx(x.b.evidencia)}</p>`;
   h+=`</section>`;
   if(ev&&modo==="mazmorras") h+=pintarMaz(cid,x,ev);
   if(ev&&(med||["raid","mazmorras"].includes(modo))) h+=pintarSim(cid,x,ev,med,S,M);
   else if(["raid","mazmorras"].includes(modo)) h+=`<section class="espec"><h3>Simulación</h3><p class="small">El simulador no mide esta especialización todavía (sanadores y tanques no tienen una cifra única de daño). Aquí la recomendación sale de fuentes y de la rúbrica.</p></section>`;
-  else if(modo) h+=`<section class="espec"><h3>Simulación</h3><p class="small">No hay simulador para ${esc(MODOS[modo].toLowerCase())}: nadie puede medir con un número el control, la huida o el ritmo de leveo. Aquí manda lo que publican las fuentes y, para ordenarlas, la rúbrica de abajo.</p></section>`;
+  else if(modo) h+=`<section class="espec"><h3>Simulación</h3><p class="small">No hay simulador para ${esc(minus(MODOS[modo]))}: nadie puede medir con un número el control, la huida o el ritmo de leveo. Aquí manda lo que publican las fuentes y, para ordenarlas, la rúbrica de abajo.</p></section>`;
   const VER={buena:["Buena como está","fuerte"],mejorable:["Mejorable","floja"],dudosa:["Dudosa","floja"]};
   if(J?.veredicto) h+=`<section class="espec"><h3>Juicio de Codex</h3><p class="etqs">${etq("juicio","rúbrica v"+J.criterios+", "+fmtFecha(J.fecha))}</p>
     <div class="box"><span class="nota ${VER[J.veredicto][1]}">${VER[J.veredicto][0]}.</span> ${tx(J.resumen||"")}</div>
     ${J.orden?`<p><b>${x.L?"El orden, por niveles":"Nota"}:</b> ${tx(J.orden)}</p>`:""}
     ${J.sin_determinar?`<p class="small"><b>Sin determinar:</b> ${tx(J.sin_determinar)}</p>`:""}</section>`;
-  if(K) h+=`<section class="espec"><h3>Con qué vara se mide: ${esc(K.nombre.toLowerCase())}</h3><p>${esc(K.pregunta)}</p>
+  if(K) h+=`<section class="espec"><h3>Con qué vara se mide: ${esc(minus(K.nombre))}</h3><p>${esc(K.pregunta)}</p>
     <div class="rub">${K.criterios.map(k=>{const n=J?.notas?.[k.id];return `<div><p><b>${esc(k.nombre)}</b> <span class="peso ${k.peso}">${k.peso}</span></p><p class="small">${esc(k.mira)}</p>${n?`<p><span class="nota ${n[0]}">${n[0][0].toUpperCase()+n[0].slice(1)}.</span> ${tx(n[1])}</p>`:""}</div>`}).join("")}</div>
     ${J?.talentos?.length?`<h4>Talento a talento</h4><ul class="tips">${J.talentos.map(t=>`<li><b>${esc(nom(t.n))}</b>: ${tx(t.por)}</li>`).join("")}</ul>`:""}
     <p class="small">${J?`${etq("juicio")} Escrito por la IA de Codex el ${fmtFecha(J.fecha)} con la rúbrica v${J.criterios}. Es criterio razonado, no una medida.`:`Todavía no hay un juicio escrito talento a talento para esta build: se escribe en las revisiones completas, empezando por donde hay varias builds entre las que elegir.`}

@@ -84,7 +84,7 @@ function pintarGuia(){
   if(!calc.ruta) return h;
   const x=calc.ruta==="x"?null:buscarRuta(calc.clase,calc.ruta), V=[["talentos","Talentos"],...(x?[["juego","Cómo se juega"]]:[]),["equipo","Equipo"],...(x?[["porque","Por qué"]]:[])];
   if(!V.some(v=>v[0]===calc.vista)) calc.vista="talentos";
-  return h+`<h2 class="gt" id="gt">${x?`${esc(x.n)} <span class="pill">${esc(x.p)}</span>`:"Tu build"}</h2>
+  return h+`<h2 class="gt" id="gt">${x?`${esc(x.n)} <span class="pill">${esc(x.p)}</span>${esIA(x.b)?` <span class="rec ia" title="${ETQ.ia[1]}">IA</span>`:""}`:"Tu build"}</h2>
   <div class="cbar"><div class="nivel"><button class="cb" onclick="ponNivel(calc.nivel-1)" aria-label="Bajar un nivel">−</button>
       <div class="num"><small>Nivel</small><b id="cnum"></b></div>
       <button class="cb" onclick="ponNivel(calc.nivel+1)" aria-label="Subir un nivel">+</button>

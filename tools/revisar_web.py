@@ -58,7 +58,7 @@ def main():
                 for v in ("talentos", "juego", "porque"):
                     pag.goto(f"{base}#{r}{v}"); pag.wait_for_selector("#gv")
                     if pag.locator("#gv .etq.ia").count() < 1: mal.append(f"{modo} {r}{v}: build de IA sin su etiqueta")
-                if pag.locator(".paso-b .rec.ia").count() < 1: mal.append(f"{modo} {r}: build de IA sin marca en el botón")
+                if pag.locator(".paso-b .rec.ia, .gt .rec.ia").count() < 1: mal.append(f"{modo} {r}: build de IA sin marca en el botón")
             # al entrar sin haber elegido nada, la web no puede traer una build puesta
             pag.evaluate("localStorage.clear()"); pag.goto("about:blank"); pag.goto(base); pag.wait_for_selector(".pasos")
             if pag.evaluate("calc.ruta !== null || calc.espec !== null"): mal.append(f"{modo}: entra con una build ya elegida")
