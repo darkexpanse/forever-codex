@@ -1958,6 +1958,42 @@
             ],
             "nota": "Menos control que Sutileza.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "rog9-ia",
+            "titulo": "Combate con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Improved Kick": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "puntos": "16 / 35 / 0",
+            "prioridad": [
+              "Pelea donde haya dos juntos: Blade Flurry y Adrenaline Rush.",
+              "Kick y Gouge a los lanzadores."
+            ],
+            "evidencia": "Es el reparto de Timesaver (16/35/0) con un cambio: los 2 puntos de Weapon Expertise van a Improved Kick, de la misma fila. Weapon Expertise reduce un 2 % las esquivas y paradas del rival, que es daño constante contra un jefe. Improved Kick hace que Kick, además de cortar el hechizo, silencie 2 s: contra un sanador o un mago vale más que ese 2 %.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [
@@ -1998,6 +2034,46 @@
             ],
             "nota": "No hay build de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "rog10-ia",
+            "titulo": "Combate con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Cold Blood": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Improved Kick": 2,
+              "Flawless Execution": 1,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 5,
+              "Flash of Steel": 5,
+              "Adrenaline Rush": 1
+            },
+            "puntos": "16 / 35 / 0",
+            "apertura": [
+              "Cheap Shot, Sinister Strike, Kidney Shot."
+            ],
+            "prioridad": [
+              "Evasion contra cuerpo a cuerpo.",
+              "Adrenaline Rush para cerrar la pelea.",
+              "Sprint o Vanish para irte."
+            ],
+            "evidencia": "Es el reparto de Timesaver (16/35/0) con un cambio: los 2 puntos de Weapon Expertise van a Improved Kick, de la misma fila. Weapon Expertise reduce un 2 % las esquivas y paradas del rival, que es daño constante contra un jefe. Improved Kick hace que Kick, además de cortar el hechizo, silencie 2 s: contra un sanador o un mago vale más que ese 2 %.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }

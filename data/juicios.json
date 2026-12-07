@@ -955,7 +955,7 @@
    "id": "rog9",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "picaro/combate/leveo": {
@@ -983,7 +983,7 @@
    "id": "rog10",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "picaro/combate/raid": {
@@ -1238,6 +1238,8 @@
   "picaro/rog14": {
    "criterios": 1,
    "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La que recomiendan las fuentes y la más usada.",
    "notas": {
     "control": [
      "correcta",
@@ -1278,6 +1280,8 @@
   "picaro/rog15": {
    "criterios": 1,
    "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Más control a varios y daño que pide espalda.",
    "notas": {
     "control": [
      "fuerte",
@@ -3696,6 +3700,420 @@
     }
    ],
    "orden": "Mira la alternativa de IA."
+  },
+  "picaro/rog9-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Combate con un silencio en Kick.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Kick con 2 s de silencio, además del control de base."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Kick",
+     "por": "corte de hechizo más 2 s de silencio."
+    }
+   ]
+  },
+  "picaro/rog10-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Combate con un silencio en Kick.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Kick con 2 s de silencio."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "huida": [
+     "correcta",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Kick",
+     "por": "corte de hechizo más 2 s de silencio."
+    }
+   ]
+  },
+  "picaro/rog6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Combate: la ruta de fuente y la más cómoda del pícaro, porque no depende de abrir desde sigilo.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Sinister Strike más barato y Eviscerate más fuerte desde el 12-16; Blade Flurry a 32 para dos enemigos."
+    ],
+    "paradas": [
+     "correcta",
+     "Pierdes vida, no recurso: Deflection, Riposte y Endurance (Evasion más a menudo) lo compensan."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Evasion y Sprint cada menos tiempo desde el 24-25."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Efficient Strikes",
+     "por": "Sinister Strike cuesta 5 de energía menos: más golpes por pelea."
+    },
+    {
+     "n": "Blade Flurry",
+     "por": "20 % más de velocidad y tus golpes dan a un segundo enemigo."
+    },
+    {
+     "n": "Hack and Slash",
+     "por": "el talento de arma: ataques extra con espada o hacha."
+    }
+   ],
+   "orden": "A 20: golpes más baratos y Eviscerate. A 30: precisión, Riposte y Endurance. A 40: Blade Flurry y Hack and Slash. No la cambio."
+  },
+  "picaro/rog10-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija coincide con el que saldría juzgándolo: Combate primero.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Improved Sprint a 19-20 (Sprint te quita los frenos) y Endurance a 21-22 (Sprint y Evasion más a menudo)."
+    ],
+    "control": [
+     "correcta",
+     "Solo el de base: Gouge, Kidney Shot y Blind."
+    ],
+    "ritmo": [
+     "fuerte",
+     "El mismo núcleo de la ruta de PvE."
+    ],
+    "pronto": [
+     "fuerte",
+     "Los dos talentos de escape están puestos a nivel 22."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Sprint",
+     "por": "Sprint quita raíces y frenos: tu salida contra magos y cazadores."
+    },
+    {
+     "n": "Endurance",
+     "por": "Evasion y Sprint vuelven mucho antes."
+    }
+   ],
+   "orden": "A 20: Improved Sprint. A 30: Endurance y Blade Flurry. A 40: Adrenaline Rush. Del 45 al 60, Asesinato. No lo cambio."
+  },
+  "picaro/rog9": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Es casi el reparto de banda: pega fuerte, pero deja en el árbol un silencio que cuesta cero.",
+   "notas": {
+    "control": [
+     "correcta",
+     "El de base. No lleva Improved Kick, que está en la misma fila que Weapon Expertise."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Improved Sprint y Endurance."
+    ],
+    "remate": [
+     "fuerte",
+     "Adrenaline Rush, Blade Flurry y Cold Blood."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Sprint que quita frenos y vuelve antes."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Weapon Expertise",
+     "por": "menos esquivas y paradas del rival: daño constante, pensado para jefes."
+    },
+    {
+     "n": "Adrenaline Rush",
+     "por": "doble de energía 15 s: tu ventana."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: Weapon Expertise fuera, Improved Kick dentro."
+  },
+  "picaro/rog10": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma de campos de batalla.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Cheap Shot o Garrote sin mejoras de Sutileza."
+    ],
+    "huida": [
+     "correcta",
+     "Improved Sprint y Endurance; un solo Vanish."
+    ],
+    "control": [
+     "correcta",
+     "El de base, sin silencio en Kick."
+    ],
+    "remate": [
+     "fuerte",
+     "Adrenaline Rush y Blade Flurry."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Sprint",
+     "por": "lo que te deja alcanzar o soltarte."
+    }
+   ],
+   "orden": "Mira la alternativa de IA."
+  },
+  "picaro/rog1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta de fuente hacia Mutilate; sube bien, algo por detrás de Combate.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Coup de Grace y Puncturing Wounds antes del 20; Mutilate no llega hasta el final de Asesinato."
+    ],
+    "paradas": [
+     "correcta",
+     "Sin talentos de aguante hasta Endurance, a 36-37."
+    ],
+    "pronto": [
+     "correcta",
+     "Lo de los primeros niveles vale con cualquier daga."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Puncturing Wounds",
+     "por": "mucho más crítico en Backstab y la posibilidad de un punto de combo extra."
+    },
+    {
+     "n": "Relentless Strikes",
+     "por": "los remates devuelven energía."
+    }
+   ],
+   "orden": "A 20: Eviscerate y Backstab mejorados. A 30: crítico y Slice and Dice más largo. A 40: Cold Blood. Pide dagas buenas; si no las tienes, Combate."
+  },
+  "picaro/rog5-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija es razonable; el árbol no tiene control ni escapes que adelantar.",
+   "notas": {
+    "huida": [
+     "floja",
+     "Sin Improved Sprint ni Preparation: Endurance llega a 52-53."
+    ],
+    "control": [
+     "correcta",
+     "El de base."
+    ],
+    "ritmo": [
+     "correcta",
+     "Malice y Ruthlessness primero; Mutilate a 40."
+    ],
+    "remate": [
+     "fuerte",
+     "Cold Blood a 25."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Cold Blood",
+     "por": "un crítico seguro a nivel 25: para abrir o para rematar."
+    },
+    {
+     "n": "Seal Fate",
+     "por": "críticos que dan puntos de combo extra."
+    }
+   ],
+   "orden": "A 20: crítico. A 30: Cold Blood y venenos. A 40: Seal Fate y Mutilate. Para subir en un servidor PvP, Sutileza da más control y Combate más escapes."
+  },
+  "picaro/rog4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Asesinato de ráfaga: mata rápido y tiene pocos recursos si no mata.",
+   "notas": {
+    "control": [
+     "correcta",
+     "El de base; no lleva Improved Kidney Shot ni mejoras de Gouge."
+    ],
+    "supervivencia": [
+     "floja",
+     "Un Vanish y Endurance. Sin Preparation."
+    ],
+    "remate": [
+     "fuerte",
+     "Mutilate con venenos, Cold Blood y Seal Fate para encadenar remates."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Mutilate",
+     "por": "50 % más de daño a objetivos envenenados y 2 puntos de combo."
+    },
+    {
+     "n": "Venom",
+     "por": "Shank sube el daño de tus venenos 6 s."
+    }
+   ]
+  },
+  "picaro/rog5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla: si la apertura no mata, te falta un segundo intento.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Garrote o Cheap Shot y Mutilate con Cold Blood."
+    ],
+    "huida": [
+     "floja",
+     "Sin Preparation ni Improved Sprint."
+    ],
+    "control": [
+     "correcta",
+     "El de base."
+    ],
+    "remate": [
+     "fuerte",
+     "Seal Fate y Relentless Strikes: remates seguidos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Relentless Strikes",
+     "por": "energía de vuelta con cada remate."
+    }
+   ]
+  },
+  "picaro/rog11-e": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sube abriendo desde sigilo: más lento de montar que Combate, igual de eficaz con dagas.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Opportunity e Improved Ambush antes del 22: cada enemigo empieza con un Ambush casi siempre crítico."
+    ],
+    "paradas": [
+     "correcta",
+     "Ghostly Strike a 29 te hace esquivar más."
+    ],
+    "movimiento": [
+     "fuerte",
+     "Camouflage: sigilo más rápido y disponible antes."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Ambush",
+     "por": "45 % más de crítico en Ambush."
+    },
+    {
+     "n": "Hemorrhage",
+     "por": "a 34: golpe principal que no pide espalda."
+    }
+   ],
+   "orden": "A 20: Opportunity y Ambush. A 30: Initiative, Premeditation y Ghostly Strike. A 40: Hemorrhage."
+  },
+  "picaro/rog11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta de fuente pensada para PvP: la apertura manda.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Cheap Shot con punto extra (Initiative) a 24-26; Blind y Vanish más a menudo (Elusiveness) a 32-33."
+    ],
+    "huida": [
+     "correcta",
+     "Elusiveness acorta Vanish; Preparation no está en esta ruta."
+    ],
+    "remate": [
+     "fuerte",
+     "Ambush con Opportunity e Improved Ambush."
+    ],
+    "pronto": [
+     "fuerte",
+     "A nivel 20 ya abres con ventaja."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Initiative",
+     "por": "un punto de combo extra al abrir: Kidney Shot llega antes."
+    },
+    {
+     "n": "Elusiveness",
+     "por": "Vanish y Blind vuelven antes."
+    }
+   ],
+   "orden": "A 20: Ambush mejorado. A 30: Initiative, Premeditation y Ghostly Strike. A 40: Elusiveness y Hemorrhage. No la cambio."
+  },
+  "picaro/rog16": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla: en mundo es donde más brilla.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Premeditation, Initiative e Improved Ambush: empiezas con puntos de combo de sobra."
+    ],
+    "huida": [
+     "fuerte",
+     "Preparation te devuelve Vanish, Sprint y Blind; Improved Sprint quita frenos."
+    ],
+    "control": [
+     "fuerte",
+     "Cheap Shot, Kidney Shot, Gouge alargado, Blind y Sap baratos."
+    ],
+    "solo": [
+     "fuerte",
+     "Ghostly Strike y reinicio completo con Preparation."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Preparation",
+     "por": "reinicia tus reutilizaciones: dos peleas en una."
+    },
+    {
+     "n": "Improved Gouge",
+     "por": "Gouge más largo para recuperar energía o vendarte."
+    }
+   ]
   }
  },
  "historial": [

@@ -467,6 +467,12 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "00530320201-3200132202210321551-": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "00530320201-3210330111012321551-": {
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
