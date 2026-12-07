@@ -4,12 +4,14 @@
   python3 tools/motor/evidencia.py sanidad              comprueba que el puente reproduce los presets publicados
   python3 tools/motor/evidencia.py medir [clase[/espec]]  mide, desglosa talento a talento y busca; escribe data/evidencia.json
   python3 tools/motor/evidencia.py medir --pendientes   solo lo que cambió (versión del simulador, escenario o builds)
+  python3 tools/motor/evidencia.py mazmorras [--pendientes]   las mismas builds contra cuatro enemigos, donde la rotación usa área
+  --minutos=N en medir y mazmorras: no empieza otra especialización pasado ese tiempo; se sigue en la pasada siguiente
   python3 tools/motor/evidencia.py resumen              tabla de lo que hay medido
 
 Antes: python3 tools/motor/preparar.py (descarga wowsimcli y clona wowsims en la misma versión).
 Qué mide y qué no, umbrales y reglas de sustitución: CURACION.md, «Motor de evidencia».
 """
-import datetime, functools, hashlib, json, math, pathlib, re, subprocess, sys, time
+import copy, datetime, functools, hashlib, json, math, pathlib, re, subprocess, sys, time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -32,6 +34,89 @@ METODO = {
     "rondas_max": 5,
     "seg_por_medida": 4,         # tope de tiempo de cada medida de cribado
 }
+
+
+# ---- escenario de mazmorra (va aparte: cambiarlo no obliga a repetir las medidas de banda) ----
+MAZMORRA = {
+    "version": 1,
+    "enemigos": 4, "nivel": 60, "duracion": 35, "variacion": 5,   # una tirada normal: cuatro enemigos de nivel 60 que duran medio minuto
+    "iter": 6000,
+    "area_min_pct": 20,   # parte mínima del daño que tiene que caer fuera del primer enemigo...
+    "sube_min_pct": 15,   # ...y lo mínimo que tiene que subir el daño de 1 a 4 enemigos para dar por bueno que la rotación usa área
+}
+
+
+def de_mazmorra(s, enemigos=None):
+    """El escenario de banda convertido en una tirada de mazmorra: varios enemigos de nivel 60, combate corto y sin
+    los bufos, perjuicios ni consumibles de banda (solo quedan los aceites, piedras y venenos del arma)."""
+    s = copy.deepcopy(s)
+    t = copy.deepcopy(s["encounter"]["targets"][0]); t["level"] = MAZMORRA["nivel"]
+    s["encounter"].update(duration=MAZMORRA["duracion"], durationVariation=MAZMORRA["variacion"], targets=[copy.deepcopy(t) for _ in range(enemigos or MAZMORRA["enemigos"])])
+    for q in ("raidBuffs", "partyBuffs", "debuffs"): s[q] = {}
+    s["player"]["buffs"] = {}
+    s["player"]["consumables"] = {q: v for q, v in s["player"].get("consumables", {}).items() if "Imbue" in q}
+    return s
+
+
+def medir_maz(clase, eid, cadena, enemigos=None):
+    r = sim.correr(sim.peticion(de_mazmorra(E.escenario(clase, eid, cadena), enemigos), None, MAZMORRA["iter"], METODO["semillas"][0]))
+    p = r[3]["raidMetrics"]["parties"][0]["players"][0]
+    nom, tot, fuera, area = nombres(clase)[0], 0, 0, {}
+    for u in [p] + p.get("pets", []):
+        for a in u["actions"]:
+            d = [x.get("damage", 0) for x in a["targets"]]
+            tot += sum(d); fuera += sum(d[1:])
+            if sum(d[1:]) > 0: area[nom.get(a["id"].get("spellId"), "golpes repartidos")] = area.get(nom.get(a["id"].get("spellId"), "golpes repartidos"), 0) + sum(d[1:])
+    return r[0], r[1], 100 * fuera / (tot or 1), [k for k, v in sorted(area.items(), key=lambda kv: -kv[1]) if v > 0.03 * tot]
+
+
+def evaluar_maz(clase, espec, log=print):
+    """Mide las mismas builds candidatas en una tirada de mazmorra, pero solo donde la rotación del preset usa área."""
+    escs, out, builds = [e for e in E.ESCENARIOS[clase] if espec in e["para"]], {}, []
+    for e in escs:   # ¿la rotación de este escenario sabe pelear contra varios?
+        cad = E._base(clase, e["id"])[1]["player"]["talentsString"]
+        m4, _, fuera, area = medir_maz(clase, e["id"], cad)
+        m1 = medir_maz(clase, e["id"], cad, 1)[0]
+        vale = fuera >= MAZMORRA["area_min_pct"] and m4 >= m1 * (1 + MAZMORRA["sube_min_pct"] / 100)
+        out[e["id"]] = {"vale": vale, "uno": round(m1), "varios": round(m4), "fuera_pct": round(fuera), "area": area}
+        log(f"    {e['id']}: 1 enemigo {m1:.0f}, {MAZMORRA['enemigos']} enemigos {m4:.0f}, {fuera:.0f} % fuera del primero {area} -> {'vale' if vale else 'no vale'}")
+    for cad in candidatas(clase, espec):
+        if pega(clase, de_sim(clase, cad)): continue
+        eid = propio(clase, espec, cad)
+        d = {e["id"]: medir_maz(clase, e["id"], cad)[:2] for e in escs if out[e["id"]]["vale"] and (not eid or e["id"] == eid)}
+        if d:
+            mejor = max(d, key=lambda k: d[k][0])
+            builds.append({"codigo": cad, "escenario": mejor, "dps": {k: [round(m, 1), round(x, 1)] for k, (m, x) in d.items()}})
+    builds.sort(key=lambda b: -b["dps"][b["escenario"]][0])
+    return {"fecha": datetime.date.today().isoformat(), "huella": huella_maz(clase, espec), "rotaciones": out, "builds": builds}
+
+
+def huella_maz(clase, espec):
+    return hashlib.sha256(json.dumps([huella(clase, espec), MAZMORRA], sort_keys=True).encode()).hexdigest()[:16]
+
+
+class Reloj:
+    """Presupuesto de tiempo de una pasada: `--minutos N` deja de empezar especializaciones cuando se cumple."""
+    def __init__(self, args):
+        self.t0, self.tope = time.time(), next((float(a.split("=")[1]) * 60 for a in args if a.startswith("--minutos=")), None)
+
+    def queda(self):
+        return self.tope is None or time.time() - self.t0 < self.tope
+
+
+def cmd_mazmorras(args):
+    pend, reloj, ev = "--pendientes" in args, Reloj(args), cargar()
+    filtro = next((a for a in args if not a.startswith("--")), "")
+    for clase, espec in especs_simulables():
+        k = f"{clase}/{espec}"
+        if filtro and not (k == filtro or clase == filtro) or k not in ev["especs"] or not E.transcripcion_al_dia(clase): continue
+        if pend and ev["especs"][k].get("mazmorra", {}).get("huella") == huella_maz(clase, espec): continue
+        if not reloj.queda():
+            print(f"Se acabó el tiempo de esta pasada: queda pendiente desde {k}. Vuelve a lanzarlo con --pendientes."); break
+        t = time.time(); print(f"== {k}", flush=True)
+        ev["especs"][k]["mazmorra"] = evaluar_maz(clase, espec, lambda s: print(s, flush=True))
+        guardar(ev)
+        print(f"   {time.time() - t:.0f} s", flush=True)
 
 
 # ---------- talentos: árbol de Codex <-> cadena del simulador ----------
@@ -263,7 +348,7 @@ def cargar():
 def guardar(ev):
     commit = subprocess.run(["git", "-C", str(sim.CLON), "log", "-1", "--format=%h %cs"], capture_output=True, text=True).stdout.split()
     ev["simulador"] = {"nombre": "wowsims/forever", "url": "https://github.com/wowsims/forever", "version": sim.version(), "commit": commit[0], "fecha": commit[1]}
-    ev["metodo"] = METODO
+    ev["metodo"], ev["mazmorra"] = METODO, MAZMORRA
     # nombres de las habilidades y talentos que el simulador conoce de cada clase: para saber si un texto nombra algo que nunca usa
     ev["conocidas"] = {c: sorted({nombres(c)[0][i] for i in nombres(c)[1] if i in nombres(c)[0]}) for c in E.ESCENARIOS}
     ev["combate"] = "Un objetivo, jefe de nivel 63, 180 s ± 5, con los consumibles, bufos y perjuicios de banda del preset de wowsims. Equipo: el conjunto previo a banda de cada preset."
@@ -271,7 +356,7 @@ def guardar(ev):
 
 
 def cmd_medir(args):
-    pend = "--pendientes" in args
+    pend, reloj = "--pendientes" in args, Reloj(args)
     filtro = next((a for a in args if not a.startswith("--")), "")
     ev = cargar()
     for clase, espec in especs_simulables():
@@ -280,8 +365,12 @@ def cmd_medir(args):
         if not E.transcripcion_al_dia(clase):
             print(f"✗ {k}: wowsims ha cambiado {', '.join(E.FUENTES_TS[clase])}. Repasa la transcripción de tools/motor/escenarios.py y actualiza TS_VISTO; hasta entonces no se mide.", flush=True); continue
         if pend and ev["especs"].get(k, {}).get("huella") == huella(clase, espec): continue
+        if not reloj.queda():
+            print(f"Se acabó el tiempo de esta pasada: queda pendiente desde {k}. Vuelve a lanzarlo con --pendientes."); break
         t = time.time(); print(f"== {k}", flush=True)
+        maz = ev["especs"].get(k, {}).get("mazmorra")
         ev["especs"][k] = evaluar(clase, espec, lambda s: print(s, flush=True))
+        if maz: ev["especs"][k]["mazmorra"] = maz   # se rehace con `mazmorras --pendientes`
         guardar(ev)
         print(f"   {time.time() - t:.0f} s", flush=True)
 
@@ -335,4 +424,4 @@ def cmd_resumen(_):
 
 if __name__ == "__main__":
     a = sys.argv[1:] or ["resumen"]
-    sys.exit({"medir": cmd_medir, "uso": cmd_uso, "sanidad": cmd_sanidad, "resumen": cmd_resumen}[a[0]](a[1:]) or 0)
+    sys.exit({"medir": cmd_medir, "mazmorras": cmd_mazmorras, "uso": cmd_uso, "sanidad": cmd_sanidad, "resumen": cmd_resumen}[a[0]](a[1:]) or 0)

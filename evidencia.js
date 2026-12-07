@@ -55,6 +55,7 @@ function pintarPorque(c,x){
     :`<div class="box">Para ${esc(MODOS[modo].toLowerCase())} Codex recomienda <b>«${esc(nombreBuild(cid,r.id))}»</b>. ${tx(r.motivo)}${(r.papeles||[]).filter(p=>p.id===x.id).map(p=>`<br><b>Esta es la recomendada ${esc(p.si.toLowerCase())}.</b>`).join("")}</div>`;
   if(esIA(x.b)&&x.b.evidencia) h+=`<p>${tx(x.b.evidencia)}</p>`;
   h+=`</section>`;
+  if(ev&&modo==="mazmorras") h+=pintarMaz(cid,x,ev);
   if(ev&&(med||["raid","mazmorras"].includes(modo))) h+=pintarSim(cid,x,ev,med,S,M);
   else if(["raid","mazmorras"].includes(modo)) h+=`<section class="espec"><h3>Simulación</h3><p class="small">El simulador no mide esta especialización todavía (sanadores y tanques no tienen una cifra única de daño). Aquí la recomendación sale de fuentes y de la rúbrica.</p></section>`;
   else if(modo) h+=`<section class="espec"><h3>Simulación</h3><p class="small">No hay simulador para ${esc(MODOS[modo].toLowerCase())}: nadie puede medir con un número el control, la huida o el ritmo de leveo. Aquí manda lo que publican las fuentes y, para ordenarlas, la rúbrica de abajo.</p></section>`;
@@ -65,13 +66,26 @@ function pintarPorque(c,x){
     ${esc(state.criterios.regla)}</p></section>`;
   return h;
 }
+function pintarMaz(cid,x,ev){ // la medida de mazmorra: varios enemigos, combate corto, sin bufos de banda
+  const z=ev.mazmorra, Z=state.ev.mazmorra; if(!z) return "";
+  const R=ev.escenarios.map(e=>({...e,...z.rotaciones[e.id]})), yo=x.b.arbol&&codSim(ev.orden_talentos,x.b.arbol);
+  const rot=`<details><summary>¿La rotación del simulador usa área?</summary><div class="twrap"><table class="simt"><thead><tr><th>Forma de jugar</th><th class="n">1 enemigo</th><th class="n">${Z.enemigos} enemigos</th><th class="n">Daño fuera del primero</th><th>Con qué</th></tr></thead><tbody>
+    ${R.map(e=>`<tr><td>${esc(e.nombre)}</td><td class="n">${num(e.uno)}</td><td class="n">${num(e.varios)}</td><td class="n">${e.fuera_pct} %</td><td>${e.vale?e.area.map(n=>esc(nom(n))).join(", "):"<b>no vale</b>: "+(e.area.length?"reparte efectos pero no sube el daño":"no usa ninguna habilidad de área")}</td></tr>`).join("")}</tbody></table></div>
+    <p class="small">Solo se da por buena una rotación si al menos el ${Z.area_min_pct} % del daño cae fuera del primer enemigo y el total sube un ${Z.sube_min_pct} % o más al pasar de 1 a ${Z.enemigos}. Para repetirlo: <code>python3 tools/motor/evidencia.py mazmorras ${esc(cid)}/${esc(x.e)}</code>.</p></details>`;
+  if(!z.builds.length) return `<section class="espec"><h3>Simulación: tirada de mazmorra</h3><p><b>No medida.</b> Con ${Z.enemigos} enemigos delante, la rotación que trae wowsims para esta especialización no usa área, así que una cifra aquí engañaría. La recomendación sale de las fuentes.</p>${rot}</section>`;
+  const p=z.builds[0].dps[z.builds[0].escenario][0];
+  return `<section class="espec"><h3>Simulación: tirada de mazmorra</h3><p class="etqs">${etq("sim",`${Z.enemigos} enemigos de nivel ${Z.nivel}, ${Z.duracion} s, sin bufos ni consumibles de banda`)}</p>
+    <div class="twrap"><table class="simt"><thead><tr><th>Build</th><th class="n">Forma de jugar</th><th class="n">Daño por segundo</th><th class="n">Frente a la primera</th></tr></thead><tbody>
+    ${z.builds.map(b=>{const d=b.dps[b.escenario][0];return `<tr class="${b.codigo===yo?"yo":""}"><td>${esc(nombresDe(cid,x.e,ev,b.codigo).join(", ")||"Otro preset de wowsims")}</td><td class="n">${esc(ev.escenarios.find(e=>e.id===b.escenario).nombre)}</td><td class="n b">${num(d)}</td><td class="n">${d===p?"la que más":pct(100*(d-p)/p)}</td></tr>`}).join("")}</tbody></table></div>
+    <p class="small">Es una tirada suelta: no cuenta el maná ni la vida entre tiradas, el control, ni lo que aguantas si el tanque pierde un enemigo. Menos de un 3 % de diferencia es un empate.</p>${rot}</section>`;
+}
 function pintarSim(cid,x,ev,med,S,M){
   const E=ev.escenarios, top=ev.builds[0], mejor=top.dps[top.escenario][0], v=ev.variante, T=ev.talentos, propio=med&&T.codigo===med.codigo;
   const L=[...ev.builds,...(v&&v.estado!=="descartada"?[{codigo:v.codigo,escenario:v.escenario,dps:{[v.escenario]:v.dps_despues},ia:true}]:[])].sort((a,b)=>b.dps[b.escenario][0]-a.dps[a.escenario][0]);
   const fila=b=>{const n=nombresDe(cid,x.e,ev,b.codigo).join(", ")||"Otro preset de wowsims", m=b.dps[b.escenario];
     return `<tr class="${med&&b.codigo===med.codigo?"yo":""}"><td>${esc(n)}${b.ia?" "+etq("ia"):""}</td>${E.map(e=>`<td class="n${e.id===b.escenario?" b":""}">${b.dps[e.id]?num(b.dps[e.id][0]):"—"}</td>`).join("")}<td class="n">${b===L[0]?"la que más":pct(100*(m[0]-L[0].dps[L[0].escenario][0])/L[0].dps[L[0].escenario][0])}</td></tr>`};
   const max=Math.max(...T.lista.map(t=>-t.pct),1);
-  return `<section class="espec"><h3>Simulación: daño a un objetivo</h3>
+  return `<section class="espec"><h3>Simulación: daño a un objetivo${x.m==="mazmorras"?" (jefes)":""}</h3>
     ${med?"":`<p class="small">Esta build no está medida como build de daño en banda. Estas son las de su especialización:</p>`}
     <div class="twrap"><table class="simt"><thead><tr><th>Build</th>${E.map(e=>`<th class="n" title="${esc(e.preset)}">${esc(e.nombre)}</th>`).join("")}<th class="n">Frente a la primera</th></tr></thead><tbody>${L.map(fila).join("")}</tbody></table></div>
     <p class="small">Daño por segundo. Cada columna es una forma de jugar con su equipo y su rotación (los presets de wowsims); en negrita, la suya. Diferencias de menos de un 1 %, o de menos de un 3 % entre columnas distintas (cambia el equipo), son un empate. Margen de error de cada cifra: ±${num(Math.max(...ev.builds.flatMap(b=>Object.values(b.dps).map(d=>d[1])))*2,0)} dps.</p>

@@ -1112,6 +1112,34 @@
    "fecha": "2026-12-07",
    "huella": "1250996f938e8039",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "2a0747118da03fda",
+    "rotaciones": {
+     "aff_wrack": {
+      "area": [
+       "Bane of Agony",
+       "Corruption"
+      ],
+      "fuera_pct": 44,
+      "uno": 830,
+      "vale": false,
+      "varios": 756
+     },
+     "sm_ruin": {
+      "area": [
+       "Corruption",
+       "Immolate",
+       "Siphon Life"
+      ],
+      "fuera_pct": 35,
+      "uno": 608,
+      "vale": false,
+      "varios": 645
+     }
+    }
+   },
    "mejor_fuente": "25500020135201351-0050203001-05",
    "orden_talentos": [
     [
@@ -1533,6 +1561,54 @@
    "fecha": "2026-12-07",
    "huella": "95bdc14caf917f26",
    "iter_cribado": 2368,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "011-0305003201220301351-0050055003",
+      "dps": {
+       "demo_fuego": [
+        1243.2,
+        0.6
+       ]
+      },
+      "escenario": "demo_fuego"
+     },
+     {
+      "codigo": "011-0005003231220301351-0550005003",
+      "dps": {
+       "demo_sombra": [
+        1090.4,
+        0.7
+       ]
+      },
+      "escenario": "demo_sombra"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "c9e93f3f71416beb",
+    "rotaciones": {
+     "demo_fuego": {
+      "area": [
+       "Hellfire Effect",
+       "Bane of Agony"
+      ],
+      "fuera_pct": 63,
+      "uno": 817,
+      "vale": true,
+      "varios": 1243
+     },
+     "demo_sombra": {
+      "area": [
+       "Hellfire Effect",
+       "Bane of Agony"
+      ],
+      "fuera_pct": 65,
+      "uno": 765,
+      "vale": true,
+      "varios": 1090
+     }
+    }
+   },
    "mejor_fuente": "011-0005003231220301351-0550005003",
    "orden_talentos": [
     [
@@ -2125,6 +2201,66 @@
    "fecha": "2026-12-07",
    "huella": "1d9aafac1b561811",
    "iter_cribado": 1000,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "2550002013--0050355103101351",
+      "dps": {
+       "destro": [
+        1078.3,
+        0.7
+       ]
+      },
+      "escenario": "destro"
+     },
+     {
+      "codigo": "2530000013-0004-0050355103101351",
+      "dps": {
+       "destro": [
+        1060.3,
+        0.7
+       ]
+      },
+      "escenario": "destro"
+     },
+     {
+      "codigo": "2350000013-0004-0050355103101351",
+      "dps": {
+       "destro": [
+        1060.1,
+        0.7
+       ]
+      },
+      "escenario": "destro"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "11d4475b879e9656",
+    "rotaciones": {
+     "destro": {
+      "area": [
+       "Hellfire Effect",
+       "Bane of Agony",
+       "Bane of Havoc"
+      ],
+      "fuera_pct": 64,
+      "uno": 735,
+      "vale": true,
+      "varios": 1078
+     },
+     "sm_ruin": {
+      "area": [
+       "Corruption",
+       "Immolate",
+       "Siphon Life"
+      ],
+      "fuera_pct": 35,
+      "uno": 608,
+      "vale": false,
+      "varios": 645
+     }
+    }
+   },
    "mejor_fuente": "2550002013--0050355103101351",
    "orden_talentos": [
     [
@@ -2446,6 +2582,34 @@
    "fecha": "2026-12-07",
    "huella": "b3bbc852aacd41ee",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "5320001505101251-00530502014",
+      "dps": {
+       "bm": [
+        835.0,
+        0.6
+       ]
+      },
+      "escenario": "bm"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "9275dda2d9313cf3",
+    "rotaciones": {
+     "bm": {
+      "area": [
+       "Multi-Shot",
+       "Serpent Sting"
+      ],
+      "fuera_pct": 24,
+      "uno": 675,
+      "vale": true,
+      "varios": 835
+     }
+    }
+   },
    "mejor_fuente": "5320001505101251-00530502014",
    "orden_talentos": [
     [
@@ -2766,6 +2930,35 @@
    "fecha": "2026-12-07",
    "huella": "5f15b2d57bddbdd0",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "502-0053552501520051-5",
+      "dps": {
+       "mm": [
+        903.0,
+        0.7
+       ]
+      },
+      "escenario": "mm"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "efc93ccd0e5145de",
+    "rotaciones": {
+     "mm": {
+      "area": [
+       "Serpent Sting",
+       "Volley",
+       "Multi-Shot"
+      ],
+      "fuera_pct": 36,
+      "uno": 672,
+      "vale": true,
+      "varios": 903
+     }
+    }
+   },
    "mejor_fuente": "502-0053552501520051-5",
    "orden_talentos": [
     [
@@ -3380,6 +3573,76 @@
    "fecha": "2026-12-07",
    "huella": "b3e62ec4de4f3e6e",
    "iter_cribado": 1656,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "-00530501114-500230230050221051",
+      "dps": {
+       "sv_weave": [
+        960.1,
+        0.8
+       ]
+      },
+      "escenario": "sv_weave"
+     },
+     {
+      "codigo": "3-00510503113-52225303000021004",
+      "dps": {
+       "sv": [
+        792.0,
+        0.6
+       ]
+      },
+      "escenario": "sv"
+     },
+     {
+      "codigo": "53200005001-005005-5002302300500221",
+      "dps": {
+       "sv_melee": [
+        730.5,
+        0.6
+       ]
+      },
+      "escenario": "sv_melee"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "9d886b32935903eb",
+    "rotaciones": {
+     "sv": {
+      "area": [
+       "Multi-Shot",
+       "Volley",
+       "Serpent Sting"
+      ],
+      "fuera_pct": 45,
+      "uno": 536,
+      "vale": true,
+      "varios": 792
+     },
+     "sv_melee": {
+      "area": [
+       "Explosive Trap",
+       "Serpent Sting"
+      ],
+      "fuera_pct": 24,
+      "uno": 587,
+      "vale": true,
+      "varios": 730
+     },
+     "sv_weave": {
+      "area": [
+       "Explosive Trap",
+       "Multi-Shot",
+       "Serpent Sting"
+      ],
+      "fuera_pct": 41,
+      "uno": 604,
+      "vale": true,
+      "varios": 960
+     }
+    }
+   },
    "mejor_fuente": "-00530501114-500230230050221051",
    "orden_talentos": [
     [
@@ -3943,6 +4206,45 @@
    "fecha": "2026-12-07",
    "huella": "9cb79fe2a115b4ad",
    "iter_cribado": 1650,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "5500331023001351-05500001-053",
+      "dps": {
+       "elemental": [
+        1397.4,
+        1.2
+       ]
+      },
+      "escenario": "elemental"
+     },
+     {
+      "codigo": "5500331013001351-04-053150001001",
+      "dps": {
+       "elemental": [
+        1324.4,
+        1.1
+       ]
+      },
+      "escenario": "elemental"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "db98ad5c9f8622a3",
+    "rotaciones": {
+     "elemental": {
+      "area": [
+       "Chain Lightning",
+       "Magma Totem",
+       "Fire Nova"
+      ],
+      "fuera_pct": 57,
+      "uno": 692,
+      "vale": true,
+      "varios": 1397
+     }
+    }
+   },
    "mejor_fuente": "5500331023001351-05500001-053",
    "orden_talentos": [
     [
@@ -4534,6 +4836,55 @@
    "fecha": "2026-12-07",
    "huella": "d2c1d2d31b5696ee",
    "iter_cribado": 3926,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "053303102-053030310051212251",
+      "dps": {
+       "mejora": [
+        1052.9,
+        1.1
+       ]
+      },
+      "escenario": "mejora"
+     },
+     {
+      "codigo": "053303102-053030310051012251-02",
+      "dps": {
+       "mejora": [
+        1052.9,
+        1.1
+       ]
+      },
+      "escenario": "mejora"
+     },
+     {
+      "codigo": "053303102-05303031002121221-053",
+      "dps": {
+       "mejora": [
+        935.2,
+        0.8
+       ]
+      },
+      "escenario": "mejora"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "06e60668081e3f27",
+    "rotaciones": {
+     "mejora": {
+      "area": [
+       "Fire Nova",
+       "Magma Totem",
+       "Flame Shock"
+      ],
+      "fuera_pct": 42,
+      "uno": 688,
+      "vale": true,
+      "varios": 1053
+     }
+    }
+   },
    "mejor_fuente": "053303102-053030310051012251-02",
    "orden_talentos": [
     [
@@ -5036,6 +5387,45 @@
    "fecha": "2026-12-07",
    "huella": "22c18e3ce3916dd8",
    "iter_cribado": 2063,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "5532220115001321--5553",
+      "dps": {
+       "equilibrio": [
+        886.4,
+        0.5
+       ]
+      },
+      "escenario": "equilibrio"
+     },
+     {
+      "codigo": "5532223115221301--5053",
+      "dps": {
+       "equilibrio": [
+        878.6,
+        0.5
+       ]
+      },
+      "escenario": "equilibrio"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "bd5d886498257d96",
+    "rotaciones": {
+     "equilibrio": {
+      "area": [
+       "Moonfire",
+       "Hurricane",
+       "Insect Swarm"
+      ],
+      "fuera_pct": 62,
+      "uno": 678,
+      "vale": true,
+      "varios": 886
+     }
+    }
+   },
    "mejor_fuente": "5532220115001321--5553",
    "orden_talentos": [
     [
@@ -5443,6 +5833,27 @@
    "fecha": "2026-12-07",
    "huella": "5258e4c8db8b7d95",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "49e24e070d03f09e",
+    "rotaciones": {
+     "gato": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 586,
+      "vale": false,
+      "varios": 585
+     },
+     "gato_hibrido": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 445,
+      "vale": false,
+      "varios": 444
+     }
+    }
+   },
    "mejor_fuente": "050021-53200032123012125001-055",
    "orden_talentos": [
     [
@@ -6043,6 +6454,44 @@
    "fecha": "2026-12-07",
    "huella": "7423182e1fb4b596",
    "iter_cribado": 4343,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "30303213132215201-55050000002-2",
+      "dps": {
+       "armas": [
+        576.0,
+        1.0
+       ]
+      },
+      "escenario": "armas"
+     },
+     {
+      "codigo": "30303213132215201-05500005002-2",
+      "dps": {
+       "armas": [
+        572.6,
+        1.0
+       ]
+      },
+      "escenario": "armas"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "bef3bff9bf028ad6",
+    "rotaciones": {
+     "armas": {
+      "area": [
+       "Whirlwind",
+       "Sweeping Strikes"
+      ],
+      "fuera_pct": 33,
+      "uno": 438,
+      "vale": true,
+      "varios": 576
+     }
+    }
+   },
    "mejor_fuente": "30303213132215201-55050000002-2",
    "orden_talentos": [
     [
@@ -7015,6 +7464,82 @@
    "fecha": "2026-12-07",
    "huella": "c396e39045acc2b6",
    "iter_cribado": 2875,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "30303213002-050530045122100231",
+      "dps": {
+       "furia": [
+        719.6,
+        1.0
+       ]
+      },
+      "escenario": "furia"
+     },
+     {
+      "codigo": "30303213002-051530055120100231",
+      "dps": {
+       "furia": [
+        714.3,
+        0.9
+       ],
+       "furia_2m": [
+        591.8,
+        1.0
+       ]
+      },
+      "escenario": "furia"
+     },
+     {
+      "codigo": "30303213102-050530035122100231",
+      "dps": {
+       "furia": [
+        713.8,
+        1.0
+       ],
+       "furia_2m": [
+        594.4,
+        1.0
+       ]
+      },
+      "escenario": "furia"
+     },
+     {
+      "codigo": "30303213032-050500350122110231",
+      "dps": {
+       "furia_2m": [
+        628.3,
+        1.1
+       ]
+      },
+      "escenario": "furia_2m"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "89bab29fca2be5e7",
+    "rotaciones": {
+     "furia": {
+      "area": [
+       "Whirlwind",
+       "Cleave"
+      ],
+      "fuera_pct": 30,
+      "uno": 588,
+      "vale": true,
+      "varios": 720
+     },
+     "furia_2m": {
+      "area": [
+       "Whirlwind",
+       "Cleave"
+      ],
+      "fuera_pct": 30,
+      "uno": 486,
+      "vale": true,
+      "varios": 628
+     }
+    }
+   },
    "mejor_fuente": "30303213002-050530045122100231",
    "orden_talentos": [
     [
@@ -7424,6 +7949,27 @@
    "fecha": "2026-12-07",
    "huella": "51deeec27560a277",
    "iter_cribado": 1995,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "2c54e981f179a89f",
+    "rotaciones": {
+     "arcano": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 742,
+      "vale": false,
+      "varios": 742
+     },
+     "arcano_fuego": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 815,
+      "vale": false,
+      "varios": 815
+     }
+    }
+   },
    "mejor_fuente": "050205203100311531-525000012001-003",
    "orden_talentos": [
     [
@@ -8033,6 +8579,61 @@
    "fecha": "2026-12-07",
    "huella": "70df8308bf0e139f",
    "iter_cribado": 3652,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "203205-5-053500011121331251",
+      "dps": {
+       "escarcha": [
+        1349.7,
+        1.0
+       ]
+      },
+      "escenario": "escarcha"
+     },
+     {
+      "codigo": "2032250100003--053500001121331251",
+      "dps": {
+       "escarcha": [
+        1343.6,
+        1.0
+       ]
+      },
+      "escenario": "escarcha"
+     },
+     {
+      "codigo": "2032250100003--053530001100331251",
+      "dps": {
+       "escarcha": [
+        1342.8,
+        1.0
+       ]
+      },
+      "escenario": "escarcha"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "c64d90721f732523",
+    "rotaciones": {
+     "escarcha": {
+      "area": [
+       "Blizzard",
+       "Cone of Cold"
+      ],
+      "fuera_pct": 64,
+      "uno": 677,
+      "vale": true,
+      "varios": 1350
+     },
+     "ffb": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 664,
+      "vale": false,
+      "varios": 668
+     }
+    }
+   },
    "mejor_fuente": "2032250100003--053530001100331251",
    "orden_talentos": [
     [
@@ -8635,6 +9236,27 @@
    "fecha": "2026-12-07",
    "huella": "2f5f3f08c7f80729",
    "iter_cribado": 2639,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "a1a8427a0d50196a",
+    "rotaciones": {
+     "ffb": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 664,
+      "vale": false,
+      "varios": 668
+     },
+     "fuego": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 770,
+      "vale": false,
+      "varios": 770
+     }
+    }
+   },
    "mejor_fuente": "0502052001001-55500001230133031-003",
    "orden_talentos": [
     [
@@ -9101,6 +9723,52 @@
    "fecha": "2026-12-07",
    "huella": "f59aa057165788c9",
    "iter_cribado": 3284,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "05025210221001--0523330110130035",
+      "dps": {
+       "ret_hs": [
+        660.0,
+        0.7
+       ]
+      },
+      "escenario": "ret_hs"
+     },
+     {
+      "codigo": "050050002-503-05233011201301351",
+      "dps": {
+       "ret_uw": [
+        622.4,
+        0.8
+       ]
+      },
+      "escenario": "ret_uw"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "e6f3af0d3c70021c",
+    "rotaciones": {
+     "ret_hs": {
+      "area": [
+       "Consecration"
+      ],
+      "fuera_pct": 28,
+      "uno": 474,
+      "vale": true,
+      "varios": 660
+     },
+     "ret_uw": {
+      "area": [
+       "Consecration"
+      ],
+      "fuera_pct": 26,
+      "uno": 460,
+      "vale": true,
+      "varios": 622
+     }
+    }
+   },
    "mejor_fuente": "050050002-503-05233011201301351",
    "orden_talentos": [
     [
@@ -9395,6 +10063,20 @@
    "fecha": "2026-12-07",
    "huella": "582228a17449a40f",
    "iter_cribado": 2151,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "a1ac3cdcc3d5cf17",
+    "rotaciones": {
+     "mutilar": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 608,
+      "vale": false,
+      "varios": 609
+     }
+    }
+   },
    "mejor_fuente": "00530311231251031-32030302020103-001",
    "orden_talentos": [
     [
@@ -9967,6 +10649,66 @@
    "fecha": "2026-12-07",
    "huella": "9b3fbf0323d5b9b7",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [
+     {
+      "codigo": "00530320201-3200132202012321551",
+      "dps": {
+       "combate_ss": [
+        809.2,
+        0.8
+       ]
+      },
+      "escenario": "combate_ss"
+     },
+     {
+      "codigo": "005303002-3203030202012321351-005",
+      "dps": {
+       "combate_bs": [
+        729.3,
+        0.8
+       ]
+      },
+      "escenario": "combate_bs"
+     },
+     {
+      "codigo": "00530320241001-320013220201232115",
+      "dps": {
+       "combate_bs": [
+        612.0,
+        0.6
+       ],
+       "combate_ss": [
+        709.5,
+        0.7
+       ]
+      },
+      "escenario": "combate_ss"
+     }
+    ],
+    "fecha": "2026-12-07",
+    "huella": "ad12893188e143ef",
+    "rotaciones": {
+     "combate_bs": {
+      "area": [
+       "golpes repartidos"
+      ],
+      "fuera_pct": 21,
+      "uno": 571,
+      "vale": true,
+      "varios": 729
+     },
+     "combate_ss": {
+      "area": [
+       "golpes repartidos"
+      ],
+      "fuera_pct": 24,
+      "uno": 619,
+      "vale": true,
+      "varios": 809
+     }
+    }
+   },
    "mejor_fuente": "00530320241001-320013220201232115",
    "orden_talentos": [
     [
@@ -10518,6 +11260,20 @@
    "fecha": "2026-12-07",
    "huella": "982e6b391cd889ba",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "4e30ab3ceaf9850e",
+    "rotaciones": {
+     "hemo": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 607,
+      "vale": false,
+      "varios": 607
+     }
+    }
+   },
    "mejor_fuente": "005320011-320003-025210231321101151",
    "orden_talentos": [
     [
@@ -10906,6 +11662,20 @@
    "fecha": "2026-12-07",
    "huella": "da61466145bb0a9f",
    "iter_cribado": 1500,
+   "mazmorra": {
+    "builds": [],
+    "fecha": "2026-12-07",
+    "huella": "00bcff027d685646",
+    "rotaciones": {
+     "sombras": {
+      "area": [],
+      "fuera_pct": 0,
+      "uno": 685,
+      "vale": false,
+      "varios": 684
+     }
+    }
+   },
    "mejor_fuente": "00530200103-3-50042201251312051",
    "orden_talentos": [
     [
@@ -11091,6 +11861,16 @@
   }
  },
  "historial": [],
+ "mazmorra": {
+  "area_min_pct": 20,
+  "duracion": 35,
+  "enemigos": 4,
+  "iter": 6000,
+  "nivel": 60,
+  "sube_min_pct": 15,
+  "variacion": 5,
+  "version": 1
+ },
  "metodo": {
   "error_cribado_pct": 0.1,
   "iter_confirmacion": 25000,

@@ -14,7 +14,7 @@ Reglas y umbrales: CURACION.md, «Motor de evidencia». No necesita el simulador
 import datetime, json, pathlib, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-from comprobar import DATA, PASIVAS, codigo_arbol, leer, norm
+from comprobar import DATA, PASIVAS, codigo_arbol, codigo_sim, leer, norm
 
 HOY = datetime.date.today().isoformat()
 MODOS = ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo")
@@ -94,6 +94,24 @@ def variantes(ev, ver):
     return cambios
 
 
+def mazmorra(ev, r, e, b):
+    """Lo que dice la medida de mazmorra de la build de Mazmorras, y si alguna de Raid la supera con claridad."""
+    z, Z = r.get("mazmorra"), ev.get("mazmorra", {})
+    if not z: return ""
+    if not z["builds"]: return "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría."
+    cod = codigo_sim(r["orden_talentos"], b["arbol"])
+    yo = next((x for x in z["builds"] if x["codigo"] == cod), None)
+    if not yo: return ""
+    d = lambda x: x["dps"][x["escenario"]][0]
+    mot = f"Medida en una tirada de mazmorra ({Z['enemigos']} enemigos de nivel {Z['nivel']}, {Z['duracion']} s, sin bufos de banda): {num(d(yo))} dps."
+    otras = {codigo_sim(r["orden_talentos"], x["arbol"]): x["titulo"] for x in e["modos"]["raid"] if "arbol" in x and not x.get("papel")}
+    mejor = next((x for x in z["builds"] if x["codigo"] in otras and x["codigo"] != cod), None)
+    if mejor and d(mejor) >= d(yo) * 1.03:
+        mot += (f" Ojo: «{otras[mejor['codigo']]}», de Raid, mide un {num(100 * (d(mejor) / d(yo) - 1), 0)} % más en esa misma tirada ({num(d(mejor))})."
+                " La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.")
+    return mot
+
+
 def recomendaciones(ev, ver):
     J = leer("juicios") if (DATA / "juicios.json").exists() else {"version": 1, "recomendaciones": {}, "builds": {}, "historial": []}
     K, M = leer("criterios")["version"], ev["metodo"]
@@ -135,8 +153,8 @@ def recomendaciones(ev, ver):
                         mot += f" El motor probó {r['cambios_probados']} cambios de un punto y ninguno pasa el umbral para publicarse."
                     rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True, **({"empate": emp} if emp else {})}
                 elif len(C) == 1:
-                    rec = {"id": C[0]["id"], "tipo": "unica", "auto": True,
-                           "motivo": "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else f"Medida contra un solo objetivo: {num(dps[C[0]['id']][0][0])} dps. El simulador no mide grupos de enemigos." if m == "mazmorras" and C[0]["id"] in dps else ""}
+                    rec = {"id": C[0]["id"], "tipo": "unica", "auto": True, "motivo": "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else ""}
+                    if m == "mazmorras" and r and "arbol" in C[0]: rec["motivo"] = mazmorra(ev, r, e, C[0])
                 elif ant and not ant.get("auto") and ant["id"] in tit and ant.get("criterios") == K:
                     rec = ant
                 else:

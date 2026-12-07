@@ -28,7 +28,7 @@
    "id": "war2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 829 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "brujo/afliccion/mundo": {
@@ -70,7 +70,7 @@
    "id": "war8",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 957 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1243 dps.",
    "fecha": "2026-12-07"
   },
   "brujo/demonologia/mundo": {
@@ -115,7 +115,7 @@
    "id": "war14",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 894 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1060 dps.",
    "fecha": "2026-12-07"
   },
   "brujo/destruccion/mundo": {
@@ -157,7 +157,7 @@
    "id": "bm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 959 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 835 dps.",
    "fecha": "2026-12-07"
   },
   "cazador/bestias/mundo": {
@@ -199,7 +199,7 @@
    "id": "mm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 975 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 903 dps.",
    "fecha": "2026-12-07"
   },
   "cazador/punteria/mundo": {
@@ -241,7 +241,7 @@
    "id": "sv-melee",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 1002 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 730 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 31 % más en esa misma tirada (960). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
    "fecha": "2026-12-07"
   },
   "cazador/supervivencia/mundo": {
@@ -283,7 +283,7 @@
    "id": "sha2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 879 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1397 dps.",
    "fecha": "2026-12-07"
   },
   "chaman/elemental/mundo": {
@@ -325,7 +325,7 @@
    "id": "sha7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 848 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 935 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1053). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
    "fecha": "2026-12-07"
   },
   "chaman/mejora/mundo": {
@@ -409,7 +409,7 @@
    "id": "eq-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 878 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 879 dps.",
    "fecha": "2026-12-07"
   },
   "druida/equilibrio/mundo": {
@@ -458,7 +458,7 @@
    "id": "feral-hib",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 826 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "druida/feral/mundo": {
@@ -556,7 +556,7 @@
    "id": "war2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 918 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 573 dps.",
    "fecha": "2026-12-07"
   },
   "guerrero/armas/mundo": {
@@ -598,7 +598,7 @@
    "id": "war7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 974 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 714 dps.",
    "fecha": "2026-12-07"
   },
   "guerrero/furia/mundo": {
@@ -682,7 +682,7 @@
    "id": "mag2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 932 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "mago/arcano/mundo": {
@@ -724,7 +724,7 @@
    "id": "mag12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 876 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1343 dps.",
    "fecha": "2026-12-07"
   },
   "mago/escarcha/mundo": {
@@ -766,7 +766,7 @@
    "id": "mag7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 946 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "mago/fuego/mundo": {
@@ -850,7 +850,7 @@
    "id": "pal12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 971 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 622 dps.",
    "fecha": "2026-12-07"
   },
   "paladin/reprension/mundo": {
@@ -934,7 +934,7 @@
    "id": "rog2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 1042 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "picaro/asesinato/mundo": {
@@ -976,7 +976,7 @@
    "id": "rog7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 1000 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 809 dps.",
    "fecha": "2026-12-07"
   },
   "picaro/combate/mundo": {
@@ -1018,7 +1018,7 @@
    "id": "rog12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 1126 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "picaro/sutileza/mundo": {
@@ -1144,7 +1144,7 @@
    "id": "som-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida contra un solo objetivo: 904 dps. El simulador no mide grupos de enemigos.",
+   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
    "fecha": "2026-12-07"
   },
   "sacerdote/sombras/mundo": {
