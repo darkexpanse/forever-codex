@@ -128,6 +128,9 @@ def recomendaciones(ev, ver):
                 L, k = e["modos"][m], f"{clase}/{e['id']}/{m}"
                 C = [b for b in L if not b.get("papel")] or L
                 C = [b for b in C if b.get("origen") != "ia-sim" or v["estado"] == "recomendada"] or C
+                fuente = [b for b in C if b.get("origen") != "ia-juicio"]
+                solo_ia = len(fuente) == 1 and len(C) > 1   # una de fuente y propuestas de la IA por rúbrica: la de fuente sigue delante
+                C = fuente or C
                 tit = {b["id"]: b["titulo"] for b in L}
                 ant = viejas.get(k)
                 medidas = sorted((b["id"] for b in C if b["id"] in dps), key=lambda i: -dps[i][0][0])
@@ -153,7 +156,8 @@ def recomendaciones(ev, ver):
                         mot += f" El motor probó {r['cambios_probados']} cambios de un punto y ninguno pasa el umbral para publicarse."
                     rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True, **({"empate": emp} if emp else {})}
                 elif len(C) == 1:
-                    rec = {"id": C[0]["id"], "tipo": "unica", "auto": True, "motivo": "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else ""}
+                    rec = {"id": C[0]["id"], "tipo": "unica", "auto": True, "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué»." if solo_ia
+                                     else "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else ""}
                     if m == "mazmorras" and r and "arbol" in C[0]: rec["motivo"] = mazmorra(ev, r, e, C[0])
                 elif ant and not ant.get("auto") and ant["id"] in tit and ant.get("criterios") == K:
                     rec = ant

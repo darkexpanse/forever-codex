@@ -581,6 +581,12 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "001x5 012x2 010x2 002x1 021x1 020x2 022x2 033x1 022x3 032x1 041x1 043x2 032x4 052x3 061x1 100x3 201x5 210x1 210x4 220x2 222x1 221x2 230x2": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "001x5 012x2 010x2 002x1 021x1 020x2 022x2 033x1 022x3 032x1 041x1 043x2 032x4 052x3 061x1 100x3 202x5 210x1 210x4 220x2 222x1 221x2 230x2": {
     "fuente": "Icy Veins (BM PvP / World / Leveling, 31 oct) · Maxroll (orden 10-43) vía Timesaver · relleno ✱ de Codex (Deflection también está en la Survival PvP de Rankedboost)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -604,6 +610,12 @@
    "201x5 210x3 212x2 222x1 220x1 221x3 232x1 231x4 243x1 240x2 242x2 252x5 001x5 010x2 011x3 021x1 012x2 022x2 033x1 022x3 032x1 041x1": {
     "fuente": "Skill Capped (19 nov) (orden: regla de Codex)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "201x5 210x5 222x1 220x2 102x5 100x2 100x1 112x5 120x2 131x1 132x1 132x3 143x1 123x1 140x2 142x3 221x3 212x3 230x1 242x2 240x2": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    }
   },

@@ -150,7 +150,7 @@
    "id": "bm-lvp",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "cazador/bestias/mazmorras": {
@@ -1360,6 +1360,396 @@
     {
      "n": "Divine Favor",
      "por": "asegura el crítico del siguiente Holy Shock."
+    }
+   ]
+  },
+  "cazador/mm-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: primero las trampas que enraízan y Deterrence, que valen desde el nivel 16-20.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Entrapment 5/5 a nivel 19: cualquier trampa enraíza 5 s. Scatter Shot llega al 43."
+    ],
+    "huida": [
+     "fuerte",
+     "Deterrence a nivel 20, cuando antes llegaba al 47."
+    ],
+    "ritmo": [
+     "correcta",
+     "Improved Tracking da un 5 % de daño desde el principio, pero el crítico y Careful Aim se retrasan a 23-35."
+    ],
+    "pronto": [
+     "fuerte",
+     "Todo lo defensivo importante está puesto a nivel 22."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Entrapment",
+     "por": "abre la segunda fila de Supervivencia: a nivel 16 ya enraízas con Immolation Trap."
+    },
+    {
+     "n": "Deterrence",
+     "por": "25 % de esquiva y parada 10 s: lo que te salva de un pícaro o un guerrero a nivel 20-40."
+    },
+    {
+     "n": "Lone Wolf",
+     "por": "se deja para el 44: hasta entonces subes con mascota, que es más seguro y mata más rápido."
+    }
+   ],
+   "orden": "A 20: Improved Tracking, Entrapment y Deterrence. A 30: crítico y alcance. A 40: Careful Aim y Trueshot Aura; Scatter Shot al 43. El orden anterior lo ponía una regla fija y dejaba todo el control para después del 42."
+  },
+  "cazador/bm-lvp-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La ruta de fuente con el relleno cambiado por daño.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Igual que la de fuente hasta el 43 y un 5 % de daño más desde el 48."
+    ],
+    "control": [
+     "correcta",
+     "Intimidation a 30; Entrapment completo a 53."
+    ],
+    "huida": [
+     "floja",
+     "Deterrence sigue llegando tarde (56): es el precio de subir por Bestias."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Tracking",
+     "por": "5 % de daño al tipo que rastreas; contra jugadores, con Track Humanoids."
+    }
+   ]
+  },
+  "cazador/bm-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Es la ruta que más cómodo sube al cazador: la mascota tanquea y casi todos los puntos hasta el 40 son daño.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Deadly Aspects, Focused Fire y Unleashed Fury 5/5 antes del 30: tú disparas más rápido y la mascota pega un 20 % más."
+    ],
+    "paradas": [
+     "fuerte",
+     "La mascota recibe los golpes y Bestial Discipline (31-32) deja regenerar maná mientras disparas."
+    ],
+    "seguridad": [
+     "correcta",
+     "Improved Revive Pet a 15-16 no acelera nada, pero ahorra el peor parón del cazador: quedarte sin mascota."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Deadly Aspects",
+     "por": "un 10 % de cada Auto Shot de dispararte un 30 % más rápido 12 s: lo primero porque se nota desde el nivel 10."
+    },
+    {
+     "n": "Unleashed Fury",
+     "por": "20 % más de daño de mascota y halcones; es lo que hace que la mascota mate sola."
+    },
+    {
+     "n": "Bestial Wrath",
+     "por": "a 40: 50 % más de daño de la mascota durante 18 s y no la pueden controlar."
+    }
+   ],
+   "orden": "A 20: Deadly Aspects 5/5 y Focused Fire. A 30: Unleashed Fury 5/5, Summon Hawk e Intimidation. A 40: Bestial Wrath. No cambiaría el orden."
+  },
+  "cazador/bm-lvp": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Buen leveo, pero las herramientas de PvP llegan tarde y cinco puntos de relleno están mal gastados.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Intimidation (aturde 3 s) no puede llegar antes del 30 y llega al 30. Entrapment espera al 49-53."
+    ],
+    "huida": [
+     "floja",
+     "Deterrence llega al 56: durante casi todo el leveo tu único escape es la mascota y Feign Death."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Hasta el 43 es la misma ruta que el leveo PvE."
+    ],
+    "pronto": [
+     "correcta",
+     "Antes del 30 no hay nada pensado para PvP, pero la mascota ya hace de escudo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Deflection",
+     "por": "5 % de parada: solo sirve si te pegan cuerpo a cuerpo y es relleno para abrir Supervivencia. Improved Tracking está en la misma fila y da un 5 % de daño contra el tipo que rastreas, humanoides incluidos."
+    },
+    {
+     "n": "Entrapment",
+     "por": "cada trampa enraíza 5 s a todos los que pilla: es el control que define la build y llega al final."
+    }
+   ],
+   "orden": "A 30 tienes el aturdimiento; a 40, Bestial Wrath; las trampas y Deterrence no llegan hasta pasado el 49. Mira la alternativa de IA: mismos puntos, con Improved Tracking en lugar de Deflection."
+  },
+  "cazador/bm-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Daño de mascota y de disparos a la vez; lo paga en defensa.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Intimidation: 3 s de aturdimiento desde la mascota. No lleva Scatter Shot ni trampas que enraícen."
+    ],
+    "supervivencia": [
+     "floja",
+     "Sin Deterrence ni talentos de Supervivencia; Endurance Training 3/5 solo protege a la mascota."
+    ],
+    "remate": [
+     "fuerte",
+     "Bestial Wrath: 18 s con la mascota haciendo un 50 % más y sin que puedan controlarla."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Bestial Wrath",
+     "por": "la ventana para matar: mándala al sanador."
+    },
+    {
+     "n": "Intimidation",
+     "por": "el único control de la build; guárdalo para cortar una cura."
+    }
+   ]
+  },
+  "cazador/mm-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sube bien, aunque más despacio que Bestias. El orden prioriza no quedarse sin maná.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Lethal Attacks y Careful Aim antes del 25, pero el grueso del daño de Puntería (Mortal Shots, Ranged Weapon Specialization) no llega hasta 33-45."
+    ],
+    "paradas": [
+     "fuerte",
+     "Efficiency 5/5 a nivel 19: un 15 % menos de maná en disparos y picaduras."
+    ],
+    "seguridad": [
+     "correcta",
+     "Scatter Shot a 30 para salir de un apuro."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Efficiency",
+     "por": "el talento que menos luce y más ahorra beber."
+    },
+    {
+     "n": "Careful Aim",
+     "por": "tu Intelecto cuenta entero como poder de ataque: mucho con equipo de misiones, que trae Intelecto de sobra."
+    }
+   ],
+   "orden": "A 20: crítico y maná. A 30: Careful Aim, Trueshot Aura y Scatter Shot. A 40: Mortal Shots. Sube con mascota: esta ruta no coge Lone Wolf."
+  },
+  "cazador/mm-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla, sin mascota: alcance, Scatter Shot y trampas.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Hawk Eye: 6 metros más de alcance, empiezas tú."
+    ],
+    "huida": [
+     "correcta",
+     "Scatter Shot, trampa con Entrapment y Deterrence; sin mascota no tienes quien te quite al enemigo de encima."
+    ],
+    "control": [
+     "fuerte",
+     "Scatter Shot más trampas que enraízan 5 s."
+    ],
+    "solo": [
+     "correcta",
+     "Lone Wolf te da un 15 % de daño, pero pierdes la mascota como escudo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Lone Wolf",
+     "por": "15 % más de daño sin mascota. En mundo es una apuesta: más golpe, menos red."
+    },
+    {
+     "n": "Surefooted",
+     "por": "los frenos te duran un 30 % menos."
+    }
+   ]
+  },
+  "cazador/sv-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta de cuerpo a cuerpo y trampas, de fuente. Funciona, pero pide más manos que Bestias.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Lethal Attacks e Improved Tracking antes del 20; Predator's Edge y Strider Kick llegan a 30-35."
+    ],
+    "paradas": [
+     "correcta",
+     "Resourcefulness (60 % menos de maná en trampas y golpes) no llega hasta el 46."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Survivalist 3/5, Surefooted y trampas mejoradas antes del 30."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Tracking",
+     "por": "5 % de daño a casi todo lo que matas subiendo."
+    },
+    {
+     "n": "Predator's Edge",
+     "por": "30 % más de daño crítico cuerpo a cuerpo: solo rinde si de verdad entras a pegar."
+    }
+   ],
+   "orden": "A 20: crítico y daño al tipo rastreado. A 30: vida, frenos más cortos y trampas. A 40: el paquete cuerpo a cuerpo."
+  },
+  "cazador/sv-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden que ponía la regla fija coincide con el que saldría juzgándolo: Supervivencia entera primero.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Entrapment a 15-17 y Counterattack a 25."
+    ],
+    "huida": [
+     "fuerte",
+     "Deterrence a nivel 20 y Strider Kick (30 % de velocidad 3 s) a 30."
+    ],
+    "ritmo": [
+     "correcta",
+     "Improved Tracking desde el 10; Lightning Reflexes a 35-39."
+    ],
+    "pronto": [
+     "fuerte",
+     "A nivel 25 ya tienes raíces, defensivo y contraataque."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Counterattack",
+     "por": "tras parar un golpe, inmoviliza 5 s: junto con Deterrence es tu respuesta al cuerpo a cuerpo."
+    },
+    {
+     "n": "Intimidation",
+     "por": "no puede llegar antes: pide 20 puntos en Bestias y la build solo tiene 21."
+    }
+   ],
+   "orden": "A 20: Entrapment y Deterrence. A 30: Counterattack y Strider Kick. A 40: Lightning Reflexes. Del 40 al 60, la parte de Bestias. No lo cambio."
+  },
+  "cazador/sv-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La más completa en control de las tres del cazador.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Scatter Shot, Entrapment 3/5, Counterattack e Improved Concussive Shot 5/5."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Deterrence con su reutilización un 40 % más corta (Survivalist's Discipline) y Surefooted."
+    ],
+    "remate": [
+     "correcta",
+     "Lightning Reflexes y Mortal Shots 4/5, sin los talentos altos de Puntería."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Survivalist's Discipline",
+     "por": "trampas y Deterrence vuelven un 40 % antes: más control por pelea."
+    },
+    {
+     "n": "Strider Kick",
+     "por": "golpe más 30 % de velocidad 3 s para despegarte."
+    }
+   ]
+  },
+  "cazador/sv-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Trampas, mascota y contraataque: difícil de alcanzar y de matar.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin Hawk Eye ni Scatter Shot: abres con la mascota y la trampa."
+    ],
+    "huida": [
+     "fuerte",
+     "Deterrence, Strider Kick y trampas que enraízan."
+    ],
+    "control": [
+     "fuerte",
+     "Entrapment, Counterattack e Intimidation."
+    ],
+    "solo": [
+     "fuerte",
+     "Con mascota, que hace de segundo jugador."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Intimidation",
+     "por": "aturdimiento de 3 s que sale de la mascota: no depende de dónde estés tú."
+    },
+    {
+     "n": "Improved Aspect of the Monkey",
+     "por": "más esquiva con Aspect of the Monkey y la mitad para la mascota."
+    }
+   ]
+  },
+  "cazador/bm-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma ruta del leveo PvP: buena, con cinco puntos de relleno mejorables.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Mascota con Bestial Wrath: imparable 18 s."
+    ],
+    "huida": [
+     "correcta",
+     "Deterrence y trampas con Entrapment 5/5."
+    ],
+    "control": [
+     "fuerte",
+     "Intimidation más raíces de trampa a todos los que pille."
+    ],
+    "solo": [
+     "fuerte",
+     "La mascota aguanta y hace daño por ti."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Deflection",
+     "por": "relleno: en la misma fila, Improved Tracking da un 5 % de daño contra humanoides."
     }
    ]
   }

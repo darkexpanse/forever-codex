@@ -47,7 +47,10 @@ def sellos(cid, arboles, c):
             # una build de fuente no puede apoyarse en un sello de IA, ni una de IA en uno de fuente
             elif s.get("origen", "fuente") != b.get("origen", "fuente") and not (b.get("origen") and "origen" not in s):
                 casos.append((f"sello {n}", [f"la build es de origen «{b.get('origen', 'fuente')}» y su sello, de «{s.get('origen', 'fuente')}»"]))
-        if "tramos" in b and codigo_orden(arboles, b) not in S["rutas"].get(cid, {}): casos.append((f"sello {n}", ["el orden de leveo no coincide con ningún sello"]))
+        if "tramos" in b:
+            s = S["rutas"].get(cid, {}).get(codigo_orden(arboles, b))
+            if not s: casos.append((f"sello {n}", ["el orden de leveo no coincide con ningún sello"]))
+            elif s.get("origen", "fuente") != b.get("origen", "fuente"): casos.append((f"sello {n}", [f"el orden es de origen «{b.get('origen', 'fuente')}» y su sello, de «{s.get('origen', 'fuente')}»"]))
     return casos
 
 
@@ -197,6 +200,7 @@ def motor(cid, arboles, c):
                 err += [f"juicio de {b['id']}: criterio «{q}» no existe en {m}" for q in j.get("notas", {}) if q not in crit]
                 err += [f"juicio de {b['id']}: nota «{v[0]}» no válida" for v in j.get("notas", {}).values() if v[0] not in K["notas_posibles"]]
                 err += [f"juicio de {b['id']}: {x['n']} no existe en el árbol" for x in j.get("talentos", []) if norm(x["n"]) not in talentos]
+                if j.get("veredicto", "buena") not in ("buena", "mejorable", "dudosa"): err.append(f"juicio de {b['id']}: veredicto «{j.get('veredicto')}» no válido")
                 if j.get("criterios") != K["version"]: err.append(f"juicio de {b['id']}: es de la rúbrica v{j.get('criterios')}, la actual es la v{K['version']}")
             if err: casos.append((f"motor {e['id']}/{m}", err))
     return casos
