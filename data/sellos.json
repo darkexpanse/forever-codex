@@ -832,6 +832,12 @@
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
    },
+   "002x5 012x5 022x3 023x3 020x2 032x1 102x1 102x4 112x5 101x1 101x2 123x3 131x3 133x1 141x1 140x2 142x5 152x3 161x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "101x3 102x5 112x2 112x3 123x2 133x1 123x1 131x3 141x1 140x2 142x5 152x2 161x1 152x1 002x5 012x3 012x2 020x2 022x3 032x1 023x3": {
     "fuente": "Timesaver (Holy PvP) (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -842,9 +848,21 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "201x5 200x4 212x1 222x1 212x1 213x2 221x2 231x1 232x3 230x1 240x1 242x1 002x5 010x2 010x1 011x1 013x1 021x1 020x3 022x3 023x3 030x2 031x2 041x1 100x3": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "201x5 202x5 222x1 223x2 213x2 231x1 232x3 230x1 230x1 242x2 230x1 240x1 252x5 261x1 001x2 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {
     "fuente": "Maxroll (orden) vía Timesaver · Icy Veins (Blackout para PvP) · Epiccarry (Shadow PvP: Blackout primero) · Conquest Capped",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 001x2 200x3 212x2 222x1 223x2 213x2 231x1 232x2 232x1 230x2 242x2 230x1 240x1 252x3 252x2 261x1 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    }
   }

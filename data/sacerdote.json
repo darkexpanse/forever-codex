@@ -1157,211 +1157,200 @@
           {
             "id": "disc-mundo-lv",
             "titulo": "Leveo PvP de mundo",
-            "puntos": "25 / 3 / 23",
+            "origen": "ia-juicio",
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Twin Disciplines 1→5 · Silent Resolve 1→3 · Holy Precision 1 · Martyrdom 1",
+                "talentos": "Blackout 1→5 · Shadow Focus 1→4 · Improved Shadow Word: Pain 1",
                 "detalle": [
                   {
                     "niveles": "10-14",
-                    "talento": "Twin Disciplines",
+                    "talento": "Blackout",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "15-17",
-                    "talento": "Silent Resolve",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "18",
-                    "talento": "Holy Precision",
-                    "rango": "1",
-                    "codex": false
+                    "niveles": "15-18",
+                    "talento": "Shadow Focus",
+                    "rango": "1→4",
+                    "codex": true
                   },
                   {
                     "niveles": "19",
-                    "talento": "Martyrdom",
+                    "talento": "Improved Shadow Word: Pain",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Blackout y golpe: control desde el primer nivel.",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Inner Focus 1 · Mental Agility 1→3 · Improved Power Word: Shield 1→3 · Meditation 1→3",
+                "talentos": "Mind Flay 1 · Improved Shadow Word: Pain 2 · Shadow Reach 1→2 · Improved Psychic Scream 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→3",
                 "detalle": [
                   {
                     "niveles": "20",
-                    "talento": "Inner Focus",
+                    "talento": "Mind Flay",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "21-23",
-                    "talento": "Mental Agility",
-                    "rango": "1→3",
-                    "codex": false
+                    "niveles": "21",
+                    "talento": "Improved Shadow Word: Pain",
+                    "rango": "2",
+                    "codex": true
                   },
                   {
-                    "niveles": "24-26",
-                    "talento": "Improved Power Word: Shield",
-                    "rango": "1→3",
-                    "codex": false
+                    "niveles": "22-23",
+                    "talento": "Shadow Reach",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "24-25",
+                    "talento": "Improved Psychic Scream",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Vampiric Embrace",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
                     "niveles": "27-29",
-                    "talento": "Meditation",
+                    "talento": "Shadow Weaving",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Mind Flay a 20, alcance y Psychic Scream más a menudo.",
                 "nota": ""
               },
               {
                 "niveles": "30-39",
-                "talentos": "Penance 1 · Improved Inner Fire 1→2 · Improved Mana Burn 1→2 · Shadow Focus 1→4 · Blackout 1",
+                "talentos": "Dark Inspiration 1 · Silence 1 · Devouring Contagion 1 · Twin Disciplines 1→5 · Silent Resolve 1→2",
                 "detalle": [
                   {
                     "niveles": "30",
-                    "talento": "Penance",
+                    "talento": "Dark Inspiration",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "31-32",
-                    "talento": "Improved Inner Fire",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "33-34",
-                    "talento": "Improved Mana Burn",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "35-38",
-                    "talento": "Shadow Focus",
-                    "rango": "1→4",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "39",
-                    "talento": "Blackout",
+                    "niveles": "31",
+                    "talento": "Silence",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "32",
+                    "talento": "Devouring Contagion",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "33-37",
+                    "talento": "Twin Disciplines",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Silent Resolve",
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Silence a 31; después empieza Disciplina.",
                 "nota": ""
               },
               {
                 "niveles": "40-49",
-                "talentos": "Blackout 2→5 · Improved Shadow Word: Pain 1 · Mind Flay 1 · Improved Shadow Word: Pain 2 · Shadow Reach 1→2 · Improved Psychic Scream 1",
+                "talentos": "Silent Resolve 3 · Holy Precision 1 · Martyrdom 1 · Inner Focus 1 · Mental Agility 1→3 · Improved Power Word: Shield 1→3",
                 "detalle": [
                   {
-                    "niveles": "40-43",
-                    "talento": "Blackout",
-                    "rango": "2→5",
-                    "codex": false
+                    "niveles": "40",
+                    "talento": "Silent Resolve",
+                    "rango": "3",
+                    "codex": true
                   },
                   {
-                    "niveles": "44",
-                    "talento": "Improved Shadow Word: Pain",
+                    "niveles": "41",
+                    "talento": "Holy Precision",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "45",
-                    "talento": "Mind Flay",
+                    "niveles": "42",
+                    "talento": "Martyrdom",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "46",
-                    "talento": "Improved Shadow Word: Pain",
-                    "rango": "2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "47-48",
-                    "talento": "Shadow Reach",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "49",
-                    "talento": "Improved Psychic Scream",
+                    "niveles": "43",
+                    "talento": "Inner Focus",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "44-46",
+                    "talento": "Mental Agility",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Improved Power Word: Shield",
+                    "rango": "1→3",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Silent Resolve, Inner Focus y el escudo.",
                 "nota": ""
               },
               {
                 "niveles": "50-60",
-                "talentos": "Vampiric Embrace 1 · Improved Psychic Scream 2 · Dark Inspiration 1 · Shadow Weaving 1→2 · Silence 1 · Shadow Weaving 3 · Devouring Contagion 1 · Twilight Focus 1→3",
+                "talentos": "Meditation 1→3 · Improved Inner Fire 1→2 · Improved Mana Burn 1→2 · Penance 1 · Twilight Focus 1→3",
                 "detalle": [
                   {
-                    "niveles": "50",
-                    "talento": "Vampiric Embrace",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "51",
-                    "talento": "Improved Psychic Scream",
-                    "rango": "2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "52",
-                    "talento": "Dark Inspiration",
-                    "rango": "1",
-                    "codex": false
+                    "niveles": "50-52",
+                    "talento": "Meditation",
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
                     "niveles": "53-54",
-                    "talento": "Shadow Weaving",
+                    "talento": "Improved Inner Fire",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "55",
-                    "talento": "Silence",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "56",
-                    "talento": "Shadow Weaving",
-                    "rango": "3",
-                    "codex": false
+                    "niveles": "55-56",
+                    "talento": "Improved Mana Burn",
+                    "rango": "1→2",
+                    "codex": true
                   },
                   {
                     "niveles": "57",
-                    "talento": "Devouring Contagion",
+                    "talento": "Penance",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "58-60",
                     "talento": "Twilight Focus",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Meditation, Mana Burn rápido y Penance a 57.",
                 "nota": ""
               }
             ],
+            "puntos": "25 / 3 / 23",
             "apertura": [
               "Escudo antes de que te vean, Shadow Word: Pain y Penance."
             ],
@@ -1370,8 +1359,10 @@
               "Mana Burn a los que dependen del maná.",
               "Renueva el escudo en cuanto puedas."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Skill Capped (19 nov) · Juego: criterio de Codex · Orden: regla de Codex"
+            "evidencia": "Mismo reparto final que publica Skill Capped (25/3/23). Cambia el orden: la mitad de Sombras va primero. Así Blackout está a 14, Mind Flay a 20 y Silence a 31 (antes 44, 46 y 55), y matas con Mind Flay en lugar de con Smite. A cambio, Penance pasa del 30 al 57 y el escudo mejorado del 24-26 al 46-48.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
+            "arbol_de": "Skill Capped (19 nov)",
+            "fuente": "Árbol: Skill Capped (19 nov) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
         ],
         "mazmorras": [
@@ -1749,181 +1740,172 @@
           {
             "id": "sag-mundo-lv",
             "titulo": "Leveo PvP de mundo",
-            "puntos": "19 / 32 / 0",
+            "origen": "ia-juicio",
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Improved Renew 1→3 · Holy Specialization 1→5 · Divine Fury 1→2",
+                "talentos": "Twin Disciplines 1→5 · Mental Strength 1→5",
                 "detalle": [
                   {
-                    "niveles": "10-12",
-                    "talento": "Improved Renew",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "13-17",
-                    "talento": "Holy Specialization",
+                    "niveles": "10-14",
+                    "talento": "Twin Disciplines",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "18-19",
-                    "talento": "Divine Fury",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "15-19",
+                    "talento": "Mental Strength",
+                    "rango": "1→5",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Instantáneos más fuertes y más Intelecto.",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Divine Fury 3→5 · Inspiration 1→2 · Holy Binding 1 · Inspiration 3 · Improved Healing 1→3",
+                "talentos": "Improved Power Word: Shield 1→3 · Meditation 1→3 · Mental Agility 1→2 · Soul Warding 1 · Holy Specialization 1",
                 "detalle": [
                   {
                     "niveles": "20-22",
-                    "talento": "Divine Fury",
-                    "rango": "3→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "23-24",
-                    "talento": "Inspiration",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "25",
-                    "talento": "Holy Binding",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "26",
-                    "talento": "Inspiration",
-                    "rango": "3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "27-29",
-                    "talento": "Improved Healing",
+                    "talento": "Improved Power Word: Shield",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "23-25",
+                    "talento": "Meditation",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Mental Agility",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "28",
+                    "talento": "Soul Warding",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Holy Specialization",
+                    "rango": "1",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "El escudo: más grande, más barato y más a menudo.",
                 "nota": ""
               },
               {
                 "niveles": "30-39",
-                "talentos": "Spirit of Redemption 1 · Litany of Light 1→2 · Spiritual Guidance 1→5 · Spiritual Healing 1→2",
+                "talentos": "Holy Specialization 2→5 · Divine Fury 1→5 · Improved Renew 1",
                 "detalle": [
                   {
-                    "niveles": "30",
-                    "talento": "Spirit of Redemption",
-                    "rango": "1",
-                    "codex": false
+                    "niveles": "30-33",
+                    "talento": "Holy Specialization",
+                    "rango": "2→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "31-32",
-                    "talento": "Litany of Light",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "33-37",
-                    "talento": "Spiritual Guidance",
+                    "niveles": "34-38",
+                    "talento": "Divine Fury",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "38-39",
-                    "talento": "Spiritual Healing",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "39",
+                    "talento": "Improved Renew",
+                    "rango": "1",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Crítico de Sagrado y Divine Fury para lanzar más rápido.",
                 "nota": ""
               },
               {
                 "niveles": "40-49",
-                "talentos": "Prayer of Mending 1 · Spiritual Healing 3 · Twin Disciplines 1→5 · Mental Strength 1→3",
+                "talentos": "Improved Renew 2→3 · Inspiration 1→3 · Improved Healing 1→3 · Holy Binding 1 · Spirit of Redemption 1",
                 "detalle": [
                   {
-                    "niveles": "40",
-                    "talento": "Prayer of Mending",
-                    "rango": "1",
-                    "codex": false
+                    "niveles": "40-41",
+                    "talento": "Improved Renew",
+                    "rango": "2→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "41",
-                    "talento": "Spiritual Healing",
-                    "rango": "3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "42-46",
-                    "talento": "Twin Disciplines",
-                    "rango": "1→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "47-49",
-                    "talento": "Mental Strength",
+                    "niveles": "42-44",
+                    "talento": "Inspiration",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "45-47",
+                    "talento": "Improved Healing",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "48",
+                    "talento": "Holy Binding",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Spirit of Redemption",
+                    "rango": "1",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Curas más baratas.",
                 "nota": ""
               },
               {
                 "niveles": "50-60",
-                "talentos": "Mental Strength 4→5 · Mental Agility 1→2 · Improved Power Word: Shield 1→3 · Soul Warding 1 · Meditation 1→3",
+                "talentos": "Litany of Light 1→2 · Spiritual Guidance 1→5 · Spiritual Healing 1→3 · Prayer of Mending 1",
                 "detalle": [
                   {
                     "niveles": "50-51",
-                    "talento": "Mental Strength",
-                    "rango": "4→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "52-53",
-                    "talento": "Mental Agility",
+                    "talento": "Litany of Light",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "54-56",
-                    "talento": "Improved Power Word: Shield",
+                    "niveles": "52-56",
+                    "talento": "Spiritual Guidance",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "57-59",
+                    "talento": "Spiritual Healing",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "57",
-                    "talento": "Soul Warding",
+                    "niveles": "60",
+                    "talento": "Prayer of Mending",
                     "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "58-60",
-                    "talento": "Meditation",
-                    "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Spiritual Guidance y Prayer of Mending.",
                 "nota": ""
               }
             ],
+            "puntos": "19 / 32 / 0",
             "prioridad": [
               "Cura a tu compañero y aléjate.",
               "Psychic Scream para cortar la presión."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Timesaver (Holy PvP) · Juego: criterio de Codex · Orden: regla de Codex"
+            "evidencia": "Mismo reparto final que publica Timesaver (19/32/0). Cambia el orden: los 19 puntos de Disciplina van primero, porque llevan el escudo mejorado y Soul Warding, que es lo que te salva en una emboscada; con la regla fija llegaban a 54-58. La parte de Sagrado, que es toda de curas, va después.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
+            "arbol_de": "Timesaver (Holy PvP)",
+            "fuente": "Árbol: Timesaver (Holy PvP) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
         ],
         "mazmorras": [
@@ -2098,6 +2080,212 @@
               "Remata con la varita para no beber tanto."
             ],
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          },
+          {
+            "id": "som-lv-ia",
+            "titulo": "Leveo PvE con varita y Spirit Tap antes",
+            "origen": "ia-juicio",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Spirit Tap 1→5 · Wand Specialization 1→2 · Shadow Focus 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Spirit Tap",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Wand Specialization",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Shadow Focus",
+                    "rango": "1→3",
+                    "codex": true
+                  }
+                ],
+                "por_que": "Spirit Tap entero a 14 y la varita a 15-16; después, golpe.",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Improved Shadow Word: Pain 1→2 · Mind Flay 1 · Improved Mind Flay 1→2 · Shadow Reach 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Improved Shadow Word: Pain",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "22",
+                    "talento": "Mind Flay",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Improved Mind Flay",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "25-26",
+                    "talento": "Shadow Reach",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "27",
+                    "talento": "Vampiric Embrace",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Shadow Weaving",
+                    "rango": "1→2",
+                    "codex": true
+                  }
+                ],
+                "por_que": "Mind Flay a 22 y el resto como la ruta de Maxroll, dos niveles después.",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Shadow Weaving 3 · Dark Inspiration 1→2 · Devouring Contagion 1→2 · Dark Inspiration 3 · Silence 1 · Darkness 1→3",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Shadow Weaving",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Dark Inspiration",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Devouring Contagion",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "35",
+                    "talento": "Dark Inspiration",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "36",
+                    "talento": "Silence",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "37-39",
+                    "talento": "Darkness",
+                    "rango": "1→3",
+                    "codex": true
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Darkness 4→5 · Shadowform 1 · Twin Disciplines 1→5 · Mental Strength 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40-41",
+                    "talento": "Darkness",
+                    "rango": "4→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "42",
+                    "talento": "Shadowform",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "43-47",
+                    "talento": "Twin Disciplines",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Mental Strength",
+                    "rango": "1→2",
+                    "codex": true
+                  }
+                ],
+                "por_que": "Shadowform a 42; desde ahí, igual que la de fuente.",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Mental Strength 3 · Inner Focus 1 · Meditation 1→3 · Mental Agility 1→3 · Dark Inspiration 4→5 · Shadow Focus 4",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Mental Strength",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "51",
+                    "talento": "Inner Focus",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "52-54",
+                    "talento": "Meditation",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "55-57",
+                    "talento": "Mental Agility",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Dark Inspiration",
+                    "rango": "4→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Shadow Focus",
+                    "rango": "4",
+                    "codex": true
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "puntos": "17 / 0 / 34",
+            "prioridad": [
+              "Escudo, Mind Blast, Shadow Word: Pain y Mind Flay.",
+              "Remata con la varita para no beber tanto."
+            ],
+            "evidencia": "Mismo árbol final que la ruta de Maxroll (17/0/34). Cambia el principio: Spirit Tap va primero (completo a 14 en vez de a 17) y Wand Specialization pasa del 41-42 al 15-16, cuando la varita todavía remata a casi todos los enemigos. A cambio, Mind Flay llega a 22 en vez de a 20 y Shadowform a 42 en vez de a 40.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
+            "arbol_de": "Maxroll vía Timesaver",
+            "fuente": "Árbol: Maxroll vía Timesaver · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
         ],
         "leveo_pvp": [

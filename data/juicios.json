@@ -1130,7 +1130,7 @@
    "id": "som-lv",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "sacerdote/sombras/leveo_pvp": {
@@ -2295,6 +2295,434 @@
     {
      "n": "Brutal Impact",
      "por": "Bash más largo y más a menudo."
+    }
+   ]
+  },
+  "sacerdote/som-lv-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La ruta de fuente con la regeneración y la varita adelantadas.",
+   "notas": {
+    "paradas": [
+     "fuerte",
+     "Spirit Tap completo a nivel 14."
+    ],
+    "ritmo": [
+     "correcta",
+     "Más daño de varita del 15 al 40; Mind Flay y Shadowform, dos niveles más tarde."
+    ],
+    "pronto": [
+     "fuerte",
+     "Lo que más se nota a nivel bajo va primero."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Wand Specialization",
+     "por": "25 % más de daño de varita cuando la varita aún es buena parte de tu daño."
+    },
+    {
+     "n": "Spirit Tap",
+     "por": "lo primero: menos beber desde el nivel 10."
+    }
+   ]
+  },
+  "sacerdote/disc-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: primero la mitad de Sombras, que es la que mata y controla.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Blackout a 14, Mind Flay a 20 y Silence a 31; antes llegaban a 44, 46 y 55."
+    ],
+    "huida": [
+     "correcta",
+     "Psychic Scream más a menudo desde el 24. El escudo mejorado se retrasa a 46-48."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Mind Flay y Shadow Weaving antes del 30: matas como un Sombras."
+    ],
+    "pronto": [
+     "fuerte",
+     "Todo el control de la build está puesto a nivel 31."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Mind Flay",
+     "por": "daño y un 50 % de freno: tu forma de que no te lleguen."
+    },
+    {
+     "n": "Silence",
+     "por": "pasa del 55 al 31."
+    },
+    {
+     "n": "Penance",
+     "por": "pasa del 30 al 57: subiendo solo se echa menos de menos que Mind Flay."
+    }
+   ],
+   "orden": "A 20: Blackout, golpe y Mind Flay. A 30: Shadow Weaving y Vampiric Embrace. A 40: Silence y Twin Disciplines. Del 43 al 57, Disciplina. El orden anterior lo ponía una regla fija y empezaba por Disciplina."
+  },
+  "sacerdote/sag-mundo-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "dudosa",
+   "resumen": "Orden rehecho por juicio, pero la build no tiene ni un talento de daño: sirve si subes acompañado.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Escudo mejorado y más frecuente (Soul Warding) a nivel 28; antes llegaba a 54-58."
+    ],
+    "control": [
+     "floja",
+     "Ninguno de talentos."
+    ],
+    "ritmo": [
+     "floja",
+     "Sin daño: solo Divine Fury, desde 34-38, acelera Smite y Holy Fire."
+    ],
+    "pronto": [
+     "correcta",
+     "Lo defensivo, ahora antes del 30."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Power Word: Shield",
+     "por": "un 20 % más de escudo: lo primero que usas en una emboscada."
+    },
+    {
+     "n": "Soul Warding",
+     "por": "el escudo vuelve 4 s antes y cuesta menos."
+    }
+   ],
+   "orden": "A 20: Twin Disciplines y Mental Strength. A 30: escudo, Meditation y Soul Warding. Del 29 al 60, Sagrado. Para subir solo en un servidor PvP, usa la ruta de Sombras."
+  },
+  "sacerdote/som-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Buena ruta, pero deja para el 41 el talento que más ayuda a un sacerdote de nivel bajo.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Mind Flay a 20 y Shadowform a 40. Hasta entonces buena parte del daño sale de la varita, y Wand Specialization no llega hasta 41-42."
+    ],
+    "paradas": [
+     "correcta",
+     "Spirit Tap se completa a 17; podría estar a 14."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Power Word: Shield, curas propias y Vampiric Embrace a 25."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Spirit Tap",
+     "por": "más Espíritu y regeneración tras cada muerte: es lo que te quita de beber."
+    },
+    {
+     "n": "Wand Specialization",
+     "por": "25 % más de daño de varita. A nivel 41 ya casi no rematas con varita; a nivel 15, sí."
+    },
+    {
+     "n": "Shadow Focus",
+     "por": "golpe con hechizos de Sombras: contra enemigos de tu nivel hace poca falta."
+    }
+   ],
+   "orden": "A 20: Spirit Tap y Mind Flay. A 30: Vampiric Embrace y Shadow Weaving. A 40: Darkness y Shadowform. Mira la alternativa de IA: mismo árbol final con Spirit Tap y Wand Specialization antes."
+  },
+  "sacerdote/som-lvp": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La ruta de Sombras con Blackout delante: control desde el nivel 10.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Blackout 5/5 a 14: tus hechizos de Sombras pueden aturdir 3 s. Mind Flay (frena un 50 %) a 20 y Silence a 34."
+    ],
+    "huida": [
+     "correcta",
+     "Power Word: Shield y Psychic Scream de base; nada de talentos hasta Silence."
+    ],
+    "ritmo": [
+     "correcta",
+     "Como la de PvE, sin el golpe de Shadow Focus hasta el final."
+    ],
+    "pronto": [
+     "fuerte",
+     "Lo más útil en PvP es lo primero que coges."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Blackout",
+     "por": "aturdimientos gratis mientras haces daño: contra un cuerpo a cuerpo ganan tiempo para el escudo."
+    },
+    {
+     "n": "Silence",
+     "por": "5 s sin lanzar: contra lanzadores decide la pelea, y llega a 34."
+    }
+   ],
+   "orden": "A 20: Blackout, Spirit Tap y Mind Flay. A 30: Shadow Weaving. A 40: Silence, Darkness y Shadowform. No la cambio."
+  },
+  "sacerdote/som-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sombras de presión: daño constante y un silencio.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Silence, Blackout 5/5 y Psychic Scream más a menudo."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Silent Resolve acorta aturdimientos, miedos y silencios; Vampiric Embrace te cura con tu daño."
+    ],
+    "remate": [
+     "fuerte",
+     "Improved Mind Blast y Early Demise para rematar con Shadow Word: Death."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Silent Resolve",
+     "por": "te duran menos los controles: lo que más mata a un sacerdote."
+    },
+    {
+     "n": "Early Demise",
+     "por": "más crítico de Shadow Word: Death por debajo del 20 % de vida."
+    }
+   ]
+  },
+  "sacerdote/som-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla; para duelo funciona igual de bien.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin sigilo: abres con escudo y daño periódico; Shadow Reach te da alcance."
+    ],
+    "huida": [
+     "correcta",
+     "Escudo, Psychic Scream cada menos tiempo y Mind Flay para frenar."
+    ],
+    "control": [
+     "fuerte",
+     "Silence, Blackout y Psychic Scream."
+    ],
+    "solo": [
+     "fuerte",
+     "Vampiric Embrace, escudo y curas propias."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Psychic Scream",
+     "por": "el miedo en área vuelve 4 s antes por punto."
+    },
+    {
+     "n": "Vampiric Embrace",
+     "por": "te curas con el daño de Sombras que haces."
+    }
+   ]
+  },
+  "sacerdote/disc-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta para subir sanando o en grupo; sola es lenta.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Escudo mejorado a 24-26, Penance a 30 y Divine Aegis a 36-38."
+    ],
+    "ritmo": [
+     "floja",
+     "Sin talentos de Sombras: matas con Smite y varita."
+    ],
+    "paradas": [
+     "fuerte",
+     "Meditation a 21-23 y Wand Specialization desde el 10."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Wand Specialization",
+     "por": "a nivel 10-11, donde más rinde."
+    },
+    {
+     "n": "Penance",
+     "por": "daño o cura a ráfagas desde el 30."
+    }
+   ],
+   "orden": "A 20: varita, Twin Disciplines y Mental Strength. A 30: Meditation, escudo y Penance. Para subir solo, Sombras mata más rápido."
+  },
+  "sacerdote/disc-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sanador que aguanta en el centro.",
+   "notas": {
+    "equipo": [
+     "fuerte",
+     "Penance, Divine Aegis y Power Infusion para tu mejor lanzador."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Spell Warding 5/5 contra hechizos, escudo mejorado y Blessed Recovery."
+    ],
+    "control": [
+     "floja",
+     "Solo el Psychic Scream de base y un punto en Improved Mana Burn."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Spell Warding",
+     "por": "menos daño de hechizos recibido: contra magos y brujos en el centro."
+    },
+    {
+     "n": "Power Infusion",
+     "por": "20 % de daño o cura a un compañero durante 15 s."
+    }
+   ]
+  },
+  "sacerdote/disc-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Disciplina con media rama de Sombras: la que mejor se defiende sola.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Escudo y daño periódico; sin sigilo no eliges tanto."
+    ],
+    "huida": [
+     "correcta",
+     "Escudo mejorado, Psychic Scream más a menudo y Mind Flay para frenar."
+    ],
+    "control": [
+     "fuerte",
+     "Silence, Blackout 5/5 e Improved Mana Burn 2/2 para dejar sin maná."
+    ],
+    "solo": [
+     "fuerte",
+     "Curas, escudo y Vampiric Embrace."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Mana Burn",
+     "por": "Mana Burn un segundo más rápido: gana por desgaste a cualquier sanador."
+    },
+    {
+     "n": "Silence",
+     "por": "el control que no tiene la Disciplina pura."
+    }
+   ]
+  },
+  "sacerdote/sag-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ordenada con sentido para lo que es, pero es la forma más lenta de subir un sacerdote.",
+   "notas": {
+    "ritmo": [
+     "floja",
+     "Solo Wand Specialization, Spirit Tap y, más tarde, Searing Light."
+    ],
+    "paradas": [
+     "fuerte",
+     "Spirit Tap a 16 y Meditation a 31-33."
+    ],
+    "grupo": [
+     "fuerte",
+     "Sana cualquier mazmorra del camino."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Spirit Tap",
+     "por": "coge 5 puntos de Sombras solo por esto: regenerar tras cada muerte."
+    },
+    {
+     "n": "Divine Fury",
+     "por": "Smite, Holy Fire y las curas grandes, más rápidos."
+    }
+   ],
+   "orden": "A 20: varita, Spirit Tap y Twilight Focus. A 30: Mental Strength. A 40: Divine Fury y Holy Nova."
+  },
+  "sacerdote/sag-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sanador de equipo con algo de Disciplina para aguantar.",
+   "notas": {
+    "equipo": [
+     "fuerte",
+     "Curas rápidas (Divine Fury), Holy Nova, Penance y Holy Binding."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Silent Resolve, Improved Inner Fire 3/3 y Blessed Recovery."
+    ],
+    "control": [
+     "floja",
+     "Ninguno de talentos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Holy Binding",
+     "por": "cada Flash Heal a otro te cura a ti la mitad."
+    },
+    {
+     "n": "Improved Inner Fire",
+     "por": "más armadura y más cargas: aguantas mejor a los cuerpo a cuerpo."
+    }
+   ]
+  },
+  "sacerdote/sag-mundo": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "dudosa",
+   "resumen": "Sanador puro: solo tiene sentido en pareja o en grupo.",
+   "notas": {
+    "apertura": [
+     "floja",
+     "No hace daño."
+    ],
+    "huida": [
+     "correcta",
+     "Escudo mejorado y Spirit of Redemption si caes."
+    ],
+    "control": [
+     "floja",
+     "Ninguno."
+    ],
+    "solo": [
+     "floja",
+     "Te curas mucho, pero no matas a nadie."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Prayer of Mending",
+     "por": "cura que salta entre los tuyos al recibir daño."
+    },
+    {
+     "n": "Litany of Light",
+     "por": "devuelve maná si alternas curas distintas."
     }
    ]
   }
