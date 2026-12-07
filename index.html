@@ -104,6 +104,17 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 .minis{display:flex;flex-wrap:wrap;gap:22px;margin:10px 0 14px}.mini .malla{margin:0}.mt{margin-bottom:8px;color:var(--muted)}.mt b{color:var(--c)}
 .mini .tal{width:32px;height:32px;border-radius:5px;border-width:2px}.mini .tal.no{opacity:.45}.mini .tal .rg{right:-6px;bottom:-6px;padding:0 3px;line-height:14px}
 .rutas label{color:var(--muted);display:flex;gap:8px;align-items:center;min-width:0;max-width:100%}.rutas select{min-width:0;max-width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:15px system-ui,sans-serif}
+.pasos{list-style:none;counter-reset:p;margin:0;padding:0;font-family:system-ui,sans-serif}.pasos>li{counter-increment:p;margin:0 0 18px}
+.pasos h3{font-family:Georgia,serif;margin:0 0 8px}.pasos h3::before{content:counter(p);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);color:#111;font:700 14px system-ui;margin-right:10px;vertical-align:2px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.paso-b{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:10px 16px;font:15px system-ui,sans-serif;cursor:pointer;min-height:44px}.paso-b:hover{border-color:var(--c)}
+.paso-b[aria-pressed=true]{background:var(--c);color:#111;border-color:transparent;font-weight:600}.paso-b small{opacity:.75;margin-left:4px;font-family:ui-monospace,monospace}
+.gt{font-weight:normal;margin:26px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+.vistas{display:flex;gap:4px;margin-top:8px;border-top:1px solid var(--line);padding-top:8px}.vistas button{flex:1;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:600 15px system-ui,sans-serif;padding:8px 4px;cursor:pointer}.vistas button[aria-selected=true]{color:var(--ink);border-color:var(--c)}
+.etq{display:inline-block;font:13px system-ui,sans-serif;border:1px solid var(--line);border-radius:6px;padding:3px 8px;margin:2px 4px 2px 0;color:var(--ink)}.etq.ok b{color:#8fd07a}.etq.calc b{color:#7fc4e8}.etq.fuente b{color:var(--gold2)}.etq.op b{color:#f2a65e}
+.eqh{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:14px 0;font:15px system-ui,sans-serif}.eqh label{display:flex;gap:6px;align-items:center;cursor:pointer}.eqh select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:15px system-ui}
+.eqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px;font-family:system-ui,sans-serif}.ran{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}.ran h4{margin:0 0 6px;color:var(--c);font-size:1rem}
+.ob{display:grid;grid-template-columns:38px 1fr auto;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.ob:first-of-type{border-top:0}.ob img,.ob .sinimg{width:38px;height:38px;border-radius:5px;background:#100d0b}.ob a{text-decoration:none;font-weight:600}.ob small{display:block;color:var(--muted);font-size:13px;line-height:1.4}.ob .pun{font:700 14px ui-monospace,monospace;color:var(--muted)}
+.q0,.q1{color:#e8e2d6}.q2{color:#4fdc3c}.q3{color:#5aa2ff}.q4{color:#c98bff}.q5{color:#ff9b3d}
 .cbar{position:sticky;top:0;z-index:4;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-family:system-ui,sans-serif}
 .rutas,.cacc{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.cacc{margin:12px 0}
 .nivel{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
@@ -147,23 +158,24 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano son los de Wowhead; pasa el ratón para ver el inglés. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
-<script src="calc.js?v=4"></script>
+<script src="guia.js?v=1"></script>
+<script src="equipo.js?v=1"></script>
 <script>
 const SEC_CLASE=[
-  ["especs","Especializaciones"],["leveo","Leveo 1-60"],["calc","Calculadora"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],["pvp_mundo","PvP de mundo"],
+  ["guia","Guía"],
   ["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
-  ["instructor","Instructor y equipo"],["exoticos","Exóticos"],["fuentes","Fuentes"]
+  ["instructor","Instructor y profesiones"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
 const SEC_GEN=[
   ["consumibles","Consumibles y gadgets"],["raciales","Raciales"],["legado","Legado"],
   ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["fuentes","Fuentes"]
 ];
-const state={meta:null,clases:{},clase:null,sec:"leveo",modo:"pve",glos:[],idioma:guardado("codex-idioma")==="en"?"en":"es"};
+const state={meta:null,clases:{},clase:null,sec:"guia",glos:[],idioma:guardado("codex-idioma")==="en"?"en":"es"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
-const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas","especs"].includes(k)||state.clases[id]?.[k]);
+const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas"].includes(k)||state.clases[id]?.[k]);
 let glosRe=null,glosMap={};
 function tx(t){ // escapa y pone los talentos y habilidades en el idioma elegido; el otro nombre sale al pasar el ratón
   let h=esc(t); if(!glosRe||state.idioma==="en") return h;
@@ -184,18 +196,17 @@ async function cargar(){
   leerHash();pintarCabecera();pintarTabs();pintar();
 }
 function leerHash(){
-  const [c,s,m,n]=location.hash.slice(1).split("/");
+  let [c,s,m,n,w]=location.hash.slice(1).split("/");
   state.clase=state.clases[c]?c:state.meta.clases[0];
+  if(["especs","calc","leveo","pve60","pvp_bg","pvp_mundo"].includes(s)) s="guia"; // enlaces de antes de juntarlo todo en la Guía
   const secs=secsDe(state.clase);
   state.sec=secs.some(x=>x[0]===s)?s:secs[0][0];
-  state.modo=m==="pvp"?"pvp":"pve";
-  if(state.sec==="calc"&&state.arboles) abrirCalc(m,n);
-  if(state.sec==="especs") leerEspec(m,n);
+  if(state.sec==="guia"&&state.arboles) abrirCalc(m,n,w);
 }
-function ir(c,s,m){
+function ir(c,s){
   if(c&&c!==state.clase&&!s){const secs=secsDe(c);s=secs.some(x=>x[0]===state.sec)?state.sec:secs[0][0];}
-  state.clase=c??state.clase;state.sec=s??state.sec;state.modo=m??state.modo;
-  history.replaceState(null,"",`#${state.clase}/${state.sec}${state.sec==="leveo"?"/"+state.modo:""}`);
+  state.clase=c??state.clase;state.sec=s??state.sec;
+  history.replaceState(null,"",`#${state.clase}/${state.sec}`);
   pintarTabs();pintar();
 }
 function pintarCabecera(){
@@ -219,10 +230,10 @@ function pintarTabs(){
   $("#subtabs").innerHTML=secsDe(state.clase).map(([id,n])=>`<button class="stab" role="tab" aria-selected="${id===state.sec}" onclick="ir(null,'${id}')">${n}</button>`).join("");
 }
 const fuenteSpan=f=>f?`<div class="src">Fuente: ${esc(f)}</div>`:"";
-function tarjeta(b){
-  const c=state.clases[state.clase], id=b.equivale||b.arbol&&[["r",c.pve60],["b",c.pvp_bg.builds],["m",c.pvp_mundo.builds]].map(([p,l])=>l.includes(b)?p+l.indexOf(b):"").join("");
-  return `<article class="card"><h4>${esc(b.spec||b.nombre)}</h4>${b.rol?`<div class="rol">${esc(b.rol)}</div>`:""}
-  <div class="pts">${esc(b.puntos)}</div>${id?`<button class="verarbol" onclick="verEnArbol('${id}')">${b.equivale?"Ver una build completa parecida":"Ver los 51 puntos"}</button>${b.arbol_de?`<div class="src">51 puntos de ${tx(b.arbol_de)}</div>`:""}`:""}
+function tarjeta(b,x){
+  const id=b.equivale||x.id;
+  return `<article class="card"><h4>${esc(b.spec||b.nombre)}</h4><div class="rol">${esc(x.de)}</div>
+  <div class="pts">${esc(b.puntos)}</div><button class="verarbol" onclick="verEnArbol('${id}')">${b.equivale?"Ver una build completa parecida":"Ver esta build"}</button>${b.arbol_de?`<div class="src">51 puntos de ${tx(b.arbol_de)}</div>`:""}
   <div class="k"><b>Talentos clave</b>${tx(b.clave)}</div>
   <div class="y"><b>Por qué</b>${tx(b.por_que)}</div>
   ${b.aviso?`<div class="warn">${esc(b.aviso)}</div>`:""}${fuenteSpan(b.fuente)}</article>`;
@@ -255,26 +266,9 @@ function pintarGeneral(c,s){
 function pintar(){
   const c=state.clases[state.clase], v=$("#view"), s=state.sec;
   if(state.clase==="general"){v.innerHTML=pintarGeneral(c,s);return;}
-  if(s==="especs"){v.innerHTML=pintarEspec(c);return;}
-  if(s==="calc"){v.innerHTML=pintarCalc();refrescar();return;}
+  if(s==="guia"){v.innerHTML=pintarGuia();if(calc.ruta) refrescar(); else history.replaceState(null,"",hashCalc());return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
-  if(s==="leveo"){
-    const L=c.leveo[state.modo], otro=c.leveo[state.modo==="pve"?"pvp":"pve"];
-    h+=`<div class="toggle" role="group" aria-label="Tipo de leveo">
-      <button aria-pressed="${state.modo==="pve"}" onclick="ir(null,null,'pve')">Leveo PvE</button>
-      <button aria-pressed="${state.modo==="pvp"}" onclick="ir(null,null,'pvp')">Leveo PvP de mundo</button></div>
-    <h3>${esc(L.titulo)} <span class="pill">${esc(L.puntos_final)}</span></h3>
-    <p class="small">${esc(L.idea)}</p><button class="verarbol" onclick="verEnArbol('${state.modo}')">Ver en el árbol, nivel a nivel</button>`+tabla(["Nivel","Talentos, en orden"],L.tramos.map(t=>`<tr><td class="lv">${esc(t.niveles)}</td><td>${t.detalle?`<ul class="det">${t.detalle.map(d=>`<li><span class="dl">${esc(d.niveles)}</span><span class="dt">${tx(d.talento)}</span><span class="dr">${esc(d.rango)}${d.codex?" ✱":""}</span></li>`).join("")}</ul>`:`<div class="t">${tx(t.talentos)}</div>`}${t.por_que?`<div class="why">${tx(t.por_que)}</div>`:""}${t.nota?`<div class="note">${esc(t.nota)}</div>`:""}</td></tr>`))+
-    `<p class="small">Fuente: ${esc(L.fuente)}. La alternativa es «${esc(otro.titulo)}» (${esc(otro.puntos_final)}).</p>`;
-  }else if(s==="pve60"){
-    h+=`<h3>Builds de nivel 60 por especialización</h3><div class="grid">${c.pve60.map(tarjeta).join("")}</div>`;
-  }else if(s==="pvp_bg"){const P=c.pvp_bg;
-    h+=`<h3>Campos de batalla</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div><div class="box"><b>Tier y debilidades:</b> ${esc(P.tiers)}</div>`;
-  }else if(s==="pvp_mundo"){const P=c.pvp_mundo;
-    h+=`<h3>PvP de mundo abierto</h3><p>${esc(P.resumen)}</p><div class="grid">${P.builds.map(tarjeta).join("")}</div>
-    <h3>Cómo ganar fuera</h3><ul class="tips">${P.consejos.map(x=>`<li>${tx(x)}</li>`).join("")}</ul>
-    <p class="small">Más en la pestaña <a href="#general/consumibles" onclick="ir('general','consumibles');return false">General</a>: consumibles, raciales, zonas calientes y legado de PvP.</p>`;
-  }else if(s==="enfrentamientos"){const E=c.enfrentamientos;
+  if(s==="enfrentamientos"){const E=c.enfrentamientos;
     h+=`<h3>Cómo ganar a cada clase</h3><div class="box"><b>Tus botones de huida:</b> ${tx(E.huida)}</div>`+
     tabla(["Contra","Plan"],E.vs.map(e=>`<tr><td class="lv">${esc(e.contra)}</td><td>${tx(e.plan)}</td></tr>`))+`<p class="small">${esc(E.fuente)}</p>`;
   }else if(s==="macros"){const M=c.macros;
@@ -289,7 +283,7 @@ function pintar(){
     `<div class="box"><b>PvP:</b> ${esc(P.pvp)}</div><p class="small">Fuente: ${esc(P.fuente)}</p>`;
   }else if(s==="instructor"){
     h+=`<h3>Qué aprender y cuándo</h3>`+tabla(["Nivel","Qué"],c.instructor.map(i=>`<tr><td class="lv">${esc(i.nivel)}</td><td>${tx(i.que)}</td></tr>`))+
-    `<h3>Equipo, stats y profesiones</h3><div class="box"><b>Stats:</b> ${esc(c.equipo.stats)}</div><div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div><div class="box"><b>Razas:</b> ${esc(c.razas)}</div><div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
+    `<h3>Profesiones y razas</h3><div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div><div class="box"><b>Razas:</b> ${esc(c.razas)}</div><div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
   }else if(s==="exoticos"){
     h+=`<h3>Builds exóticas y objetos que merecen el desvío</h3><div class="grid">${c.exoticos.map(e=>`<article class="card"><h4>${esc(e.nombre)}</h4>
       <div class="k"><b>Qué hace</b>${esc(e.que)}</div><div class="y"><b>Cómo</b>${esc(e.como)}</div>
@@ -310,7 +304,7 @@ function construirIndice(){
   };
   for(const id of state.orden){const c=state.clases[id];
     const secs=secsDe(id).map(x=>x[0]);
-    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"||k==="razas"?"instructor":null); if(sec) recorrer(v,id,sec);}
+    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"||k==="razas"?"instructor":["especs","leveo","pve60","pvp_bg","pvp_mundo"].includes(k)?"guia":null); if(sec) recorrer(v,id,sec);}
   }
 }
 function buscar(q){

@@ -1284,7 +1284,9 @@
               "Deja que coja amenaza y luego Arcane Shot y Auto Shot."
             ],
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
-          },
+          }
+        ],
+        "leveo_pvp": [
           {
             "id": "bm-lvp",
             "titulo": "Leveo PvP de mundo",
@@ -1591,6 +1593,208 @@
               "Mascota delante, Serpent Sting, Aimed Shot y Arcane Shot."
             ],
             "nota": "El orden lo pone Codex, porque la fuente no lo publica. Bestias sube más cómodo."
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "mm-mundo-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "0 / 27 / 24",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Hawk Eye 1→3 · Lethal Attacks 1→5 · Careful Aim 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-12",
+                    "talento": "Hawk Eye",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "13-17",
+                    "talento": "Lethal Attacks",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Careful Aim",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Lone Wolf 1 · Careful Aim 3→5 · Rapid Killing 1 · Trueshot Aura 1 · Rapid Killing 2 · Mortal Shots 1→3",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Lone Wolf",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Careful Aim",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Rapid Killing",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Trueshot Aura",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Rapid Killing",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-29",
+                    "talento": "Mortal Shots",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Scatter Shot 1 · Mortal Shots 4 · Rapid Recuperation 1→2 · Barrage 1→3 · Improved Tracking 1→3",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Scatter Shot",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Mortal Shots",
+                    "rango": "4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-33",
+                    "talento": "Rapid Recuperation",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-36",
+                    "talento": "Barrage",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "37-39",
+                    "talento": "Improved Tracking",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Improved Tracking 4→5 · Entrapment 1→5 · Deterrence 1 · Survivalist 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40-41",
+                    "talento": "Improved Tracking",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-46",
+                    "talento": "Entrapment",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47",
+                    "talento": "Deterrence",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Survivalist",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Survivalist 3 · Clever Traps 1→2 · Surefooted 1→3 · Survival Tactics 1 · Resourcefulness 1→2 · Survivalist's Discipline 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Survivalist",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Clever Traps",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-55",
+                    "talento": "Surefooted",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Survival Tactics",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-58",
+                    "talento": "Resourcefulness",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Survivalist's Discipline",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Aimed Shot desde lejos, Arcane Shot y Serpent Sting."
+            ],
+            "prioridad": [
+              "Concussive Shot para que no llegue.",
+              "Si llega: Scatter Shot, trampa y fuera."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [
@@ -1945,6 +2149,197 @@
               "Raptor Strike, Mongoose Bite y Strider Kick cuerpo a cuerpo."
             ],
             "nota": "Bestias sube más cómodo."
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "sv-mundo-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "21 / 0 / 30",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Tracking 1→5 · Entrapment 1→3 · Survivalist 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Tracking",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Entrapment",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Survivalist",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Deterrence 1 · Clever Traps 1 · Surefooted 1→3 · Counterattack 1 · Predator's Edge 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Deterrence",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21",
+                    "talento": "Clever Traps",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-24",
+                    "talento": "Surefooted",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Counterattack",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Predator's Edge",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Strider Kick 1 · Resourcefulness 1→2 · Survivalist's Discipline 1→2 · Lightning Reflexes 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Strider Kick",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Resourcefulness",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Survivalist's Discipline",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Lightning Reflexes",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Deadly Aspects 1→5 · Focused Fire 1→2 · Improved Aspect of the Monkey 1→3",
+                "detalle": [
+                  {
+                    "niveles": "40-44",
+                    "talento": "Deadly Aspects",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-46",
+                    "talento": "Focused Fire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Improved Aspect of the Monkey",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Bestial Swiftness 1 · Improved Revive Pet 1→2 · Unleashed Fury 1→2 · Summon Hawk 1 · Unleashed Fury 3→5 · Ferocity 1 · Intimidation 1",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Bestial Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Improved Revive Pet",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Unleashed Fury",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Summon Hawk",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-58",
+                    "talento": "Unleashed Fury",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59",
+                    "talento": "Ferocity",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Intimidation",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Trampa puesta antes de que te vean, Hunter's Mark y Serpent Sting."
+            ],
+            "prioridad": [
+              "Intimidation para aturdir y trampa a sus pies.",
+              "Wing Clip y distancia.",
+              "Deterrence o Feign Death si se tuerce."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Skill Capped (19 nov) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [

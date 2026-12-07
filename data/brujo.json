@@ -886,6 +886,215 @@
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
           }
         ],
+        "leveo_pvp": [
+          {
+            "id": "war5-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "21 / 30 / 0",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Demonic Embrace 1→5 · Unholy Power 1 · Demonic Aegis 1→2 · Fel Vitality 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Demonic Embrace",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15",
+                    "talento": "Unholy Power",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "16-17",
+                    "talento": "Demonic Aegis",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Fel Vitality",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Demonic Sacrifice 1 · Fel Vitality 3 · Demonic Energies 1→2 · Master Summoner 1→2 · Fel Domination 1 · Decimation 1→2 · Demonic Brand 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Demonic Sacrifice",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21",
+                    "talento": "Fel Vitality",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-23",
+                    "talento": "Demonic Energies",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24-25",
+                    "talento": "Master Summoner",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Fel Domination",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-28",
+                    "talento": "Decimation",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Demonic Brand",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Soul Link 1 · Demonic Brand 2 · Demonic Knowledge 1→3 · Master Demonologist 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Soul Link",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Demonic Brand",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-34",
+                    "talento": "Demonic Knowledge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Master Demonologist",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Suppression 1→3 · Improved Corruption 1→5 · Grim Reach 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40-42",
+                    "talento": "Suppression",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "43-47",
+                    "talento": "Improved Corruption",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Grim Reach",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Amplify Curse 1 · Improved Bane of Agony 1→2 · Pandemic 1→2 · Curse of Exhaustion 1 · Malevolence 1→2 · Nightfall 1→2 · Siphon Life 1",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Amplify Curse",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Improved Bane of Agony",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Pandemic",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Curse of Exhaustion",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-57",
+                    "talento": "Malevolence",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Nightfall",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Siphon Life",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Corruption y Bane of Agony de lejos."
+            ],
+            "prioridad": [
+              "Daños en el tiempo, Fear y drena.",
+              "Abisario contra cuerpo a cuerpo; manáfago contra lanzadores.",
+              "Con dos enemigos: Fear a uno y daños al otro."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Timesaver (dic) (SL/SL 21/30/0) · Orden: regla de Codex"
+          }
+        ],
         "mazmorras": [
           {
             "id": "war2",
@@ -1046,15 +1255,6 @@
       ],
       "modos": {
         "leveo": [
-          {
-            "id": "war6",
-            "titulo": "Leveo PvP de mundo",
-            "ruta": "pvp",
-            "prioridad": [
-              "Demonio delante, daños en el tiempo y drena."
-            ],
-            "fuente": "Ruta: Kargoz e Icy Veins · Prioridad: criterio de Codex"
-          },
           {
             "id": "war7",
             "titulo": "Leveo de Sombras",
@@ -1219,6 +1419,17 @@
               "Corruption, Shadow Bolt y que pegue la súcubo."
             ],
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "war6",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Demonio delante, daños en el tiempo y drena."
+            ],
+            "fuente": "Ruta: Kargoz e Icy Veins · Prioridad: criterio de Codex"
           }
         ],
         "mazmorras": [
@@ -1608,6 +1819,196 @@
               "Shadowburn para rematar."
             ],
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "war17-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "0 / 21 / 30",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Destructive Reach 1→2 · Bane 1→5 · Aftermath 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-11",
+                    "talento": "Destructive Reach",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "12-16",
+                    "talento": "Bane",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Aftermath",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Shadowburn 1 · Aftermath 4→5 · Ruin 1→2 · Conflagrate 1 · Ruin 3→5 · Intensity 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Shadowburn",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-22",
+                    "talento": "Aftermath",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Ruin",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Conflagrate",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-28",
+                    "talento": "Ruin",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Intensity",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Intensity 2→3 · Agonizing Flames 1→3 · Shadow and Flame 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30-31",
+                    "talento": "Intensity",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-34",
+                    "talento": "Agonizing Flames",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Shadow and Flame",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Demonic Embrace 1→5 · Demonic Aegis 1→2 · Fel Vitality 1→3",
+                "detalle": [
+                  {
+                    "niveles": "40-44",
+                    "talento": "Demonic Embrace",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-46",
+                    "talento": "Demonic Aegis",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Fel Vitality",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Demonic Sacrifice 1 · Demonic Energies 1→2 · Master Summoner 1→2 · Fel Domination 1 · Decimation 1→2 · Demonic Brand 1→2 · Soul Link 1",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Demonic Sacrifice",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Demonic Energies",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Master Summoner",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55",
+                    "talento": "Fel Domination",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-57",
+                    "talento": "Decimation",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-59",
+                    "talento": "Demonic Brand",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Soul Link",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Immolate de lejos."
+            ],
+            "prioridad": [
+              "Conflagrate y Shadowburn para rematar.",
+              "Fear si te alcanzan."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [

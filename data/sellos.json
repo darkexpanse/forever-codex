@@ -1,0 +1,777 @@
+{
+ "repartos": {
+  "brujo": {
+   "-0050203201221201-205005513310005": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "0052-0052203201201231351-20350001": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "0052031310021-0053203201201221351-": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "011-0005003231220301351-0550005003": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "011-0305003201220301351-0050055003": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "03520020122211-005120320122120135-": {
+    "fuente": "Timesaver (dic) (SL/SL 21/30/0)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "052-0050203001-0050355103101351": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "2350000013-0004-0050355103101351": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "2530000013-0004-0050355103101351": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "2550001013520105--0550205103": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "25500020135201351-0050203001-05": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   }
+  },
+  "cazador": {
+   "-00530501114-500230230050221051": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "-05500500014001-50302013104120215": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "-30500520114231-505030231100202": {
+    "fuente": "Timesaver (7 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "-35500510100001-05500323120110205": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "3-00510503113-52225303000021004": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "5-005005201-500230230250220151": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "5-0053452511522051-5": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "502-0053552501520051-5": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "5023201501101--50302013104120215": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "5120221505101231-3-0550002212": {
+    "fuente": "la ruta de leveo pvp",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "53200005001-005005-5002302300500221": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "5320001505101251-00530502014-": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "5320001505101251-00530520014-": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "chaman": {
+   "-055-5530003315513151": {
+    "fuente": "Timesaver (0/10/41)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "-2552000100002-5330003315013151": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "0505001-054030310051212251-05": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "053303102-05303031002121221-053": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "053303102-053030310051212251-": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "1500331303121341-2552000103002-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "5500331023001351-05500001-053": {
+    "fuente": "Timesaver (dic) y wowsims (simulador, 7 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "druida": {
+   "-052021001-5550325103113051": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "-052023021220121205-055330010211": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "-53202032123112125-55500000001": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "-5503003212310212551-055": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "050002-25202002123012125001-05503": {
+    "fuente": "Skill Capped (7 dic)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "050012-50230302123110125011-055": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "05002-55230202123112125011-05": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "050021-53200032123012125001-055": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "050022-5023030212310112501-055": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "050022-55000032023012125001-055": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "05302001--0553005153113251": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "053222011-052021001-0553300102113": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "4532220110001--505330010311305": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "5532220115001321--5553": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "5532220115001351--5253": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "5532220115011051--50532001001": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "5532220115201301--50533001001": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "5532223115221301--5053": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "guerrero": {
+   "02313213132215231-05500105-": {
+    "fuente": "Skill Capped (25 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "04-05050005-050233120301021351": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "04-05050005-050530120301021351": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "05-050501350102120231-05043012": {
+    "fuente": "Timesaver (dic), Fury/Prot",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "30303213002-050530045122100231-": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "30303213002-051530055120100231-": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "30303213102-050530055102100231-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "30303213132215201-05050005011-2": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "30303213132215201-05500005002-2": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "30303213132215201-55050000002-2": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "30323213032015201-05250035-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   }
+  },
+  "mago": {
+   "050204220002--050531300121331231": {
+    "fuente": "Skill Capped (29 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "0502052001001-55500001230133031-003": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "050205203100311531-525000012001-003": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "203204220002--050530300121331241": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "2032250100003--053500001121331251": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "2032250100003--053530001100331251": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "212224020002--253532300121301201": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   }
+  },
+  "paladin": {
+   "-05302102313501531-50233000201": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "-05322102313001531-50233300201": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "-55302102513521531-52": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "05004-503201-05233011201301351": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "050050002-503-05233011201301351": {
+    "fuente": "Timesaver (dic) y wowsims (simulador, 7 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "05025210220101--0523300120131135": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "50320015222121251-5-052300002": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "50320115022101251-50002-050330002": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "50320215022101-5202213050052-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   }
+  },
+  "picaro": {
+   "005-30500322002-3322032313210211": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "00530301-320003-005233031321001151": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "00530311231251031-32030302020103-001": {
+    "fuente": "Timesaver (dic) y wowsims (simulador, 7 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "00530320201-3200132202012321551-": {
+    "fuente": "Timesaver (dic) y wowsims (simulador, 7 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "00530320201-3210330111012321551-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "005320011-320003-025210231321101151": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "305020202-32030022-033213231020221": {
+    "fuente": "Skill Capped",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "30502021201-3200002-0232132313211211": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   }
+  },
+  "sacerdote": {
+   "005003231311111531-320510320301-": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "00500502033001-03505003030121531-": {
+    "fuente": "Timesaver (Holy PvP)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "00500502103-33505003030121531-": {
+    "fuente": "wowsims (7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "005005031330001-0350500303012143-": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "005005031330011531-30505103102-": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "005005031330011531-335020030301-": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "005300231303211531--15052221": {
+    "fuente": "Rankedboost (21 nov)",
+    "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "00530200003--50542201251302051": {
+    "fuente": "Timesaver (dic), mismo reparto que Conquest Capped",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "00530200103-3-50042201251312051": {
+    "fuente": "wowsims (simulador, 7 dic)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "00530323101--35032221011311251": {
+    "fuente": "Skill Capped (1 dic)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "00530400003-3-50042201251302051": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "005310131332201-3-45002221011311": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "0053101313330111-330051310301014-": {
+    "fuente": "Skill Capped (19 nov)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "025015021330011531-0150510303-": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  }
+ },
+ "rutas": {
+  "brujo": {
+   "002x1 103x5 113x2 111x2 111x1 122x2 120x3 133x3 132x1 121x1 141x1 142x3 112x1 152x4 152x1 161x1 002x4 010x2 001x2 001x1 021x3 022x1 020x1 032x1 031x2 020x1 001x1": {
+    "fuente": "Kargoz (Mobalytics, 21 oct) · Icy Veins (Demonology Leveling, 17 oct) · Conquest Capped",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "002x5 001x4 103x1 103x4 113x2 000x2 012x2 012x1 021x3 023x3 042x3 041x1 030x5 020x2 031x2 001x1 112x3 052x5 122x2": {
+    "fuente": "Maxroll (3 nov) vía Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 103x1 110x2 112x2 121x1 112x1 113x2 122x2 132x1 130x2 133x1 141x1 133x1 142x3 152x5 001x3 002x5 010x2 022x1 020x2 023x2 032x1 030x2 031x2 041x1": {
+    "fuente": "Timesaver (dic) (SL/SL 21/30/0) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "103x5 113x2 112x3 120x3 122x2 133x3 132x1 121x1 141x1 142x3 100x1 152x5 161x1 002x5 001x4 102x5 000x2 023x3 001x1": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "200x2 202x5 212x3 222x1 212x2 221x2 232x1 221x3 230x1 230x2 231x3 252x5 102x5 110x2 112x3 121x1 113x2 122x2 132x1 130x2 133x2 141x1": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 212x5 222x1 211x3 221x1 232x1 103x4 103x1 113x2 001x3 000x2 012x2 012x1 231x3 221x1 241x1 242x3 221x1 252x5 261x1 221x2 001x2 210x1": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "cazador": {
+   "001x5 012x2 010x2 002x1 021x1 020x2 022x2 033x1 022x3 032x1 041x1 043x2 032x4 052x3 061x1 100x3 102x2 112x4 112x1 120x2 111x3 131x1 052x2 102x1 102x1": {
+    "fuente": "Maxroll vía Timesaver. Cruzado con Kami Labs (orden de Mobalytics, 31/20/0): mismos talentos por tramo salvo pequeñas diferencias de orden.",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x5 012x2 010x2 002x1 021x1 020x2 022x2 033x1 022x3 032x1 041x1 043x2 032x4 052x3 061x1 100x3 202x5 210x1 210x4 220x2 222x1 221x2 230x2": {
+    "fuente": "Icy Veins (BM PvP / World / Leveling, 31 oct) · Maxroll (orden 10-43) vía Timesaver · relleno ✱ de Codex (Deflection también está en la Survival PvP de Rankedboost)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "100x3 102x5 112x2 123x1 112x3 120x1 131x1 120x1 132x3 143x1 132x1 140x2 142x3 201x3 201x2 210x5 222x1 212x2 212x1 220x2 221x3 230x1 240x2 242x2": {
+    "fuente": "Build: Timesaver (5 dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 111x5 112x5 131x1 120x2 121x2 143x1 121x3 132x5 140x1 140x1 152x5 001x4 001x1 002x3 010x2 021x1 022x4": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 201x5 211x2 212x3 221x3 220x2 231x5 243x1 241x2 242x2 252x5 261x1 240x1 230x2 112x1 112x4 123x1 110x3 111x1 132x2": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 210x3 212x2 222x1 220x1 221x3 232x1 231x4 243x1 240x2 242x2 252x5 001x5 010x2 011x3 021x1 012x2 022x2 033x1 022x3 032x1 041x1": {
+    "fuente": "Skill Capped (19 nov) (orden: regla de Codex)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   }
+  },
+  "chaman": {
+   "101x5 102x3 111x2 122x1 111x1 120x3 132x1 131x2 133x2 140x1 141x2 142x2 152x1 002x4 002x1 010x3 011x2 020x1 011x1 013x2 013x1 030x2 202x5 210x3": {
+    "fuente": "Timesaver (dic), variante 17/26/8 (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "101x5 111x3 112x2 120x3 122x1 123x1 132x1 133x2 131x2 142x2 141x2 140x1 002x5 010x3 013x3 020x1 001x3 030x2 033x1 202x5 210x3": {
+    "fuente": "Maxroll (4 nov) vía Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 202x3 210x2 222x1 210x1 220x3 232x1 221x3 230x1 242x1 230x4 241x3 252x2 261x1 252x3 100x2 101x4 101x1 102x3 122x1 102x2 110x2 133x2": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 210x3 201x2 222x1 002x5 012x3 013x1 013x1 020x1 013x1 001x3 031x3 033x1 001x1 041x1 042x3 001x1 052x4 052x1 061x1 030x2 101x5 102x2": {
+    "fuente": "Maxroll (4 nov) vía Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 210x3 201x2 222x1 201x3 220x1 232x1 230x4 230x1 242x1 241x3 252x5 261x1 101x5 220x2 231x2 231x3 221x3 102x5": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "druida": {
+   "001x5 002x5 010x3 011x2 030x1 012x2 022x1 013x1 041x1 013x1 020x3 031x5 061x1 032x2 040x2 042x3 201x2 201x3 210x5 211x3": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x5 002x5 010x3 011x2 030x1 012x2 022x1 013x1 041x1 013x1 031x5 040x1 051x2 061x1 051x3 201x5 210x1 210x4 223x1 211x3 212x1 233x1 212x1": {
+    "fuente": "Skill Capped (29 nov) (orden: regla de Codex)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x2 111x3 122x1 123x2 120x2 132x1 130x3 133x1 141x1 143x2 133x1 120x1 150x5 162x1 202x5 210x4 210x1 002x5 012x2 121x2 101x1": {
+    "fuente": "Maxroll (3 nov) vía Timesaver, árboles comprobados el 13 nov",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x2 111x3 122x1 123x2 120x2 132x1 130x3 133x1 141x1 143x2 133x1 120x1 150x5 162x1 202x5 210x4 210x1 112x2 212x3 113x2 121x2 101x1": {
+    "fuente": "Maxroll (orden) vía Timesaver · cambio de 51-57 de Codex con los talentos de Rankedboost (Feral Leveling) y Warcraft Tavern (Feral «Solo»)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 210x5 223x1 211x3 212x1 233x1 212x2 232x2 240x1 241x3 002x5 010x1 010x2 011x2 012x2 022x1 013x2 030x1 102x5 110x2 112x2 113x1 122x1": {
+    "fuente": "Skill Capped (29 nov) (orden: regla de Codex)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "202x5 210x5 223x1 222x4 233x1 232x3 222x1 241x3 240x1 211x3 252x3 261x1 002x5 012x2 010x2 010x1 022x1 252x2 243x2 231x5": {
+    "fuente": "Maxroll vía Timesaver (4 dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "guerrero": {
+   "002x3 001x2 013x2 011x3 021x1 022x3 010x1 031x3 030x1 010x1 041x1 040x2 042x2 050x2 042x3 061x1 102x5 111x4 111x1 123x5 001x3 200x2": {
+    "fuente": "Method (4 nov) vía Timesaver, árboles comprobados el 13 nov",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 112x5 121x1 122x3 123x1 131x1 123x4 141x1 140x2 142x2 150x2 152x3 161x1 201x5 210x4 212x1 220x1 212x2 221x2 001x5": {
+    "fuente": "Timesaver (dic), Fury/Prot (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 112x5 122x3 123x2 130x5 142x2 141x1 123x2 152x3 150x2 161x1 002x3 001x2 011x3 013x1 013x1 021x1 022x3 123x1 001x1 032x2 001x2": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 210x5 220x1 212x3 221x1 231x1 221x1 223x3 241x1 240x2 242x3 252x4 261x1 252x1 102x5 112x3 112x2 123x5 001x4": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 212x3 213x2 221x2 213x1 220x1 200x1 231x1 200x1 210x3 241x1 242x3 210x1 252x5 261x1 002x3 001x5 102x1 102x4 010x2 112x5": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "mago": {
+   "001x5 010x2 011x1 012x2 023x1 012x3 013x1 033x1 013x1 020x2 021x1 041x1 021x2 032x3 042x4 061x1 042x1 052x3 101x5 201x5 202x3 211x3": {
+    "fuente": "Maxroll vía Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x5 010x2 012x3 023x1 012x2 013x2 033x1 021x3 032x1 041x1 032x2 042x5 052x2 061x1 052x1 101x5 102x2 110x1 110x2 122x1 110x2 123x2 132x1 202x3": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "101x5 102x5 122x1 110x4 132x1 110x1 111x2 120x1 120x2 123x2 141x3 152x3 161x1 001x5 010x2 012x2 012x1 023x1 012x2 013x2 032x3 202x2": {
+    "fuente": "Maxroll vía Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "101x5 102x5 122x1 110x4 132x1 110x1 123x2 130x1 130x2 133x3 141x3 152x2 161x1 152x1 001x5 010x2 012x1 012x2 023x1 012x2 013x2 032x1 202x3": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 202x2 211x3 222x1 210x4 233x3 210x1 231x1 242x2 230x2 241x1 220x3 202x1 240x1 261x1 000x2 002x3 013x2 010x2 012x1 023x1 012x4 032x3 240x2": {
+    "fuente": "Mobalytics: guía de mago de <Progress> (Avoid, 31 oct), orden punto a punto. El reparto final 18/0/33 coincide con la build de Maxroll en Timesaver (comprobada el 3 dic), que no publica el orden. Method (Celz, 29 nov) solo da tramos.",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "paladin": {
+   "001x5 010x3 011x2 020x1 013x1 021x3 032x1 021x2 030x2 041x1 031x2 042x2 052x5 061x1 202x5 211x3 212x1 212x2 223x2 101x5 113x2": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x5 011x2 010x3 020x1 021x4 032x1 021x1 031x2 013x1 041x1 042x2 013x1 022x1 052x5 061x1 202x5 211x3 212x1 212x1 223x2 101x5 111x2 113x1": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 110x3 113x2 120x1 122x2 123x2 130x1 123x1 131x3 141x1 132x5 142x4 161x1 142x1 152x3 201x5 210x2 211x3 212x3 223x2 231x1": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "102x5 113x2 111x2 101x1 122x2 120x1 101x2 130x1 131x3 101x1 141x1 142x4 152x3 142x1 101x1 161x1 201x5 211x3 202x1 202x1 223x2 002x5 011x2 202x1": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "202x5 211x3 212x2 222x1 223x2 212x1 210x1 233x3 231x1 210x1 242x3 241x1 201x1 252x5 261x1 002x5 011x2 012x2 012x3 101x5 110x3": {
+    "fuente": "Maxroll (4 nov) vía Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "picaro": {
+   "001x2 101x2 100x3 110x3 112x3 002x3 013x3 010x1 010x1 002x2 022x2 010x1 031x1 120x2 111x1 111x1 131x1 032x4 041x1 040x3 040x2 052x3 032x1 061x1 202x4": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x2 101x2 100x3 111x3 112x2 121x1 112x1 120x2 102x1 131x1 133x2 133x1 132x1 141x1 132x1 140x2 142x4 142x1 152x1 161x1 002x3 013x3 010x1 010x1 002x2 022x2 010x1 031x1 152x4": {
+    "fuente": "Method (3 nov) vía Timesaver, árboles comprobados el 13 nov",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x2 101x2 202x5 212x1 212x2 211x2 220x3 221x1 222x1 231x1 222x2 230x2 242x1 100x3 112x2 112x1 111x3 121x1 123x2 120x1 131x1 132x1 132x1 133x2 141x1 002x5 010x2": {
+    "fuente": "Method (3 nov) vía Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "002x5 010x3 013x2 021x1 013x1 020x1 022x2 031x1 030x3 032x1 041x1 032x1 040x5 052x3 061x1 100x3 101x2 110x3 112x1 112x2 120x2 123x2 131x1 133x3 202x1": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "100x3 101x2 111x1 112x3 113x1 113x1 120x2 123x2 131x1 132x2 133x2 141x1 133x1 140x2 142x5 152x1 161x1 152x4 002x5 010x3 013x3 020x2 022x2 031x1": {
+    "fuente": "Timesaver (dic) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  },
+  "sacerdote": {
+   "001x2 002x3 011x1 002x2 012x2 021x1 023x3 022x3 032x1 020x2 041x1 042x5 052x3 020x1 061x1 102x5 112x4 112x1 100x3 000x5 101x2": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "001x2 202x5 100x3 101x3 002x3 012x4 012x1 023x3 112x4 120x1 123x1 112x1 102x2 132x2 131x3 141x1 140x1 140x1 142x2 152x3 142x2 161x1 142x1 021x1": {
+    "fuente": "Timesaver (dic)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "002x5 010x3 011x1 013x1 021x1 020x3 022x3 023x3 041x1 030x2 031x2 200x4 201x1 201x4 212x1 222x1 212x1 213x2 221x1 231x1 221x1 230x1 232x2 240x1 232x1 242x1 100x3": {
+    "fuente": "Skill Capped (19 nov) (orden: regla de Codex)",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
+    "visto": "2026-12-07"
+   },
+   "101x3 102x5 112x2 112x3 123x2 133x1 123x1 131x3 141x1 140x2 142x5 152x2 161x1 152x1 002x5 012x3 012x2 020x2 022x3 032x1 023x3": {
+    "fuente": "Timesaver (Holy PvP) (orden: regla de Codex)",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "200x3 202x5 212x2 222x1 223x2 213x2 231x1 232x3 230x1 230x1 242x2 230x1 240x1 252x5 261x1 001x2 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {
+    "fuente": "Maxroll (4 nov) vía Timesaver, árboles comprobados el 13 nov",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "201x5 202x5 222x1 223x2 213x2 231x1 232x3 230x1 230x1 242x2 230x1 240x1 252x5 261x1 001x2 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {
+    "fuente": "Maxroll (orden) vía Timesaver · Icy Veins (Blackout para PvP) · Epiccarry (Shadow PvP: Blackout primero) · Conquest Capped",
+    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   }
+  }
+ }
+}

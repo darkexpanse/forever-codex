@@ -1117,7 +1117,9 @@
               "Remata con Ferocious Bite; Rip solo compensa en enemigos que duren más de 8 s."
             ],
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: adaptada por Codex de wowsims (7 dic)"
-          },
+          }
+        ],
+        "leveo_pvp": [
           {
             "id": "feral-lvp",
             "titulo": "Leveo PvP de mundo",
@@ -1552,6 +1554,199 @@
             "nota": "El orden lo pone Codex, porque la fuente no lo publica. Feral sube más cómodo."
           }
         ],
+        "leveo_pvp": [
+          {
+            "id": "eq-mundo-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "34 / 0 / 17",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Starlight Wrath 1→5 · Genesis 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Starlight Wrath",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Genesis",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Moonglow 1→3 · Moon and Stars 1→2 · Insect Swarm 1 · Nature's Majesty 1→2 · Nature's Splendor 1 · Nature's Reach 1",
+                "detalle": [
+                  {
+                    "niveles": "20-22",
+                    "talento": "Moonglow",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Moon and Stars",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Insect Swarm",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Nature's Majesty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28",
+                    "talento": "Nature's Splendor",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Nature's Reach",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Nature's Grace 1 · Nature's Reach 2 · Vengeance 1→5 · Overgrowth 1 · Dreamstate 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Nature's Grace",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Nature's Reach",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-36",
+                    "talento": "Vengeance",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "37",
+                    "talento": "Overgrowth",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Dreamstate",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Moonkin Form 1 · Dreamstate 3→5 · Nature's Focus 1→5 · Naturalist 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Moonkin Form",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Dreamstate",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-48",
+                    "talento": "Nature's Focus",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Naturalist",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Naturalist 2→5 · Bloom 1 · Reflection 1→3 · Natural Shapeshifter 1 · Swiftmend 1 · Natural Shapeshifter 2",
+                "detalle": [
+                  {
+                    "niveles": "50-53",
+                    "talento": "Naturalist",
+                    "rango": "2→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54",
+                    "talento": "Bloom",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-57",
+                    "talento": "Reflection",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58",
+                    "talento": "Natural Shapeshifter",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59",
+                    "talento": "Swiftmend",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Natural Shapeshifter",
+                    "rango": "2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Raíces enredadoras para ganar distancia, Moonfire e Insect Swarm, y daño desde lejos.",
+              "Swiftmend para remontar; formas para romper frenos."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Skill Capped (29 nov) · Juego: criterio de Codex · Orden: regla de Codex"
+          }
+        ],
         "mazmorras": [
           {
             "id": "eq-maz",
@@ -1880,6 +2075,199 @@
             ],
             "nota": "No es para subir solo: es una ruta para ir de mazmorra en mazmorra.",
             "fuente": "Maxroll vía Timesaver (4 dic)"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "resto-mundo-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "16 / 11 / 24",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Heart of the Wild 1→5 · Naturalist 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Heart of the Wild",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Naturalist",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Bloom 1 · Reflection 1→3 · Natural Shapeshifter 1 · Swiftmend 1 · Natural Shapeshifter 2→3 · Improved Rejuvenation 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Bloom",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Reflection",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Natural Shapeshifter",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Swiftmend",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Natural Shapeshifter",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Improved Rejuvenation",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Nature's Swiftness 1 · Living Spirit 1→3 · Genesis 1→5 · Moonglow 1",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Nature's Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Living Spirit",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-38",
+                    "talento": "Genesis",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Moonglow",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Moonglow 2→3 · Moon and Stars 1→2 · Nature's Majesty 1→2 · Nature's Splendor 1 · Nature's Reach 1→2 · Insect Swarm 1",
+                "detalle": [
+                  {
+                    "niveles": "40-41",
+                    "talento": "Moonglow",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-43",
+                    "talento": "Moon and Stars",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-45",
+                    "talento": "Nature's Majesty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46",
+                    "talento": "Nature's Splendor",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-48",
+                    "talento": "Nature's Reach",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Insect Swarm",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Furor 1→5 · Feral Swiftness 1→2 · Brutal Impact 1→2 · Thick Hide 1 · Feral Charge 1",
+                "detalle": [
+                  {
+                    "niveles": "50-54",
+                    "talento": "Furor",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-56",
+                    "talento": "Feral Swiftness",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-58",
+                    "talento": "Brutal Impact",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59",
+                    "talento": "Thick Hide",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Feral Charge",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Cúrate en movimiento con Rejuvenation y Swiftmend.",
+              "Feral Charge o raíces para cortar al que persigue a tu pareja."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Skill Capped (29 nov) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [

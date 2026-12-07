@@ -3,7 +3,7 @@
 Guía condensada de **WoW: Forever**, por clase y del nivel 1 al 60:
 
 - Leveo con talentos por tramos de nivel, en dos versiones: **PvE** y **PvP de mundo**.
-- Calculadora de talentos con deslizador de nivel, para las 9 clases.
+- Guía por especialización y actividad, con talentos nivel a nivel, cómo se juega y equipo calculado.
 - Builds de nivel 60 por especialización.
 - PvP en campos de batalla y PvP de mundo abierto.
 - Instructor, equipo, stats y profesiones.

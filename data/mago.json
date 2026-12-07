@@ -1021,6 +1021,208 @@
             "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden y prioridad: criterio de Codex"
           }
         ],
+        "leveo_pvp": [
+          {
+            "id": "mag5-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "32 / 16 / 3",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Channeling 1→5 · Arcane Subtlety 1→2 · Arcane Concentration 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Channeling",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Arcane Subtlety",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Arcane Concentration",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Arcane Blast 1 · Arcane Concentration 4→5 · Missile Barrage 1→2 · Arcane Wrath 1 · Arcane Impact 1→3 · Arcane Meditation 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Arcane Blast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-22",
+                    "talento": "Arcane Concentration",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Missile Barrage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Arcane Wrath",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-28",
+                    "talento": "Arcane Impact",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Arcane Meditation",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Presence of Mind 1 · Arcane Meditation 2→3 · Arcane Mind 1→5 · Arcane Instability 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Presence of Mind",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Arcane Meditation",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-37",
+                    "talento": "Arcane Mind",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Arcane Instability",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Arcane Power 1 · Arcane Instability 3 · Incineration 1→5 · Accelerant 1→2 · Ignite 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Arcane Power",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Arcane Instability",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-46",
+                    "talento": "Incineration",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-48",
+                    "talento": "Accelerant",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Ignite",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Ignite 2→3 · Pyroblast 1 · Ignite 4→5 · Improved Fire Blast 1→2 · Heating Up 1 · Precision 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50-51",
+                    "talento": "Ignite",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52",
+                    "talento": "Pyroblast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Ignite",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-56",
+                    "talento": "Improved Fire Blast",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57",
+                    "talento": "Heating Up",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Precision",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Polymorph, aléjate y Pyroblast."
+            ],
+            "prioridad": [
+              "Abre tú, con Arcane Power y Presence of Mind listos.",
+              "Si no muere, Frost Nova, Blink y fuera."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
+          }
+        ],
         "mazmorras": [
           {
             "id": "mag2",
@@ -1371,6 +1573,202 @@
             "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden y prioridad: criterio de Codex"
           }
         ],
+        "leveo_pvp": [
+          {
+            "id": "mag10-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "16 / 32 / 3",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Incineration 1→5 · Accelerant 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Incineration",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Accelerant",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Pyroblast 1 · Ignite 1→4 · Heating Up 1 · Ignite 5 · Improved Fire Blast 1→2 · Improved Scorch 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Pyroblast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-24",
+                    "talento": "Ignite",
+                    "rango": "1→4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Heating Up",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Ignite",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-28",
+                    "talento": "Improved Fire Blast",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Improved Scorch",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Improved Scorch 2→3 · Master of Elements 1→3 · Critical Mass 1→3 · Fire Power 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30-31",
+                    "talento": "Improved Scorch",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32-34",
+                    "talento": "Master of Elements",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-37",
+                    "talento": "Critical Mass",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Fire Power",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Combustion 1 · Fire Power 3 · Improved Channeling 1→5 · Arcane Subtlety 1→2 · Arcane Concentration 1",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Combustion",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Fire Power",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-46",
+                    "talento": "Improved Channeling",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-48",
+                    "talento": "Arcane Subtlety",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Arcane Concentration",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Arcane Concentration 2→3 · Arcane Blast 1 · Arcane Concentration 4→5 · Missile Barrage 1→2 · Arcane Meditation 1 · Precision 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50-51",
+                    "talento": "Arcane Concentration",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52",
+                    "talento": "Arcane Blast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Arcane Concentration",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-56",
+                    "talento": "Missile Barrage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57",
+                    "talento": "Arcane Meditation",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Precision",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Polymorph, Pyroblast."
+            ],
+            "prioridad": [
+              "Fire Blast y Scorch mientras te mueves.",
+              "Frost Nova y Blink para volver a coger distancia."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
+          }
+        ],
         "mazmorras": [
           {
             "id": "mag7",
@@ -1532,13 +1930,26 @@
         "leveo": [
           {
             "id": "mag11",
-            "titulo": "Leveo PvE y PvP de mundo",
+            "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
               "Frostbolt de lejos, Frost Nova si llega, paso atrás e Ice Lance.",
               "Con varios: Blizzard y Cone of Cold."
             ],
             "fuente": "Ruta: <Progress> (Mobalytics) · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "mag11-p",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Frostbolt de lejos, Frost Nova si llega, paso atrás e Ice Lance.",
+              "Con varios: Blizzard y Cone of Cold."
+            ],
+            "fuente": "Ruta: <Progress> (Mobalytics) · Prioridad: criterio de Codex",
+            "nota": "La misma ruta vale para las dos cosas."
           }
         ],
         "mazmorras": [

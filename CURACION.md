@@ -73,6 +73,13 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - Prioridad ahora: sustituir los «criterio de Codex» de PvP por lo que publiquen jugadores de 60, y el orden de leveo de Equilibrio, Puntería, Arcano y Fuego (el reparto es de fuente; el orden, de Codex).
 - Escribe los talentos y habilidades con su nombre en inglés: la web los enseña en castellano con `glosario.json`, sacado de Wowhead en español. Si aparece uno nuevo, añádelo ahí.
 
+## Guía, sellos y equipo calculado
+
+- La pestaña **Guía** (`guia.js`) va así: especialización → qué vas a hacer → build → nivel, con Talentos, Cómo se juega y Equipo. Sale de `especs`. Los seis modos (`leveo`, `leveo_pvp`, `mazmorras`, `raid`, `bg`, `mundo`) son obligatorios en las 27. Las tarjetas de `pve60`, `pvp_bg` y `pvp_mundo` salen en «Otras builds». La web nunca entra con una build elegida.
+- **Sellos** (`data/sellos.json`): cada reparto y cada orden de leveo está registrado con su fuente. Si cambias una build, `comprobar.py` falla hasta que la selles con `tools/sellar.py`, copiando el código de la fuente. Sella solo lo que hayas visto publicado; nunca para que pase el comprobador.
+- **Equipo** (`data/objetos.json`, `equipo.js`): lo calcula una fórmula. No se edita a mano ni se recomiendan objetos a ojo. En cada revisión completa, regenéralo con `python3 tools/actualizar_objetos.py <clon de wowsims>` (el mismo clon que los árboles). El equipo de raid entrará solo cuando wowsims lo pase a la fase actual. Si el simulador publica pesos donde ahora usamos los de Codex (`PROPIOS`: mago, brujo, paladín Sagrado y Protección, druida y chamán Restauración), cambia esa línea de `ESPEC` para leerlos de allí.
+- **Etiquetas:** Comprobado (lo verifica un programa), Calculado (fórmula), Fuente (lo publica alguien) y Opinión (criterio de Codex). La web las pone sola según el campo `fuente`: si hay criterio propio, la palabra «Codex» tiene que estar ahí.
+
 ## Repaso final (obligatorio antes de cada push)
 
 Hazlo cuando creas que ya has terminado, leyendo el `git diff` entero como si lo hubiera escrito otra persona:

@@ -776,6 +776,19 @@
       "modos": {
         "leveo": [
           {
+            "id": "sha1-e",
+            "titulo": "Leveo PvE",
+            "ruta": "pvp",
+            "prioridad": [
+              "Lightning Bolt de lejos, Flame Shock y Earth Shock.",
+              "Earthbind Totem y distancia."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex",
+            "nota": "No hay otra ruta publicada para esta especialización: es la misma que la de PvP."
+          }
+        ],
+        "leveo_pvp": [
+          {
             "id": "sha1",
             "titulo": "Leveo PvP de mundo",
             "ruta": "pvp",
@@ -946,6 +959,209 @@
               "Lightning Shield puesto."
             ],
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "sha10-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "17 / 26 / 8",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Thundering Strikes 1→5 · Ancestral Knowledge 1→3 · Mental Dexterity 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Thundering Strikes",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Mental Dexterity",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Shamanistic Focus 1 · Mental Dexterity 3 · Elemental Weapons 1→3 · Stormstrike 1 · Flurry 1→2 · Improved Ghost Wolf 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Shamanistic Focus",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21",
+                    "talento": "Mental Dexterity",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-24",
+                    "talento": "Elemental Weapons",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Stormstrike",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Flurry",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Improved Ghost Wolf",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Spirit Weapons 1 · Mental Quickness 1→2 · Improved Stormstrike 1→2 · Maelstrom Weapon 1 · Concussion 1→4",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Spirit Weapons",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Mental Quickness",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Improved Stormstrike",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35",
+                    "talento": "Maelstrom Weapon",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-39",
+                    "talento": "Concussion",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Concussion 5 · Elemental Devastation 1→3 · Reverberation 1→2 · Elemental Focus 1 · Reverberation 3 · Call of Flame 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Concussion",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Elemental Devastation",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-45",
+                    "talento": "Reverberation",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46",
+                    "talento": "Elemental Focus",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47",
+                    "talento": "Reverberation",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Call of Flame",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Call of Flame 3 · Trial by Fire 1→2 · Tidal Focus 1→5 · Mindfulness 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Call of Flame",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-52",
+                    "talento": "Trial by Fire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-57",
+                    "talento": "Tidal Focus",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Mindfulness",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Ghost Wolf para llegar, Flame Shock y Stormstrike."
+            ],
+            "prioridad": [
+              "Frost Shock para no soltarlo.",
+              "Stormstrike y Earth Shock.",
+              "Cúrate con Earthbind Totem de por medio."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic), variante 17/26/8 · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [
@@ -1276,6 +1492,199 @@
             ],
             "nota": "Para subir solo, Mejora.",
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "sha15-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "0 / 17 / 34",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Healing Wave 1→5 · Tidal Focus 1→3 · Mindfulness 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Healing Wave",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Tidal Focus",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Mindfulness",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Water Shield 1 · Mindfulness 3 · Ancestral Healing 1→3 · Mana Tide Totem 1 · Healing Focus 1→3 · Tidal Mastery 1",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Water Shield",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21",
+                    "talento": "Mindfulness",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-24",
+                    "talento": "Ancestral Healing",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Mana Tide Totem",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-28",
+                    "talento": "Healing Focus",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "29",
+                    "talento": "Tidal Mastery",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Nature's Swiftness 1 · Tidal Mastery 2→5 · Healing Way 1→3 · Purification 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Nature's Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-34",
+                    "talento": "Tidal Mastery",
+                    "rango": "2→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-37",
+                    "talento": "Healing Way",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Purification",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Riptide 1 · Purification 3→5 · Earth's Grasp 1→2 · Thundering Strikes 1→4",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Riptide",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-43",
+                    "talento": "Purification",
+                    "rango": "3→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44-45",
+                    "talento": "Earth's Grasp",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-49",
+                    "talento": "Thundering Strikes",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Thundering Strikes 5 · Ancestral Knowledge 1→3 · Shamanistic Focus 1 · Ancestral Knowledge 4→5 · Guardian Totems 1→2 · Improved Ghost Wolf 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Thundering Strikes",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51-53",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54",
+                    "talento": "Shamanistic Focus",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-56",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-58",
+                    "talento": "Guardian Totems",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Improved Ghost Wolf",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Earthbind Totem para proteger a tu compañero.",
+              "Frost Shock y Purge mientras él pega."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [

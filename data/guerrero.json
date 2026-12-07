@@ -865,7 +865,7 @@
         "leveo": [
           {
             "id": "war1",
-            "titulo": "Leveo PvE y PvP de mundo",
+            "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
               "Charge para abrir y Rend.",
@@ -874,6 +874,21 @@
               "Victory Rush tras cada muerte."
             ],
             "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "war1-p",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Charge para abrir y Rend.",
+              "Overpower cuando salte.",
+              "Mortal Strike desde el 40.",
+              "Victory Rush tras cada muerte."
+            ],
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
+            "nota": "La misma ruta vale para las dos cosas."
           }
         ],
         "mazmorras": [
@@ -1228,6 +1243,181 @@
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
           }
         ],
+        "leveo_pvp": [
+          {
+            "id": "war10-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "5 / 31 / 15",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Cruelty 1→5 · Unbridled Wrath 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Cruelty",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Unbridled Wrath",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Piercing Howl 1 · Blood Craze 1→3 · Enrage 1 · Reckless Swings 1 · Enrage 2→5",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Piercing Howl",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Blood Craze",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Enrage",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Reckless Swings",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Enrage",
+                    "rango": "2→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Death Wish 1 · Improved Berserker Rage 1→2 · Gore Drinker 1→2 · Improved Whirlwind 1→2 · Flurry 1→3",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Death Wish",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Improved Berserker Rage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Gore Drinker",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-36",
+                    "talento": "Improved Whirlwind",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "37-39",
+                    "talento": "Flurry",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Bloodthirst 1 · Shield Specialization 1→5 · Anticipation 1→4",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Bloodthirst",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Shield Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-49",
+                    "talento": "Anticipation",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Improved Revenge 1 · Last Stand 1 · Improved Revenge 2→3 · Master of Defense 1→2 · Deflection 1→5",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Improved Revenge",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51",
+                    "talento": "Last Stand",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-53",
+                    "talento": "Improved Revenge",
+                    "rango": "2→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-55",
+                    "talento": "Master of Defense",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "56-60",
+                    "talento": "Deflection",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Aguanta con escudo mientras te frenan y cambia a dos armas para pegar.",
+              "Piercing Howl y Hamstring para no soltar al objetivo."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex · Orden: regla de Codex"
+          }
+        ],
         "mazmorras": [
           {
             "id": "war7",
@@ -1562,6 +1752,175 @@
             ],
             "nota": "Para ir de mazmorra en mazmorra.",
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+          }
+        ],
+        "leveo_pvp": [
+          {
+            "id": "war15-lv",
+            "titulo": "Leveo PvP de mundo",
+            "puntos": "4 / 15 / 32",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Shield Specialization 1→5 · Anticipation 1→5",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Shield Specialization",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-19",
+                    "talento": "Anticipation",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Last Stand 1 · Improved Revenge 1→3 · Master of Defense 1 · Vanguard 1 · Master of Defense 2 · Defiance 1→3",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Last Stand",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Improved Revenge",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Master of Defense",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Vanguard",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26",
+                    "talento": "Master of Defense",
+                    "rango": "2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27-29",
+                    "talento": "Defiance",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Concussion Blow 1 · Improved Shield Wall 1→2 · Focused Rage 1→3 · Bastion 1→4",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Concussion Blow",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Improved Shield Wall",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-35",
+                    "talento": "Focused Rage",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-39",
+                    "talento": "Bastion",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Shield Slam 1 · Bastion 5 · Cruelty 1→5 · Unbridled Wrath 1→3",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Shield Slam",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Bastion",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "42-46",
+                    "talento": "Cruelty",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Unbridled Wrath",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Unbridled Wrath 4→5 · Enrage 1→5 · Deflection 1→4",
+                "detalle": [
+                  {
+                    "niveles": "50-51",
+                    "talento": "Unbridled Wrath",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-56",
+                    "talento": "Enrage",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-60",
+                    "talento": "Deflection",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
+              "Concussion Blow para rematar o irte."
+            ],
+            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
           }
         ],
         "mazmorras": [

@@ -14,6 +14,38 @@ norm = lambda s: re.sub(r"[^a-z]", "", s.lower())
 nums = lambda s: [int(x) for x in re.findall(r"\d+", str(s))]
 
 
+def codigo_arbol(arboles, arbol):
+    n = {norm(k): v for k, v in arbol.items()}
+    return "-".join("".join(str(n.get(norm(t["n"]), 0)) for t in a["talentos"]).rstrip("0") for a in arboles)
+
+
+def codigo_orden(arboles, L):
+    """Orden punto a punto: «árbol.fila.columna×puntos» seguidos."""
+    pos = {norm(t["n"]): f"{i}{t['f']}{t['c']}" for i, a in enumerate(arboles) for t in a["talentos"]}
+    out, r = [], {}
+    for t in L["tramos"]:
+        for d in t.get("detalle", []):
+            k, m = norm(d["talento"]), nums(d["rango"])[-1]
+            out.append(f"{pos.get(k, '???')}x{m - r.get(k, 0)}"); r[k] = m
+    return " ".join(out)
+
+
+def tramos_de(c, i):
+    return c["leveo"].get(i) or next(b for e in c["especs"] for l in e["modos"].values() for b in l if b["id"] == i and "tramos" in b)
+
+
+def sellos(cid, arboles, c):
+    """Toda build tiene que estar sellada contra su fuente (tools/sellar.py)."""
+    S, casos = leer("sellos"), []
+    bs = [(f"{e['id']}/{m} «{b['titulo']}»", b) for e in c["especs"] for m, l in e["modos"].items() for b in l]
+    bs += [(f"tarjeta «{x.get('spec') or x['nombre']}»", x) for x in [*c["pve60"], *c["pvp_bg"]["builds"], *c["pvp_mundo"]["builds"]]]
+    bs += [(f"leveo {m}", L) for m, L in c["leveo"].items()]
+    for n, b in bs:
+        if "arbol" in b and codigo_arbol(arboles, b["arbol"]) not in S["repartos"].get(cid, {}): casos.append((f"sello {n}", ["el reparto no coincide con ningún sello"]))
+        if "tramos" in b and codigo_orden(arboles, b) not in S["rutas"].get(cid, {}): casos.append((f"sello {n}", ["el orden de leveo no coincide con ningún sello"]))
+    return casos
+
+
 class Build:
     def __init__(self, arboles):
         self.t = {norm(t["n"]): (i, t) for i, a in enumerate(arboles) for t in a["talentos"]}
@@ -117,7 +149,9 @@ def main():
         casos = [(f"leveo {m}", ruta(A[cid], L)) for m, L in c["leveo"].items()]
         for sec, bs in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])):
             casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
-        casos += especs(A[cid], c)
+        casos += especs(A[cid], c) + sellos(cid, A[cid], c)
+        faltan = [f"{e['id']}/{m}" for e in c["especs"] for m in ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo") if not e["modos"].get(m)]
+        if faltan: casos.append(("modos", [f"sin ninguna build: {', '.join(faltan)}"]))
         for nombre, err in casos:
             n += 1
             if err:

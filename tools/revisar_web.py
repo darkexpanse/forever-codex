@@ -28,17 +28,22 @@ def main():
             pag.goto(base); pag.wait_for_selector("#view *")
             if not pag.evaluate("!!state.arboles && state.glos.length > 600"):
                 mal.append("no cargan los árboles o el glosario")
-            rutas = pag.evaluate("""[...['general', ...state.meta.clases].flatMap(c => secsDe(c).map(s => c + '/' + s[0])),
-                ...state.meta.clases.flatMap(c => state.clases[c].especs.flatMap(e => Object.keys(e.modos).map(m => `${c}/especs/${e.id}/${m}`)))]""")
-            for r in rutas:
+            secs = pag.evaluate("['general', ...state.meta.clases].flatMap(c => secsDe(c).map(s => c + '/' + s[0]))")
+            builds = pag.evaluate("state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).flatMap(x => ['talentos/60', 'juego/60', 'equipo/37'].map(v => `${c}/guia/${x.id}/${v.split('/')[1]}/${v.split('/')[0]}`)))")
+            modos = pag.evaluate("state.meta.clases.flatMap(c => state.clases[c].especs.flatMap(e => [`${c}/guia/${e.id}`, ...Object.keys(MODOS).map(m => `${c}/guia/${e.id}/${m}`)]))")
+            for r in secs + modos + builds:
                 n += 1
-                pag.goto(f"{base}#{r}"); pag.wait_for_timeout(40)
+                pag.goto(f"{base}#{r}"); pag.wait_for_timeout(15)
+                if r.endswith("equipo"): pag.wait_for_selector(".ran", timeout=8000)
                 texto = pag.inner_text("#view")
-                if len(texto) < 60 or "undefined" in texto or "[object" in texto: mal.append(f"{modo} {r}: contenido vacío o roto")
+                if len(texto) < 60 or any(x in texto for x in ("undefined", "[object", "NaN")): mal.append(f"{modo} {r}: contenido vacío o roto")
                 if pag.evaluate("document.documentElement.scrollWidth > innerWidth"): mal.append(f"{modo} {r}: se sale de la pantalla")
-                if r.count("/") == 3 and not pag.query_selector(".minis"): mal.append(f"{modo} {r}: sin árbol")
-            mal += pag.evaluate("""state.meta.clases.flatMap(c => rutasDe(c).filter(x => {const o = ordenDe(c, x.id);
-                return o.length !== 51 || !legal(talentosDe(c), o)}).map(x => `calculadora ${c} ${x.id}: no suma 51 puntos legales`))""")
+                if r.endswith("talentos") and pag.locator(".tal.max").count() < 5: mal.append(f"{modo} {r}: árbol sin puntos")
+            mal += pag.evaluate("""state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).filter(x => {const o = ordenDe(c, x.id);
+                return o.length !== 51 || !legal(talentosDe(c), o)}).map(x => `${c} ${x.id}: no suma 51 puntos legales`))""")
+            # al entrar sin haber elegido nada, la web no puede traer una build puesta
+            pag.evaluate("localStorage.clear()"); pag.goto("about:blank"); pag.goto(base); pag.wait_for_selector(".pasos")
+            if pag.evaluate("calc.ruta !== null || calc.espec !== null"): mal.append(f"{modo}: entra con una build ya elegida")
         nav.close()
     for m in dict.fromkeys(mal): print("✗", m)
     print(f"{len(set(mal))} fallos" if mal else f"Web correcta: {n} páginas revisadas")
