@@ -716,6 +716,34 @@
       "fecha": "2026-12-06",
       "url": "https://kami-labs.fr/en/wow-forever/classement-dps-wow-forever-apres-nerf-chasseur/",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Priest rotation and macros",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-priest-rotation/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Discipline Priest rotation",
+      "autor": "Icy Veins",
+      "fecha": "2026-11-03",
+      "url": "https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-rotation-cooldowns-abilities",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Priest Leveling Guide",
+      "autor": "Warcraft Tavern",
+      "fecha": "2026-11",
+      "url": "https://www.warcrafttavern.com/forever/guides/priest-leveling/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -779,5 +807,421 @@
         "para": "Cortar lo que estés lanzando y meter el miedo a tiempo."
       }
     ]
-  }
+  },
+  "especs": [
+    {
+      "id": "disciplina",
+      "nombre": "Disciplina",
+      "resumen": "Escudos, Penance para curar o pegar, y Power Infusion al mejor lanzador.",
+      "stats": "Por punto: Sanación > Crítico > maná/5 > Intelecto > Espíritu y Celeridad. Curando a toda la banda, el crítico y el maná/5 valen menos.",
+      "errores": [
+        "Poner el escudo cuando ya te están pegando.",
+        "Curar a un objetivo sin escudo si puedes elegir: Renewed Hope premia a los escudados.",
+        "Shadow Word: Death sin matar: te quita un 30 % de tu vida.",
+        "Que te corten una cura Sagrada: te quedas sin curar unos segundos."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "disc-lv",
+            "titulo": "Leveo",
+            "hueco": "No hay todavía una ruta de 10 a 60 punto a punto contrastada. Para subir solo, Sombras mata más rápido.",
+            "prioridad": [
+              "Escudo puesto si el maná lo permite.",
+              "Abre con Smite y pon Shadow Word: Pain.",
+              "Penance en cuanto la tengas, para pegar o para curarte.",
+              "Remata con la varita."
+            ],
+            "fuente": "Warcraft Tavern (Priest Leveling)"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "disc-maz",
+            "titulo": "Sanar mazmorras",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 5,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 3,
+              "Soul Warding": 1,
+              "Penance": 1,
+              "Renewed Hope": 5,
+              "Divine Aegis": 3,
+              "Power Infusion": 1,
+              "Twilight Focus": 3,
+              "Improved Renew": 3,
+              "Holy Specialization": 5,
+              "Divine Fury": 2,
+              "Inspiration": 3,
+              "Improved Healing": 3,
+              "Holy Binding": 1
+            },
+            "apertura": [
+              "Power Word: Fortitude e Inner Fire; escudo al tanque justo antes de entrar."
+            ],
+            "prioridad": [
+              "Power Word: Shield al tanque cuando se le pase Weakened Soul.",
+              "Renew puesto.",
+              "Penance en cuanto vuelva.",
+              "Heal al objetivo escudado.",
+              "Flash Heal solo en emergencias."
+            ],
+            "area": [
+              "Varios muy heridos: Prayer of Healing."
+            ],
+            "aviso": "El árbol es el de pruebas del simulador; el reparto coincide con Rankedboost y Conquest Capped.",
+            "fuente": "wowsims (simulador, 7 dic) · Icy Veins (3 nov)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "disc-raid",
+            "titulo": "Sanar en banda",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 5,
+              "Mental Agility": 3,
+              "Inner Focus": 1,
+              "Improved Power Word: Shield": 3,
+              "Meditation": 3,
+              "Soul Warding": 1,
+              "Penance": 1,
+              "Renewed Hope": 5,
+              "Divine Aegis": 3,
+              "Power Infusion": 1,
+              "Twilight Focus": 3,
+              "Improved Renew": 3,
+              "Holy Specialization": 5,
+              "Divine Fury": 2,
+              "Inspiration": 3,
+              "Improved Healing": 3,
+              "Holy Binding": 1
+            },
+            "prioridad": [
+              "Escudo, Renew y Penance en los tanques.",
+              "Heal sobre objetivos escudados.",
+              "Power Infusion al mejor lanzador, cuando vaya a soltar su daño."
+            ],
+            "aviso": "Simulador en pruebas y sin datos reales de banda (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic): 31/20/0"
+          }
+        ],
+        "bg": [
+          {
+            "id": "disc-bg",
+            "titulo": "Sanador de centro",
+            "tarjetas": [
+              "pvp_bg:Disciplina PvP (Skill Capped)"
+            ],
+            "prioridad": [
+              "Cura la pelea del centro y disipa rápido: Dispel Magic quita dos efectos de golpe.",
+              "Power Infusion al mejor lanzador.",
+              "Penance para salvar o para rematar.",
+              "Fear Ward puesto antes de pelear."
+            ],
+            "nota": "No lleves la bandera: te falta movilidad. El daño que te devuelve Shadow Word: Death puede sacarte de una polimorfia.",
+            "fuente": "Skill Capped (19 nov)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "disc-mundo",
+            "titulo": "Desgaste",
+            "tarjetas": [
+              "pvp_mundo:Disciplina de desgaste"
+            ],
+            "apertura": [
+              "Escudo antes de que te vean, Shadow Word: Pain y Penance."
+            ],
+            "prioridad": [
+              "Psychic Scream cuando se te echen encima y cúrate mientras huyen.",
+              "Mana Burn a los que dependen del maná.",
+              "Renueva el escudo en cuanto puedas."
+            ],
+            "nota": "Solo cuesta matar: brilla con alguien al lado que pegue.",
+            "fuente": "Build: Rankedboost y Leprestore · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sagrado",
+      "nombre": "Sagrado",
+      "resumen": "La curación bruta: Prayer of Mending siempre rodando y Prayer of Healing para el grupo.",
+      "stats": "Por punto: Sanación > maná/5 > Celeridad > Intelecto > Crítico y Espíritu.",
+      "errores": [
+        "Dejar Prayer of Mending parada.",
+        "Repetir siempre la misma cura: pierdes el maná que devuelve Litany of Light.",
+        "Flash Heal como cura principal.",
+        "Prayer of Healing con uno o dos heridos, o apuntando a tu grupo en vez de al tocado.",
+        "Guardar Inner Focus «por si acaso»."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "sag-lv",
+            "titulo": "Leveo",
+            "hueco": "No hay ruta punto a punto contrastada, y es la opción más lenta para subir solo. Súbete de Sombras y cambia al final, o con doble espec a 40."
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "sag-maz",
+            "titulo": "Sanar mazmorras",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 5,
+              "Mental Agility": 2,
+              "Inner Focus": 1,
+              "Meditation": 3,
+              "Twilight Focus": 3,
+              "Improved Renew": 3,
+              "Holy Specialization": 5,
+              "Divine Fury": 5,
+              "Inspiration": 3,
+              "Improved Healing": 3,
+              "Holy Binding": 1,
+              "Litany of Light": 2,
+              "Spirit of Redemption": 1,
+              "Spiritual Guidance": 5,
+              "Spiritual Healing": 3,
+              "Prayer of Mending": 1
+            },
+            "apertura": [
+              "Escudo al tanque antes de cada grupo y Prayer of Mending unos 2 s antes."
+            ],
+            "prioridad": [
+              "Renew en el tanque.",
+              "Greater Heal para lo gordo.",
+              "Flash Heal en emergencias."
+            ],
+            "area": [
+              "Tres o más heridos: Prayer of Healing."
+            ],
+            "nota": "Aquí puedes usar rangos máximos: bebes entre grupos. Conquest Capped prefiere 21/30/0 para mazmorras, con Penance.",
+            "fuente": "Conquest Capped (Sibop, 1 dic) · árbol: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "sag-raid",
+            "titulo": "Sanar en banda",
+            "puntos": "16 / 35 / 0",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Mental Strength": 5,
+              "Mental Agility": 2,
+              "Inner Focus": 1,
+              "Meditation": 3,
+              "Twilight Focus": 3,
+              "Improved Renew": 3,
+              "Holy Specialization": 5,
+              "Divine Fury": 5,
+              "Inspiration": 3,
+              "Improved Healing": 3,
+              "Holy Binding": 1,
+              "Litany of Light": 2,
+              "Spirit of Redemption": 1,
+              "Spiritual Guidance": 5,
+              "Spiritual Healing": 3,
+              "Prayer of Mending": 1
+            },
+            "apertura": [
+              "Prayer of Fortitude, Prayer of Spirit e Inner Fire. Fear Ward al tanque si el jefe mete miedo. Prayer of Mending 2 s antes."
+            ],
+            "prioridad": [
+              "Prayer of Mending en cuanto vuelva.",
+              "Prayer of Healing al grupo más dañado, si hay tres o más.",
+              "Renew en el tanque.",
+              "Greater Heal (o un rango menor) alternado con Heal.",
+              "Flash Heal, solo emergencias.",
+              "Inner Focus con Prayer of Healing, en cuanto esté."
+            ],
+            "nota": "Fade antes de una Prayer of Healing grande al principio del combate.",
+            "aviso": "Sin datos reales de banda todavía (abren el 10 dic a las 00:00).",
+            "fuente": "Conquest Capped (Sibop, 1 dic), mismo reparto · árbol: wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "sag-bg",
+            "titulo": "Sanador de equipo",
+            "tarjetas": [
+              "pvp_bg:Sagrado/Disciplina (Kargoz)"
+            ],
+            "puntos": "26 / 25 / 0",
+            "clave": "Penance, Inner Focus, Soul Warding, Meditation, Divine Fury, Holy Nova, Holy Binding, Improved Renew, Improved Healing, Spiritual Guidance, Blessed Recovery, Spirit of Redemption",
+            "prioridad": [
+              "Cura a varios a la vez y quédate detrás de los tuyos.",
+              "Disipa y quema maná cuando haya calma."
+            ],
+            "nota": "Mala en unos contra uno.",
+            "fuente": "Skill Capped (19 nov) · Kargoz (13 oct)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "sag-mundo",
+            "titulo": "Mundo",
+            "hueco": "Ninguna fuente la recomienda para ir solo por el mundo. Usa Sombras, o Disciplina si vas en pareja."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sombras",
+      "nombre": "Sombras",
+      "resumen": "Daño en el tiempo, Mind Blast y Mind Flay. En PvP, Silence y Vampiric Embrace.",
+      "stats": "Por punto: Golpe > Poder con hechizos y Crítico > Intelecto. La Celeridad resta daño en el simulador. La penetración de hechizos también vale mucho.",
+      "errores": [
+        "Shadow Word: Death sin matar y con poca vida: te devuelve un 30 % de tu vida.",
+        "Cortar Mind Flay antes del último tic.",
+        "Refrescar Shadow Word: Pain antes de que se caiga.",
+        "Depender de lanzamientos largos en PvP: te los cortan."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "som-lv",
+            "titulo": "Leveo PvE",
+            "ruta": "pve",
+            "prioridad": [
+              "Escudo, Mind Blast, Shadow Word: Pain y Mind Flay.",
+              "Remata con la varita para no beber tanto."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          },
+          {
+            "id": "som-lvp",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Blackout desde el 10: cada hechizo de Sombras puede aturdir.",
+              "Pon los daños en el tiempo a distancia y guarda Psychic Scream."
+            ],
+            "fuente": "Ruta: Maxroll y Codex · Icy Veins (17 oct)"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "som-maz",
+            "titulo": "Grupos",
+            "puntos": "14 / 3 / 34",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Mental Strength": 2,
+              "Inner Focus": 1,
+              "Meditation": 3,
+              "Twilight Focus": 3,
+              "Shadow Focus": 5,
+              "Improved Mind Blast": 4,
+              "Improved Shadow Word: Pain": 2,
+              "Shadow Reach": 2,
+              "Mind Flay": 1,
+              "Improved Mind Flay": 2,
+              "Dark Inspiration": 5,
+              "Vampiric Embrace": 1,
+              "Shadow Weaving": 3,
+              "Silence": 1,
+              "Devouring Contagion": 2,
+              "Darkness": 5,
+              "Shadowform": 1
+            },
+            "prioridad": [
+              "Shadow Word: Pain en los que vayan a durar.",
+              "Mind Blast y Mind Flay al objetivo del tanque.",
+              "Shadow Word: Death para rematar."
+            ],
+            "nota": "Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5 para mazmorras.",
+            "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
+            "fuente": "Árbol: wowsims (simulador, 7 dic) · prioridad en grupos: criterio de Codex"
+          }
+        ],
+        "raid": [
+          {
+            "id": "som-raid",
+            "titulo": "Un objetivo",
+            "puntos": "14 / 3 / 34",
+            "arbol": {
+              "Twin Disciplines": 5,
+              "Silent Resolve": 3,
+              "Mental Strength": 2,
+              "Inner Focus": 1,
+              "Meditation": 3,
+              "Twilight Focus": 3,
+              "Shadow Focus": 5,
+              "Improved Mind Blast": 4,
+              "Improved Shadow Word: Pain": 2,
+              "Shadow Reach": 2,
+              "Mind Flay": 1,
+              "Improved Mind Flay": 2,
+              "Dark Inspiration": 5,
+              "Vampiric Embrace": 1,
+              "Shadow Weaving": 3,
+              "Silence": 1,
+              "Devouring Contagion": 2,
+              "Darkness": 5,
+              "Shadowform": 1
+            },
+            "apertura": [
+              "Shadowform puesta y Mind Blast 1,5 s antes de empezar."
+            ],
+            "prioridad": [
+              "Shadow Word: Pain siempre puesto.",
+              "Devouring Plague siempre puesta.",
+              "Mind Blast en cuanto vuelva.",
+              "Shadow Word: Death en cuanto vuelva, si los sanadores lo aguantan.",
+              "Mind Flay de relleno, con Inner Focus cuando esté.",
+              "Dark Sacrifice por debajo de 2000 de maná."
+            ],
+            "nota": "Conquest Capped (5 dic) da 15/3/33 y Metammo, 14/3/34.",
+            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "som-bg",
+            "titulo": "Presión en el centro",
+            "tarjetas": [
+              "pvp_bg:Sombras PvP (Skill Capped)"
+            ],
+            "prioridad": [
+              "Vampiric Embrace siempre activo: cura a tu grupo.",
+              "Silence al sanador cuando vayáis a matar.",
+              "Disipa el control de los tuyos y los beneficios de los otros."
+            ],
+            "nota": "No lleves la bandera.",
+            "fuente": "Skill Capped (1 dic)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "som-mundo",
+            "titulo": "Duelo y solitario",
+            "tarjetas": [
+              "pvp_mundo:Sombras de duelo y solitario (Hydra)",
+              "pvp_mundo:Sombras de ráfaga"
+            ],
+            "apertura": [
+              "Escudo, y Shadow Word: Pain y Devouring Plague a 25-30 m."
+            ],
+            "prioridad": [
+              "Mind Blast cuando esté, Mind Flay para frenar.",
+              "Psychic Scream si te alcanzan.",
+              "Remata con Mind Blast y Shadow Word: Death."
+            ],
+            "fuente": "Hydra (Mobalytics, 20 nov) · huecos: criterio de Codex"
+          }
+        ]
+      }
+    }
+  ]
 }

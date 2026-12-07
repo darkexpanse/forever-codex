@@ -78,6 +78,23 @@ def completa(arboles, x):
     return err
 
 
+def especs(arboles, c):
+    """Páginas de especialización: árboles, rutas y enlaces a tarjetas que existan."""
+    casos, bs = [], [(e["id"], m, b) for e in c.get("especs", []) for m, l in e["modos"].items() for b in l]
+    ids = [b["id"] for *_, b in bs]
+    rutas = set(c["leveo"]) | {b["id"] for *_, b in bs if "tramos" in b}
+    tarjetas = {f"{s}:{x.get('spec') or x.get('nombre')}" for s, l in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])) for x in l}
+    for e, m, b in bs:
+        err = []
+        if ids.count(b["id"]) > 1: err.append("id repetido")
+        if "ruta" in b and b["ruta"] not in rutas: err.append(f"no existe la ruta {b['ruta']}")
+        err += [f"no existe la tarjeta {t}" for t in b.get("tarjetas", []) if t not in tarjetas]
+        if "arbol" in b: err += completa(arboles, b)
+        if "tramos" in b: err += ruta(arboles, {**b, "puntos_final": b["puntos"]})
+        casos.append((f"especs {e}/{m} «{b['titulo']}»", err))
+    return casos
+
+
 def main():
     A, mal, n = leer("arboles")["clases"], 0, 0
     for cid in leer("meta")["clases"]:
@@ -85,6 +102,7 @@ def main():
         casos = [(f"leveo {m}", ruta(A[cid], L)) for m, L in c["leveo"].items()]
         for sec, bs in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])):
             casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
+        casos += especs(A[cid], c)
         for nombre, err in casos:
             n += 1
             if err:

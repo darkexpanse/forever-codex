@@ -60,3 +60,12 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - `data/arboles.json` son los árboles de talentos que pinta la calculadora (`calc.js`). No lo edites a mano. En cada revisión completa, y siempre que un parche mueva, añada o quite talentos, regenéralo con `tools/actualizar_arboles.py` (las instrucciones están al principio del archivo) y vuelve a pasar el comprobador.
 - Los nombres de talento de `detalle` y `arbol` tienen que coincidir con los de `arboles.json`.
 - **Builds de 60 completas:** cuando una fuente publique los 51 puntos, añade a la tarjeta `"arbol": {"Talento": rango, …}` con el reparto entero. Así sale en la calculadora. Si la fuente no da los 51, no rellenes los que faltan: deja la tarjeta sin `arbol`. Completar las que faltan es prioridad en cada revisión.
+
+## Páginas de especialización (`especs`)
+
+- Druida, sacerdote y cazador ya las tienen; faltan las otras 6 clases, con el mismo esquema. La pestaña sale sola cuando la clase tiene `especs`.
+- Cada especialización lleva `resumen`, `stats`, `errores` y `modos` (`leveo`, `mazmorras`, `raid`, `bg`, `mundo`). Cada modo es una lista de builds con `id` único, `titulo`, `fuente` y lo que haya de: `puntos`, `arbol` (51 puntos), `tramos` (ruta punto a punto), `ruta` (`pve`, `pvp` o el `id` de una build con `tramos`), `tarjetas` (`"pvp_bg:Nombre exacto"`), `apertura`, `prioridad`, `area`, `nota`, `aviso` y `hueco`.
+- `tarjetas` enlaza con las tarjetas de PvE y PvP por su nombre: si renombras una, cambia también el enlace. El comprobador avisa.
+- Si no hay fuente, se pone `hueco` y se dice. Lo que sea criterio propio se marca en `fuente` como «criterio de Codex» y se sustituye en cuanto haya fuente.
+- Los árboles y prioridades de PvE salen de los presets de wowsims (`ui/specs/<clase>/`). Las bandas abren el 10 dic: a partir de ahí, contrasta `raid` con registros y guías de gente que las haya jugado y quita los avisos de simulación.
+- Huecos prioritarios: ruta de leveo de Equilibrio, Disciplina, Sagrado, Puntería y Supervivencia (Timesaver publica una por especialización en `timesaver.gg/guides/wow-forever/<clase>/<spec>`), y los 51 puntos de las builds de PvP.

@@ -802,6 +802,13 @@
       "fecha": "2026-12",
       "url": "https://timesaver.gg/guides/wow-forever/hunter/marksmanship",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
+      "autor": "wowsims",
+      "fecha": "2026-12-07",
+      "url": "https://github.com/wowsims/forever",
+      "tipo": "comunidad"
     }
   ],
   "enfrentamientos": {
@@ -1056,5 +1063,436 @@
       }
     ],
     "mundo_consejo": "Contra guerreros y pícaros, mascota que desarme o inmovilice; contra lanzadores, la más rápida que tengas. Si llevas dos en el establo, puedes cambiar según a quién te encuentres."
-  }
+  },
+  "especs": [
+    {
+      "id": "bestias",
+      "nombre": "Bestias",
+      "resumen": "La mascota y los halcones hacen buena parte del daño. La más fácil y la mejor para subir.",
+      "stats": "A distancia, por punto: Golpe hasta el 8 % > Agilidad > Crítico > Intelecto > Celeridad. El arma a distancia cuenta por su DPS, y mucho.",
+      "errores": [
+        "Moverte justo cuando va a salir Auto Shot: párate 0,5 s.",
+        "Dejar que la mascota muera.",
+        "Dejar caer Hunter's Mark o Serpent Sting.",
+        "Quedarte en la zona muerta: ni disparas ni pegas."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "bm-lv",
+            "titulo": "Leveo PvE",
+            "ruta": "pve",
+            "prioridad": [
+              "Manda la mascota, Hunter's Mark y Serpent Sting.",
+              "Deja que coja amenaza y luego Arcane Shot y Auto Shot."
+            ],
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+          },
+          {
+            "id": "bm-lvp",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Mascota encima, trampa a tus pies e Intimidation cuando se acerquen."
+            ],
+            "nota": "Corregida el 7 dic: la anterior no se podía poner en el juego.",
+            "fuente": "Ruta: Icy Veins, Maxroll y Codex"
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "bm-maz",
+            "titulo": "Grupos",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Endurance Training": 3,
+              "Focused Fire": 2,
+              "Bestial Swiftness": 1,
+              "Unleashed Fury": 5,
+              "Ferocity": 5,
+              "Summon Hawk": 1,
+              "Intimidation": 1,
+              "Bestial Discipline": 2,
+              "Frenzy": 5,
+              "Bestial Wrath": 1,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Careful Aim": 5,
+              "Improved Arcane Shot": 2,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4
+            },
+            "prioridad": [
+              "Serpent Sting en hasta 3 enemigos si pasas del 50 % de maná."
+            ],
+            "area": [
+              "2 o más enemigos: Multi-Shot lo primero.",
+              "5 o más: Volley (30 s de reutilización desde el 4 dic)."
+            ],
+            "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "bm-raid",
+            "titulo": "Un objetivo",
+            "puntos": "31 / 20 / 0",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Endurance Training": 3,
+              "Focused Fire": 2,
+              "Bestial Swiftness": 1,
+              "Unleashed Fury": 5,
+              "Ferocity": 5,
+              "Summon Hawk": 1,
+              "Intimidation": 1,
+              "Bestial Discipline": 2,
+              "Frenzy": 5,
+              "Bestial Wrath": 1,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Careful Aim": 5,
+              "Improved Arcane Shot": 2,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4
+            },
+            "apertura": [
+              "Hunter's Mark y Aspect of the Hawk antes de empezar. Bestial Wrath y Rapid Fire a partir de los 5 s."
+            ],
+            "prioridad": [
+              "Hunter's Mark y Serpent Sting puestos.",
+              "Ciclo: Summon Hawk, Summon Hawk, Arcane Shot.",
+              "Aimed Shot en los huecos."
+            ],
+            "nota": "El simulador usa un felino. Con un solo objetivo no usa Multi-Shot.",
+            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Icy Veins, Rankedboost y Timesaver: mismo reparto"
+          }
+        ],
+        "bg": [
+          {
+            "id": "bm-bg",
+            "titulo": "Mascota y trampas",
+            "tarjetas": [
+              "pvp_bg:Bestias + Supervivencia"
+            ],
+            "prioridad": [
+              "Mascota al sanador y tú al que persiga.",
+              "Bestial Wrath cuando el objetivo no tenga escapatoria.",
+              "Trampa donde defiendas."
+            ],
+            "nota": "Skill Capped la pone en tier S y fácil, pero aún no publica talentos. Es anterior al nerf del 4 dic.",
+            "fuente": "Icy Veins · Skill Capped (19 nov) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "bm-mundo",
+            "titulo": "Mundo",
+            "tarjetas": [
+              "pvp_mundo:Bestias + trampas"
+            ],
+            "apertura": [
+              "Hunter's Mark y mascota de lejos, Serpent Sting y Arcane Shot."
+            ],
+            "prioridad": [
+              "Cuando llegue: Intimidation, trampa y aléjate.",
+              "Deterrence si te pegan cuerpo a cuerpo.",
+              "Feign Death para cortar la pelea."
+            ],
+            "fuente": "Build: Icy Veins · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "punteria",
+      "nombre": "Puntería",
+      "resumen": "Disparos gordos desde lejos. Tras el nerf del 4 dic se juega con mascota en PvE.",
+      "stats": "A distancia, por punto: Golpe hasta el 8 % > Agilidad > Crítico > Intelecto > Celeridad. El arma a distancia cuenta por su DPS, y mucho.",
+      "errores": [
+        "Seguir sin mascota en PvE: Lone Wolf bajó al 15 %.",
+        "Lanzar Sniper Shot con Aimed Shot o Arcane Shot listos.",
+        "Moverte durante Auto Shot.",
+        "Multi-Shot cerca de enemigos controlados."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "mm-lv",
+            "titulo": "Leveo",
+            "hueco": "No hay todavía una ruta punto a punto contrastada. Bestias sube más cómodo y puedes cambiar a 60."
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "mm-maz",
+            "titulo": "Grupos",
+            "puntos": "7 / 39 / 5",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Focused Fire": 2,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Efficiency": 5,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Improved Arcane Shot": 5,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 5,
+              "Rapid Recuperation": 2,
+              "Ranged Weapon Specialization": 5,
+              "Sniper Shot": 1,
+              "Improved Tracking": 5
+            },
+            "prioridad": [
+              "Serpent Sting en hasta 3 enemigos.",
+              "Después, la prioridad normal."
+            ],
+            "area": [
+              "2 o más enemigos: Multi-Shot lo primero.",
+              "4 o más: Volley (30 s de reutilización desde el 4 dic)."
+            ],
+            "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "mm-raid",
+            "titulo": "Un objetivo, con mascota",
+            "puntos": "7 / 39 / 5",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Focused Fire": 2,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Efficiency": 5,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Improved Arcane Shot": 5,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 5,
+              "Rapid Recuperation": 2,
+              "Ranged Weapon Specialization": 5,
+              "Sniper Shot": 1,
+              "Improved Tracking": 5
+            },
+            "apertura": [
+              "Hunter's Mark, Aspect of the Hawk y Sniper Shot para que impacte justo al empezar. Rapid Fire a partir de los 5 s."
+            ],
+            "prioridad": [
+              "Hunter's Mark y Serpent Sting puestos.",
+              "Arcane Shot.",
+              "Aimed Shot.",
+              "Sniper Shot solo si no hay otro disparo listo."
+            ],
+            "nota": "El simulador usa un raptor. Con un solo objetivo no usa Multi-Shot.",
+            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (5 dic) y Timesaver: mismo reparto"
+          }
+        ],
+        "bg": [
+          {
+            "id": "mm-bg",
+            "titulo": "Alcance y trampas",
+            "tarjetas": [
+              "pvp_bg:Puntería + Supervivencia (Timesaver)"
+            ],
+            "prioridad": [
+              "Dispara desde el máximo alcance, detrás de los tuyos.",
+              "Scatter Shot al que se te eche encima, trampa y distancia."
+            ],
+            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "mm-mundo",
+            "titulo": "Mundo",
+            "tarjetas": [
+              "pvp_bg:Puntería + Supervivencia (Timesaver)"
+            ],
+            "apertura": [
+              "Aimed Shot desde lejos, Arcane Shot y Serpent Sting."
+            ],
+            "prioridad": [
+              "Concussive Shot para que no llegue.",
+              "Si llega: Scatter Shot, trampa y fuera."
+            ],
+            "nota": "No hay una build específica de mundo publicada; esta es la de BG.",
+            "fuente": "Build: Timesaver (5 dic) · Juego: criterio de Codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "supervivencia",
+      "nombre": "Supervivencia",
+      "resumen": "Trampas, control y golpes cuerpo a cuerpo. La más difícil en PvE y la más molesta en PvP.",
+      "stats": "Cuerpo a cuerpo, por punto: Golpe > Pericia > Crítico > Agilidad > Celeridad > Intelecto, con el arma principal por su DPS. A distancia, por punto: Golpe hasta el 8 % > Agilidad > Crítico > Intelecto > Celeridad. El arma a distancia cuenta por su DPS, y mucho.",
+      "errores": [
+        "Entrar a pegar antes de que salga Auto Shot.",
+        "Quedarte en la zona muerta.",
+        "Gastar Deterrence pronto contra guerreros y ferales.",
+        "Usar Lone Wolf con la mascota fuera."
+      ],
+      "modos": {
+        "leveo": [
+          {
+            "id": "sv-lv",
+            "titulo": "Leveo",
+            "hueco": "No hay todavía una ruta punto a punto contrastada. Bestias sube más cómodo y puedes cambiar a 60."
+          }
+        ],
+        "mazmorras": [
+          {
+            "id": "sv-melee",
+            "titulo": "Cuerpo a cuerpo con mascota",
+            "puntos": "16 / 10 / 25",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Endurance Training": 3,
+              "Focused Fire": 2,
+              "Unleashed Fury": 5,
+              "Summon Hawk": 1,
+              "Lethal Attacks": 5,
+              "Careful Aim": 5,
+              "Improved Tracking": 5,
+              "Savage Strikes": 2,
+              "Survivalist": 3,
+              "Clever Traps": 2,
+              "Surefooted": 3,
+              "Predator's Edge": 5,
+              "Expose Prey": 2,
+              "Survivalist's Discipline": 2,
+              "Strider Kick": 1
+            },
+            "apertura": [
+              "Hunter's Mark y Aspect of the Beast. Serpent Sting y Arcane Shot mientras te acercas."
+            ],
+            "prioridad": [
+              "Raptor Strike.",
+              "Immolation Trap a tus pies.",
+              "Mongoose Bite.",
+              "Strider Kick: aprovecha la velocidad para salir, poner Serpent Sting y volver.",
+              "Summon Hawk.",
+              "Wing Clip de relleno."
+            ],
+            "area": [
+              "2 o más enemigos: Explosive Trap a tus pies.",
+              "5 o más: Volley."
+            ],
+            "aviso": "Sale de un simulador, no de partidas.",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "raid": [
+          {
+            "id": "sv-weave",
+            "titulo": "Alternando disparos y golpes, sin mascota",
+            "puntos": "0 / 20 / 31",
+            "arbol": {
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Careful Aim": 5,
+              "Improved Arcane Shot": 1,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 4,
+              "Improved Tracking": 5,
+              "Savage Strikes": 2,
+              "Survivalist": 3,
+              "Clever Traps": 2,
+              "Surefooted": 3,
+              "Predator's Edge": 5,
+              "Resourcefulness": 2,
+              "Expose Prey": 2,
+              "Survivalist's Discipline": 1,
+              "Lightning Reflexes": 5,
+              "Lacerating Strikes": 1
+            },
+            "prioridad": [
+              "Sale Auto Shot: entra y pega. Has pegado: sal y dispara.",
+              "Dentro: Raptor Strike, Mongoose Bite, Immolation Trap y Wing Clip.",
+              "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
+              "Rapid Fire a distancia, a partir de los 5 s."
+            ],
+            "nota": "Pide un arma a dos manos lenta y un arco lento. Los simuladores no se ponen de acuerdo en cuánto rinde tras el nerf.",
+            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (1 dic): mismo reparto"
+          },
+          {
+            "id": "sv-dist",
+            "titulo": "Solo a distancia, sin mascota",
+            "puntos": "3 / 19 / 29",
+            "arbol": {
+              "Deadly Aspects": 3,
+              "Lethal Attacks": 5,
+              "Improved Stings": 1,
+              "Careful Aim": 5,
+              "Improved Arcane Shot": 3,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 3,
+              "Improved Tracking": 5,
+              "Deflection": 2,
+              "Entrapment": 2,
+              "Savage Strikes": 2,
+              "Survivalist": 5,
+              "Improved Wing Clip": 3,
+              "Surefooted": 3,
+              "Resourcefulness": 2,
+              "Expose Prey": 1,
+              "Lightning Reflexes": 4
+            },
+            "prioridad": [
+              "Hunter's Mark y Serpent Sting puestos.",
+              "Arcane Shot.",
+              "Aimed Shot."
+            ],
+            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "fuente": "wowsims (simulador, 7 dic)"
+          }
+        ],
+        "bg": [
+          {
+            "id": "sv-bg",
+            "titulo": "Defender y cortar el paso",
+            "tarjetas": [
+              "pvp_bg:Supervivencia PvP (control)",
+              "pvp_bg:Supervivencia + Bestias (Skill Capped)"
+            ],
+            "prioridad": [
+              "Defiende la base con trampas.",
+              "Hunter's Mark al portador de la bandera y a por él.",
+              "Colócate entre el portador y su base."
+            ],
+            "nota": "Sufres contra ferales y guerreros.",
+            "fuente": "Skill Capped (19 nov)"
+          }
+        ],
+        "mundo": [
+          {
+            "id": "sv-mundo",
+            "titulo": "Mundo",
+            "tarjetas": [
+              "pvp_mundo:Supervivencia de control"
+            ],
+            "apertura": [
+              "Trampa puesta antes de que te vean, Hunter's Mark y Serpent Sting."
+            ],
+            "prioridad": [
+              "Llévalo a la trampa; Entrapment lo deja enraizado.",
+              "Wing Clip y distancia.",
+              "Deterrence o Feign Death si se tuerce."
+            ],
+            "fuente": "Build: Rankedboost · Juego: criterio de Codex"
+          }
+        ]
+      }
+    }
+  ]
 }

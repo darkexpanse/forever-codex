@@ -96,6 +96,13 @@ pre.macro{background:#0b0a09;border:1px solid var(--line);border-radius:6px;padd
 .det .dr{color:var(--muted);font:13px ui-monospace,monospace}
 footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px system-ui,sans-serif;border-top:1px solid var(--line)}
 .verarbol{background:var(--c,var(--gold));color:#111;border:0;border-radius:999px;padding:7px 14px;font:600 14px system-ui,sans-serif;cursor:pointer;margin:4px 0}
+.modos{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}
+.espec{border-top:1px solid var(--line);margin-top:18px;font-family:system-ui,sans-serif}.espec h3{font-family:Georgia,serif}
+.note2{color:#f2c879;font-size:.9rem;margin:0 0 10px}
+.ebs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 28px;margin-top:8px}.eb h4{margin:10px 0 4px;color:var(--c);font-size:1rem}.eb ol,.eb ul{margin:0;padding-left:20px}.eb li{margin:5px 0}
+.minis{display:flex;flex-wrap:wrap;gap:22px;margin:10px 0 14px}.mini .malla{margin:0}.mt{margin-bottom:8px;color:var(--muted)}.mt b{color:var(--c)}
+.mini .tal{width:32px;height:32px;border-radius:5px;border-width:2px}.mini .tal.no{opacity:.45}.mini .tal .rg{right:-6px;bottom:-6px;padding:0 3px;line-height:14px}
+.rutas label{color:var(--muted);display:flex;gap:8px;align-items:center;min-width:0;max-width:100%}.rutas select{min-width:0;max-width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:15px system-ui,sans-serif}
 .cbar{position:sticky;top:0;z-index:4;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-family:system-ui,sans-serif}
 .rutas,.cacc{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.cacc{margin:12px 0}
 .nivel{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
@@ -138,10 +145,10 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano en verde están verificados; en gris, pendientes de verificar. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
-<script src="calc.js?v=2"></script>
+<script src="calc.js?v=3"></script>
 <script>
 const SEC_CLASE=[
-  ["leveo","Leveo 1-60"],["calc","Calculadora"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],["pvp_mundo","PvP de mundo"],
+  ["especs","Especializaciones"],["leveo","Leveo 1-60"],["calc","Calculadora"],["pve60","PvE a 60"],["pvp_bg","PvP en BG"],["pvp_mundo","PvP de mundo"],
   ["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
   ["instructor","Instructor y equipo"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
@@ -154,7 +161,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
-const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>k!=="mascotas"||state.clases[id]?.mascotas);
+const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas","especs"].includes(k)||state.clases[id]?.[k]);
 let glosRe=null,glosMap={};
 function tx(t){ // escapa y añade el nombre en castellano tras cada talento conocido
   let h=esc(t); if(!glosRe) return h;
@@ -180,6 +187,7 @@ function leerHash(){
   state.sec=secs.some(x=>x[0]===s)?s:secs[0][0];
   state.modo=m==="pvp"?"pvp":"pve";
   if(state.sec==="calc"&&state.arboles) abrirCalc(m,n);
+  if(state.sec==="especs") leerEspec(m,n);
 }
 function ir(c,s,m){
   if(c&&c!==state.clase&&!s){const secs=secsDe(c);s=secs.some(x=>x[0]===state.sec)?state.sec:secs[0][0];}
@@ -243,6 +251,7 @@ function pintarGeneral(c,s){
 function pintar(){
   const c=state.clases[state.clase], v=$("#view"), s=state.sec;
   if(state.clase==="general"){v.innerHTML=pintarGeneral(c,s);return;}
+  if(s==="especs"){v.innerHTML=pintarEspec(c);return;}
   if(s==="calc"){v.innerHTML=pintarCalc();refrescar();return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
   if(s==="leveo"){
@@ -293,7 +302,7 @@ function construirIndice(){
   const recorrer=(o,cid,sec,ruta)=>{
     if(typeof o==="string"){if(o.length>2) indice.push({cid,sec,txt:o,ruta});return;}
     if(Array.isArray(o)){o.forEach(x=>recorrer(x,cid,sec,ruta));return;}
-    if(o&&typeof o==="object") for(const [k,v] of Object.entries(o)){ if(["url","fuente","color","id","tipo","fecha"].includes(k)&&typeof v==="string") continue; recorrer(v,cid,sec,ruta);}
+    if(o&&typeof o==="object") for(const [k,v] of Object.entries(o)){ if(["url","fuente","color","id","tipo","fecha","ruta","puntos","niveles","rango"].includes(k)&&typeof v==="string"||k==="tarjetas") continue; recorrer(v,cid,sec,ruta);}
   };
   for(const id of state.orden){const c=state.clases[id];
     const secs=secsDe(id).map(x=>x[0]);

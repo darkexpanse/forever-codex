@@ -41,7 +41,44 @@ function rutasDe(cid){
   const R=[["pve","Leveo PvE",c.leveo.pve.titulo],["pvp","Leveo PvP de mundo",c.leveo.pvp.titulo]].map(([id,n,t])=>({id,n,t,L:c.leveo[id]}));
   [["r","PvE 60",c.pve60],["b","BG",c.pvp_bg.builds],["m","Mundo",c.pvp_mundo.builds]].forEach(([p,n,bs])=>bs.forEach((b,i)=>{
     if(b.arbol) R.push({id:p+i,n:`${n}: ${b.spec||b.nombre}`,t:`${b.spec||b.nombre} (${b.puntos})`,B:b})}));
+  for(const e of c.especs||[]) for(const [m,l] of Object.entries(e.modos)) for(const b of l){
+    const ya=b.arbol&&R.find(r=>r.B&&JSON.stringify(r.B.arbol)===JSON.stringify(b.arbol));
+    if(b.tramos) R.push({id:b.id,g:e.nombre,n:`${b.titulo} (${b.puntos})`,t:b.titulo,L:b});
+    else if(b.arbol) R.push({id:b.id,g:e.nombre,n:`${MODOS[m]}: ${b.titulo} (${b.puntos})`,t:b.titulo,B:b,oculta:!!ya});
+  }
   return R;
+}
+const MODOS={leveo:"Leveo",mazmorras:"Mazmorras",raid:"Raid",bg:"BG",mundo:"PvP de mundo"};
+function ordenDe(cid,id){const T=talentosDe(cid),x=rutasDe(cid).find(r=>r.id===id);return x?(x.L?ordenLeveo(T,x.L):ordenBuild(T,x.B.arbol)):[]}
+function miniArbol(cid,id){ // árbol de solo lectura para las páginas de especialización
+  if(!state.arboles) return "";
+  const T=talentosDe(cid), r=contar(T,ordenDe(cid,id)), P=41, L=32;
+  return `<div class="minis">${state.arboles.clases[cid].map((a,k)=>{const n=T.reduce((s,t,i)=>s+(t.a===k?r[i]:0),0); if(!n) return "";
+    const filas=Math.max(...T.map((t,i)=>t.a===k&&r[i]?t.f:0))+1;
+    return `<div class="mini"><div class="mt">${esc(a.nombre)} <b>${n}</b></div><div class="malla" style="width:${3*P+L}px;height:${(filas-1)*P+L}px">${T.map((t,i)=>t.a!==k||t.f>=filas?"":`<a class="tal ${r[i]>=t.max?"max":r[i]?"con":"no"}" style="left:${t.c*P}px;top:${t.f*P}px" href="https://www.wowhead.com/forever/es/spell=${t.id}" target="_blank" rel="noopener" ${tactil?"":`data-wowhead="spell=${t.id}&domain=es.forever&dataEnv=16"`} aria-label="${esc(t.n)}, ${r[i]} de ${t.max}"><i>${esc(t.n[0])}</i>${t.ico?`<img loading="lazy" src="https://wow.zamimg.com/images/wow/icons/medium/${esc(t.ico)}.jpg" alt="" onerror="this.remove()">`:""}${r[i]?`<span class="rg">${r[i]}</span>`:""}</a>`).join("")}</div></div>`}).join("")}</div>`;
+}
+// ---------- páginas de especialización ----------
+function leerEspec(m,n){
+  const es=state.clases[state.clase].especs||[], e=es.find(x=>x.id===m)||es.find(x=>x.id===state.espec)||es[0];
+  state.espec=e?.id; state.emodo=MODOS[n]?n:(state.emodo||"leveo");
+}
+function irEspec(e,m){state.espec=e||state.espec;state.emodo=m||state.emodo;history.replaceState(null,"",`#${state.clase}/especs/${state.espec}/${state.emodo}`);pintar()}
+function pintarEspec(c){
+  leerEspec(state.espec,state.emodo);
+  const e=c.especs.find(x=>x.id===state.espec), li=(t,l,o)=>l?.length?`<div class="eb"><h4>${t}</h4><${o?"ol":"ul"}>${l.map(x=>`<li>${tx(x)}</li>`).join("")}</${o?"ol":"ul"}></div>`:"";
+  const tarj=t=>{const [s,...q]=t.split(":"),n=q.join(":"),l=s==="pve60"?c.pve60:c[s].builds,b=l.find(x=>(x.spec||x.nombre)===n);return b?tarjeta(b):""};
+  return `<div class="toggle" role="group" aria-label="Especialización">${c.especs.map(x=>`<button aria-pressed="${x.id===e.id}" onclick="irEspec('${x.id}')">${esc(x.nombre)}</button>`).join("")}</div>
+  <p class="intro">${tx(e.resumen)}</p>
+  <div class="modos" role="group" aria-label="Modo de juego">${Object.keys(MODOS).filter(m=>e.modos[m]).map(m=>`<button class="stab" aria-pressed="${m===state.emodo}" aria-selected="${m===state.emodo}" onclick="irEspec(null,'${m}')">${MODOS[m]}</button>`).join("")}</div>
+  ${(e.modos[state.emodo]||[]).map(b=>{const id=b.ruta||((b.arbol||b.tramos)&&b.id), L=b.ruta&&c.leveo[b.ruta], pts=b.puntos||L?.puntos_final;
+    return `<section class="espec"><h3>${esc(b.titulo)}${pts?` <span class="pill">${esc(pts)}</span>`:""}</h3>
+    ${b.hueco?`<div class="box">${esc(b.hueco)}</div>`:""}${b.aviso?`<div class="note2">${esc(b.aviso)}</div>`:""}
+    ${id?miniArbol(state.clase,id)+`<button class="verarbol" onclick="verEnArbol('${id}')">${b.arbol?"Abrir en la calculadora":"Ver nivel a nivel"}</button>`:""}
+    ${b.clave?`<p class="small"><b>Talentos clave:</b> ${tx(b.clave)}</p>`:""}
+    <div class="ebs">${li("Apertura",b.apertura)}${li("Prioridad",b.prioridad,true)}${li("Contra varios",b.area)}</div>
+    ${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}${b.tarjetas?`<div class="grid">${b.tarjetas.map(tarj).join("")}</div>`:""}
+    ${b.fuente?`<p class="small">Fuente: ${esc(b.fuente)}</p>`:""}</section>`}).join("")}
+  <section class="espec"><h3>Stats y errores típicos</h3><div class="box"><b>Stats:</b> ${tx(e.stats)}</div><ul class="tips">${e.errores.map(x=>`<li>${tx(x)}</li>`).join("")}</ul></section>`;
 }
 function cargarRuta(id){
   const T=talentosDe(calc.clase), R=rutasDe(calc.clase);
@@ -116,7 +153,7 @@ function pintarCalc(){
   if(calc.clase!==state.clase) abrirCalc();
   return `<h3>Calculadora de talentos</h3>
   <div class="cbar">
-    <div class="rutas" id="crutas" role="group" aria-label="Ruta"></div>
+    <div class="rutas" id="crutas"></div>
     <div class="nivel"><button class="cb" onclick="ponNivel(calc.nivel-1)" aria-label="Bajar un nivel">−</button>
       <div class="num"><small>Nivel</small><b id="cnum"></b></div>
       <button class="cb" onclick="ponNivel(calc.nivel+1)" aria-label="Subir un nivel">+</button>
@@ -145,7 +182,8 @@ function refrescar(){
   if(state.sec!=="calc"||!$("#carb")) return;
   const T=talentosDe(calc.clase), v=visibles(), r=contar(T,v), disp=Math.max(0,calc.nivel-9), R=rutasDe(calc.clase);
   const sig=calc.orden[v.length], ult=v.length===disp?v[v.length-1]:undefined, ruta=R.find(x=>x.id===calc.ruta);
-  $("#crutas").innerHTML=R.map(x=>`<button class="stab" aria-pressed="${x.id===calc.ruta}" aria-selected="${x.id===calc.ruta}" title="${esc(x.t)}" onclick="elegirRuta('${x.id}')">${esc(x.n)}</button>`).join("")+(calc.ruta==="x"?`<button class="stab" aria-pressed="true" aria-selected="true">Tu build</button>`:"");
+  const ops=l=>l.map(x=>`<option value="${x.id}"${x.id===calc.ruta?" selected":""}>${esc(x.n)}</option>`).join("");
+  $("#crutas").innerHTML=`<label>Build <select onchange="elegirRuta(this.value)">${calc.ruta==="x"?`<option value="x" selected>Tu build</option>`:""}${ops(R.filter(x=>!x.g))}${[...new Set(R.map(x=>x.g).filter(Boolean))].map(g=>`<optgroup label="${esc(g)}">${ops(R.filter(x=>x.g===g&&(!x.oculta||x.id===calc.ruta)))}</optgroup>`).join("")}</select></label>`;
   $("#cnum").textContent=calc.nivel; $("#cniv").value=calc.nivel; $("#cniv").setAttribute("aria-valuetext",`Nivel ${calc.nivel}`);
   const pl=$("#cplay"); pl.textContent=calc.timer?"❚❚":"▶"; pl.setAttribute("aria-label",calc.timer?"Parar":"Ver cómo se llena del 10 al 60");
   $("#cquitar").setAttribute("aria-selected",calc.quitar); $("#cquitar").setAttribute("aria-pressed",calc.quitar);
