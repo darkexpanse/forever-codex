@@ -619,7 +619,7 @@
    "id": "war14",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "guerrero/proteccion/leveo": {
@@ -647,7 +647,7 @@
    "id": "war15",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "guerrero/proteccion/raid": {
@@ -2725,6 +2725,471 @@
      "por": "devuelve maná si alternas curas distintas."
     }
    ]
+  },
+  "guerrero/war14-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La de fuente cambiando amenaza por un silencio y un desarme más frecuente.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Concussion Blow, silencio con Shield Bash y Disarm más a menudo."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Igual que la de fuente."
+    ],
+    "remate": [
+     "floja",
+     "Sigue siendo Protección."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Shield Bash",
+     "por": "Shield Bash además silencia 3 s: corta al sanador dos veces."
+    },
+    {
+     "n": "Improved Disarm",
+     "por": "Disarm vuelve 20 s antes: contra guerreros, pícaros y paladines."
+    }
+   ]
+  },
+  "guerrero/war15-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La de fuente cambiando amenaza por un silencio y un desarme más frecuente.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Concussion Blow, silencio con Shield Bash y Disarm más a menudo."
+    ],
+    "huida": [
+     "correcta",
+     "Last Stand y Shield Wall, igual que la de fuente."
+    ],
+    "remate": [
+     "floja",
+     "Sigue siendo Protección."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Shield Bash",
+     "por": "Shield Bash además silencia 3 s: corta al sanador dos veces."
+    },
+    {
+     "n": "Improved Disarm",
+     "por": "Disarm vuelve 20 s antes: contra guerreros, pícaros y paladines."
+    }
+   ]
+  },
+  "guerrero/war1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Armas con arma a dos manos: ruta de fuente bien ordenada.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Improved Rend e Improved Overpower antes del 17, Deep Wounds a 21-23 y Sweeping Strikes a 30 para llevar dos enemigos."
+    ],
+    "paradas": [
+     "correcta",
+     "Sin recurso que rellenar, pero pierdes vida: Anger Management a 20 ayuda con la ira, no con la vida."
+    ],
+    "pronto": [
+     "fuerte",
+     "Todo lo que coge antes del 30 se nota con cualquier arma de misión."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Tactical Mastery",
+     "por": "conservas ira al cambiar de actitud: Overpower y Charge sin quedarte a cero."
+    },
+    {
+     "n": "Sweeping Strikes",
+     "por": "tus golpes dan a un segundo enemigo: el salto de velocidad del 30."
+    },
+    {
+     "n": "Mortal Strike",
+     "por": "a 40, tu golpe principal."
+    }
+   ],
+   "orden": "A 20: Rend, Overpower y cambio de actitud. A 30: Deep Wounds, Two-Handed Weapon Specialization y Sweeping Strikes. A 40: Mortal Strike. No la cambio."
+  },
+  "guerrero/war1-p": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ruta de Armas: vale para PvP porque lo que da ya sirve contra jugadores.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Hamstring de base; Improved Hamstring, que puede inmovilizar, llega al final."
+    ],
+    "huida": [
+     "floja",
+     "El guerrero no huye: sin escapes hasta Intercept, y eso es de nivel, no de talentos."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Idéntica a la de PvE."
+    ],
+    "pronto": [
+     "correcta",
+     "Improved Tactical Mastery a 17-19 te deja usar Overpower contra pícaros y cambiar a Berserker Stance contra miedos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Overpower",
+     "por": "más crítico en Overpower: tu respuesta a quien esquiva."
+    },
+    {
+     "n": "Mortal Strike",
+     "por": "a 40 reduce las curas un 50 %: cambia las peleas contra sanadores."
+    }
+   ],
+   "orden": "A 20: cambio de actitud con ira. A 40: Mortal Strike. No hay un talento de control que se pueda adelantar con este árbol."
+  },
+  "guerrero/war4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La de Armas que usan casi todos: recorte de curas y control justo.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Improved Hamstring 3/3 (puede inmovilizar 5 s) y Piercing Howl para frenar a todos."
+    ],
+    "supervivencia": [
+     "floja",
+     "Nada defensivo; la propia fuente sugiere pasar Enrage a Iron Will si mueres mucho."
+    ],
+    "remate": [
+     "fuerte",
+     "Mortal Strike con Impale y recorte de curas del 50 %."
+    ],
+    "movilidad": [
+     "correcta",
+     "Charge con más ira e Intercept gracias a Improved Tactical Mastery."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Mortal Strike",
+     "por": "50 % menos de curas durante 10 s sobre el objetivo marcado."
+    },
+    {
+     "n": "Piercing Howl",
+     "por": "frena un 50 % a todos los que tengas cerca: un punto que salva a tu sanador."
+    }
+   ]
+  },
+  "guerrero/war5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla; sola sufre contra quien no se deja alcanzar.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Charge e Hamstring; sin sigilo."
+    ],
+    "huida": [
+     "floja",
+     "Ninguna: si la pelea va mal, no te vas."
+    ],
+    "control": [
+     "correcta",
+     "Improved Hamstring y Piercing Howl."
+    ],
+    "remate": [
+     "fuerte",
+     "Mortal Strike, Sweeping Strikes e Impale."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Hamstring",
+     "por": "la posibilidad de inmovilizar 5 s es lo que te deja pegar a un mago o un cazador."
+    }
+   ]
+  },
+  "guerrero/war6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta de fuente para subir con dos armas.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Cruelty y Unbridled Wrath antes del 20; Dual Wield Specialization a 25-29 y Bloodthirst a 40."
+    ],
+    "paradas": [
+     "correcta",
+     "Blood Craze a 20-22 y Gore Drinker a 30-31 devuelven algo de vida."
+    ],
+    "pronto": [
+     "correcta",
+     "Con dos armas fallas más a nivel bajo; los talentos que lo compensan llegan a partir del 25."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Unbridled Wrath",
+     "por": "ira extra al pegar: más habilidades por pelea."
+    },
+    {
+     "n": "Death Wish",
+     "por": "20 % más de daño físico 30 s, a 32."
+    }
+   ],
+   "orden": "A 20: crítico e ira. A 30: Dual Wield Specialization. A 40: Flurry, Improved Whirlwind y Bloodthirst."
+  },
+  "guerrero/war10-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden que ponía la regla fija es el que saldría juzgándolo: Furia primero, escudo después.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Piercing Howl a nivel 20."
+    ],
+    "huida": [
+     "correcta",
+     "Improved Berserker Rage a 31-32 te quita los frenos; Last Stand no llega hasta el 51."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Furia entera hasta Bloodthirst a 40."
+    ],
+    "pronto": [
+     "fuerte",
+     "Piercing Howl es el primer punto que se puede coger de la tercera fila."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Piercing Howl",
+     "por": "freno en área a nivel 20."
+    },
+    {
+     "n": "Improved Berserker Rage",
+     "por": "da ira y quita los efectos que te frenan."
+    }
+   ],
+   "orden": "A 20: Piercing Howl. A 30: Enrage y Death Wish. A 40: Bloodthirst. Del 41 al 60, Protección. No lo cambio."
+  },
+  "guerrero/war9": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Furia con dos armas: la que lleva más de la mitad de los mejores.",
+   "notas": {
+    "control": [
+     "floja",
+     "No lleva Piercing Howl ni Improved Hamstring: solo el Hamstring de base."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Death Wish te hace inmune al miedo; nada más."
+    ],
+    "remate": [
+     "fuerte",
+     "Bloodthirst, Improved Execute y Death Wish."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Improved Berserker Rage quita frenos y Bloodthirst te da un 10 % de velocidad."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Berserker Rage",
+     "por": "quitarte raíces y frenos es lo que más necesita un guerrero en un campo de batalla."
+    },
+    {
+     "n": "Improved Execute",
+     "por": "Execute más barato para rematar."
+    }
+   ],
+   "orden": "Piercing Howl cuesta un punto y esta build no lo lleva. No propongo el cambio porque los datos de uso respaldan el reparto tal cual."
+  },
+  "guerrero/war10": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Furia con escudo para aguantar fuera.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Charge y daño de Furia."
+    ],
+    "huida": [
+     "correcta",
+     "Last Stand e Improved Berserker Rage para soltarte."
+    ],
+    "control": [
+     "correcta",
+     "Piercing Howl."
+    ],
+    "solo": [
+     "fuerte",
+     "Gore Drinker y Blood Craze te devuelven vida; con escudo, Improved Revenge."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Last Stand",
+     "por": "30 % más de vida durante 20 s: tu botón de emergencia."
+    },
+    {
+     "n": "Gore Drinker",
+     "por": "tus botones de Furia hacen que los tres golpes siguientes te curen."
+    }
+   ]
+  },
+  "guerrero/war11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta para subir tanqueando mazmorras.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Shield Specialization, Improved Revenge e Improved Thunder Clap antes del 20."
+    ],
+    "ritmo": [
+     "floja",
+     "Matando solo, la más lenta del guerrero."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Last Stand a 23."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Thunder Clap",
+     "por": "Thunder Clap más barato: amenaza en área para un tanque de nivel bajo."
+    },
+    {
+     "n": "Shield Slam",
+     "por": "a 40."
+    }
+   ],
+   "orden": "A 20: bloqueo y Revenge. A 30: Last Stand, Vanguard y Concussion Blow. A 40: Bastion y Shield Slam."
+  },
+  "guerrero/war15-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija es razonable: no hay control que se pueda adelantar.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Concussion Blow (aturde 5 s) a nivel 30, lo antes que se puede."
+    ],
+    "huida": [
+     "correcta",
+     "Last Stand a nivel 20."
+    ],
+    "ritmo": [
+     "floja",
+     "Protección mata despacio; Improved Revenge a 21-23 ayuda."
+    ],
+    "pronto": [
+     "correcta",
+     "Last Stand a 20 y Concussion Blow a 30."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Concussion Blow",
+     "por": "5 s de aturdimiento."
+    },
+    {
+     "n": "Defiance",
+     "por": "solo da amenaza: en PvP no hace nada. Está en el reparto de la fuente; mira el juicio de la build de 60."
+    }
+   ],
+   "orden": "A 20: bloqueo, defensa y Last Stand. A 30: Concussion Blow. A 40: Bastion y Shield Slam."
+  },
+  "guerrero/war14": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La más usada, pero lleva 3 puntos de amenaza que contra jugadores no hacen nada.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Concussion Blow y Shield Slam, que puede disipar un efecto mágico. No lleva el silencio de Improved Shield Bash."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Last Stand, Improved Shield Wall, bloqueo y defensa."
+    ],
+    "remate": [
+     "floja",
+     "Poco daño, incluso con Bastion."
+    ],
+    "equipo": [
+     "correcta",
+     "Aguantas un nodo y molestas al sanador rival."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Defiance",
+     "por": "15 % más de amenaza en Defensive Stance: los jugadores no tienen tabla de amenaza."
+    },
+    {
+     "n": "Shield Slam",
+     "por": "daño y 50 % de quitar un efecto mágico."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: Defiance fuera, Improved Shield Bash e Improved Disarm dentro."
+  },
+  "guerrero/war15": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma de campos de batalla, con el mismo problema: 3 puntos en amenaza.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Charge desde Defensive Stance con Vanguard."
+    ],
+    "huida": [
+     "correcta",
+     "Last Stand y Shield Wall más a menudo."
+    ],
+    "control": [
+     "correcta",
+     "Concussion Blow."
+    ],
+    "remate": [
+     "floja",
+     "Matas despacio."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Defiance",
+     "por": "solo amenaza: fuera de mazmorra no cuenta."
+    },
+    {
+     "n": "Vanguard",
+     "por": "Charge sin salir de Defensive Stance."
+    }
+   ],
+   "orden": "Mira la alternativa de IA."
   }
  },
  "historial": [

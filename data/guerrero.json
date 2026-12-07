@@ -2023,6 +2023,38 @@
             ],
             "nota": "El más usado por los 70 mejores Protección en BG.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "war14-ia",
+            "titulo": "Defender nodos con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 5,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Improved Disarm": 1,
+              "Vanguard": 1,
+              "Improved Shield Bash": 2,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "puntos": "4 / 15 / 32",
+            "prioridad": [
+              "Aguanta la bandera y molesta: Concussion Blow, Shield Bash e Intimidating Shout.",
+              "Shield Slam al que intente capturar."
+            ],
+            "evidencia": "Es el reparto de Timesaver (4/15/32) con un cambio: los 3 puntos de Defiance van a Improved Shield Bash (2) e Improved Disarm (1). Defiance solo sube la amenaza en Defensive Stance, y los jugadores no tienen tabla de amenaza. Improved Shield Bash añade un silencio de 3 s a tu corte de hechizos e Improved Disarm acorta la reutilización de Disarm. El resto es idéntico.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [
@@ -2054,6 +2086,38 @@
             ],
             "nota": "Matas despacio. No hay una build específica de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "war15-ia",
+            "titulo": "Mundo con silencio",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Deflection": 4,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Enrage": 5,
+              "Shield Specialization": 5,
+              "Anticipation": 5,
+              "Improved Revenge": 3,
+              "Last Stand": 1,
+              "Master of Defense": 2,
+              "Improved Disarm": 1,
+              "Vanguard": 1,
+              "Improved Shield Bash": 2,
+              "Improved Shield Wall": 2,
+              "Concussion Blow": 1,
+              "Focused Rage": 3,
+              "Bastion": 5,
+              "Shield Slam": 1
+            },
+            "puntos": "4 / 15 / 32",
+            "prioridad": [
+              "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
+              "Concussion Blow para rematar o irte."
+            ],
+            "evidencia": "Es el reparto de Timesaver (4/15/32) con un cambio: los 3 puntos de Defiance van a Improved Shield Bash (2) e Improved Disarm (1). Defiance solo sube la amenaza en Defensive Stance, y los jugadores no tienen tabla de amenaza. Improved Shield Bash añade un silencio de 3 s a tu corte de hechizos e Improved Disarm acorta la reutilización de Disarm. El resto es idéntico.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
