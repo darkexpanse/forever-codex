@@ -1,0 +1,2224 @@
+{
+ "fecha": "2026-12-08",
+ "nota": "Ficha PvP de cada especialización: qué te mata, qué lo resuelve, aperturas y plan contra cada clase. Los puntos débiles salen de Forever Battlegrounds donde hay `url`; el resto, los planes y las notas son criterio de la IA de Codex con el texto real de los talentos. Notas: b buena, i igualada, m mala.",
+ "especs": {
+  "druida/feral": {
+   "mata": [
+    "Que te abran a ti: en gato llevas poca armadura.",
+    "El miedo: cambiar de forma no lo quita.",
+    "Quedarte sin maná: sin él no cambias de forma ni sales de raíces y frenos.",
+    "Fallar la apertura sin tener una segunda vida."
+   ],
+   "resuelve": [
+    [
+     "Abrir tú",
+     "Feral Instinct: te ven menos en sigilo."
+    ],
+    [
+     "Que no respondan",
+     "Brutal Impact (1 s más de aturdimiento y Bash 30 s antes) y Feral Charge."
+    ],
+    [
+     "Cambiar de forma sin parar",
+     "Furor, Natural Shapeshifter y Reflection."
+    ],
+    [
+     "Segunda vida",
+     "Swiftmend y Nature's Swiftness: cura o raíces al instante."
+    ],
+    [
+     "Matar",
+     "Rend and Tear, Naturalist, Savage Fury y los de crítico."
+    ]
+   ],
+   "fuera": "Lacerate, Primal Bite y Shifting Power, que gasta el maná que necesitas para cambiar de forma.",
+   "apertura": [
+    [
+     "Desde sigilo (nivel 36+)",
+     "Pounce → Rake → Shred por detrás hasta 4-5 puntos → Ferocious Bite. Si sale del aturdimiento, oso y Bash."
+    ],
+    [
+     "Antes del 36",
+     "Rake desde atrás → Claw → oso, Feral Charge si huye y Bash → gato y remate."
+    ],
+    [
+     "Si te abren a ti",
+     "Oso al momento → Bash → Nature's Swiftness + Healing Touch → vuelve a gato."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "m",
+     "De cara pierdes. Raíces, distancia, cúrate y vuelve a abrir."
+    ],
+    "paladin": [
+     "i",
+     "Solo, déjalo: no muere a tiempo. Con ayuda, guarda Bash para su cura."
+    ],
+    "cazador": [
+     "b",
+     "Pégate y no salgas a campo abierto. Cambia de forma para quitarte el freno."
+    ],
+    "picaro": [
+     "m",
+     "Gana quien abre. Si es él: oso, aguanta y cúrate al instante; luego te toca a ti."
+    ],
+    "sacerdote": [
+     "i",
+     "Sangrados y Bash a su cura gorda. Reserva el abalorio para el grito."
+    ],
+    "chaman": [
+     "i",
+     "Rompe Grounding Totem antes de usar raíces. Pegado a él ganas."
+    ],
+    "mago": [
+     "b",
+     "Cambia de forma para salir de Frost Nova y Polymorph. Feral Charge para cortar el hechizo bueno."
+    ],
+    "brujo": [
+     "m",
+     "Entra solo cuando haya gastado el miedo o la espiral."
+    ],
+    "druida": [
+     "i",
+     "Gana quien abre. Faerie Fire para que no vuelva al sigilo."
+    ]
+   },
+   "duda": "Conquest Capped juega a puro daño en el mundo (9/34/8): mata antes si siempre abres tú, pero no remonta. Pierdes un 4 % de golpe, que tendrás que sacar del equipo.",
+   "url": "https://foreverbattlegrounds.com/classes/druid/feral/"
+  },
+  "druida/equilibrio": {
+   "mata": [
+    "Los cuerpo a cuerpo que llegan: tus hechizos buenos son de lanzar.",
+    "Los cortes: si te bloquean Naturaleza te quedas sin raíces ni curas.",
+    "El maná en peleas largas."
+   ],
+   "resuelve": [
+    [
+     "Lanzar mientras te pegan",
+     "Nature's Focus."
+    ],
+    [
+     "Mantener distancia",
+     "Entangling Roots y cambiar de forma; Natural Shapeshifter lo abarata."
+    ],
+    [
+     "Remontar",
+     "Swiftmend y Reflection."
+    ],
+    [
+     "Ráfaga",
+     "Eclipse, Vengeance e Improved Starfire, que puede aturdir."
+    ]
+   ],
+   "fuera": "Dreamstate si juegas solo: solo actúa al dar Innervate a otro.",
+   "apertura": [
+    [
+     "De lejos",
+     "Entangling Roots → Starfire → Moonfire → Insect Swarm → Wrath."
+    ],
+    [
+     "Desde sigilo (solo)",
+     "Prowl hasta un lanzador → Pounce → sal de forma → Moonfire y Starfire mientras está aturdido."
+    ],
+    [
+     "Si te alcanzan",
+     "Oso → Bash → aléjate → Entangling Roots → Rejuvenation y Swiftmend."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Raíces y distancia. Cuida Intercept: guarda Bash para cuando llegue."
+    ],
+    "paladin": [
+     "i",
+     "Se quita las raíces con Freedom. Desgaste, y Bash a su cura."
+    ],
+    "cazador": [
+     "i",
+     "Te gana a distancia. Acércate por una columna o en sigilo."
+    ],
+    "picaro": [
+     "m",
+     "Moonfire y Faerie Fire para que no desaparezca. Barkskin y oso en su ráfaga."
+    ],
+    "sacerdote": [
+     "i",
+     "Te disipa Moonfire. Presión rápida y corta su cura con Bash."
+    ],
+    "chaman": [
+     "i",
+     "Grounding Totem se come tu hechizo: gástalo con Moonfire y luego Starfire."
+    ],
+    "mago": [
+     "b",
+     "Moonkin Form es inmune a Polymorph. Sal de los frenos cambiando de forma."
+    ],
+    "brujo": [
+     "m",
+     "El miedo manda. Haz daño desde el máximo alcance y destruye su mascota solo si puedes."
+    ],
+    "druida": [
+     "i",
+     "Raíces no le duran: cambia de forma. Faerie Fire y Moonfire siempre puestos."
+    ]
+   },
+   "duda": "En campos de batalla brilla detrás de un grupo; solo en el mundo sufre contra quien abre desde sigilo."
+  },
+  "druida/restauracion": {
+   "mata": [
+    "Matas poco: la pelea larga solo te sirve si alguien te ayuda.",
+    "Que te corten o te quiten el maná.",
+    "Dos rivales a la vez con freno a las curas."
+   ],
+   "resuelve": [
+    [
+     "Curar mientras huyes",
+     "Rejuvenation, Swiftmend e Improved Rejuvenation."
+    ],
+    [
+     "Un botón de vida",
+     "Nature's Swiftness."
+    ],
+    [
+     "Que no te atrapen",
+     "Natural Shapeshifter y, en el mundo, Feral Swiftness y Feral Charge."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Nature's Focus."
+    ]
+   ],
+   "fuera": "Subtlety e Improved Tranquility: los jugadores no tienen amenaza.",
+   "apertura": [
+    [
+     "En pareja",
+     "Rejuvenation al compañero antes de empezar → Entangling Roots al que le ayude → Moonfire para que no se esconda."
+    ],
+    [
+     "Si vienen a por ti",
+     "Barkskin → Rejuvenation → oso y Bash → Swiftmend → forma de viaje."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Raíces, distancia y curas. Mortal Strike te obliga a escapar, no a aguantar."
+    ],
+    "paladin": [
+     "i",
+     "Nadie muere. Solo merece la pena con ayuda."
+    ],
+    "cazador": [
+     "i",
+     "Te quita el maná con Viper Sting: rompe la línea de visión."
+    ],
+    "picaro": [
+     "i",
+     "Barkskin en su aturdimiento largo. Faerie Fire para que no se vaya."
+    ],
+    "sacerdote": [
+     "m",
+     "Disipa tus curas y te quema el maná. Vete."
+    ],
+    "chaman": [
+     "i",
+     "Purge te quita las curas: usa Swiftmend antes de perderlas."
+    ],
+    "mago": [
+     "b",
+     "Cambia de forma contra Polymorph y frenos. Cúrate tras una columna."
+    ],
+    "brujo": [
+     "m",
+     "Daño constante y miedo: no lo alargues."
+    ],
+    "druida": [
+     "i",
+     "No muere ninguno. Busca ayuda o vete."
+    ]
+   },
+   "duda": "Ninguna build de curar gana sola en el mundo. Si vas sin compañero, juega Feral."
+  },
+  "sacerdote/disciplina": {
+   "mata": [
+    "La ráfaga sobre ti: tela y una sola huida, Psychic Scream.",
+    "El pícaro que abre.",
+    "El guerrero pegado cortando curas.",
+    "Quedarte sin maná."
+   ],
+   "resuelve": [
+    [
+     "Aguantar la apertura",
+     "Improved Power Word: Shield y Soul Warding."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Twilight Focus y Martyrdom."
+    ],
+    [
+     "Que no respondan (mundo)",
+     "Silence, Blackout e Improved Psychic Scream."
+    ],
+    [
+     "Salvarte o rematar",
+     "Penance."
+    ],
+    [
+     "Dejarles secos",
+     "Improved Mana Burn."
+    ]
+   ],
+   "fuera": "Power in Light, y Power Infusion si vas solo.",
+   "apertura": [
+    [
+     "Mundo",
+     "Power Word: Shield → Shadow Word: Pain → Mind Blast → Penance → Mind Flay para que no llegue."
+    ],
+    [
+     "Contra quien cura",
+     "Shadow Word: Pain → espera su cura gorda → Silence → Mind Blast y Penance."
+    ],
+    [
+     "Si te abren",
+     "Escudo en cuanto puedas → Psychic Scream → Renew → Shadow Word: Pain y distancia."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "m",
+     "Escudo, grito cuando gaste Berserker Rage y Mind Flay. No te quedes a curarte pegado."
+    ],
+    "paladin": [
+     "i",
+     "Disipa sus bendiciones y quémale el maná. No intentes matarlo rápido."
+    ],
+    "cazador": [
+     "i",
+     "Métete a menos de 8 m o rompe la visión. Disipa Hunter's Mark."
+    ],
+    "picaro": [
+     "m",
+     "Escudo siempre puesto. Guarda el grito para después de Kidney Shot."
+    ],
+    "sacerdote": [
+     "i",
+     "Quien disipa y quema mejor gana. Silence a su cura."
+    ],
+    "chaman": [
+     "i",
+     "Purge te quita el escudo: no te fíes de él. Mana Burn."
+    ],
+    "mago": [
+     "b",
+     "Disipa Polymorph a los tuyos y sus defensas. Mana Burn detrás de una columna."
+    ],
+    "brujo": [
+     "i",
+     "Disipa sus daños y quémale el maná. Fear Ward puesto."
+    ],
+    "druida": [
+     "i",
+     "Disipa sus curas en el tiempo. Grito cuando venga en gato."
+    ]
+   },
+   "duda": "Con Silence renuncias a curar como un sanador de verdad. En campos de batalla usa la otra.",
+   "url": "https://foreverbattlegrounds.com/classes/priest/discipline/"
+  },
+  "sacerdote/sagrado": {
+   "mata": [
+    "No tienes control más allá de Psychic Scream.",
+    "Un cuerpo a cuerpo encima y cortándote.",
+    "Solo, no matas a nadie."
+   ],
+   "resuelve": [
+    [
+     "Lanzar con golpes encima",
+     "Twilight Focus."
+    ],
+    [
+     "Sobrevivir al crítico",
+     "Blessed Recovery y Martyrdom."
+    ],
+    [
+     "Cura al instante",
+     "Penance, y Holy Nova sin dejar de moverte."
+    ],
+    [
+     "Aguantar más pelea",
+     "Meditation y Mental Agility."
+    ]
+   ],
+   "fuera": "Holy Reach y Searing Light.",
+   "apertura": [
+    [
+     "En pareja",
+     "Escudo y Renew al compañero → Shadow Word: Pain al rival → quédate a máxima distancia."
+    ],
+    [
+     "Si vienen a por ti",
+     "Escudo → Psychic Scream → Flash Heal → busca una columna."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "m",
+     "Grito tras Berserker Rage y a correr hacia los tuyos."
+    ],
+    "paladin": [
+     "i",
+     "Disipa y quema maná."
+    ],
+    "cazador": [
+     "i",
+     "Rompe la línea de visión: no puedes perseguirlo."
+    ],
+    "picaro": [
+     "m",
+     "Escudo y Renew antes de que abra. Sin ayuda, pierdes."
+    ],
+    "sacerdote": [
+     "i",
+     "Pelea de maná: gana quien disipa antes."
+    ],
+    "chaman": [
+     "i",
+     "Purge se come escudo y Renew: cura directa."
+    ],
+    "mago": [
+     "i",
+     "Disipa sus defensas y quema maná."
+    ],
+    "brujo": [
+     "m",
+     "Daño constante y miedo. Fear Ward y columna."
+    ],
+    "druida": [
+     "i",
+     "Disipa sus curas. Grito al gato."
+    ]
+   },
+   "duda": "Es una build para ir acompañado. Solo en el mundo, mejor Disciplina o Sombras."
+  },
+  "sacerdote/sombras": {
+   "mata": [
+    "En Shadowform no puedes curarte.",
+    "Que te quiten los daños: paladines, sacerdotes y chamanes.",
+    "El pícaro y el cazador si usas Shadow Word: Death con poca vida.",
+    "Una sola huida: Psychic Scream."
+   ],
+   "resuelve": [
+    [
+     "Que no lleguen",
+     "Mind Flay, que frena a la mitad, y Blackout."
+    ],
+    [
+     "Que no curen",
+     "Silence."
+    ],
+    [
+     "Salir del cuerpo a cuerpo",
+     "Improved Psychic Scream y Martyrdom."
+    ],
+    [
+     "Aguantar",
+     "Vampiric Embrace y Shadowform, que quita daño físico."
+    ],
+    [
+     "Rematar",
+     "Early Demise y Darkness."
+    ]
+   ],
+   "fuera": "Spirit Tap: en PvP casi no salta.",
+   "apertura": [
+    [
+     "Estándar",
+     "Escudo → Vampiric Embrace → Shadow Word: Pain → Mind Blast → Mind Flay → Mind Blast."
+    ],
+    [
+     "Contra quien cura",
+     "Shadow Word: Pain y Devouring Plague → baja al 50 % → Silence → Mind Blast → Shadow Word: Death."
+    ],
+    [
+     "Si te alcanzan",
+     "Psychic Scream → sal de Shadowform solo si necesitas curarte → vuelve a entrar."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Mind Flay y Blackout. El grito, después de Berserker Rage."
+    ],
+    "paladin": [
+     "m",
+     "Se limpia todo y tiene burbuja. Silence para la ráfaga o déjalo."
+    ],
+    "cazador": [
+     "i",
+     "Silence no le para los disparos. Acércate por una columna y pelea en corto."
+    ],
+    "picaro": [
+     "m",
+     "Escudo siempre. Shadow Word: Pain para que no vuelva al sigilo."
+    ],
+    "sacerdote": [
+     "i",
+     "Disipa tus daños. Silence cuando vaya a hacerlo."
+    ],
+    "chaman": [
+     "i",
+     "Purge y Grounding Totem. Gasta el tótem con Shadow Word: Pain."
+    ],
+    "mago": [
+     "b",
+     "Silence en su Frostbolt. Disipa Ice Barrier."
+    ],
+    "brujo": [
+     "i",
+     "Ganas si abres tú: Silence y ráfaga. No entres en pelea larga."
+    ],
+    "druida": [
+     "b",
+     "No puede disiparte. Mind Flay al gato y Silence a la cura."
+    ]
+   },
+   "duda": "Shadow Word: Death te cuesta vida si no mata: úsala solo para rematar.",
+   "url": "https://foreverbattlegrounds.com/classes/priest/shadow/"
+  },
+  "cazador/bestias": {
+   "mata": [
+    "Que te maten la mascota: tu control muere con ella.",
+    "El cuerpo a cuerpo pegado: a menos de 8 m no disparas.",
+    "No puedes cortar hechizos."
+   ],
+   "resuelve": [
+    [
+     "Mascota que llega y no muere",
+     "Bestial Swiftness, Endurance Training e Improved Mend Pet."
+    ],
+    [
+     "Parar al que viene",
+     "Intimidation y Entrapment."
+    ],
+    [
+     "Aguantar pegado",
+     "Deterrence, Improved Aspect of the Monkey y Survivalist."
+    ],
+    [
+     "Que no te frenen",
+     "Surefooted."
+    ],
+    [
+     "Matar",
+     "Bestial Wrath y Summon Hawk, que pega aunque no haya mascota."
+    ]
+   ],
+   "fuera": "Mortal Shots y Careful Aim: dan daño, pero te dejan sin trampas ni defensa.",
+   "apertura": [
+    [
+     "De lejos",
+     "Hunter's Mark → mascota → Concussive Shot → Serpent Sting → Summon Hawk → Intimidation cuando la mascota llegue."
+    ],
+    [
+     "Ráfaga",
+     "Intimidation → Bestial Wrath → Multi-Shot y todo lo demás en esos 3 s."
+    ],
+    [
+     "Si te alcanzan",
+     "Wing Clip → trampa a tus pies → aléjate → Concussive Shot."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Concussive Shot y trampa. Guarda Intimidation para después de Intercept."
+    ],
+    "paladin": [
+     "i",
+     "Viper Sting y distancia. No gastes Bestial Wrath en la burbuja."
+    ],
+    "cazador": [
+     "i",
+     "Mascota encima y Summon Hawk. Gana quien abre."
+    ],
+    "picaro": [
+     "i",
+     "Trampa puesta y Flare. Deterrence en su ráfaga."
+    ],
+    "sacerdote": [
+     "b",
+     "La mascota le retrasa los hechizos. Viper Sting."
+    ],
+    "chaman": [
+     "b",
+     "Distancia y mascota. Destruye Earthbind Totem."
+    ],
+    "mago": [
+     "i",
+     "Mascota pegada para retrasar hechizos. Bestial Wrath la libra de controles."
+    ],
+    "brujo": [
+     "i",
+     "Mascota y Viper Sting desde lejos. Con Bestial Wrath, la mascota no siente miedo."
+    ],
+    "druida": [
+     "i",
+     "Flare y Hunter's Mark: marcado no se esconde."
+    ]
+   },
+   "duda": "El ajuste del 4 de diciembre bajó el daño de Summon Hawk y de los disparos. Sigue siendo el cazador más seguro en solitario.",
+   "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/"
+  },
+  "cazador/punteria": {
+   "mata": [
+    "Que lleguen: cuerpo a cuerpo te queda muy poco.",
+    "Sin mascota nadie frena al rival.",
+    "Un pícaro que abre."
+   ],
+   "resuelve": [
+    [
+     "Que no lleguen",
+     "Hawk Eye, Scatter Shot y Entrapment."
+    ],
+    [
+     "Segunda oportunidad",
+     "Deterrence, con Survivalist's Discipline para tenerla antes."
+    ],
+    [
+     "No quedarte clavado",
+     "Surefooted."
+    ],
+    [
+     "Matar",
+     "Mortal Shots, Lethal Attacks y Barrage."
+    ]
+   ],
+   "fuera": "Sniper Shot si vas solo: son 4 s quieto.",
+   "apertura": [
+    [
+     "De lejos",
+     "Hunter's Mark → Aimed Shot → Arcane Shot → Serpent Sting → Concussive Shot cuando arranque."
+    ],
+    [
+     "Con trampa",
+     "Scatter Shot → trampa a sus pies → aléjate al máximo → Aimed Shot."
+    ],
+    [
+     "Si te alcanzan",
+     "Deterrence → Wing Clip → trampa → distancia. Feign Death para poner otra."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Concussive Shot y distancia. Scatter Shot después de Intercept."
+    ],
+    "paladin": [
+     "i",
+     "Viper Sting y paciencia. Freedom le quita tus frenos."
+    ],
+    "cazador": [
+     "i",
+     "Gana quien abre y quien usa las columnas."
+    ],
+    "picaro": [
+     "m",
+     "Trampa y Flare siempre. Si abre, Deterrence y Scatter Shot."
+    ],
+    "sacerdote": [
+     "b",
+     "Viper Sting y disparos desde más lejos que él."
+    ],
+    "chaman": [
+     "b",
+     "Más alcance que sus choques. Dispara a los tótems."
+    ],
+    "mago": [
+     "i",
+     "Viper Sting y máxima distancia. No dejes que te congele."
+    ],
+    "brujo": [
+     "i",
+     "Desde fuera de su alcance ganas; a distancia de miedo, no."
+    ],
+    "druida": [
+     "i",
+     "Hunter's Mark y Flare para que no se esconda. Distancia."
+    ]
+   },
+   "duda": "«Puntería pura» pega más en grupo, pero muere a lo primero que llega.",
+   "url": "https://foreverbattlegrounds.com/classes/hunter/marksmanship/"
+  },
+  "cazador/supervivencia": {
+   "mata": [
+    "Los lanzadores y otros cazadores: Deterrence y Counterattack no les hacen nada.",
+    "No tienes ráfaga ni cura: un grupo con sanador te aguanta.",
+    "El maná en peleas largas."
+   ],
+   "resuelve": [
+    [
+     "Controlar con trampas",
+     "Entrapment, Clever Traps y Survivalist's Discipline."
+    ],
+    [
+     "Ganar al cuerpo a cuerpo",
+     "Deterrence, Counterattack y Predator's Edge."
+    ],
+    [
+     "Moverte",
+     "Strider Kick y Surefooted."
+    ],
+    [
+     "Parar a lanzadores",
+     "Scatter Shot en campos de batalla, Intimidation en el mundo."
+    ],
+    [
+     "Maná",
+     "Resourcefulness."
+    ]
+   ],
+   "fuera": "Ranged Weapon Specialization y Efficiency: son de disparar desde atrás.",
+   "apertura": [
+    [
+     "Con trampa puesta",
+     "Hunter's Mark → Serpent Sting → deja que pise la trampa → Strider Kick → Raptor Strike y Mongoose Bite."
+    ],
+    [
+     "Contra lanzadores",
+     "Acércate por una columna → Intimidation o Scatter Shot → Wing Clip y no lo sueltes."
+    ],
+    [
+     "Si te abren",
+     "Deterrence → Counterattack → trampa → distancia."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Tu mejor rival: trampas, Deterrence y Counterattack."
+    ],
+    "paladin": [
+     "b",
+     "Aguanta su aturdimiento y castígalo. Viper Sting."
+    ],
+    "cazador": [
+     "m",
+     "Rompe la visión y acércate; de lejos pierdes."
+    ],
+    "picaro": [
+     "b",
+     "Trampa y Flare. Deterrence lo deja sin ráfaga."
+    ],
+    "sacerdote": [
+     "i",
+     "Pégate y Wing Clip. Viper Sting."
+    ],
+    "chaman": [
+     "b",
+     "Trampas y Wing Clip. Dispara a los tótems."
+    ],
+    "mago": [
+     "m",
+     "Solo si lo pillas cerca. Aguanta Frost Nova y vuelve."
+    ],
+    "brujo": [
+     "m",
+     "Pégate tras el primer miedo. Mascota encima."
+    ],
+    "druida": [
+     "i",
+     "Flare y trampa. Counterattack no le dura si cambia de forma."
+    ]
+   },
+   "duda": "Forever Battlegrounds va aún más a cuerpo a cuerpo (0/5/46). Contra muchos guerreros y pícaros es mejor.",
+   "url": "https://foreverbattlegrounds.com/classes/hunter/survival/"
+  },
+  "guerrero/armas": {
+   "mata": [
+    "Que te alejen: magos y cazadores te dejan sin ira.",
+    "Sin escudo no tienes defensa de emergencia.",
+    "Los controles largos: raíces, miedo y Polymorph."
+   ],
+   "resuelve": [
+    [
+     "No soltarlo",
+     "Improved Hamstring y Piercing Howl."
+    ],
+    [
+     "Que no lo curen",
+     "Mortal Strike: mitad de curación."
+    ],
+    [
+     "Llegar con ira",
+     "Improved Charge, Anger Management e Improved Tactical Mastery."
+    ],
+    [
+     "Castigar a pícaros",
+     "Improved Overpower."
+    ],
+    [
+     "Bajar a los montados",
+     "Spearing Strike."
+    ]
+   ],
+   "fuera": "Improved Heroic Strike: la ira hace falta para Mortal Strike y Hamstring.",
+   "apertura": [
+    [
+     "Estándar",
+     "Charge → Hamstring → Rend → Mortal Strike → Overpower cuando esquive."
+    ],
+    [
+     "Contra lanzadores",
+     "Charge → Hamstring → Mortal Strike → Pummel a la cura → Intercept cuando se aleje."
+    ],
+    [
+     "Si te abren",
+     "Berserker Rage si hay miedo → Intimidating Shout → Hamstring y a pegar."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Gana quien guarda la ira. Cambia de actitud para Overpower."
+    ],
+    "paladin": [
+     "i",
+     "Hamstring y paciencia. Aléjate en la burbuja y vuelve."
+    ],
+    "cazador": [
+     "m",
+     "Guarda Intercept para después de Concussive Shot. Usa columnas."
+    ],
+    "picaro": [
+     "b",
+     "Rend para que no desaparezca y Overpower cada vez que esquive."
+    ],
+    "sacerdote": [
+     "b",
+     "Berserker Rage contra el grito. Mortal Strike y Pummel."
+    ],
+    "chaman": [
+     "b",
+     "Rompe Earthbind Totem y pégate. Pummel a la cura."
+    ],
+    "mago": [
+     "m",
+     "Espera a que gaste Blink antes de usar Intercept. Nunca los dos a la vez."
+    ],
+    "brujo": [
+     "i",
+     "Berserker Rage contra el miedo. A él, no a la mascota."
+    ],
+    "druida": [
+     "i",
+     "Hamstring cada vez que cambie de forma. Rend contra el sigilo."
+    ]
+   },
+   "duda": "Sin sanador, el guerrero depende de que le aguanten la pelea. Con uno es de lo mejor.",
+   "url": "https://foreverbattlegrounds.com/classes/warrior/arms/"
+  },
+  "guerrero/furia": {
+   "mata": [
+    "Recibes más daño: 10 % en actitud rabiosa y 5 % con Death Wish.",
+    "Que te enfoquen sin sanador.",
+    "Los frenos de mago y cazador."
+   ],
+   "resuelve": [
+    [
+     "Quitarte frenos",
+     "Improved Berserker Rage."
+    ],
+    [
+     "Que no te asusten",
+     "Death Wish y Iron Will."
+    ],
+    [
+     "Llegar",
+     "Improved Intercept, Piercing Howl y Bloodthirst, que da velocidad."
+    ],
+    [
+     "Aguantar solo",
+     "Blood Craze, Gore Drinker y Last Stand."
+    ]
+   ],
+   "fuera": "Improved Execute y Improved Heroic Strike: antes hay que seguir vivo y pegado.",
+   "apertura": [
+    [
+     "Estándar",
+     "Charge → actitud rabiosa → Piercing Howl → Bloodthirst → Whirlwind."
+    ],
+    [
+     "Contra miedo",
+     "Death Wish antes de llegar → Charge → Bloodthirst → Pummel."
+    ],
+    [
+     "Si te frenan",
+     "Berserker Rage → Intercept → Hamstring."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Sale a golpes: Death Wish cuando él no tenga escudo."
+    ],
+    "paladin": [
+     "m",
+     "Aguanta y se cura. Solo con ayuda."
+    ],
+    "cazador": [
+     "i",
+     "Berserker Rage quita el freno. Intercept después."
+    ],
+    "picaro": [
+     "i",
+     "Piercing Howl para que no se vaya. Death Wish solo si ya gastó Evasion."
+    ],
+    "sacerdote": [
+     "b",
+     "Death Wish contra el grito y Pummel a la cura."
+    ],
+    "chaman": [
+     "b",
+     "Quítate Frost Shock y pégate."
+    ],
+    "mago": [
+     "i",
+     "Berserker Rage para Frost Nova e Intercept tras Blink."
+    ],
+    "brujo": [
+     "b",
+     "Death Wish te hace inmune al miedo: ahí lo matas."
+    ],
+    "druida": [
+     "i",
+     "Piercing Howl y Hamstring tras cada cambio de forma."
+    ]
+   },
+   "duda": "En el mundo, la versión con escudo aguanta más, pero mata menos.",
+   "url": "https://foreverbattlegrounds.com/classes/warrior/fury/"
+  },
+  "guerrero/proteccion": {
+   "mata": [
+    "Los lanzadores: ni la armadura ni el bloqueo paran hechizos.",
+    "Que te alejen: eres lento.",
+    "Matas despacio: sin ayuda la pelea no acaba."
+   ],
+   "resuelve": [
+    [
+     "Parar a lanzadores",
+     "Improved Shield Bash, con 3 s de silencio, y Concussion Blow."
+    ],
+    [
+     "Desarmar al cuerpo a cuerpo",
+     "Improved Disarm."
+    ],
+    [
+     "Acortar aturdimientos y miedos",
+     "Iron Will."
+    ],
+    [
+     "Aguantar",
+     "Last Stand, Improved Shield Wall y Shield Specialization."
+    ],
+    [
+     "Quitar magia",
+     "Shield Slam puede disipar."
+    ]
+   ],
+   "fuera": "Defiance: sube amenaza, y los jugadores no tienen.",
+   "apertura": [
+    [
+     "Contra cuerpo a cuerpo",
+     "Charge → Disarm → Revenge y Shield Slam → Concussion Blow para rematar."
+    ],
+    [
+     "Contra lanzadores",
+     "Charge → Shield Slam → Shield Bash al primer hechizo → Concussion Blow al segundo."
+    ],
+    [
+     "Defendiendo bandera",
+     "Espera a que capture → Concussion Blow o Intimidating Shout → pide ayuda."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Disarm y Shield Block: no te puede matar."
+    ],
+    "paladin": [
+     "i",
+     "Nadie muere. Disarm en su ráfaga."
+    ],
+    "cazador": [
+     "m",
+     "Escudo en alto y columna. No lo persigas."
+    ],
+    "picaro": [
+     "b",
+     "Bloqueas y cobras ira. Disarm en su ráfaga."
+    ],
+    "sacerdote": [
+     "i",
+     "Shield Bash a la cura y Concussion Blow."
+    ],
+    "chaman": [
+     "i",
+     "Shield Bash contra Lightning Bolt; a Mejora, Disarm."
+    ],
+    "mago": [
+     "m",
+     "Shield Slam puede quitar Ice Barrier. Si se aleja, vete."
+    ],
+    "brujo": [
+     "m",
+     "Berserker Rage contra el miedo. Muy larga."
+    ],
+    "druida": [
+     "i",
+     "Aguantas, pero se va cuando quiere."
+    ]
+   },
+   "duda": "Es para defender bandera o ir en pareja. Solo en el mundo, Armas mata mucho antes.",
+   "url": "https://foreverbattlegrounds.com/classes/warrior/protection/"
+  },
+  "mago/arcano": {
+   "mata": [
+    "Si la ráfaga no mata, no tienes nada más: ni Ice Block ni Ice Barrier.",
+    "El pícaro que abre.",
+    "Los cortes en Arcano.",
+    "El maná."
+   ],
+   "resuelve": [
+    [
+     "Matar antes de que reaccione",
+     "Presence of Mind, Arcane Power y Pyroblast."
+    ],
+    [
+     "Que no curen",
+     "Improved Counterspell: 4 s de silencio."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Improved Channeling."
+    ],
+    [
+     "Maná",
+     "Arcane Concentration."
+    ]
+   ],
+   "fuera": "Arcane Meditation: cuando haga falta, la pelea ya ha terminado.",
+   "apertura": [
+    [
+     "Ráfaga",
+     "Polymorph → aléjate → Pyroblast lanzado → Arcane Power y Presence of Mind → segundo Pyroblast → Fire Blast."
+    ],
+    [
+     "Contra quien cura",
+     "Bájalo al 60 % → Counterspell → Presence of Mind y Pyroblast."
+    ],
+    [
+     "Si te alcanzan",
+     "Frost Nova → Blink → Cone of Cold. Si la ráfaga no está lista, vete."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Frost Nova y Blink. Guarda uno para después de Intercept."
+    ],
+    "paladin": [
+     "m",
+     "Burbuja justo en tu ráfaga. Hazle gastarla antes."
+    ],
+    "cazador": [
+     "i",
+     "Columna y ráfaga cuando asome. Counterspell no le afecta."
+    ],
+    "picaro": [
+     "m",
+     "Frost Nova si sale del sigilo. Sin defensas, casi siempre pierdes si abre."
+    ],
+    "sacerdote": [
+     "b",
+     "Counterspell y ráfaga. Tela contra tela."
+    ],
+    "chaman": [
+     "i",
+     "Grounding Totem se come Pyroblast: gástalo antes con Fire Blast."
+    ],
+    "mago": [
+     "b",
+     "Gana quien corta primero."
+    ],
+    "brujo": [
+     "b",
+     "Counterspell al primer miedo y ráfaga."
+    ],
+    "druida": [
+     "i",
+     "Se quita Polymorph cambiando de forma. Ráfaga en corto."
+    ]
+   },
+   "duda": "El 69 % del top 100 lleva Arcane Meditation en vez del silencio. Por eso la suya sigue siendo la recomendada y el silencio queda como opción."
+  },
+  "mago/fuego": {
+   "mata": [
+    "Tus daños en el tiempo rompen tu propio Polymorph.",
+    "Poco control fuera de Frost Nova.",
+    "Lanzas hechizos largos: te cortan."
+   ],
+   "resuelve": [
+    [
+     "Botón de vida",
+     "Ice Block."
+    ],
+    [
+     "Despegarte",
+     "Blast Wave, Frostbite e Improved Frost Nova."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Burning Soul."
+    ],
+    [
+     "Daño sin pararte",
+     "Improved Fire Blast y Heating Up."
+    ],
+    [
+     "Aturdir",
+     "Impact."
+    ]
+   ],
+   "fuera": "Improved Scorch y Fire Power: rinden en combates largos contra un jefe.",
+   "apertura": [
+    [
+     "Estándar",
+     "Polymorph → distancia → Pyroblast → Fireball → Fire Blast → Pyroblast acelerado con Heating Up."
+    ],
+    [
+     "Ráfaga",
+     "Combustion → Scorch y Fire Blast hasta Heating Up → Pyroblast."
+    ],
+    [
+     "Si te alcanzan",
+     "Frost Nova → Blink → Blast Wave si vuelve → Ice Block como último recurso."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Frost Nova, Blink y Blast Wave. No gastes dos a la vez."
+    ],
+    "paladin": [
+     "i",
+     "Counterspell a su cura. Ráfaga después de la burbuja."
+    ],
+    "cazador": [
+     "i",
+     "Columna y Fire Blast al asomar."
+    ],
+    "picaro": [
+     "i",
+     "Blast Wave lo saca del sigilo. Ice Block en Kidney Shot si puedes."
+    ],
+    "sacerdote": [
+     "b",
+     "Counterspell y ráfaga."
+    ],
+    "chaman": [
+     "i",
+     "Gasta Grounding Totem con Fire Blast antes de Pyroblast."
+    ],
+    "mago": [
+     "i",
+     "Contra Escarcha, Fire Blast y moverte. Fire Ward si es Fuego."
+    ],
+    "brujo": [
+     "i",
+     "Counterspell al miedo. Remove Curse."
+    ],
+    "druida": [
+     "i",
+     "No se queda en Polymorph. Fire Blast y Blast Wave."
+    ]
+   },
+   "duda": "Escarcha es más segura. Fuego mata antes si vas con alguien.",
+   "url": "https://foreverbattlegrounds.com/classes/mage/fire/"
+  },
+  "mago/escarcha": {
+   "mata": [
+    "Poca ráfaga: un sanador deshace tu trabajo.",
+    "Druidas y paladines, que se quitan los frenos.",
+    "El pícaro que abre con tus defensas gastadas."
+   ],
+   "resuelve": [
+    [
+     "Defensas en cadena",
+     "Ice Barrier, Ice Block y Cold Snap para repetirlas."
+    ],
+    [
+     "Congelar",
+     "Frostbite, Improved Frost Nova y Permafrost."
+    ],
+    [
+     "Matar congelados",
+     "Shatter, Ice Lance y Fingers of Frost."
+    ],
+    [
+     "Que no curen",
+     "Improved Counterspell."
+    ]
+   ],
+   "fuera": "Improved Blizzard si vas solo, y Frost Channeling.",
+   "apertura": [
+    [
+     "Estándar",
+     "Frostbolt al máximo alcance → Frostbolt → Frost Nova cuando llegue → paso atrás → Frostbolt e Ice Lance con Shatter."
+    ],
+    [
+     "Contra quien cura",
+     "Polymorph → Frostbolt → Counterspell a la cura → Frost Nova e Ice Lance."
+    ],
+    [
+     "Si te abren",
+     "Blink si es aturdimiento → Frost Nova → Ice Barrier → Ice Block y Cold Snap si hace falta."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "El rival que mejor se te da: Nova, Blink y frenos."
+    ],
+    "paladin": [
+     "m",
+     "Freedom le quita todo. Roba tiempo, cúrate y ráfaga tras la burbuja."
+    ],
+    "cazador": [
+     "i",
+     "Columna. Ice Barrier siempre y Frostbolt al asomar."
+    ],
+    "picaro": [
+     "i",
+     "Ice Barrier puesta. Nova tras su apertura e Ice Block en el aturdimiento largo."
+    ],
+    "sacerdote": [
+     "b",
+     "Counterspell y Shatter. Te disipa la barrera: ponla otra vez."
+    ],
+    "chaman": [
+     "i",
+     "Gasta Grounding Totem con Ice Lance."
+    ],
+    "mago": [
+     "i",
+     "Gana quien corta la primera Frostbolt."
+    ],
+    "brujo": [
+     "i",
+     "Counterspell al miedo y mátalo con Shatter. Remove Curse."
+    ],
+    "druida": [
+     "m",
+     "Cambia de forma y se quita todo. Ice Lance en movimiento."
+    ]
+   },
+   "duda": "Es la build de mago más segura para ir solo.",
+   "url": "https://foreverbattlegrounds.com/classes/mage/frost/"
+  },
+  "picaro/asesinato": {
+   "mata": [
+    "Que falle la cadena de aturdimientos: cuero y sin cura.",
+    "Los que se quitan venenos.",
+    "Que te saquen del sigilo antes de abrir.",
+    "Varios rivales a la vez."
+   ],
+   "resuelve": [
+    [
+     "Que no respondan",
+     "Improved Kidney Shot e Improved Gouge."
+    ],
+    [
+     "Matar en una cadena",
+     "Mutilate, Seal Fate, Cold Blood y Relentless Strikes."
+    ],
+    [
+     "Escapar o llegar",
+     "Improved Sprint, que quita frenos, y Endurance."
+    ],
+    [
+     "Aguantar si sale mal",
+     "Riposte, Deflection y Lightning Reflexes."
+    ]
+   ],
+   "fuera": "Improved Slice and Dice y Aggression: son de pegar mucho rato al mismo jefe.",
+   "apertura": [
+    [
+     "Estándar",
+     "Cheap Shot → Mutilate → Kidney Shot con 4-5 puntos → Mutilate → Cold Blood y Eviscerate."
+    ],
+    [
+     "Contra lanzadores",
+     "Garrote o Cheap Shot → Mutilate → Kick a la cura → Kidney Shot → remate."
+    ],
+    [
+     "Si sale mal",
+     "Gouge → aléjate → Vanish → vuelve a abrir."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "m",
+     "Solo con Evasion lista. Riposte lo desarma. Si no muere, vete."
+    ],
+    "paladin": [
+     "m",
+     "Burbuja y se limpia el veneno. Gasta Vanish en ella y vuelve."
+    ],
+    "cazador": [
+     "b",
+     "Espera fuera de la trampa. Pegado no puede hacerte nada."
+    ],
+    "picaro": [
+     "i",
+     "Gana quien abre. Vanish si es él."
+    ],
+    "sacerdote": [
+     "b",
+     "Kick a la cura y guarda el abalorio para el grito."
+    ],
+    "chaman": [
+     "i",
+     "Se quita venenos. Kick a la cura y Kidney Shot."
+    ],
+    "mago": [
+     "b",
+     "Espera a que gaste Blink antes de Kidney Shot. Sprint contra Frost Nova."
+    ],
+    "brujo": [
+     "i",
+     "Todo en la apertura: no le dejes lanzar el miedo."
+    ],
+    "druida": [
+     "i",
+     "Si pasa a oso, espera; no gastes la ráfaga en él."
+    ]
+   },
+   "duda": "Pide dos dagas buenas. Con armas flojas, Sutileza rinde más.",
+   "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/"
+  },
+  "picaro/combate": {
+   "mata": [
+    "Abres peor que Sutileza: si te ven, peleas de cara.",
+    "Lanzadores que te alejan.",
+    "Sin los enfriamientos eres normal."
+   ],
+   "resuelve": [
+    [
+     "Pelear de cara",
+     "Adrenaline Rush, Blade Flurry y Evasion antes gracias a Endurance."
+    ],
+    [
+     "Quitarte frenos",
+     "Improved Sprint."
+    ],
+    [
+     "Parar a lanzadores",
+     "Improved Kick: 2 s de silencio."
+    ],
+    [
+     "Pegar",
+     "Aggression, Hack and Slash y Precision."
+    ]
+   ],
+   "fuera": "Weapon Expertise: un 2 % menos de esquivas vale menos que un silencio.",
+   "apertura": [
+    [
+     "Estándar",
+     "Cheap Shot → Sinister Strike → Kidney Shot → Sinister Strike → Eviscerate."
+    ],
+    [
+     "Con todo",
+     "Slice and Dice → Adrenaline Rush → Sinister Strike sin parar → Kidney Shot → Cold Blood y Eviscerate."
+    ],
+    [
+     "Contra dos",
+     "Blade Flurry → al que tenga menos vida → Evasion si te enfocan."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Evasion y Adrenaline Rush a la vez. Ojo a Overpower cuando esquives."
+    ],
+    "paladin": [
+     "m",
+     "Larga. Solo con todo listo y después de su burbuja."
+    ],
+    "cazador": [
+     "b",
+     "Pégate: a menos de 8 m no dispara."
+    ],
+    "picaro": [
+     "i",
+     "De cara ganas tú. Que no te abra él."
+    ],
+    "sacerdote": [
+     "b",
+     "Kick con silencio y abalorio para el grito."
+    ],
+    "chaman": [
+     "i",
+     "Kick a la cura. Sprint contra Frost Shock y Earthbind Totem."
+    ],
+    "mago": [
+     "i",
+     "Sprint contra Frost Nova y Kick a la primera Frostbolt."
+    ],
+    "brujo": [
+     "i",
+     "Entra cuando haya gastado el miedo y guarda Kick para el segundo."
+    ],
+    "druida": [
+     "i",
+     "No persigas al oso. Sprint si se va en forma de viaje."
+    ]
+   },
+   "duda": "El silencio de Kick es ajuste de la IA: la fuente lleva Weapon Expertise."
+  },
+  "picaro/sutileza": {
+   "mata": [
+    "Si falla la apertura, eres frágil.",
+    "Que te saquen del sigilo: Flare, Faerie Fire y daños en el tiempo.",
+    "Contra tanques y paladines no te llega el daño."
+   ],
+   "resuelve": [
+    [
+     "Que no te vean",
+     "Master of Deception y Heightened Senses para verlos tú."
+    ],
+    [
+     "Empezar con ventaja",
+     "Premeditation, Initiative y Dirty Deeds."
+    ],
+    [
+     "Repetir la pelea",
+     "Preparation y Elusiveness."
+    ],
+    [
+     "Dejar fuera a un segundo",
+     "Dirty Tricks, para Sap y Blind."
+    ],
+    [
+     "Aguantar",
+     "Ghostly Strike."
+    ]
+   ],
+   "fuera": "Setup y Boot Knife.",
+   "apertura": [
+    [
+     "Estándar",
+     "Premeditation → Cheap Shot → Hemorrhage → Kidney Shot → Hemorrhage → Eviscerate."
+    ],
+    [
+     "Contra dos",
+     "Sap al segundo → Premeditation → Cheap Shot al primero → Blind si el segundo despierta."
+    ],
+    [
+     "Segunda vuelta",
+     "Vanish → Cheap Shot otra vez → Preparation → Evasion y Vanish de nuevo."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Cheap Shot, Kidney Shot y Vanish antes de que pegue. Evasion para el resto."
+    ],
+    "paladin": [
+     "m",
+     "Hazle gastar la burbuja, Vanish y vuelve."
+    ],
+    "cazador": [
+     "b",
+     "Sal de la zona de Flare y entra por detrás."
+    ],
+    "picaro": [
+     "b",
+     "Lo ves antes: abres tú."
+    ],
+    "sacerdote": [
+     "b",
+     "Garrote o Kick y Blind cuando vaya a gritar."
+    ],
+    "chaman": [
+     "b",
+     "Mátalo en los aturdimientos. Rompe Earthbind Totem."
+    ],
+    "mago": [
+     "b",
+     "Cheap Shot, espera Blink y Kidney Shot."
+    ],
+    "brujo": [
+     "i",
+     "Cadena completa sin dejarle lanzar. Vanish quita sus frenos."
+    ],
+    "druida": [
+     "i",
+     "Lo ves en sigilo. Si pasa a oso, Vanish y espera."
+    ]
+   },
+   "duda": "Es todo o nada: si no tienes los enfriamientos, espera.",
+   "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/"
+  },
+  "brujo/afliccion": {
+   "mata": [
+    "El cuerpo a cuerpo que llega: sin velocidad ni huida.",
+    "Que te disipen o curen: pierdes casi todo el daño.",
+    "Los cortes en tus canalizaciones.",
+    "La ráfaga: tela y poca vida."
+   ],
+   "resuelve": [
+    [
+     "Que no lleguen",
+     "Curse of Exhaustion y Amplify Curse."
+    ],
+    [
+     "Aguantar la ráfaga",
+     "Demonic Embrace y, en el mundo, Soul Link."
+    ],
+    [
+     "Drenar con golpes encima",
+     "Fel Concentration e Improved Drains."
+    ],
+    [
+     "Pegar sin pararte",
+     "Improved Corruption y Siphon Life."
+    ],
+    [
+     "Sacar otro demonio",
+     "Fel Domination y Master Summoner."
+    ]
+   ],
+   "fuera": "Improved Shadow Bolt y Soul Harvest.",
+   "apertura": [
+    [
+     "Estándar",
+     "Corruption → Siphon Life → Bane of Agony → Fear → Drain Life o Wrack mientras vuelve."
+    ],
+    [
+     "Contra cuerpo a cuerpo",
+     "Curse of Exhaustion → Corruption → retrocede → Fear a media distancia → Death Coil si llega."
+    ],
+    [
+     "Si te abren",
+     "Death Coil → Fear → daños instantáneos y distancia."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Fear después de Berserker Rage. Curse of Exhaustion y distancia."
+    ],
+    "paladin": [
+     "m",
+     "Se limpia y tiene burbuja. Daños baratos y Fear; si no, vete."
+    ],
+    "cazador": [
+     "i",
+     "Rompe la visión y acércate. Daños y Fear a la mascota."
+    ],
+    "picaro": [
+     "m",
+     "Corruption al primer aviso para que no vuelva al sigilo. Death Coil tras el aturdimiento."
+    ],
+    "sacerdote": [
+     "i",
+     "Manáfago para cortar y comerse escudos."
+    ],
+    "chaman": [
+     "i",
+     "Tremor Totem quita el miedo: rómpelo antes. Purge no limpia tus daños."
+    ],
+    "mago": [
+     "b",
+     "Manáfago, Curse of Tongues y daños. Se cura poco."
+    ],
+    "brujo": [
+     "i",
+     "Gana quien asusta antes. Manáfago."
+    ],
+    "druida": [
+     "b",
+     "No se quita la magia. Daños y Fear; Curse of Exhaustion no dura si cambia de forma."
+    ]
+   },
+   "duda": "En el mundo, Soul Link aguanta más; en campos de batalla, Wrack hace más daño detrás del grupo.",
+   "url": "https://foreverbattlegrounds.com/classes/warlock/affliction/"
+  },
+  "brujo/demonologia": {
+   "mata": [
+    "Perder al demonio: sin él no hay Soul Link.",
+    "Matas despacio: los que curan te aguantan.",
+    "Que te alejen o te corten."
+   ],
+   "resuelve": [
+    [
+     "Repartir el daño",
+     "Soul Link y Master Demonologist."
+    ],
+    [
+     "Que el demonio no falte",
+     "Fel Domination y Master Summoner."
+    ],
+    [
+     "Parar a lanzadores",
+     "Improved Felhunter: Spell Lock antes."
+    ],
+    [
+     "Más vida",
+     "Demonic Embrace y, en campos de batalla, Molten Skin."
+    ],
+    [
+     "Frenar",
+     "Curse of Exhaustion en el mundo."
+    ]
+   ],
+   "fuera": "Improved Imp e Improved Voidwalker: con Demonic Pact no juegas con ellos.",
+   "apertura": [
+    [
+     "Estándar",
+     "Corruption → Bane of Agony → demonio encima → Fear → Searing Pain y Drain Life."
+    ],
+    [
+     "Contra lanzadores",
+     "Manáfago al rival → Curse of Tongues → Corruption → Spell Lock a la cura o al control."
+    ],
+    [
+     "Si te abren",
+     "Aguanta con Soul Link → Death Coil → Fear. Si muere el demonio, Fel Domination."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Soul Link y Fear. Se queda sin tiempo antes que tú."
+    ],
+    "paladin": [
+     "i",
+     "Nadie muere rápido. Manáfago para quitarle bendiciones."
+    ],
+    "cazador": [
+     "i",
+     "Se centrará en el demonio: Health Funnel. Acércate por una columna."
+    ],
+    "picaro": [
+     "i",
+     "Aguantas la apertura. Death Coil y Fear después."
+    ],
+    "sacerdote": [
+     "b",
+     "Spell Lock a la cura y Devour Magic al escudo."
+    ],
+    "chaman": [
+     "i",
+     "Rompe Tremor Totem. Spell Lock a la cura."
+    ],
+    "mago": [
+     "b",
+     "Manáfago: se come Polymorph e Ice Barrier."
+    ],
+    "brujo": [
+     "b",
+     "Más vida y mejor demonio que él."
+    ],
+    "druida": [
+     "b",
+     "Daños que no puede quitarse. Fear al gato."
+    ]
+   },
+   "duda": "Es el brujo más difícil de matar y el que más tarda en matar."
+  },
+  "brujo/destruccion": {
+   "mata": [
+    "Hechizos largos: te cortan Fuego y Sombra.",
+    "Sin huida si te alcanzan.",
+    "Si la ráfaga no mata, te quedas sin nada."
+   ],
+   "resuelve": [
+    [
+     "Frenar",
+     "Aftermath: Conflagrate frena a la mitad."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Intensity."
+    ],
+    [
+     "Aguantar",
+     "Soul Link y Demonic Embrace."
+    ],
+    [
+     "Rematar al instante",
+     "Shadowburn y Conflagrate."
+    ],
+    [
+     "Distancia",
+     "Destructive Reach."
+    ]
+   ],
+   "fuera": "Cataclysm y Bane of Havoc si vas solo.",
+   "apertura": [
+    [
+     "Estándar",
+     "Immolate al máximo alcance → Shadow Bolt → Conflagrate → Shadowburn."
+    ],
+    [
+     "Con miedo",
+     "Fear → Immolate → Soul Fire o Shadow Bolt cuando vuelva → Conflagrate → Shadowburn."
+    ],
+    [
+     "Si te alcanzan",
+     "Conflagrate para frenar → Death Coil → Fear → distancia."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Conflagrate lo frena. Fear tras Berserker Rage."
+    ],
+    "paladin": [
+     "m",
+     "Guarda la ráfaga para después de la burbuja."
+    ],
+    "cazador": [
+     "i",
+     "Columna e instantáneos al asomar."
+    ],
+    "picaro": [
+     "m",
+     "Immolate para que no se esconda. Soul Link en la apertura."
+    ],
+    "sacerdote": [
+     "b",
+     "Ráfaga tras Spell Lock: no le da tiempo a curarse."
+    ],
+    "chaman": [
+     "i",
+     "Gasta Grounding Totem con Shadowburn si no puedes romperlo."
+    ],
+    "mago": [
+     "i",
+     "Fear y ráfaga antes de que te congele."
+    ],
+    "brujo": [
+     "i",
+     "Gana quien asusta antes."
+    ],
+    "druida": [
+     "i",
+     "Ráfaga cuando esté fuera de oso."
+    ]
+   },
+   "duda": "Solo en el mundo es más seguro SL/SL de Aflicción."
+  },
+  "paladin/sagrado": {
+   "mata": [
+    "Un pícaro o guerrero que te salta cuando estás solo.",
+    "No puedes cortar ni frenar: solo Hammer of Justice.",
+    "El maná en peleas largas.",
+    "Burbujas que comparten Forbearance."
+   ],
+   "resuelve": [
+    [
+     "Curar con golpes encima",
+     "Spiritual Focus."
+    ],
+    [
+     "Defensas",
+     "Templar's Bulwark y Sacred Duty."
+    ],
+    [
+     "Parar al que pega",
+     "Improved Hammer of Justice."
+    ],
+    [
+     "Cura al instante",
+     "Holy Shock, Divine Favor y Light's Vigil."
+    ],
+    [
+     "Proteger al otro",
+     "Guardian's Favor."
+    ]
+   ],
+   "fuera": "Holy Conduit y Consecrated Ground: son de daño.",
+   "apertura": [
+    [
+     "En pareja",
+     "Bendiciones → Oath of Light al compañero → Hammer of Justice al que le cure o le pegue → Flash of Light."
+    ],
+    [
+     "Si vienen a por ti",
+     "Hammer of Justice → Holy Light → Templar's Bulwark si no basta → Divine Shield al final."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Freedom, Hammer of Justice y cúrate. Corta tus curas largas: usa Holy Shock."
+    ],
+    "paladin": [
+     "i",
+     "Nadie muere."
+    ],
+    "cazador": [
+     "i",
+     "Viper Sting te seca: Cleanse y columna."
+    ],
+    "picaro": [
+     "i",
+     "Aguanta la apertura y Hammer of Justice. Limpia los venenos."
+    ],
+    "sacerdote": [
+     "m",
+     "Te disipa y te quema el maná. Columna."
+    ],
+    "chaman": [
+     "i",
+     "Purge te quita bendiciones. Cura directa."
+    ],
+    "mago": [
+     "i",
+     "Cleanse contra Polymorph y frenos."
+    ],
+    "brujo": [
+     "i",
+     "Cleanse a sus daños y Divine Shield contra el miedo."
+    ],
+    "druida": [
+     "i",
+     "No te mata y no lo matas."
+    ]
+   },
+   "duda": "Solo no mata: es para ir en pareja o en grupo.",
+   "url": "https://foreverbattlegrounds.com/classes/paladin/holy/"
+  },
+  "paladin/proteccion": {
+   "mata": [
+    "Los lanzadores: el bloqueo no para hechizos.",
+    "Que te alejen: no tienes freno ni carga.",
+    "El maná."
+   ],
+   "resuelve": [
+    [
+     "Parar a quien sea",
+     "Improved Hammer of Justice."
+    ],
+    [
+     "Segunda vida",
+     "Templar's Bulwark y Sacred Duty."
+    ],
+    [
+     "Quitarte frenos",
+     "Guardian's Favor: Freedom dura más."
+    ],
+    [
+     "Cansar al cuerpo a cuerpo",
+     "Holy Shield, Reckoning y Redoubt."
+    ],
+    [
+     "Perseguir",
+     "Pursuit of Justice."
+    ]
+   ],
+   "fuera": "Anticipation: la defensa es para que un jefe no te haga críticos.",
+   "apertura": [
+    [
+     "Contra cuerpo a cuerpo",
+     "Seal → Holy Shield → Judgement → Holy Strike → Consecration y deja que te pegue."
+    ],
+    [
+     "Contra lanzadores",
+     "Blessing of Freedom → llega → Hammer of Justice → Judgement, Swift Judgement y Holy Strike."
+    ],
+    [
+     "Defendiendo bandera",
+     "Consecration sobre la bandera → Hammer of Justice al que capture."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "b",
+     "Cada bloqueo le hace daño. Cúrate tras Hammer of Justice."
+    ],
+    "paladin": [
+     "i",
+     "Nadie muere."
+    ],
+    "cazador": [
+     "m",
+     "No lo alcanzas. Usa columnas o vete con Freedom."
+    ],
+    "picaro": [
+     "b",
+     "Bloqueas y Consecration lo saca del sigilo."
+    ],
+    "sacerdote": [
+     "m",
+     "Quema tu maná y te disipa."
+    ],
+    "chaman": [
+     "i",
+     "Freedom y Hammer of Justice a la cura."
+    ],
+    "mago": [
+     "m",
+     "Freedom para llegar; si hace Blink, espera."
+    ],
+    "brujo": [
+     "m",
+     "Divine Shield contra el miedo; pelea muy larga."
+    ],
+    "druida": [
+     "i",
+     "No muere, pero tampoco tú."
+    ]
+   },
+   "duda": "Forever Battlegrounds tiene su propia build de Protección, que aún no hemos contrastado."
+  },
+  "paladin/reprension": {
+   "mata": [
+    "Que te alejen: magos y cazadores.",
+    "No puedes cortar hechizos: solo un aturdimiento.",
+    "El maná: los sellos cuestan."
+   ],
+   "resuelve": [
+    [
+     "Más control",
+     "Improved Hammer of Justice y Repentance."
+    ],
+    [
+     "Quitarte frenos",
+     "Guardian's Favor: Freedom dura más."
+    ],
+    [
+     "Llegar",
+     "Pursuit of Justice."
+    ],
+    [
+     "Segunda vida",
+     "Templar's Bulwark y Sacred Duty."
+    ],
+    [
+     "Ráfaga en el aturdimiento",
+     "Seal of Command, Vengeance y Champion of the Light."
+    ],
+    [
+     "Contra el miedo",
+     "Unyielding Faith."
+    ]
+   ],
+   "fuera": "Holy Conduit y Divine Strength antes que las defensas.",
+   "apertura": [
+    [
+     "Ráfaga",
+     "Seal of Command → llega con Freedom → Hammer of Justice → Judgement → Holy Strike → Hammer of Wrath para rematar."
+    ],
+    [
+     "Contra quien cura",
+     "Hammer of Justice → ráfaga → Repentance cuando se recupere → cúrate tú → otra vez."
+    ],
+    [
+     "Si te abren",
+     "Templar's Bulwark → Hammer of Justice → pega → Divine Shield solo si vas a morir."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Freedom contra Hamstring y ráfaga en el aturdimiento."
+    ],
+    "paladin": [
+     "i",
+     "Gana quien guarda la burbuja para el final."
+    ],
+    "cazador": [
+     "m",
+     "Freedom y columna. Sin ellas, no llegas."
+    ],
+    "picaro": [
+     "i",
+     "Aguanta la apertura, Cleanse y ráfaga. Consecration contra el sigilo."
+    ],
+    "sacerdote": [
+     "i",
+     "Hammer of Justice antes de su cura y Repentance después."
+    ],
+    "chaman": [
+     "b",
+     "Aturdimiento y ráfaga. Purge te quita Freedom."
+    ],
+    "mago": [
+     "m",
+     "Freedom para Frost Nova. Guarda el martillo para después de Blink."
+    ],
+    "brujo": [
+     "i",
+     "Divine Shield contra el miedo y a por él. No con la mascota."
+    ],
+    "druida": [
+     "i",
+     "Raíces no te paran con Freedom. Ráfaga si está fuera de oso."
+    ]
+   },
+   "duda": "Sin Freedom activa no empieces la pelea contra nadie que frene.",
+   "url": "https://foreverbattlegrounds.com/classes/paladin/retribution/"
+  },
+  "chaman/elemental": {
+   "mata": [
+    "El guerrero o pícaro que llega.",
+    "El maná: los choques y Chain Lightning lo vacían.",
+    "Los tótems caen de un golpe."
+   ],
+   "resuelve": [
+    [
+     "Que no lleguen",
+     "Earthbound: Earthbind Totem inmoviliza 5 s."
+    ],
+    [
+     "Lanzar con golpes encima",
+     "Eye of the Storm."
+    ],
+    [
+     "Cortar más a menudo",
+     "Reverberation."
+    ],
+    [
+     "Choques baratos",
+     "Shamanistic Focus."
+    ],
+    [
+     "Distancia y ráfaga",
+     "Elemental Reach, Lightning Mastery y Elemental Fury."
+    ]
+   ],
+   "fuera": "Trial by Fire y Tidal Focus: uno es daño en área y el otro cura.",
+   "apertura": [
+    [
+     "De lejos",
+     "Lightning Bolt al máximo alcance → Flame Shock → Lightning Bolt → Earthbind Totem cuando llegue."
+    ],
+    [
+     "Ráfaga",
+     "Purge → Lightning Mastery → Chain Lightning y Lightning Bolt → Earth Shock para rematar."
+    ],
+    [
+     "Si te alcanzan",
+     "Earthbind Totem → aléjate → Frost Shock → Lightning Bolt."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Earthbind Totem, Frost Shock y distancia. Repite."
+    ],
+    "paladin": [
+     "i",
+     "Purge a las bendiciones y Earth Shock a la cura."
+    ],
+    "cazador": [
+     "i",
+     "Usa columnas: Grounding Totem no para disparos. Acércate."
+    ],
+    "picaro": [
+     "m",
+     "Flame Shock para que no se esconda. Earthbind Totem y escudo."
+    ],
+    "sacerdote": [
+     "b",
+     "Purge, Earth Shock a la cura y Tremor Totem contra el grito."
+    ],
+    "chaman": [
+     "i",
+     "Gana quien guarda Grounding Totem."
+    ],
+    "mago": [
+     "b",
+     "Grounding Totem a Polymorph y Earth Shock a Frostbolt."
+    ],
+    "brujo": [
+     "i",
+     "Tremor Totem antes del miedo. Earth Shock."
+    ],
+    "druida": [
+     "i",
+     "Purge a sus curas. Earthbind Totem no lo retiene si cambia de forma."
+    ]
+   },
+   "duda": "Pierde aguante de maná frente a la build anterior, a cambio de que no te alcancen.",
+   "url": "https://foreverbattlegrounds.com/classes/shaman/elemental/"
+  },
+  "chaman/mejora": {
+   "mata": [
+    "Que te alejen y las raíces.",
+    "El maná.",
+    "Guerreros y pícaros si renuncias a las defensas."
+   ],
+   "resuelve": [
+    [
+     "Llegar",
+     "Improved Ghost Wolf: forma de lobo al instante."
+    ],
+    [
+     "Pegar cuando se alejan",
+     "Maelstrom Weapon: Lightning Bolt instantáneo."
+    ],
+    [
+     "Aguantar",
+     "Toughness, Anticipation y Spirit Weapons."
+    ],
+    [
+     "Ráfaga",
+     "Stormstrike, Flurry y Rage of the Farseer."
+    ],
+    [
+     "Choques baratos",
+     "Shamanistic Focus."
+    ]
+   ],
+   "fuera": "Trial by Fire, Call of Flame y Tidal Focus.",
+   "apertura": [
+    [
+     "Estándar",
+     "Ghost Wolf → Frost Shock → Stormstrike → Earth Shock → sigue pegando."
+    ],
+    [
+     "Ráfaga",
+     "Purge → Rage of the Farseer → Stormstrike → Earth Shock → Lightning Bolt con 5 cargas."
+    ],
+    [
+     "Si te alejan",
+     "Frost Shock → Ghost Wolf → Lightning Bolt instantáneo si tienes cargas."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Frost Shock y golpea entre sus ataques. Cúrate tras Earthbind Totem."
+    ],
+    "paladin": [
+     "i",
+     "Purge a Freedom y Earth Shock a la cura."
+    ],
+    "cazador": [
+     "i",
+     "Ghost Wolf hasta él y no lo sueltes."
+    ],
+    "picaro": [
+     "i",
+     "Flame Shock contra el sigilo. Las esquivas te reinician Stormstrike."
+    ],
+    "sacerdote": [
+     "b",
+     "Earth Shock a la cura y Tremor Totem."
+    ],
+    "chaman": [
+     "i",
+     "Purge, Earth Shock y quien guarda Grounding Totem."
+    ],
+    "mago": [
+     "i",
+     "Guarda Grounding Totem para Polymorph, porque no para Frost Nova. Earth Shock a Frostbolt."
+    ],
+    "brujo": [
+     "i",
+     "Tremor Totem antes de llegar. Earth Shock al miedo."
+    ],
+    "druida": [
+     "i",
+     "Purge a sus curas. Frost Shock tras cada cambio de forma."
+    ]
+   },
+   "duda": "En campos de batalla, la de Skill Capped pega más; en el mundo gana aguantar.",
+   "url": "https://foreverbattlegrounds.com/classes/shaman/enhancement/"
+  },
+  "chaman/restauracion": {
+   "mata": [
+    "Solo no matas.",
+    "Que te corten Naturaleza: se van curas y choques.",
+    "La ráfaga cuerpo a cuerpo."
+   ],
+   "resuelve": [
+    [
+     "Curar con golpes encima",
+     "Healing Focus."
+    ],
+    [
+     "Un botón de vida",
+     "Nature's Swiftness."
+    ],
+    [
+     "Moverte",
+     "Improved Ghost Wolf."
+    ],
+    [
+     "Más Grounding Totem",
+     "Guardian Totems."
+    ],
+    [
+     "Maná",
+     "Mindfulness, Water Shield y Mana Tide Totem."
+    ]
+   ],
+   "fuera": "Restorative Totems y Natural Grace.",
+   "apertura": [
+    [
+     "En pareja",
+     "Riptide al compañero → Purge al rival → Frost Shock al que huya → Earth Shock a la cura."
+    ],
+    [
+     "Si vienen a por ti",
+     "Earthbind Totem → Riptide → aléjate → Nature's Swiftness y Healing Wave."
+    ]
+   ],
+   "contra": {
+    "guerrero": [
+     "i",
+     "Earthbind Totem, Frost Shock y columna."
+    ],
+    "paladin": [
+     "i",
+     "Purge a las bendiciones; nadie muere."
+    ],
+    "cazador": [
+     "m",
+     "Te seca el maná. Columna."
+    ],
+    "picaro": [
+     "m",
+     "Riptide antes de que abra y Nature's Swiftness tras el aturdimiento."
+    ],
+    "sacerdote": [
+     "i",
+     "Purge, Tremor Totem y Earth Shock."
+    ],
+    "chaman": [
+     "i",
+     "Quien limpia mejor."
+    ],
+    "mago": [
+     "i",
+     "Grounding Totem a Polymorph y Earth Shock."
+    ],
+    "brujo": [
+     "i",
+     "Tremor Totem y Earth Shock. No la alargues."
+    ],
+    "druida": [
+     "i",
+     "Purge a sus curas."
+    ]
+   },
+   "duda": "Es para ir acompañado. Solo en el mundo, Mejora o Elemental."
+  }
+ }
+}

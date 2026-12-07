@@ -4,11 +4,11 @@
  "nota": "Qué build recomienda Codex en cada especialización y actividad, y los juicios escritos con la rúbrica de data/criterios.json. Las entradas con «auto» las rehace tools/motor/recomendar.py; las demás las escribe la IA de Codex en las revisiones (CURACION.md, «Motor de evidencia»).",
  "recomendaciones": {
   "brujo/afliccion/bg": {
-   "id": "war4",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "aff-fb",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Frena con Curse of Exhaustion y tiene demonio de repuesto. La más usada lleva Improved Shadow Bolt, un talento de banda."
   },
   "brujo/afliccion/leveo": {
    "id": "war1",
@@ -133,11 +133,11 @@
    "fecha": "2026-12-07"
   },
   "cazador/bestias/bg": {
-   "id": "bm-bg",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "bm-fb",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Resuelve lo que mata al cazador: mascota que no muere, trampas que inmovilizan y Deterrence. La otra hace más daño, pero no tiene defensa."
   },
   "cazador/bestias/leveo": {
    "id": "bm-lv",
@@ -259,11 +259,11 @@
    "fecha": "2026-12-07"
   },
   "chaman/elemental/bg": {
-   "id": "sha4",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "ele-fb-bg",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Inmoviliza con Earthbind Totem y corta más a menudo, que es lo que le falta contra guerreros y pícaros. La otra tiene más maná."
   },
   "chaman/elemental/leveo": {
    "id": "sha1-e",
@@ -287,11 +287,11 @@
    "fecha": "2026-12-07"
   },
   "chaman/elemental/mundo": {
-   "id": "sha5",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "ele-fb-mundo",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Inmoviliza con Earthbind Totem y corta más a menudo, que es lo que le falta contra guerreros y pícaros. La otra tiene más maná."
   },
   "chaman/elemental/raid": {
    "id": "sha3",
@@ -329,11 +329,11 @@
    "fecha": "2026-12-07"
   },
   "chaman/mejora/mundo": {
-   "id": "sha10",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "enh-fb",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva aguante, esquiva y Maelstrom Weapon completo contra quien se aleja. La otra mezcla talentos de fuego y cura que aquí aportan poco."
   },
   "chaman/mejora/raid": {
    "id": "mejora-preset",
@@ -413,11 +413,11 @@
    "fecha": "2026-12-07"
   },
   "druida/equilibrio/mundo": {
-   "id": "eq-mundo",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "eq-mundo-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Yendo solo, Dreamstate no hace nada: esos 5 puntos rinden más en Eclipse e Improved Starfire. En pareja, usa la de Skill Capped."
   },
   "druida/equilibrio/raid": {
    "id": "eq-raid",
@@ -427,18 +427,18 @@
    "fecha": "2026-12-07"
   },
   "druida/feral/bg": {
-   "id": "feral-bg",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la build general de esta actividad; las otras son para un papel concreto.",
+   "id": "feral-bg-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Misma idea con más armadura: cambias de forma muchas veces y te curas al instante. La de Skill Capped tiene un 4 % más de golpe y más energía, por si juegas con sanador.",
    "papeles": [
     {
      "si": "Si llevas la bandera",
      "corto": "bandera",
      "id": "feral-fc"
     }
-   ],
-   "fecha": "2026-12-07"
+   ]
   },
   "druida/feral/leveo": {
    "id": "feral-lv",
@@ -448,11 +448,11 @@
    "fecha": "2026-12-07"
   },
   "druida/feral/leveo_pvp": {
-   "id": "feral-lvp",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "feral-lvp-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva el control antes del 20 y acaba en la build de mundo recomendada. La otra es la ruta publicada y mata algo más rápido al final."
   },
   "druida/feral/mazmorras": {
    "id": "feral-hib",
@@ -462,11 +462,11 @@
    "fecha": "2026-12-07"
   },
   "druida/feral/mundo": {
-   "id": "feral-mundo",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "feral-mundo-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Solo en el mundo, lo que decide es poder empezar de nuevo: esta abre, controla y tiene segunda vida. «Cazar en solitario» pega más y es de Skill Capped: elígela si casi siempre abres tú."
   },
   "druida/feral/raid": {
    "id": "feral-cat",
@@ -574,11 +574,11 @@
    "fecha": "2026-12-07"
   },
   "guerrero/furia/bg": {
-   "id": "war9",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "fury-fb",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Se quita frenos, es inmune al miedo con Death Wish y llega antes. La otra es casi la de banda: más daño y ningún freno."
   },
   "guerrero/furia/leveo": {
    "id": "war6",
@@ -616,11 +616,11 @@
    "fecha": "2026-12-07"
   },
   "guerrero/proteccion/bg": {
-   "id": "war14",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "prot-fb-bg",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Cambia amenaza, que no sirve contra jugadores, por silencio, desarme y menos aturdimiento. La otra es la más usada, pero es un reparto de tanquear."
   },
   "guerrero/proteccion/leveo": {
    "id": "war11",
@@ -644,11 +644,11 @@
    "fecha": "2026-12-07"
   },
   "guerrero/proteccion/mundo": {
-   "id": "war15",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "prot-fb-mundo",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Cambia amenaza, que no sirve contra jugadores, por silencio, desarme y menos aturdimiento. La otra es la más usada, pero es un reparto de tanquear."
   },
   "guerrero/proteccion/raid": {
    "id": "war13",
@@ -742,11 +742,11 @@
    "fecha": "2026-12-07"
   },
   "mago/fuego/bg": {
-   "id": "mag9",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "fire-fb-bg",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva Ice Block, Blast Wave y Burning Soul: aguanta que le salten encima. La otra hace más daño en combates largos."
   },
   "mago/fuego/leveo": {
    "id": "mag6",
@@ -770,11 +770,11 @@
    "fecha": "2026-12-07"
   },
   "mago/fuego/mundo": {
-   "id": "mag10",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "fire-fb-mundo",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva Ice Block, Blast Wave y Burning Soul: aguanta que le salten encima. La otra hace más daño en combates largos."
   },
   "mago/fuego/raid": {
    "id": "mag8",
@@ -784,11 +784,11 @@
    "fecha": "2026-12-07"
   },
   "paladin/proteccion/bg": {
-   "id": "pal9",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "pal9-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom. El resto es idéntico a la publicada."
   },
   "paladin/proteccion/leveo": {
    "id": "pal6",
@@ -812,11 +812,11 @@
    "fecha": "2026-12-07"
   },
   "paladin/proteccion/mundo": {
-   "id": "pal10",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "pal10-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom. El resto es idéntico a la publicada."
   },
   "paladin/proteccion/raid": {
    "id": "pal8",
@@ -826,11 +826,11 @@
    "fecha": "2026-12-07"
   },
   "paladin/reprension/bg": {
-   "id": "pal14",
-   "tipo": "consenso",
+   "id": "ret-fb",
+   "tipo": "juicio",
    "criterios": 1,
-   "fecha": "2026-12-07",
-   "motivo": "Es la que lleva más de la mitad de los mejores: 53 % del top 100 de Reprensión en BG según aotc.gg y 57 % según Timesaver. «Shockadin» gana algo más en su muestra (61 % frente a 56 %), pero la llevan unos 10 jugadores y la propia Timesaver avisa de que eso no demuestra que sea más fuerte. Si la diferencia se mantiene con más muestra, esta recomendación cambia."
+   "fecha": "2026-12-08",
+   "motivo": "Más aturdimiento, Freedom más larga y Templar's Bulwark, que es lo que le falta a Reprensión. La más usada hace más daño pero no tiene esas defensas."
   },
   "paladin/reprension/leveo": {
    "id": "pal11",
@@ -868,11 +868,11 @@
    "fecha": "2026-12-07"
   },
   "paladin/sagrado/bg": {
-   "id": "pal4",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "holy-fb",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Te van a saltar encima: lleva Templar's Bulwark, más martillo y más armadura. La otra cura algo más barato y corre más."
   },
   "paladin/sagrado/leveo": {
    "id": "pal1",
@@ -910,11 +910,11 @@
    "fecha": "2026-12-07"
   },
   "picaro/asesinato/bg": {
-   "id": "rog4",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "assa-fb-bg",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva lo que hace falta para matar en una cadena y escapar si falla. La otra gasta puntos en talentos de pegar mucho rato a un jefe."
   },
   "picaro/asesinato/leveo": {
    "id": "rog1",
@@ -938,11 +938,11 @@
    "fecha": "2026-12-07"
   },
   "picaro/asesinato/mundo": {
-   "id": "rog5",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "assa-fb-mundo",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Lleva lo que hace falta para matar en una cadena y escapar si falla. La otra gasta puntos en talentos de pegar mucho rato a un jefe."
   },
   "picaro/asesinato/raid": {
    "id": "rog3",
@@ -952,11 +952,11 @@
    "fecha": "2026-12-07"
   },
   "picaro/combate/bg": {
-   "id": "rog9",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "rog9-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Improved Kick silencia 2 s: contra quien lanza vale más que un 2 % menos de esquivas. El resto es idéntico a la publicada."
   },
   "picaro/combate/leveo": {
    "id": "rog6",
@@ -980,11 +980,11 @@
    "fecha": "2026-12-07"
   },
   "picaro/combate/mundo": {
-   "id": "rog10",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
-   "fecha": "2026-12-07"
+   "id": "rog10-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "motivo": "Improved Kick silencia 2 s: contra quien lanza vale más que un 2 % menos de esquivas. El resto es idéntico a la publicada."
   },
   "picaro/combate/raid": {
    "id": "combate-preset",
@@ -1788,32 +1788,6 @@
     {
      "n": "Savage Fury",
      "por": "más daño de Claw, Rake y Shred: lo que usas contra cada enemigo."
-    }
-   ]
-  },
-  "druida/feral-lvp-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "El mismo árbol con el control y el daño adelantados.",
-   "notas": {
-    "control": [
-     "fuerte",
-     "Feral Charge a 20 y aturdimientos más largos desde el 18."
-    ],
-    "huida": [
-     "fuerte",
-     "Velocidad de felino a 16."
-    ],
-    "ritmo": [
-     "fuerte",
-     "Savage Fury a 21-22."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Brutal Impact",
-     "por": "más duración de Bash y Pounce: gana la pelea que empieza mal."
     }
    ]
   },
@@ -2738,66 +2712,6 @@
     }
    ]
   },
-  "guerrero/war14-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "La de fuente cambiando amenaza por un silencio y un desarme más frecuente.",
-   "notas": {
-    "control": [
-     "fuerte",
-     "Concussion Blow, silencio con Shield Bash y Disarm más a menudo."
-    ],
-    "supervivencia": [
-     "fuerte",
-     "Igual que la de fuente."
-    ],
-    "remate": [
-     "floja",
-     "Sigue siendo Protección."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Improved Shield Bash",
-     "por": "Shield Bash además silencia 3 s: corta al sanador dos veces."
-    },
-    {
-     "n": "Improved Disarm",
-     "por": "Disarm vuelve 20 s antes: contra guerreros, pícaros y paladines."
-    }
-   ]
-  },
-  "guerrero/war15-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "La de fuente cambiando amenaza por un silencio y un desarme más frecuente.",
-   "notas": {
-    "control": [
-     "fuerte",
-     "Concussion Blow, silencio con Shield Bash y Disarm más a menudo."
-    ],
-    "huida": [
-     "correcta",
-     "Last Stand y Shield Wall, igual que la de fuente."
-    ],
-    "remate": [
-     "floja",
-     "Sigue siendo Protección."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Improved Shield Bash",
-     "por": "Shield Bash además silencia 3 s: corta al sanador dos veces."
-    },
-    {
-     "n": "Improved Disarm",
-     "por": "Disarm vuelve 20 s antes: contra guerreros, pícaros y paladines."
-    }
-   ]
-  },
   "guerrero/war1": {
    "criterios": 1,
    "fecha": "2026-12-07",
@@ -3100,38 +3014,11 @@
   },
   "guerrero/war15-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "veredicto": "buena",
-   "resumen": "El orden de la regla fija es razonable: no hay control que se pueda adelantar.",
-   "notas": {
-    "control": [
-     "correcta",
-     "Concussion Blow (aturde 5 s) a nivel 30, lo antes que se puede."
-    ],
-    "huida": [
-     "correcta",
-     "Last Stand a nivel 20."
-    ],
-    "ritmo": [
-     "floja",
-     "Protección mata despacio; Improved Revenge a 21-23 ayuda."
-    ],
-    "pronto": [
-     "correcta",
-     "Last Stand a 20 y Concussion Blow a 30."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Concussion Blow",
-     "por": "5 s de aturdimiento."
-    },
-    {
-     "n": "Defiance",
-     "por": "solo da amenaza: en PvP no hace nada. Está en el reparto de la fuente; mira el juicio de la build de 60."
-    }
-   ],
-   "orden": "A 20: bloqueo, defensa y Last Stand. A 30: Concussion Blow. A 40: Bastion y Shield Slam."
+   "resumen": "Iron Will, Last Stand y el silencio de Shield Bash llegan antes del 30, que es cuando más te cazan.",
+   "notas": {},
+   "talentos": []
   },
   "guerrero/war14": {
    "criterios": 1,
@@ -3252,74 +3139,6 @@
     {
      "n": "Improved Counterspell",
      "por": "cortas la cura y además silencias 4 s: la ventana para la ráfaga."
-    }
-   ]
-  },
-  "mago/mag9-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "Fuego con aturdimiento, freno en área y protección al lanzar.",
-   "notas": {
-    "control": [
-     "correcta",
-     "Impact y Blast Wave."
-    ],
-    "supervivencia": [
-     "correcta",
-     "Burning Soul; sigue sin escudos."
-    ],
-    "remate": [
-     "fuerte",
-     "Combustion, Ignite y Pyroblast, con un punto menos de Fire Power."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Blast Wave",
-     "por": "daño en área y 6 s de freno: te quita de encima a los cuerpo a cuerpo."
-    },
-    {
-     "n": "Burning Soul",
-     "por": "puedes seguir lanzando mientras te pegan."
-    },
-    {
-     "n": "Impact",
-     "por": "aturdimientos de 2 s que salen solos."
-    }
-   ]
-  },
-  "mago/mag10-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "Fuego con aturdimiento, freno en área y protección al lanzar.",
-   "notas": {
-    "control": [
-     "correcta",
-     "Impact y Blast Wave."
-    ],
-    "huida": [
-     "correcta",
-     "Blast Wave para despegarte; sin escudos."
-    ],
-    "remate": [
-     "fuerte",
-     "Combustion, Ignite y Pyroblast."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Blast Wave",
-     "por": "daño en área y 6 s de freno: te quita de encima a los cuerpo a cuerpo."
-    },
-    {
-     "n": "Burning Soul",
-     "por": "puedes seguir lanzando mientras te pegan."
-    },
-    {
-     "n": "Impact",
-     "por": "aturdimientos de 2 s que salen solos."
     }
    ]
   },
@@ -3618,34 +3437,11 @@
   },
   "mago/mag10-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "dudosa",
-   "resumen": "El árbol es el de banda: sin control ni protección. El orden no lo arregla.",
-   "notas": {
-    "huida": [
-     "floja",
-     "Nada defensivo en el árbol."
-    ],
-    "control": [
-     "floja",
-     "No lleva Impact ni Blast Wave."
-    ],
-    "ritmo": [
-     "fuerte",
-     "Como el leveo de Fuego."
-    ],
-    "pronto": [
-     "floja",
-     "No hay herramientas de PvP que adelantar."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Improved Scorch",
-     "por": "hace al objetivo vulnerable al Fuego: pensado para combates largos."
-    }
-   ],
-   "orden": "No cambio el orden. Para subir en un servidor PvP, usa la ruta de Escarcha."
+   "fecha": "2026-12-08",
+   "veredicto": "buena",
+   "resumen": "Impact y Burning Soul pronto para lanzar con alguien encima, Blast Wave a 30 e Ice Block a 56.",
+   "notas": {},
+   "talentos": []
   },
   "mago/mag9": {
    "criterios": 1,
@@ -3930,38 +3726,11 @@
   },
   "picaro/rog5-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "veredicto": "buena",
-   "resumen": "El orden de la regla fija es razonable; el árbol no tiene control ni escapes que adelantar.",
-   "notas": {
-    "huida": [
-     "floja",
-     "Sin Improved Sprint ni Preparation: Endurance llega a 52-53."
-    ],
-    "control": [
-     "correcta",
-     "El de base."
-    ],
-    "ritmo": [
-     "correcta",
-     "Malice y Ruthlessness primero; Mutilate a 40."
-    ],
-    "remate": [
-     "fuerte",
-     "Cold Blood a 25."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Cold Blood",
-     "por": "un crítico seguro a nivel 25: para abrir o para rematar."
-    },
-    {
-     "n": "Seal Fate",
-     "por": "críticos que dan puntos de combo extra."
-    }
-   ],
-   "orden": "A 20: crítico. A 30: Cold Blood y venenos. A 40: Seal Fate y Mutilate. Para subir en un servidor PvP, Sutileza da más control y Combate más escapes."
+   "resumen": "Improved Gouge a 15-17 para escapar o reiniciar, Improved Kidney Shot a 31-32 y Mutilate a 40.",
+   "notas": {},
+   "talentos": []
   },
   "picaro/rog4": {
    "criterios": 1,
@@ -4161,40 +3930,6 @@
     }
    ],
    "orden": "A 20: Corruption y aguante. A 30: Demonic Sacrifice y demonio barato de invocar. A 40: Soul Link y Demonic Knowledge. Del 45 al 60, el resto de Aflicción."
-  },
-  "brujo/war4-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "El mismo daño con un freno, más alcance y menos cortes.",
-   "notas": {
-    "control": [
-     "correcta",
-     "Curse of Exhaustion; sigue sin demonio."
-    ],
-    "supervivencia": [
-     "correcta",
-     "Más alcance y Wrack sin tantos cortes."
-    ],
-    "remate": [
-     "fuerte",
-     "Igual que la de fuente."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Curse of Exhaustion",
-     "por": "30 % de freno: un cuerpo a cuerpo tarda más en llegarte."
-    },
-    {
-     "n": "Grim Reach",
-     "por": "20 % más de alcance en todo lo de Aflicción."
-    },
-    {
-     "n": "Fel Concentration",
-     "por": "Wrack y Drain Life aguantan los golpes."
-    }
-   ]
   },
   "brujo/war1": {
    "criterios": 1,
@@ -5025,66 +4760,6 @@
    ],
    "orden": "A 20: crítico e Intelecto. A 30: lobo rápido y choques baratos; empieza Restauración. A 40: Water Shield y Healing Focus. Nature's Swiftness a 47."
   },
-  "chaman/sha4-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "El mismo daño de rayos, con raíces en área.",
-   "notas": {
-    "control": [
-     "fuerte",
-     "Earthbind Totem inmoviliza 5 s al ponerlo, además de frenar."
-    ],
-    "supervivencia": [
-     "correcta",
-     "Más alcance y un tótem que te quita a los cuerpo a cuerpo de encima."
-    ],
-    "remate": [
-     "fuerte",
-     "Igual que la de fuente."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Earthbound",
-     "por": "raíces de 5 s alrededor del tótem: despegarte o sujetar a quien huye."
-    },
-    {
-     "n": "Elemental Reach",
-     "por": "más alcance para Lightning Bolt y Chain Lightning."
-    }
-   ]
-  },
-  "chaman/sha5-ia": {
-   "criterios": 1,
-   "fecha": "2026-12-07",
-   "veredicto": "buena",
-   "resumen": "El mismo daño de rayos, con raíces en área.",
-   "notas": {
-    "control": [
-     "fuerte",
-     "Earthbind Totem inmoviliza 5 s al ponerlo."
-    ],
-    "huida": [
-     "correcta",
-     "Raíces en área para irte en lobo."
-    ],
-    "remate": [
-     "fuerte",
-     "Igual que la de fuente."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Earthbound",
-     "por": "raíces de 5 s alrededor del tótem: despegarte o sujetar a quien huye."
-    },
-    {
-     "n": "Elemental Reach",
-     "por": "más alcance para Lightning Bolt y Chain Lightning."
-    }
-   ]
-  },
   "chaman/sha6": {
    "criterios": 1,
    "fecha": "2026-12-07",
@@ -5122,38 +4797,11 @@
   },
   "chaman/sha10-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "veredicto": "buena",
-   "resumen": "El orden de la regla fija sigue casi el de la ruta de fuente de PvE: Mejora primero.",
-   "notas": {
-    "huida": [
-     "correcta",
-     "Improved Ghost Wolf a 28-29; lo antes posible sería el 25."
-    ],
-    "control": [
-     "correcta",
-     "Choques más baratos desde el 20: Earth Shock corta y Frost Shock frena."
-    ],
-    "ritmo": [
-     "fuerte",
-     "El mismo núcleo que el leveo de Mejora."
-    ],
-    "pronto": [
-     "correcta",
-     "Nada específico de PvP antes del lobo."
-    ]
-   },
-   "talentos": [
-    {
-     "n": "Shamanistic Focus",
-     "por": "choques un 45 % más baratos: puedes cortar y frenar sin quedarte seco."
-    },
-    {
-     "n": "Improved Ghost Wolf",
-     "por": "tu escape."
-    }
-   ],
-   "orden": "A 20: crítico e Intelecto. A 30: Stormstrike y lobo rápido. A 40: Maelstrom Weapon. No lo cambio."
+   "resumen": "Choques baratos a 20, Stormstrike a 25 y lobo instantáneo a 26-27 para llegar o irte.",
+   "notas": {},
+   "talentos": []
   },
   "chaman/sha9": {
    "criterios": 1,
@@ -5445,6 +5093,56 @@
      "por": "cura instantánea de emergencia."
     }
    ]
+  },
+  "druida/feral-mundo-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "veredicto": "buena",
+   "resumen": "Pega como un gato y tiene una segunda vida.",
+   "notas": {},
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "cura o raíces al instante cuando se tuerce."
+    },
+    {
+     "n": "Natural Shapeshifter",
+     "por": "cada cambio de forma quita raíces y frenos, y así cuestan un 30 % menos."
+    },
+    {
+     "n": "Brutal Impact",
+     "por": "un segundo más de aturdimiento y Bash 30 s antes."
+    }
+   ]
+  },
+  "druida/feral-bg-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "veredicto": "buena",
+   "resumen": "Pega como un gato y tiene una segunda vida.",
+   "notas": {},
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "cura o raíces al instante cuando se tuerce."
+    },
+    {
+     "n": "Natural Shapeshifter",
+     "por": "cada cambio de forma quita raíces y frenos, y así cuestan un 30 % menos."
+    },
+    {
+     "n": "Brutal Impact",
+     "por": "un segundo más de aturdimiento y Bash 30 s antes."
+    }
+   ]
+  },
+  "druida/feral-lvp-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-08",
+   "veredicto": "buena",
+   "resumen": "Control y huida antes del 20 (Brutal Impact y Feral Charge), todo el daño hasta el 39 y la segunda vida del 40 al 60.",
+   "notas": {},
+   "talentos": []
   }
  },
  "historial": [
@@ -5463,6 +5161,14 @@
    "despues": "combate-preset",
    "tipo": "simulacion",
    "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 1031 dps a un objetivo, un 3,0 % más que «Un objetivo» (1000). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse."
+  },
+  {
+   "fecha": "2026-12-08",
+   "donde": "PvP, 27 especializaciones",
+   "antes": "-",
+   "despues": "-",
+   "tipo": "juicio",
+   "motivo": "Fichas PvP (data/pvp.json): recomendaciones rehechas según qué mata a cada especialización."
   }
  ]
 }

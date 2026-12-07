@@ -190,7 +190,7 @@ def motor(cid, arboles, c):
                 if not rec.get("auto") and rec.get("criterios") != K["version"]: err.append(f"el juicio manual es de la rúbrica v{rec.get('criterios')} y la actual es la v{K['version']}: repásalo")
                 x = ids.get(rec["id"], {})
                 if x.get("origen") == "ia-sim" and (r or {}).get("variante", {}).get("estado") != "recomendada": err.append("recomienda una variante de IA que no pasa el umbral para sustituir a la de fuente")
-                if x.get("origen") == "ia-juicio" and any("origen" not in b for b in L): err.append("una propuesta por rúbrica no puede pasar por delante de una build de fuente")
+                if x.get("origen") == "ia-juicio" and any("origen" not in b for b in L) and (m not in ("bg", "mundo", "leveo_pvp") or rec.get("auto")): err.append("una propuesta de la IA solo pasa por delante de una de fuente en PvP y con motivo escrito a mano")
                 err += [f"empate con «{i}»: no está en esta actividad" for i in rec.get("empate", []) if i not in ids]
                 err += [f"papel de «{p['id']}»: no está en esta actividad" for p in rec.get("papeles", []) if p["id"] not in ids]
             for b in L:
@@ -203,6 +203,21 @@ def motor(cid, arboles, c):
                 if j.get("veredicto", "buena") not in ("buena", "mejorable", "dudosa"): err.append(f"juicio de {b['id']}: veredicto «{j.get('veredicto')}» no válido")
                 if j.get("criterios") != K["version"]: err.append(f"juicio de {b['id']}: es de la rúbrica v{j.get('criterios')}, la actual es la v{K['version']}")
             if err: casos.append((f"motor {e['id']}/{m}", err))
+    # fichas PvP
+    P = leer("pvp")["especs"]
+    for e in c["especs"]:
+        f, err = P.get(f"{cid}/{e['id']}"), []
+        if not f: casos.append((f"ficha PvP {e['id']}", ["falta en data/pvp.json"])); continue
+        if not (f["mata"] and f["resuelve"] and f["apertura"]): err.append("falta qué te mata, qué lo resuelve o la apertura")
+        if set(f["contra"]) != set(leer("meta")["clases"]): err.append("tiene que haber un plan contra cada una de las 9 clases")
+        if any(v[0] not in "bim" for v in f["contra"].values()): err.append("las notas son b, i o m")
+        llevan = {norm(t) for m in ("bg", "mundo") for b in e["modos"][m] for t, r in b.get("arbol", {}).items() if r}
+        txt = " ".join(y for x in f["resuelve"] for y in x)
+        for t in sorted((t["n"] for a in arboles for t in a["talentos"]), key=len, reverse=True):
+            if t in txt:
+                txt = txt.replace(t, "")
+                if llevan and norm(t) not in llevan: err.append(f"«{t}» resuelve algo, pero ninguna build de PvP lo lleva")
+        if err: casos.append((f"ficha PvP {e['id']}", err))
     return casos
 
 

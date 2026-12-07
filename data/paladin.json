@@ -1491,6 +1491,40 @@
         ],
         "bg": [
           {
+            "id": "holy-fb",
+            "titulo": "Sanador que no muere",
+            "puntos": "32 / 19 / 0",
+            "arbol": {
+              "Spiritual Focus": 5,
+              "Healing Light": 3,
+              "Reverence": 2,
+              "Purifying Power": 2,
+              "Divine Favor": 1,
+              "Illumination": 5,
+              "Divine Precision": 2,
+              "Infusion of Light": 2,
+              "Oath of Light": 1,
+              "Holy Shock": 1,
+              "Boundless Light": 2,
+              "Holy Power": 5,
+              "Light's Vigil": 1,
+              "Divine Intellect": 5,
+              "Precision": 1,
+              "Guardian's Favor": 2,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Improved Hammer of Justice": 3,
+              "Toughness": 5
+            },
+            "prioridad": [
+              "Cura con Flash of Light y Holy Shock.",
+              "Blessing of Freedom al portador.",
+              "Hammer of Justice al que te corte.",
+              "Blessing of Protection contra cuerpo a cuerpo."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
+          {
             "id": "pal4",
             "titulo": "Campos de batalla",
             "puntos": "31 / 7 / 13",
@@ -2286,6 +2320,39 @@
           }
         ],
         "bg": [
+          {
+            "id": "ret-fb",
+            "titulo": "Doble control y escudo",
+            "puntos": "0 / 18 / 33",
+            "arbol": {
+              "Divine Intellect": 5,
+              "Precision": 3,
+              "Guardian's Favor": 2,
+              "Sacred Duty": 2,
+              "Templar's Bulwark": 1,
+              "Improved Hammer of Justice": 3,
+              "Toughness": 2,
+              "Benediction": 5,
+              "Conviction": 3,
+              "Sanctified Judgement": 3,
+              "Vindication": 3,
+              "Unyielding Faith": 2,
+              "Seal of Command": 1,
+              "Pursuit of Justice": 2,
+              "Sacred Arbiter": 1,
+              "Two-Handed Weapon Specialization": 3,
+              "Repentance": 1,
+              "Vengeance": 3,
+              "Champion of the Light": 5,
+              "Unsealed Wrath": 1
+            },
+            "prioridad": [
+              "Hammer of Justice y descarga.",
+              "Cuida a tu sanador: Freedom, Protection y disipar.",
+              "Repentance para tomar nodos."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
           {
             "id": "pal14",
             "titulo": "Campos de batalla",

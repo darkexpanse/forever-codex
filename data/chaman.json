@@ -871,6 +871,37 @@
         ],
         "bg": [
           {
+            "id": "ele-fb-bg",
+            "titulo": "Elemental con raíces",
+            "puntos": "40 / 11 / 0",
+            "arbol": {
+              "Convection": 4,
+              "Concussion": 5,
+              "Reverberation": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Elemental Warding": 3,
+              "Eye of the Storm": 3,
+              "Earthbound": 1,
+              "Elemental Reach": 2,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1
+            },
+            "prioridad": [
+              "Purge antes de la ráfaga.",
+              "Lightning Mastery y Chain Lightning al grupo.",
+              "Grounding Totem para el hechizo que importa.",
+              "Earth Shock para cortar."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
+          {
             "id": "sha4",
             "titulo": "Campos de batalla",
             "puntos": "32 / 11 / 8",
@@ -899,44 +930,39 @@
               "Earth Shock para cortar."
             ],
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
-          },
+          }
+        ],
+        "mundo": [
           {
-            "id": "sha4-ia",
+            "id": "ele-fb-mundo",
             "titulo": "Elemental con raíces",
-            "origen": "ia-juicio",
+            "puntos": "40 / 11 / 0",
             "arbol": {
-              "Convection": 5,
+              "Convection": 4,
               "Concussion": 5,
+              "Reverberation": 5,
               "Elemental Alacrity": 3,
               "Call of Flame": 3,
               "Elemental Focus": 1,
+              "Elemental Warding": 3,
               "Eye of the Storm": 3,
               "Earthbound": 1,
-              "Elemental Reach": 1,
+              "Elemental Reach": 2,
               "Call of Thunder": 1,
               "Lightning Overload": 3,
               "Elemental Fury": 5,
               "Lightning Mastery": 1,
               "Thundering Strikes": 5,
               "Ancestral Knowledge": 5,
-              "Shamanistic Focus": 1,
-              "Tidal Focus": 5,
-              "Mindfulness": 3
+              "Shamanistic Focus": 1
             },
-            "puntos": "32 / 11 / 8",
             "prioridad": [
-              "Earthbind Totem cuando lleguen hasta ti: con Earthbound los inmoviliza 5 s al ponerlo. Aléjate en ese momento.",
-              "Purge antes de la ráfaga.",
-              "Lightning Mastery y Chain Lightning al grupo.",
-              "Grounding Totem para el hechizo que importa.",
-              "Earth Shock para cortar."
+              "Earthbind Totem entre tú y el que viene.",
+              "Frost Shock y distancia.",
+              "Cúrate si alargan la pelea."
             ],
-            "evidencia": "Es el reparto de Timesaver (32/11/8) con un cambio: los 2 puntos de Trial by Fire van a Earthbound y a un punto de Elemental Reach. Trial by Fire mejora Fire Nova y Magma Totem, que es daño en área contra grupos de enemigos. Earthbound hace que Earthbind Totem inmovilice 5 s a todo lo que tenga cerca al ponerlo: es el control que le falta a la build contra cuerpo a cuerpo. Elemental Reach añade alcance a los rayos.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
-            "fuente": "Codex IA · juicio (rúbrica v1)"
-          }
-        ],
-        "mundo": [
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
           {
             "id": "sha5",
             "titulo": "Mundo",
@@ -969,43 +995,6 @@
             ],
             "nota": "No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 31/20/0.",
             "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
-          },
-          {
-            "id": "sha5-ia",
-            "titulo": "Elemental con raíces",
-            "origen": "ia-juicio",
-            "arbol": {
-              "Convection": 5,
-              "Concussion": 5,
-              "Elemental Alacrity": 3,
-              "Call of Flame": 3,
-              "Elemental Focus": 1,
-              "Eye of the Storm": 3,
-              "Earthbound": 1,
-              "Elemental Reach": 1,
-              "Call of Thunder": 1,
-              "Lightning Overload": 3,
-              "Elemental Fury": 5,
-              "Lightning Mastery": 1,
-              "Thundering Strikes": 5,
-              "Ancestral Knowledge": 5,
-              "Shamanistic Focus": 1,
-              "Tidal Focus": 5,
-              "Mindfulness": 3
-            },
-            "puntos": "32 / 11 / 8",
-            "apertura": [
-              "Lightning Bolt al máximo alcance y Flame Shock."
-            ],
-            "prioridad": [
-              "Earthbind Totem cuando lleguen hasta ti: con Earthbound los inmoviliza 5 s al ponerlo. Aléjate en ese momento.",
-              "Earthbind Totem entre tú y el que viene.",
-              "Frost Shock y distancia.",
-              "Cúrate si alargan la pelea."
-            ],
-            "evidencia": "Es el reparto de Timesaver (32/11/8) con un cambio: los 2 puntos de Trial by Fire van a Earthbound y a un punto de Elemental Reach. Trial by Fire mejora Fire Nova y Magma Totem, que es daño en área contra grupos de enemigos. Earthbound hace que Earthbind Totem inmovilice 5 s a todo lo que tenga cerca al ponerlo: es el control que le falta a la build contra cuerpo a cuerpo. Elemental Reach añade alcance a los rayos.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
-            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
@@ -1037,29 +1026,29 @@
           {
             "id": "sha10-lv",
             "titulo": "Leveo PvP de mundo",
-            "puntos": "17 / 26 / 8",
+            "origen": "ia-juicio",
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Thundering Strikes 1→5 · Ancestral Knowledge 1→3 · Mental Dexterity 1→2",
+                "talentos": "Thundering Strikes 1→5 · Mental Dexterity 1→3 · Ancestral Knowledge 1→2",
                 "detalle": [
                   {
                     "niveles": "10-14",
                     "talento": "Thundering Strikes",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "15-17",
-                    "talento": "Ancestral Knowledge",
+                    "talento": "Mental Dexterity",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "18-19",
-                    "talento": "Mental Dexterity",
+                    "talento": "Ancestral Knowledge",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1067,43 +1056,43 @@
               },
               {
                 "niveles": "20-29",
-                "talentos": "Shamanistic Focus 1 · Mental Dexterity 3 · Elemental Weapons 1→3 · Stormstrike 1 · Flurry 1→2 · Improved Ghost Wolf 1→2",
+                "talentos": "Shamanistic Focus 1 · Elemental Weapons 1→3 · Ancestral Knowledge 3 · Stormstrike 1 · Improved Ghost Wolf 1→2 · Flurry 1→2",
                 "detalle": [
                   {
                     "niveles": "20",
                     "talento": "Shamanistic Focus",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "21",
-                    "talento": "Mental Dexterity",
-                    "rango": "3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "22-24",
+                    "niveles": "21-23",
                     "talento": "Elemental Weapons",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "3",
+                    "codex": true
                   },
                   {
                     "niveles": "25",
                     "talento": "Stormstrike",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "26-27",
-                    "talento": "Flurry",
+                    "talento": "Improved Ghost Wolf",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "28-29",
-                    "talento": "Improved Ghost Wolf",
+                    "talento": "Flurry",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1111,37 +1100,37 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Spirit Weapons 1 · Mental Quickness 1→2 · Improved Stormstrike 1→2 · Maelstrom Weapon 1 · Concussion 1→4",
+                "talentos": "Spirit Weapons 1 · Flurry 3→5 · Improved Stormstrike 1→2 · Mental Quickness 1→2 · Maelstrom Weapon 1→2",
                 "detalle": [
                   {
                     "niveles": "30",
                     "talento": "Spirit Weapons",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "31-32",
-                    "talento": "Mental Quickness",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "31-33",
+                    "talento": "Flurry",
+                    "rango": "3→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "33-34",
+                    "niveles": "34-35",
                     "talento": "Improved Stormstrike",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "35",
+                    "niveles": "36-37",
+                    "talento": "Mental Quickness",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "38-39",
                     "talento": "Maelstrom Weapon",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "36-39",
-                    "talento": "Concussion",
-                    "rango": "1→4",
-                    "codex": false
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1149,43 +1138,31 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Concussion 5 · Elemental Devastation 1→3 · Reverberation 1→2 · Elemental Focus 1 · Reverberation 3 · Call of Flame 1→2",
+                "talentos": "Rage of the Farseer 1 · Maelstrom Weapon 3→5 · Toughness 1→5 · Anticipation 1",
                 "detalle": [
                   {
                     "niveles": "40",
-                    "talento": "Concussion",
-                    "rango": "5",
-                    "codex": false
+                    "talento": "Rage of the Farseer",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
                     "niveles": "41-43",
-                    "talento": "Elemental Devastation",
-                    "rango": "1→3",
-                    "codex": false
+                    "talento": "Maelstrom Weapon",
+                    "rango": "3→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "44-45",
-                    "talento": "Reverberation",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "44-48",
+                    "talento": "Toughness",
+                    "rango": "1→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "46",
-                    "talento": "Elemental Focus",
+                    "niveles": "49",
+                    "talento": "Anticipation",
                     "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "47",
-                    "talento": "Reverberation",
-                    "rango": "3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "48-49",
-                    "talento": "Call of Flame",
-                    "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1193,47 +1170,47 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Call of Flame 3 · Trial by Fire 1→2 · Tidal Focus 1→5 · Mindfulness 1→3",
+                "talentos": "Anticipation 2→3 · Ancestral Knowledge 4→5 · Concussion 1→5 · Elemental Devastation 1→2",
                 "detalle": [
                   {
-                    "niveles": "50",
-                    "talento": "Call of Flame",
-                    "rango": "3",
-                    "codex": false
+                    "niveles": "50-51",
+                    "talento": "Anticipation",
+                    "rango": "2→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "51-52",
-                    "talento": "Trial by Fire",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "52-53",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "4→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "53-57",
-                    "talento": "Tidal Focus",
+                    "niveles": "54-58",
+                    "talento": "Concussion",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "58-60",
-                    "talento": "Mindfulness",
-                    "rango": "1→3",
-                    "codex": false
+                    "niveles": "59-60",
+                    "talento": "Elemental Devastation",
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
                 "nota": ""
               }
             ],
-            "apertura": [
-              "Ghost Wolf para llegar, Flame Shock y Stormstrike."
-            ],
+            "puntos": "7 / 44 / 0",
             "prioridad": [
               "Frost Shock para no soltarlo.",
               "Stormstrike y Earth Shock.",
               "Cúrate con Earthbind Totem de por medio."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Timesaver (dic), variante 17/26/8 · Juego: criterio de Codex · Orden: regla de Codex"
+            "evidencia": "Choques baratos a 20, Stormstrike a 25 y lobo instantáneo a 26-27 para llegar o irte.",
+            "aviso": "Orden puesto por la IA de Codex a partir de la ficha PvP: ninguna fuente lo publica así.",
+            "arbol_de": "Forever Battlegrounds",
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Orden y juego: Codex IA (juicio, ficha PvP)"
           }
         ],
         "mazmorras": [
@@ -1434,6 +1411,36 @@
           }
         ],
         "mundo": [
+          {
+            "id": "enh-fb",
+            "titulo": "Mejora que aguanta",
+            "puntos": "7 / 44 / 0",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Mental Dexterity": 3,
+              "Improved Ghost Wolf": 2,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Anticipation": 3,
+              "Toughness": 5,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1
+            },
+            "prioridad": [
+              "Frost Shock para no soltarlo.",
+              "Stormstrike y Earth Shock.",
+              "Cúrate con Earthbind Totem de por medio."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
           {
             "id": "sha10",
             "titulo": "Mundo",

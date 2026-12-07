@@ -155,12 +155,12 @@ def recomendaciones(ev, ver):
                     elif not v or v["estado"] == "descartada":
                         mot += f" El motor probó {r['cambios_probados']} cambios de un punto y ninguno pasa el umbral para publicarse."
                     rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True, **({"empate": emp} if emp else {})}
+                elif ant and not ant.get("auto") and ant["id"] in tit and ant.get("criterios") == K:
+                    rec = ant   # lo decidido a mano (ficha PvP, consenso o resultados) manda sobre lo automático
                 elif len(C) == 1:
                     rec = {"id": C[0]["id"], "tipo": "unica", "auto": True, "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué»." if solo_ia
                                      else "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else ""}
                     if m == "mazmorras" and r and "arbol" in C[0]: rec["motivo"] = mazmorra(ev, r, e, C[0])
-                elif ant and not ant.get("auto") and ant["id"] in tit and ant.get("criterios") == K:
-                    rec = ant
                 else:
                     pend.append(k); continue
                 pap = [{"si": PAPELES[b["papel"]][0], "corto": PAPELES[b["papel"]][1], "id": b["id"]} for b in L if b.get("papel") and b["id"] != rec["id"]]

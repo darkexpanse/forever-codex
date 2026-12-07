@@ -36,6 +36,11 @@
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
     "visto": "2026-12-07"
    },
+   "05500322133011351-2050203001201-": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/warlock/affliction/",
+    "visto": "2026-12-08"
+   },
    "2350000013-0004-0050355103101351": {
     "fuente": "Timesaver (dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -100,6 +105,11 @@
     "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-07"
    },
+   "4523021520121201--505050131": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/",
+    "visto": "2026-12-08"
+   },
    "5-005005201-500230230250220151": {
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
@@ -157,6 +167,11 @@
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
    },
+   "052-055030313551212251-": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/shaman/enhancement/",
+    "visto": "2026-12-08"
+   },
    "053303102-05303031002121221-053": {
     "fuente": "Timesaver (dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -183,6 +198,11 @@
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
     "visto": "2026-12-07"
    },
+   "4505331303121351-05500001-": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/shaman/elemental/",
+    "visto": "2026-12-08"
+   },
    "5500331003111351-05500001-053": {
     "fuente": "Codex IA · juicio (rúbrica v1)",
     "origen": "ia-juicio",
@@ -205,6 +225,18 @@
     "fuente": "Skill Capped (29 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
+   },
+   "-05202302123012124-055330010211": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
+   },
+   "-05232002123012124-055330010211": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
    },
    "-53202032123112125-55500000001": {
     "fuente": "Skill Capped (29 nov)",
@@ -300,6 +332,11 @@
    }
   },
   "guerrero": {
+   "-050531355002122231-0055001": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/warrior/fury/",
+    "visto": "2026-12-08"
+   },
    "02313213132215231-05500105-": {
     "fuente": "Skill Capped (25 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
@@ -325,6 +362,11 @@
     "fuente": "Timesaver (dic), Fury/Prot",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
+   },
+   "0502--255533123001221351": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/warrior/protection/",
+    "visto": "2026-12-08"
    },
    "30303213002-050530045122100231-": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -363,6 +405,11 @@
    }
   },
   "mago": {
+   "-35503301200133101-203232330101": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/mage/fire/",
+    "visto": "2026-12-08"
+   },
    "050204220002--050531300121331231": {
     "fuente": "Skill Capped (29 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
@@ -428,6 +475,11 @@
     "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
+   "-503221302-05033321201301351": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/paladin/retribution/",
+    "visto": "2026-12-08"
+   },
    "-55302102513521531-52": {
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
@@ -462,6 +514,11 @@
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
     "visto": "2026-12-07"
+   },
+   "50320215022101251-501221305-": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/paladin/holy/",
+    "visto": "2026-12-08"
    }
   },
   "picaro": {
@@ -515,6 +572,11 @@
     "fuente": "Skill Capped (19 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
+   },
+   "30530020251051231-3020332212-": {
+    "fuente": "Forever Battlegrounds (dic)",
+    "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/",
+    "visto": "2026-12-08"
    }
   },
   "sacerdote": {
@@ -685,6 +747,12 @@
     "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
+   "101x5 111x3 102x2 122x1 120x3 102x1 132x1 133x2 131x2 140x1 131x3 142x2 141x2 152x2 161x1 152x3 130x5 123x1 123x2 102x2 002x5 010x2": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
+   },
    "101x5 111x3 112x2 120x3 122x1 123x1 132x1 133x2 131x2 142x2 141x2 140x1 002x5 010x3 013x3 020x1 001x3 030x2 033x1 202x5 210x3": {
     "fuente": "Maxroll (4 nov) vía Timesaver",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -745,6 +813,12 @@
     "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
+   "102x5 110x2 112x2 111x1 122x1 121x2 123x2 130x3 133x2 141x1 143x2 132x1 111x1 150x4 111x1 202x5 210x5 212x3 211x3 233x1 223x1 232x2 240x1": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
+   },
    "102x5 110x2 112x2 113x1 122x1 202x5 210x4 210x1 223x1 211x3 212x3 233x1 232x1 232x1 240x1 241x3 002x5 010x3 011x2 012x2 022x1 013x2 030x1": {
     "fuente": "Codex IA · juicio (rúbrica v1)",
     "origen": "ia-juicio",
@@ -778,6 +852,12 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "201x5 202x5 220x1 221x2 212x3 231x1 232x2 222x1 241x1 222x2 242x3 240x2 252x2 252x3 261x1 210x5 213x1 213x2 200x2 001x5 010x2": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
+   },
    "201x5 210x5 220x1 212x3 221x1 231x1 221x1 223x3 241x1 240x2 242x3 252x4 261x1 252x1 102x5 112x3 112x2 123x5 001x4": {
     "fuente": "Timesaver (dic) (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -809,6 +889,12 @@
     "fuente": "Timesaver (dic) (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
+   },
+   "102x5 112x3 101x2 122x1 120x3 123x2 132x1 110x3 142x1 110x2 141x3 133x3 101x1 161x1 202x3 200x2 211x3 212x1 212x1 222x1 213x3 210x1 231x1 210x1 220x3": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
    },
    "201x5 202x2 211x3 222x1 210x4 233x3 210x1 231x1 242x2 230x2 241x1 220x3 202x1 240x1 261x1 000x2 002x3 013x2 010x2 012x1 023x1 012x4 032x3 240x2": {
     "fuente": "Mobalytics: guía de mago de <Progress> (Avoid, 31 oct), orden punto a punto. El reparto final 18/0/33 coincide con la build de Maxroll en Timesaver (comprobada el 3 dic), que no publica el orden. Method (Celz, 29 nov) solo da tramos.",
@@ -864,6 +950,12 @@
     "fuente": "Method (3 nov) vía Timesaver",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
+   },
+   "002x5 000x3 010x2 022x2 010x1 020x2 031x1 030x4 041x1 042x2 040x4 052x3 061x1 040x1 030x1 100x3 102x2 113x2 111x3 121x1 120x2 112x3 123x2": {
+    "fuente": "Codex IA · juicio (ficha PvP)",
+    "origen": "ia-juicio",
+    "url": "data/pvp.json",
+    "visto": "2026-12-08"
    },
    "002x5 010x3 013x2 021x1 013x1 020x1 022x2 031x1 030x3 032x1 041x1 032x1 040x5 052x3 061x1 100x3 101x2 110x3 112x1 112x2 120x2 123x2 131x1 133x3 202x1": {
     "fuente": "Timesaver (dic) (orden: regla de Codex)",

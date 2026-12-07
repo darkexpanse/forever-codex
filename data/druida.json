@@ -1322,18 +1322,8 @@
         ],
         "leveo_pvp": [
           {
-            "id": "feral-lvp",
-            "titulo": "Leveo PvP de mundo",
-            "ruta": "pvp",
-            "prioridad": [
-              "Aturde desde sigilo, mantén los sangrados y remata con Ferocious Bite.",
-              "Si la cosa se tuerce: oso, cúrate, o corre y vuelve al sigilo."
-            ],
-            "fuente": "Ruta: Maxroll y Codex · Juego: Conquest Capped (Dmitro, 1 dic)"
-          },
-          {
             "id": "feral-lvp-ia",
-            "titulo": "Leveo PvP con el control antes",
+            "titulo": "Leveo PvP con control y segunda vida",
             "origen": "ia-juicio",
             "tramos": [
               {
@@ -1365,12 +1355,12 @@
                     "codex": true
                   }
                 ],
-                "por_que": "Velocidad de felino y Bash y Pounce más largos antes del 20.",
+                "por_que": "",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Feral Charge 1 · Savage Fury 1→2 · Sharpened Claws 1→2 · Shredding Attacks 1→2 · Predatory Discipline 1 · Predatory Strikes 1→2",
+                "talentos": "Feral Charge 1 · Savage Fury 1→2 · Sharpened Claws 1→2 · Predatory Strikes 1→3 · Blood Frenzy 1→2",
                 "detalle": [
                   {
                     "niveles": "20",
@@ -1391,71 +1381,59 @@
                     "codex": true
                   },
                   {
-                    "niveles": "25-26",
-                    "talento": "Shredding Attacks",
-                    "rango": "1→2",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "27",
-                    "talento": "Predatory Discipline",
-                    "rango": "1",
+                    "niveles": "25-27",
+                    "talento": "Predatory Strikes",
+                    "rango": "1→3",
                     "codex": true
                   },
                   {
                     "niveles": "28-29",
-                    "talento": "Predatory Strikes",
+                    "talento": "Blood Frenzy",
                     "rango": "1→2",
                     "codex": true
                   }
                 ],
-                "por_que": "Feral Charge a 20 y Savage Fury a 21-22.",
+                "por_que": "",
                 "nota": ""
               },
               {
                 "niveles": "30-39",
-                "talentos": "Predatory Strikes 3 · Blood Frenzy 1 · Leader of the Pack 1 · Natural Instinct 1→2 · Blood Frenzy 2 · Shredding Attacks 3 · Rend and Tear 1→3",
+                "talentos": "Leader of the Pack 1 · Natural Instinct 1→2 · Predatory Discipline 1 · Feral Instinct 2 · Rend and Tear 1→4 · Feral Instinct 3",
                 "detalle": [
                   {
                     "niveles": "30",
-                    "talento": "Predatory Strikes",
-                    "rango": "3",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "31",
-                    "talento": "Blood Frenzy",
-                    "rango": "1",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "32",
                     "talento": "Leader of the Pack",
                     "rango": "1",
                     "codex": true
                   },
                   {
-                    "niveles": "33-34",
+                    "niveles": "31-32",
                     "talento": "Natural Instinct",
                     "rango": "1→2",
                     "codex": true
                   },
                   {
-                    "niveles": "35",
-                    "talento": "Blood Frenzy",
+                    "niveles": "33",
+                    "talento": "Predatory Discipline",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "34",
+                    "talento": "Feral Instinct",
                     "rango": "2",
                     "codex": true
                   },
                   {
-                    "niveles": "36",
-                    "talento": "Shredding Attacks",
-                    "rango": "3",
+                    "niveles": "35-38",
+                    "talento": "Rend and Tear",
+                    "rango": "1→4",
                     "codex": true
                   },
                   {
-                    "niveles": "37-39",
-                    "talento": "Rend and Tear",
-                    "rango": "1→3",
+                    "niveles": "39",
+                    "talento": "Feral Instinct",
+                    "rango": "3",
                     "codex": true
                   }
                 ],
@@ -1464,30 +1442,18 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Rend and Tear 4→5 · Shifting Power 1 · Heart of the Wild 1→5 · Naturalist 1→2",
+                "talentos": "Heart of the Wild 1→5 · Naturalist 1→5",
                 "detalle": [
                   {
-                    "niveles": "40-41",
-                    "talento": "Rend and Tear",
-                    "rango": "4→5",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "42",
-                    "talento": "Shifting Power",
-                    "rango": "1",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "43-47",
+                    "niveles": "40-44",
                     "talento": "Heart of the Wild",
                     "rango": "1→5",
                     "codex": true
                   },
                   {
-                    "niveles": "48-49",
+                    "niveles": "45-49",
                     "talento": "Naturalist",
-                    "rango": "1→2",
+                    "rango": "1→5",
                     "codex": true
                   }
                 ],
@@ -1496,35 +1462,41 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Naturalist 3→5 · Feral Instinct 2→3 · Natural Shapeshifter 1→3 · Thick Hide 1→2 · Ferocity 1",
+                "talentos": "Natural Shapeshifter 1→3 · Reflection 1→3 · Swiftmend 1 · Bloom 1 · Improved Rejuvenation 1→2 · Nature's Swiftness 1",
                 "detalle": [
                   {
                     "niveles": "50-52",
-                    "talento": "Naturalist",
-                    "rango": "3→5",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "53-54",
-                    "talento": "Feral Instinct",
-                    "rango": "2→3",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "55-57",
                     "talento": "Natural Shapeshifter",
                     "rango": "1→3",
                     "codex": true
                   },
                   {
+                    "niveles": "53-55",
+                    "talento": "Reflection",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Swiftmend",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "57",
+                    "talento": "Bloom",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
                     "niveles": "58-59",
-                    "talento": "Thick Hide",
+                    "talento": "Improved Rejuvenation",
                     "rango": "1→2",
                     "codex": true
                   },
                   {
                     "niveles": "60",
-                    "talento": "Ferocity",
+                    "talento": "Nature's Swiftness",
                     "rango": "1",
                     "codex": true
                   }
@@ -1533,15 +1505,25 @@
                 "nota": ""
               }
             ],
-            "puntos": "0 / 38 / 13",
+            "puntos": "0 / 30 / 21",
             "prioridad": [
               "Aturde desde sigilo, mantén los sangrados y remata con Ferocious Bite.",
               "Si la cosa se tuerce: oso, cúrate, o corre y vuelve al sigilo."
             ],
-            "evidencia": "Mismo árbol final que la ruta que había (0/38/13). Cambian dos cosas del orden: Brutal Impact pasa del 51-52 al 17-18, porque alarga Bash y Pounce justo en los niveles en que más te cazan, y Savage Fury pasa del 58 al 21-22. Lo paga Feral Instinct, que se termina a 51-52, y el resto llega dos niveles después.",
-            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
-            "arbol_de": "Maxroll y Rankedboost, el de la ruta de fuente",
-            "fuente": "Árbol: Maxroll y Rankedboost, el de la ruta de fuente · Orden y juego: Codex IA (juicio, rúbrica v1)"
+            "evidencia": "Control y huida antes del 20 (Brutal Impact y Feral Charge), todo el daño hasta el 39 y la segunda vida del 40 al 60.",
+            "aviso": "Orden puesto por la IA de Codex a partir de la ficha PvP: ninguna fuente lo publica así.",
+            "arbol_de": "ficha PvP de Codex",
+            "fuente": "Árbol: Codex IA (ficha PvP) · Orden y juego: Codex IA (juicio, ficha PvP)"
+          },
+          {
+            "id": "feral-lvp",
+            "titulo": "Leveo PvP de mundo",
+            "ruta": "pvp",
+            "prioridad": [
+              "Aturde desde sigilo, mantén los sangrados y remata con Ferocious Bite.",
+              "Si la cosa se tuerce: oso, cúrate, o corre y vuelve al sigilo."
+            ],
+            "fuente": "Ruta: Maxroll y Codex · Juego: Conquest Capped (Dmitro, 1 dic)"
           }
         ],
         "mazmorras": [
@@ -1716,6 +1698,44 @@
         ],
         "bg": [
           {
+            "id": "feral-bg-ia",
+            "titulo": "Gato que remonta",
+            "puntos": "0 / 30 / 21",
+            "arbol": {
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 3,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Rend and Tear": 4,
+              "Thick Hide": 3,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 2,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1
+            },
+            "prioridad": [
+              "Busca lanzadores y sanadores solos; evita meterte en el montón.",
+              "Abre con un aturdimiento desde sigilo, sangrados y Ferocious Bite.",
+              "Con la bandera: oso. Cada cambio de forma te quita raíces y frenos.",
+              "Faerie Fire a pícaros y druidas para que no vuelvan al sigilo."
+            ],
+            "origen": "ia-juicio",
+            "evidencia": "Hecha desde cero con la ficha PvP: control y cambios de forma baratos para no quedarte atrapado, y Swiftmend y Nature's Swiftness como segunda vida. Lleva Thick Hide en vez de Feral Instinct, porque en campos de batalla te pegan varios. A cambio pierdes un 4 % de golpe y los descuentos de energía.",
+            "aviso": "Hecha por la IA de Codex a partir de la ficha PvP: nadie la ha publicado igual ni la ha probado.",
+            "fuente": "Codex IA · juicio (ficha PvP)"
+          },
+          {
             "id": "feral-bg",
             "titulo": "Campos de batalla",
             "prioridad": [
@@ -1785,6 +1805,44 @@
           }
         ],
         "mundo": [
+          {
+            "id": "feral-mundo-ia",
+            "titulo": "Gato con segunda vida",
+            "puntos": "0 / 30 / 21",
+            "arbol": {
+              "Furor": 5,
+              "Feral Swiftness": 2,
+              "Brutal Impact": 2,
+              "Savage Fury": 2,
+              "Feral Charge": 1,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 3,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Rend and Tear": 4,
+              "Feral Instinct": 3,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Natural Shapeshifter": 3,
+              "Bloom": 1,
+              "Improved Rejuvenation": 2,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1
+            },
+            "prioridad": [
+              "Elige tú la pelea: sin sigilo no abras.",
+              "Remata con Ferocious Bite.",
+              "Si falla la apertura: oso para aguantar la ráfaga o forma de viaje y a reiniciar.",
+              "Contra pícaros y guerreros sufres más: solo con ventaja."
+            ],
+            "origen": "ia-juicio",
+            "evidencia": "Hecha desde cero con la ficha PvP: control y cambios de forma baratos para no quedarte atrapado, y Swiftmend y Nature's Swiftness como segunda vida. Lleva Feral Instinct para abrir tú. A cambio pierdes un 4 % de golpe y los descuentos de energía.",
+            "aviso": "Hecha por la IA de Codex a partir de la ficha PvP: nadie la ha publicado igual ni la ha probado.",
+            "fuente": "Codex IA · juicio (ficha PvP)"
+          },
           {
             "id": "feral-mundo",
             "titulo": "Cazar en solitario",

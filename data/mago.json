@@ -1653,23 +1653,29 @@
           {
             "id": "mag10-lv",
             "titulo": "Leveo PvP de mundo",
-            "puntos": "16 / 32 / 3",
+            "origen": "ia-juicio",
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Incineration 1→5 · Accelerant 1→5",
+                "talentos": "Accelerant 1→5 · Impact 1→3 · Incineration 1→2",
                 "detalle": [
                   {
                     "niveles": "10-14",
-                    "talento": "Incineration",
-                    "rango": "1→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "15-19",
                     "talento": "Accelerant",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "15-17",
+                    "talento": "Impact",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Incineration",
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1677,43 +1683,37 @@
               },
               {
                 "niveles": "20-29",
-                "talentos": "Pyroblast 1 · Ignite 1→4 · Heating Up 1 · Ignite 5 · Improved Fire Blast 1→2 · Improved Scorch 1",
+                "talentos": "Pyroblast 1 · Burning Soul 1→3 · Improved Fire Blast 1→2 · Heating Up 1 · Ignite 1→3",
                 "detalle": [
                   {
                     "niveles": "20",
                     "talento": "Pyroblast",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "21-24",
-                    "talento": "Ignite",
-                    "rango": "1→4",
-                    "codex": false
+                    "niveles": "21-23",
+                    "talento": "Burning Soul",
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "25",
-                    "talento": "Heating Up",
-                    "rango": "1",
-                    "codex": false
+                    "niveles": "24-25",
+                    "talento": "Improved Fire Blast",
+                    "rango": "1→2",
+                    "codex": true
                   },
                   {
                     "niveles": "26",
-                    "talento": "Ignite",
-                    "rango": "5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "27-28",
-                    "talento": "Improved Fire Blast",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "29",
-                    "talento": "Improved Scorch",
+                    "talento": "Heating Up",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "27-29",
+                    "talento": "Ignite",
+                    "rango": "1→3",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1721,31 +1721,37 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Improved Scorch 2→3 · Master of Elements 1→3 · Critical Mass 1→3 · Fire Power 1→2",
+                "talentos": "Blast Wave 1 · Ignite 4→5 · Critical Mass 1→3 · Master of Elements 1→3 · Incineration 3",
                 "detalle": [
                   {
-                    "niveles": "30-31",
-                    "talento": "Improved Scorch",
-                    "rango": "2→3",
-                    "codex": false
+                    "niveles": "30",
+                    "talento": "Blast Wave",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
-                    "niveles": "32-34",
-                    "talento": "Master of Elements",
-                    "rango": "1→3",
-                    "codex": false
+                    "niveles": "31-32",
+                    "talento": "Ignite",
+                    "rango": "4→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "35-37",
+                    "niveles": "33-35",
                     "talento": "Critical Mass",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "38-39",
-                    "talento": "Fire Power",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "36-38",
+                    "talento": "Master of Elements",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Incineration",
+                    "rango": "3",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1753,37 +1759,37 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Combustion 1 · Fire Power 3 · Improved Channeling 1→5 · Arcane Subtlety 1→2 · Arcane Concentration 1",
+                "talentos": "Combustion 1 · Precision 1→3 · Frost Warding 1→2 · Frostbite 1→3 · Improved Frost Nova 1",
                 "detalle": [
                   {
                     "niveles": "40",
                     "talento": "Combustion",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "41",
-                    "talento": "Fire Power",
-                    "rango": "3",
-                    "codex": false
+                    "niveles": "41-43",
+                    "talento": "Precision",
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "42-46",
-                    "talento": "Improved Channeling",
-                    "rango": "1→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "47-48",
-                    "talento": "Arcane Subtlety",
+                    "niveles": "44-45",
+                    "talento": "Frost Warding",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Frostbite",
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
                     "niveles": "49",
-                    "talento": "Arcane Concentration",
+                    "talento": "Improved Frost Nova",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1791,58 +1797,64 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Arcane Concentration 2→3 · Arcane Blast 1 · Arcane Concentration 4→5 · Missile Barrage 1→2 · Arcane Meditation 1 · Precision 1→3",
+                "talentos": "Improved Frost Nova 2 · Ice Lance 1 · Permafrost 1→3 · Ice Shards 1 · Ice Block 1 · Ice Shards 2 · Frost Channeling 1→3",
                 "detalle": [
                   {
-                    "niveles": "50-51",
-                    "talento": "Arcane Concentration",
-                    "rango": "2→3",
-                    "codex": false
+                    "niveles": "50",
+                    "talento": "Improved Frost Nova",
+                    "rango": "2",
+                    "codex": true
                   },
                   {
-                    "niveles": "52",
-                    "talento": "Arcane Blast",
+                    "niveles": "51",
+                    "talento": "Ice Lance",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "53-54",
-                    "talento": "Arcane Concentration",
-                    "rango": "4→5",
-                    "codex": false
+                    "niveles": "52-54",
+                    "talento": "Permafrost",
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "55-56",
-                    "talento": "Missile Barrage",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "55",
+                    "talento": "Ice Shards",
+                    "rango": "1",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "56",
+                    "talento": "Ice Block",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
                     "niveles": "57",
-                    "talento": "Arcane Meditation",
-                    "rango": "1",
-                    "codex": false
+                    "talento": "Ice Shards",
+                    "rango": "2",
+                    "codex": true
                   },
                   {
                     "niveles": "58-60",
-                    "talento": "Precision",
+                    "talento": "Frost Channeling",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
                 "nota": ""
               }
             ],
-            "apertura": [
-              "Polymorph, Pyroblast."
-            ],
+            "puntos": "0 / 31 / 20",
             "prioridad": [
               "Fire Blast y Scorch mientras te mueves.",
               "Frost Nova y Blink para volver a coger distancia."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
+            "evidencia": "Impact y Burning Soul pronto para lanzar con alguien encima, Blast Wave a 30 e Ice Block a 56.",
+            "aviso": "Orden puesto por la IA de Codex a partir de la ficha PvP: ninguna fuente lo publica así.",
+            "arbol_de": "Forever Battlegrounds",
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Orden y juego: Codex IA (juicio, ficha PvP)"
           }
         ],
         "mazmorras": [
@@ -1922,6 +1934,40 @@
         ],
         "bg": [
           {
+            "id": "fire-fb-bg",
+            "titulo": "Fuego con Ice Block",
+            "puntos": "0 / 31 / 20",
+            "arbol": {
+              "Incineration": 3,
+              "Accelerant": 5,
+              "Ignite": 5,
+              "Impact": 3,
+              "Burning Soul": 3,
+              "Pyroblast": 1,
+              "Improved Fire Blast": 2,
+              "Heating Up": 1,
+              "Master of Elements": 3,
+              "Critical Mass": 3,
+              "Blast Wave": 1,
+              "Combustion": 1,
+              "Frost Warding": 2,
+              "Precision": 3,
+              "Ice Shards": 2,
+              "Frostbite": 3,
+              "Improved Frost Nova": 2,
+              "Permafrost": 3,
+              "Frost Channeling": 3,
+              "Ice Lance": 1,
+              "Ice Block": 1
+            },
+            "prioridad": [
+              "Dispara desde atrás: Scorch y Fire Blast son difíciles de cortar.",
+              "Pyroblast instantáneo o acelerado cuando esté Heating Up.",
+              "Polymorph y Counterspell al sanador."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
+          {
             "id": "mag9",
             "titulo": "Campos de batalla",
             "puntos": "16 / 32 / 3",
@@ -1952,19 +1998,15 @@
             ],
             "nota": "Escarcha aguanta mucho más.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex"
-          },
+          }
+        ],
+        "mundo": [
           {
-            "id": "mag9-ia",
-            "titulo": "Fuego de PvP",
-            "origen": "ia-juicio",
+            "id": "fire-fb-mundo",
+            "titulo": "Fuego con Ice Block",
+            "puntos": "0 / 31 / 20",
             "arbol": {
-              "Improved Channeling": 5,
-              "Arcane Subtlety": 2,
-              "Arcane Concentration": 5,
-              "Missile Barrage": 2,
-              "Arcane Blast": 1,
-              "Arcane Meditation": 1,
-              "Incineration": 5,
+              "Incineration": 3,
               "Accelerant": 5,
               "Ignite": 5,
               "Impact": 3,
@@ -1972,25 +2014,26 @@
               "Pyroblast": 1,
               "Improved Fire Blast": 2,
               "Heating Up": 1,
+              "Master of Elements": 3,
               "Critical Mass": 3,
               "Blast Wave": 1,
-              "Fire Power": 2,
               "Combustion": 1,
-              "Precision": 3
+              "Frost Warding": 2,
+              "Precision": 3,
+              "Ice Shards": 2,
+              "Frostbite": 3,
+              "Improved Frost Nova": 2,
+              "Permafrost": 3,
+              "Frost Channeling": 3,
+              "Ice Lance": 1,
+              "Ice Block": 1
             },
-            "puntos": "16 / 32 / 3",
             "prioridad": [
-              "Blast Wave cuando se te pegue un cuerpo a cuerpo: lo frena un 50 % durante 6 s y te da tiempo a separarte.",
-              "Dispara desde atrás: Scorch y Fire Blast son difíciles de cortar.",
-              "Pyroblast instantáneo o acelerado cuando esté Heating Up.",
-              "Polymorph y Counterspell al sanador."
+              "Fire Blast y Scorch mientras te mueves.",
+              "Frost Nova y Blink para volver a coger distancia."
             ],
-            "evidencia": "Es el reparto de Timesaver (16/32/3) con siete puntos de Fuego cambiados: salen Improved Scorch (3), Master of Elements (3) y un punto de Fire Power; entran Impact (3: tus hechizos de Fuego pueden aturdir 2 s), Burning Soul (3: los golpes casi no te retrasan los hechizos) y Blast Wave (frena un 50 % a todos los que tengas alrededor). Lo que sale rinde en combates largos contra un jefe; lo que entra, cuando te pegan.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
-            "fuente": "Codex IA · juicio (rúbrica v1)"
-          }
-        ],
-        "mundo": [
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
           {
             "id": "mag10",
             "titulo": "Mundo",
@@ -2024,44 +2067,6 @@
             ],
             "nota": "No hay build de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
-          },
-          {
-            "id": "mag10-ia",
-            "titulo": "Fuego de PvP",
-            "origen": "ia-juicio",
-            "arbol": {
-              "Improved Channeling": 5,
-              "Arcane Subtlety": 2,
-              "Arcane Concentration": 5,
-              "Missile Barrage": 2,
-              "Arcane Blast": 1,
-              "Arcane Meditation": 1,
-              "Incineration": 5,
-              "Accelerant": 5,
-              "Ignite": 5,
-              "Impact": 3,
-              "Burning Soul": 3,
-              "Pyroblast": 1,
-              "Improved Fire Blast": 2,
-              "Heating Up": 1,
-              "Critical Mass": 3,
-              "Blast Wave": 1,
-              "Fire Power": 2,
-              "Combustion": 1,
-              "Precision": 3
-            },
-            "puntos": "16 / 32 / 3",
-            "apertura": [
-              "Polymorph, Pyroblast."
-            ],
-            "prioridad": [
-              "Blast Wave cuando se te pegue un cuerpo a cuerpo: lo frena un 50 % durante 6 s y te da tiempo a separarte.",
-              "Fire Blast y Scorch mientras te mueves.",
-              "Frost Nova y Blink para volver a coger distancia."
-            ],
-            "evidencia": "Es el reparto de Timesaver (16/32/3) con siete puntos de Fuego cambiados: salen Improved Scorch (3), Master of Elements (3) y un punto de Fire Power; entran Impact (3: tus hechizos de Fuego pueden aturdir 2 s), Burning Soul (3: los golpes casi no te retrasan los hechizos) y Blast Wave (frena un 50 % a todos los que tengas alrededor). Lo que sale rinde en combates largos contra un jefe; lo que entra, cuando te pegan.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
-            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }

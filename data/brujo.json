@@ -1178,6 +1178,39 @@
         ],
         "bg": [
           {
+            "id": "aff-fb",
+            "titulo": "Aflicción con freno",
+            "puntos": "35 / 16 / 0",
+            "arbol": {
+              "Suppression": 5,
+              "Improved Corruption": 5,
+              "Improved Drains": 3,
+              "Improved Bane of Agony": 2,
+              "Fel Concentration": 2,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Malevolence": 3,
+              "Curse of Exhaustion": 1,
+              "Siphon Life": 1,
+              "Soul Siphon": 3,
+              "Shadow Mastery": 5,
+              "Wrack": 1,
+              "Improved Health Funnel": 2,
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Sacrifice": 1,
+              "Master Summoner": 2,
+              "Fel Domination": 1
+            },
+            "prioridad": [
+              "Daños en el tiempo en todo el mundo.",
+              "Fear al sanador o al que te pegue.",
+              "Death Coil cuando te alcancen."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
+          {
             "id": "war4",
             "titulo": "Campos de batalla",
             "puntos": "35 / 11 / 5",
@@ -1207,43 +1240,6 @@
             ],
             "nota": "Sacrificas al demonio: te quedas sin su disipar y su corte.",
             "fuente": "Timesaver (dic) · uso: 31 % del top 100 de Aflicción en BG (aotc.gg)"
-          },
-          {
-            "id": "war4-ia",
-            "titulo": "Aflicción con freno y alcance",
-            "origen": "ia-juicio",
-            "arbol": {
-              "Improved Life Tap": 2,
-              "Suppression": 5,
-              "Improved Corruption": 5,
-              "Grim Reach": 2,
-              "Improved Bane of Agony": 2,
-              "Fel Concentration": 2,
-              "Amplify Curse": 1,
-              "Pandemic": 3,
-              "Malevolence": 5,
-              "Nightfall": 2,
-              "Curse of Exhaustion": 1,
-              "Siphon Life": 1,
-              "Soul Siphon": 3,
-              "Shadow Mastery": 5,
-              "Wrack": 1,
-              "Demonic Embrace": 5,
-              "Demonic Aegis": 2,
-              "Fel Vitality": 3,
-              "Demonic Sacrifice": 1
-            },
-            "puntos": "40 / 11 / 0",
-            "prioridad": [
-              "Curse of Exhaustion a quien te persiga (30 % más lento). Ocupa el hueco de tu otra maldición en ese objetivo.",
-              "Daños en el tiempo en todo el mundo.",
-              "Fear al sanador o al que te pegue.",
-              "Death Coil cuando te alcancen."
-            ],
-            "evidencia": "Es el reparto de Timesaver (35/11/5) con un cambio: los 5 puntos de Improved Shadow Bolt, que es un talento de banda, pasan a Aflicción: Curse of Exhaustion (frena un 30 %), Grim Reach (20 % más de alcance) y Fel Concentration 2/3 (los golpes cortan menos Wrack y los drenajes). Queda en 40/11/0. El daño periódico es el mismo.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
-            "arbol_de": "Timesaver (dic), con un cambio",
-            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [

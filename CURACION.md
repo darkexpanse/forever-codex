@@ -128,7 +128,7 @@ Orden de pruebas, de más a menos fuerte: **resultados reales** con muestra (reg
 - **Cuando haya resultados reales** (las bandas abren el 10 dic): si los registros de una fuente contradicen al simulador con muestra suficiente, mandan los registros. Cambia la recomendación a mano en `data/juicios.json` con `"tipo": "resultados"`, sin `auto`, y cita la fuente y la muestra en `motivo`.
 - **Donde no hay simulación** y hay varias builds: recomendación manual en `data/juicios.json → recomendaciones`, con `tipo` `consenso` o `juicio`, `criterios` (versión de la rúbrica), `fecha` y un `motivo` que cite datos o criterios concretos. `comprobar.py` falla si falta.
 - **Builds para papeles distintos** (tanquear, sanar, llevar la bandera) llevan `"papel"` y no compiten: sale una recomendada por papel.
-- **Una propuesta de la IA sin simulación** (origen `ia-juicio`) es siempre alternativa mientras haya una build de fuente en esa actividad. Necesita su juicio escrito (abajo), `evidencia`, `aviso` y sellarse con `python3 tools/sellar.py --origen ia-juicio …`. Solo puede ser la recomendada donde no hay ninguna build de fuente o la de fuente ya no se puede poner tras un parche.
+- **Una propuesta de la IA sin simulación en PvE** (origen `ia-juicio`; para PvP manda la sección «Fichas PvP») es siempre alternativa mientras haya una build de fuente en esa actividad. Necesita su juicio escrito (abajo), `evidencia`, `aviso` y sellarse con `python3 tools/sellar.py --origen ia-juicio …`. Solo puede ser la recomendada donde no hay ninguna build de fuente o la de fuente ya no se puede poner tras un parche.
 - **Nunca** se sella como de una fuente algo que no has visto publicado, y nunca se quita la etiqueta de IA a una build de IA. Si una fuente publica después el mismo reparto, se vuelve a sellar con esa fuente y entonces sí deja de ser de IA.
 
 ### Registro y vuelta atrás
@@ -148,6 +148,15 @@ Orden de pruebas, de más a menos fuerte: **resultados reales** con muestra (reg
 - **Corregir una build.** Si al juzgar ves una mejora concreta que puedes defender con lo que hace cada talento, escríbela como propuesta y pásala por `python3 tools/motor/ruta.py propuesta.json` (el formato está al principio del archivo): crea la build con origen `ia-juicio`, comprueba que se puede poner en el juego, la sella y guarda su juicio. `evidencia` tiene que decir exactamente qué cambia, por qué y qué se pierde. Si no ves mejora, di en el juicio que la build está bien; no inventes cambios para que parezca que has hecho algo.
 - **Rutas de leveo sin orden de fuente** («Orden: regla de Codex»): la regla fija es un orden mecánico. Puedes sustituirlo entero por un orden juzgado (misma id, mismo reparto final salvo que justifiques otro) con `ruta.py`; queda etiquetado como juicio de IA. Si el orden mecánico ya es el que pondrías, déjalo y explica por qué en el juicio.
 - Si al juzgar ves que una build de la guía es claramente peor que otra publicada por una fuente, añade la de la fuente y cambia la recomendación con su motivo.
+
+## Fichas PvP (lo que decide en BG, mundo y leveo PvP)
+
+En PvP no gana quien más daño hace, sino quien tiene respuesta a lo que le mata. Por eso `data/pvp.json` lleva una ficha de cada especialización: `mata`, `resuelve` (necesidad y talentos), `fuera`, `apertura` (cuándo y qué pulsar), `contra` (nota `b`, `i` o `m` y plan para las 9 clases) y `duda`. Nada de simulador.
+
+- Orden de trabajo: 1) busca qué mata hoy a esa especialización (Forever Battlegrounds, creadores y guías de PvP); 2) mira los tres árboles enteros con el texto real de los talentos; 3) elige los que lo resuelven y quita los que solo sirven contra jefes; 4) ajusta las builds de `bg`, `mundo` y `leveo_pvp`; 5) compara con lo que más se juega y explica la diferencia.
+- Si una fuente de PvP ya publica una build que lo resuelve, usa esa y séllala con su fuente. Si no, haz una `ia-juicio`. En PvP la IA **sí** puede recomendar la suya por delante de la publicada, con motivo escrito a mano en `data/juicios.json` que diga cuándo es mejor la otra. En PvE, no.
+- Después de un parche, repasa primero las fichas de las clases tocadas. En cada revisión completa, repasa tres fichas, empezando por las más antiguas. Pendientes de contrastar con Forever Battlegrounds: las que no tienen `url`.
+- `comprobar.py` falla si falta una ficha, un plan o si «resuelve» cita un talento que ninguna build de PvP lleva.
 
 ## Repaso final (obligatorio antes de cada push)
 

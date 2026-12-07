@@ -1569,6 +1569,38 @@
         ],
         "bg": [
           {
+            "id": "bm-fb",
+            "titulo": "Mascota y trampas",
+            "puntos": "31 / 0 / 20",
+            "arbol": {
+              "Deadly Aspects": 4,
+              "Endurance Training": 5,
+              "Focused Fire": 2,
+              "Improved Aspect of the Monkey": 3,
+              "Pathfinding": 2,
+              "Bestial Swiftness": 1,
+              "Unleashed Fury": 5,
+              "Improved Mend Pet": 2,
+              "Summon Hawk": 1,
+              "Spirit Bond": 2,
+              "Intimidation": 1,
+              "Bestial Discipline": 2,
+              "Bestial Wrath": 1,
+              "Improved Tracking": 5,
+              "Entrapment": 5,
+              "Survivalist": 5,
+              "Clever Traps": 1,
+              "Surefooted": 3,
+              "Deterrence": 1
+            },
+            "prioridad": [
+              "Mascota al sanador y tú al que persiga.",
+              "Bestial Wrath cuando el objetivo no tenga escapatoria.",
+              "Trampa donde defiendas."
+            ],
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+          },
+          {
             "id": "bm-bg",
             "titulo": "Campos de batalla",
             "prioridad": [
