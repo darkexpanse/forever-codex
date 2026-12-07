@@ -397,8 +397,8 @@
       "rol": "DPS a distancia",
       "puntos": "32 / 16 / 3",
       "clave": "Arcane Power, Heating Up, Precision 3/3",
-      "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga. Metammo (21 nov) carga más Arcano: 38/10/3 con Arcane Wrath y Presence of Mind.",
-      "fuente": "Rankedboost"
+      "por_que": "Las acumulaciones de Arcane Blast hacen el daño; un poco de Fuego acelera Pyroblast. Arcane Power para la ráfaga. Metammo (21 nov) carga más Arcano: 38/10/3 con Arcane Wrath y Presence of Mind. Lo llevan el 64 % de los magos arcanos de nivel 60.",
+      "fuente": "Rankedboost · Timesaver (5 dic): mismo 32/16/3 · uso: aotc.gg"
     },
     {
       "spec": "Fuego",
@@ -406,26 +406,33 @@
       "puntos": "16 / 32 / 3",
       "clave": "Combustion, Arcane Meditation 1/3, Precision 3/3",
       "por_que": "Fireball y críticos que dejan daño en el tiempo, devuelven maná y aceleran Pyroblast. Combustion para la ráfaga.",
-      "fuente": "Rankedboost · Metammo casi igual: 14/34/3"
+      "fuente": "Rankedboost · Timesaver (5 dic): mismo 16/32/3, sin registros de banda aún · Metammo casi igual: 14/34/3"
     },
     {
       "spec": "Escarcha",
       "rol": "DPS a distancia (poca amenaza)",
       "puntos": "19 / 0 / 32",
       "clave": "Winter's Chill 5/5, Arcane Meditation 3/3, Frost Channeling 3/3, Ice Shards 5/5, Shatter 3/3",
-      "por_que": "Frostbolt repetible, poca amenaza y buen gasto de maná.",
+      "por_que": "Frostbolt repetible, poca amenaza y buen gasto de maná. Timesaver (5 dic) y Conquest Capped (1 dic) prefieren 18/0/33 con Winter's Chill 5/5 e Improved Cone of Cold 3/3; Timesaver mete Frost Channeling 2/3 y Conquest Capped prefiere Ice Block.",
       "fuente": "Rankedboost"
     }
   ],
   "pvp_bg": {
-    "resumen": "Kargoz: Escarcha > Fuego > Arcano, y Escarcha entre sus candidatos a tier S. Versátil en Garganta y Arathi.",
+    "resumen": "Escarcha es la opción segura y Arcano la de más ráfaga. Conquest Capped (5 dic, ya con partidas a 60) pone las dos en S y Fuego en B; Kargoz (13 oct, beta) ordenaba Escarcha > Fuego > Arcano.",
     "builds": [
       {
         "nombre": "Escarcha PvP",
         "puntos": "17 / 0 / 34",
         "clave": "Ice Barrier, Improved Counterspell 2/2, Frostbite 3/3, Shatter 3/3, Frost Warding 2/2",
-        "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos. Skill Capped añade Improved Counterspell (4 s de silencio) y el combo Frostbolt + Ice Lance con un proc de Fingers of Frost. Metammo (21 nov) va por 20/0/31 con Mana Shield.",
-        "fuente": "Rankedboost · Skill Capped (29 nov): mismo 17/0/34"
+        "por_que": "Congelar y silenciar, y golpear fuerte mientras están quietos. Skill Capped añade Improved Counterspell (4 s de silencio) y el combo Frostbolt + Ice Lance con un proc de Fingers of Frost. Metammo (21 nov) va por 20/0/31 con Mana Shield. Es el reparto más usado a 60: 45 % del top 100 de magos de escarcha en BG.",
+        "fuente": "Rankedboost · Skill Capped (29 nov): mismo 17/0/34 · uso: aotc.gg"
+      },
+      {
+        "nombre": "Arcano PvP (PoM + Pyroblast)",
+        "puntos": "32 / 16 / 3",
+        "clave": "Arcane Power, Presence of Mind, Arcane Wrath, Arcane Blast, Arcane Mind 5/5, Arcane Instability 3/3, Ignite 5/5, Pyroblast, Heating Up, Precision 3/3",
+        "por_que": "La mayor ráfaga del mago, a cambio de ir sin Ice Block, Ice Barrier ni Cold Snap y de gastar mucho maná. La usan el 69 % del top 100 de magos arcanos en BG. Venruki juega casi lo mismo: 32/17/2.",
+        "fuente": "Timesaver (5 dic) · Venruki (clip, 25 nov) · uso: aotc.gg"
       },
       {
         "nombre": "Escarcha (Kargoz)",
@@ -558,6 +565,69 @@
       "autor": "Celz (Method)",
       "fecha": "2026-12-02",
       "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Arcane Mage PvP Guide",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/mage/arcane/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Frost Mage Talents & Builds",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/mage/frost/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Fire Mage Guide",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/mage/fire",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Frost Mage Talents: Raid & Dungeon Builds",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-frost-mage-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Tier List (BG a 60)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Arcane Mage PvP Talents: Venruki's Build (clip)",
+      "autor": "Venruki (vía ClipEternal, YouTube)",
+      "fecha": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=AU6T4BsX1CA",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-06",
+      "url": "https://www.aotc.gg/forever/mage/frost/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/mage/arcane/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/mage/arcane",
       "tipo": "guia"
     }
   ],

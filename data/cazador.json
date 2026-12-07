@@ -404,17 +404,17 @@
       "puntos": "31 / 20 / 0",
       "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)",
       "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.",
-      "fuente": "Icy Veins (31 oct) · Rankedboost",
+      "fuente": "Icy Veins (31 oct) · Rankedboost · Timesaver (5 dic) · Wowhead revisó su guía tras el nerf y mantiene lo que recomienda (4 dic)",
       "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
     },
     {
       "spec": "Puntería",
-      "rol": "DPS a distancia sin mascota",
-      "puntos": "5 / 41 / 5 (Rankedboost) · 5 / 46 / 0 (Warcraft Tavern)",
-      "clave": "Sniper Shot, Lone Wolf, Barrage 3/3, Lethal Attacks 5/5, Improved Arcane Shot 5/5, Careful Aim 5/5, Mortal Shots 5/5, Improved Tracking 5/5",
-      "por_que": "Sin mascota, Lone Wolf sube todo tu daño (15 % desde el 4 dic). Sniper Shot es el talento final nuevo de Forever. Era de lo más fuerte en daño hasta el nerf del 4 dic. Metammo (21 nov) propone 0/38/13 con Lone Wolf (sin mascota).",
-      "fuente": "Rankedboost · Warcraft Tavern",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
+      "rol": "DPS a distancia con mascota",
+      "puntos": "7 / 39 / 5",
+      "clave": "Sniper Shot, Trueshot Aura, Improved Arcane Shot 5/5, Improved Stings, Deadly Aspects, Focused Fire 2/2, Improved Tracking",
+      "por_que": "Cambio por el nerf: con Lone Wolf al 15 %, Wowhead, Conquest Capped y Timesaver ponen la mascota por delante. Sin mascota (Lone Wolf) quedan como alternativas 5/41/5 (Rankedboost, Conquest Capped), 5/46/0 (Warcraft Tavern) y 0/38/13 (Metammo): útiles si la mascota se te muere mucho. Para jugar solo, Conquest Capped da 16/31/4 con Summon Hawk.",
+      "fuente": "Conquest Capped (Kir, 5 dic) · Timesaver (dic) · Wowhead (Docoda, 4 dic: mascota mejor que Lone Wolf)",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic."
     },
     {
       "spec": "Supervivencia cuerpo a cuerpo",
@@ -423,16 +423,16 @@
       "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5",
       "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.",
       "fuente": "Rankedboost · Icy Veins",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro)."
     },
     {
       "spec": "Supervivencia a distancia (banda)",
       "rol": "DPS a distancia",
       "puntos": "0 / 20 / 31",
       "clave": "Careful Aim, Lone Wolf, Trueshot Aura (o Mortal Shots 5/5 si otro cazador ya lleva el aura), Predator's Edge 5/5",
-      "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast.",
+      "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast. Tras el nerf los simuladores no se ponen de acuerdo: en MythicSim Supervivencia sale 1.ª alternando disparos y golpes; en Forever Upgrades, 19.ª con una rotación sin Aimed Shot ni Multi-Shot (Kami Labs, 6 dic).",
       "fuente": "Conquest Capped (Kir, 1 dic)",
-      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard)."
+      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro)."
     }
   ],
   "pvp_bg": {
@@ -442,8 +442,8 @@
         "nombre": "Supervivencia PvP (control)",
         "puntos": "0 / 21 / 30",
         "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot",
-        "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura).",
-        "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz",
+        "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura). Es un reparto que ya se juega a 60: lo llevan 16 de los 100 mejores Supervivencia en BG de la clasificación de Timesaver. El más usado allí es 0/20/31 (32 de 100), que suele cambiar control (Scatter Shot, Deterrence, Entrapment) por daño (Lone Wolf, Expose Prey, Lacerating Strikes).",
+        "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz · Timesaver (6 dic)",
         "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
       },
       {
@@ -461,9 +461,17 @@
         "por_que": "La otra opción de Skill Capped: cambias el paquete de Puntería por más mascota y el aturdimiento de Intimidation. Desde el 25 nov los halcones atacan aunque estén en pasivo.",
         "fuente": "Skill Capped (19 nov)",
         "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot)."
+      },
+      {
+        "nombre": "Puntería + Supervivencia (Timesaver)",
+        "puntos": "0 / 27 / 24",
+        "clave": "Hawk Eye 3/3, Lethal Attacks 5/5, Careful Aim 5/5, Rapid Killing 2/2, Lone Wolf, Trueshot Aura, Mortal Shots 4/5, Rapid Recuperation 2/2, Barrage 3/3, Scatter Shot · Improved Tracking 5/5, Entrapment 5/5, Survivalist 3/5, Clever Traps 2/2, Surefooted 3/3, Deterrence, Survival Tactics 1/2, Resourcefulness 2/2, Survivalist's Discipline 2/2",
+        "por_que": "Alternativa en la línea del híbrido que pedía Kargoz: alcance y ráfaga con trampas que enraízan. La llevan 7 de los 100 mejores Puntería en BG (64 % de victorias de mediana); la variante 0/26/25 con Strider Kick, 10 (54 %). La Puntería pura 5/41/5 la llevan 28 (50 %).",
+        "fuente": "Timesaver (5 dic)",
+        "aviso": "Muestra pequeña: las cifras no aíslan lo que aporta la build, y parte de esas partidas son anteriores al nerf del 4 dic."
       }
     ],
-    "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras). Ojo: el tier es anterior al nerf del 4 dic, que va justo contra la ráfaga en PvP."
+    "tiers": "Leprestore (19 oct): A en duelos y premades, S en mundo. Mascotas: cocodrilo para cortar curación un momento (nerfeado), murciélago o ave rapaz para control. Débil contra presión mágica sostenida y DoTs (brujos y sacerdotes de sombras). Ojo: el tier es anterior al nerf del 4 dic, que va justo contra la ráfaga en PvP. Después del nerf no hay acuerdo: Conquest Capped (5 dic, BG en solitario a 60) deja Puntería en S y Bestias y Supervivencia en A; Timesaver (5 dic) baja Bestias a A y Puntería a B, con Supervivencia en A."
   },
   "pvp_mundo": {
     "resumen": "Tier S en mundo abierto: alcance, trampas, mascota y rastreo para ver venir al enemigo y retirarte cuando quieras.",
@@ -708,6 +716,76 @@
       "autor": "Kir (Conquest Capped)",
       "fecha": "2026-12-01",
       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-survival-hunter-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Marksmanship Hunter talents (7/39/5 con mascota tras el nerf)",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-marksmanship-hunter-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Marksmanship Hunter Talent Builds",
+      "autor": "Docoda (Wowhead)",
+      "fecha": "2026-12-04",
+      "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Beast Mastery Hunter Talents (31/20/0)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/hunter/beast-mastery/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Survival Hunter PvP (datos de jugadores de 60)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-06",
+      "url": "https://timesaver.gg/guides/wow-forever/hunter/survival/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "MM/Survival Hunter PvP 0/27/24 (datos de jugadores de 60)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/hunter/builds/mm-survival",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Ranking de DPS tras el nerf (dos simuladores)",
+      "autor": "Kami Labs",
+      "fecha": "2026-12-06",
+      "url": "https://kami-labs.fr/en/wow-forever/classement-dps-wow-forever-apres-nerf-chasseur/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Notas de parche con datos del cliente (Strider Kick 8 s / 6 s)",
+      "autor": "ForeverChanges",
+      "fecha": "2026-12-04",
+      "url": "https://foreverchanges.pro/patch-notes",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP tier list (BG a 60)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP tier list de nivel 60",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Marksmanship Hunter Guide (7/39/5 con mascota)",
+      "autor": "Timesaver",
+      "fecha": "2026-12",
+      "url": "https://timesaver.gg/guides/wow-forever/hunter/marksmanship",
       "tipo": "guia"
     }
   ],

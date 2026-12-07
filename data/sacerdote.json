@@ -408,16 +408,16 @@
       "puntos": "15 / 3 / 33",
       "clave": "Shadowform, Darkness 5/5, Dark Inspiration 5/5, Shadow Focus 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2, Meditation 3/3, Twilight Focus 3/3, Devouring Contagion 2/2",
       "por_que": "Daño que crece en peleas largas. En forma de sombras no puedes curar. Para mazmorras, Conquest Capped pasa a 13/0/38 con Spirit Tap 5/5.",
-      "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic): 15/3/33 · Metammo (21 nov) casi igual: 14/3/34",
-      "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+      "fuente": "Rankedboost · Conquest Capped (Sibop, 5 dic): 15/3/33, sin cambios tras los ajustes anunciados · Metammo (21 nov) casi igual: 14/3/34",
+      "aviso": "Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %). Sin confirmar: MythicSim, citado por Kami Labs (6 dic), dice que en el juego Improved Mind Flay marca un 35 %."
     },
     {
       "spec": "Smite (Disciplina de daño)",
       "rol": "DPS / híbrido experimental",
       "puntos": "variable",
       "clave": "Power in Light, Holy Precision, Penance",
-      "por_que": "Forever añade talentos que hacen viable el sacerdote de Smite, algo que nunca cuajó en Classic.",
-      "fuente": "Mobalytics (<Progress>)",
+      "por_que": "Forever añade talentos que hacen viable el sacerdote de Smite, algo que nunca cuajó en Classic. SixtySim prueba 31/17/3 en peleas de 1 min y 19/25/7 en las de 2-3 min, pero en su simulación de 1 min queda última de 24 especializaciones de daño.",
+      "fuente": "Mobalytics (<Progress>) · SixtySim (simulación, 6 dic)",
       "aviso": "Exótico: build sin consenso todavía."
     }
   ],
@@ -464,9 +464,17 @@
         "nombre": "Sombras de ráfaga",
         "puntos": "15 / 3 / 33",
         "clave": "Shadowform, Blackout, Vampiric Embrace",
-        "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos.",
-        "fuente": "Rankedboost (Shadow DPS)",
+        "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos. Hozitojones dice que es el reparto con el que juega PvP a 60 (sus talentos exactos solo salen en el vídeo).",
+        "fuente": "Rankedboost (Shadow DPS) · Hozitojones (YouTube, 21 nov): 15/3/33",
         "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
+      },
+      {
+        "nombre": "Sombras de duelo y solitario (Hydra)",
+        "puntos": "14 / 3 / 34",
+        "clave": "Shadowform, Silence, Blackout 5/5, Darkness 5/5, Shadow Focus 4/5, Improved Psychic Scream 2/2, Improved Mind Flay 2/2, Shadow Weaving 3/3, Twilight Focus 3/3, Meditation 3/3, Inner Focus",
+        "por_que": "Pones Shadow Word: Pain y Devouring Plague a 25-30 m y rematas con Mind Blast y Shadow Word: Death; ponte el escudo antes, porque Shadow Word: Death te devuelve parte del daño.",
+        "fuente": "Hydra (Hydramist, Mobalytics, 20 nov)",
+        "aviso": "Alternativa de un creador, sin verificar a 60. Un comentario de la guía duda de si las etiquetas de BG y solitario están cambiadas. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %)."
       },
       {
         "nombre": "Disciplina de desgaste",
@@ -642,7 +650,7 @@
     {
       "titulo": "Shadow Priest talents (banda 15/3/33, mazmorra 13/0/38)",
       "autor": "Sibop (Conquest Capped)",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-05",
       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-shadow-priest-talents/",
       "tipo": "creador"
     },
@@ -680,6 +688,34 @@
       "fecha": "2026-11-21",
       "url": "https://www.youtube.com/watch?v=2t3UHeXpDok",
       "tipo": "creador"
+    },
+    {
+      "titulo": "Hydra's Shadow PvP Guide",
+      "autor": "Hydra (Hydramist, Mobalytics)",
+      "fecha": "2026-11-20",
+      "url": "https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Talentos de Sombras PvP a 60 (vídeo)",
+      "autor": "Hozitojones (YouTube)",
+      "fecha": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=kpiKuZM4_oA",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Smite Priest DPS (simulación)",
+      "autor": "SixtySim",
+      "fecha": "2026-12-06",
+      "url": "https://sixtysim.com/guides/priest/smite/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Ranking de daño tras el nerf al cazador (dos simuladores)",
+      "autor": "Kami Labs",
+      "fecha": "2026-12-06",
+      "url": "https://kami-labs.fr/en/wow-forever/classement-dps-wow-forever-apres-nerf-chasseur/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {

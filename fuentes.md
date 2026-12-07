@@ -24,17 +24,27 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | DonTheCrown | Pícaro leveo | Mobalytics |
 | KallTorak | Guerrero Protección (leveo y 60) | Mobalytics |
 | Tiqqle | Chamán Elemental leveo | Mobalytics |
-| Sibop | Druida Equilibrio tras el rehecho del 25 nov; Sacerdote (Sombras, Disciplina, Sagrado); Paladín granja en área | Conquest Capped |
+| Sibop | Druida (Equilibrio, feral), Sacerdote, Chamán, Pícaro, Mago Escarcha y Brujo Aflicción a 60; Paladín granja en área | Conquest Capped |
 | Teloril | Mago (leveo y PvE) | Icy Veins |
 | Avoid (<Progress>) | Mago Escarcha: orden de leveo nivel a nivel | Mobalytics |
 | StorisForever | Sacerdote Disciplina, sanar a 60 (leveado por él) | YouTube, Twitch |
 | Jazggz | Brujo PvP a 60 (Demonología/Aflicción, SL/SL) | YouTube |
 | Nien | Brujo Aflicción, PvP de mundo | YouTube, Twitch |
 | Zanjutsu | Paladín Shockadin, PvP de mundo | YouTube |
-| Kir · Dmitro | Cazador Supervivencia (Kir); Guerrero Furia y Sacerdote Sombras PvP (Dmitro) | Conquest Capped |
+| Kir · Dmitro | Cazador Supervivencia y Puntería, Paladín PvE y Sagrado PvP (Kir); Guerrero, PvP de Sombras, feral y Reprensión, y tiers de BG (Dmitro) | Conquest Capped |
 | Nevermore | Mago leveo | Warcraft Tavern |
+| Hydra (Hydramist) | Sacerdote PvP (Sombras y Disciplina) | Mobalytics |
+| Hozitojones | Sacerdote Sombras PvP a 60 | YouTube |
+| Venruki | Mago Arcano PvP | YouTube (clips), Twitch |
+| Bajheera | Guerrero Protección a 60 (macros; talentos sin escribir) | YouTube |
+| Howie | Pícaro PvP a 60 | YouTube |
+| Partywaffles | Paladín Reprensión y Shockadin (talentos sin escribir) | YouTube |
+| Perseis · Finduz · Reholy | Druida oso · Chamán · Pícaro | Method |
+| Docoda · DrWonder · Babyhoof · Surveillant | Cazador · Druida Equilibrio · Guerrero Furia · Paladín | Wowhead |
 
 Revisado el 4 dic: quitado BirraGzeeZ (nada nuevo de Forever desde el 29 sep). Entran Avoid (<Progress>), StorisForever, Jazggz, Nien, Zanjutsu, Kir y Dmitro. Sin novedades del 28 nov al 4 dic de Kargoz, Ruse Cruize, Visp, Celz, Rainy, Yumytv, Toleduck, Sanctum, Ludideo, Feor, KallTorak, Tiqqle, Perplexity, Djexde ni DonTheCrown (las páginas de perfil de Mobalytics no se pudieron leer: comprobar a mano). Los vídeos de YouTube de PvP a 60 no traen los talentos en la descripción; hacen falta builds escritas para usarlos como fuente de builds.
+
+Revisado el 7 dic: entran los ocho últimos renglones de la tabla. No se ha quitado a nadie: Mobalytics casi no se dejó leer, así que la falta de novedades de Kargoz, Visp, Avoid, Yumytv, Toleduck, Sanctum, Ludideo, Feor, Perplexity, Djexde, DonTheCrown y KallTorak no está comprobada. Leídos y sin novedades: Ruse Cruize (6 nov) y Tiqqle (25 oct). Sin novedades encontradas: Celz, Jazggz, Nien y Zanjutsu. Por mirar a mano: «level-60-shaman-specs» de Nicktew en Mobalytics. Reddit no dio exóticos nuevos. Los nombres pendientes del glosario no se pudieron comprobar (es.wowhead.com no se pudo abrir).
 
 Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top de raid de Forever en cuanto haya gente con personajes de 60 publicando builds probadas.
 
@@ -52,6 +62,14 @@ Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top
 - Metammo (27 builds de nivel 60 por clase, comprobadas contra los árboles del cliente): https://metammo.com/wow-forever/builds
 - Leprestore (guías por especialización con builds de 60 PvE y PvP, marcadas como teoría): https://leprestore.com/guides/world-of-warcraft-forever/
 - Conquest Capped (guías y notas de parche al día): https://conquestcapped.com/guides/wow-forever/
+
+- Timesaver, guías de 60 y PvP (talentos que llevan los mejores jugadores de BG; rehace su tier de PvP el 8 dic): https://timesaver.gg/guides/wow-forever/
+- ReadyCheck (recopila los repartos de Method y Skill Capped): https://www.readycheck.fyi/forever/
+
+## Datos de juego y simuladores
+- aotc.gg (talentos de los personajes de 60 y del top 100 en BG): https://www.aotc.gg/forever. Prueba que un reparto se juega, no que sea el mejor. Mide casi lo mismo que Timesaver: no contarlas como dos fuentes independientes.
+- ForeverChanges (cambios del cliente por build; da por activo lo anunciado antes que Blizzard): https://foreverchanges.pro/patch-notes
+- SixtySim y los simuladores que resume Kami Labs: simulación, no prueba en juego. https://sixtysim.com/
 
 ## Comunidad (para lo exótico; marcar «sin confirmar»)
 - Reddit: r/classicwow y los subreddits de Forever

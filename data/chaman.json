@@ -371,28 +371,28 @@
     {
       "spec": "Elemental",
       "rol": "DPS a distancia (rayos)",
-      "puntos": "35 / 5 / 11",
-      "clave": "Lightning Mastery, Water Shield, Thundering Strikes 5/5",
-      "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos.",
-      "fuente": "Rankedboost · Metammo casi igual: 32/8/11",
-      "aviso": "Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
+      "puntos": "31 / 9 / 11",
+      "clave": "Lightning Mastery, Thundering Strikes 5/5, Ancestral Knowledge 4/5, Tidal Focus 5/5, Mindfulness 3/3, Water Shield, Totemic Focus 2/5",
+      "por_que": "Lanzamientos más rápidos, más críticos y Lightning Overload. Water Shield devuelve maná con los críticos. Para mazmorras, 32/11/8 con Ancestral Knowledge 5/5 y Shamanistic Focus, sin Water Shield (Timesaver la usa también en banda). Si el grupo va corto de maná, 31/4/16 con Mana Tide Totem. Rankedboost carga más Elemental: 35/5/11.",
+      "fuente": "Conquest Capped (Sibop, 5 dic) · Tiqqle (Mobalytics, 25 oct): 31/9/11 · Timesaver (5 dic): 32/11/8 · Metammo (21 nov): 32/8/11 · Rankedboost: 35/5/11",
+      "aviso": "Sin verificar en juego: Tiqqle solo probó hasta el 30 en la beta. Anunciado para el 7 dic: Call of Thunder abarata un 50 % Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min."
     },
     {
       "spec": "Mejora",
       "rol": "DPS cuerpo a cuerpo",
-      "puntos": "8 / 33 / 10",
-      "clave": "Rage of the Farseer, Totemic Focus 5/5, Elemental Devastation 3/3",
-      "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock. Metammo (21 nov) va por 17/34/0 (Stormstrike, Rage of the Farseer): dos opciones.",
-      "fuente": "Rankedboost",
-      "aviso": "Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
+      "puntos": "17 / 34 / 0",
+      "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon 5/5, Flurry 5/5, Ancestral Knowledge 3/5",
+      "por_que": "Melé con apoyo de hechizos: Stormstrike potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock. Conquest Capped la reserva para cuando el equipo te dé un 8 % de golpe; hasta entonces, 17/32/2 con Maelstrom Weapon 3/5 y Tidal Focus 2/5. Para mazmorras, 17/26/8 con Tidal Focus 5/5 y Mindfulness 3/3 (más maná, sin Rage of the Farseer). Rankedboost va por 8/33/10, con Totemic Focus 5/5 y Elemental Devastation 3/3.",
+      "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (5 dic) · Metammo (21 nov): 17/34/0 · Rankedboost: 8/33/10",
+      "aviso": "Sin verificar en juego. Anunciado para el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación."
     },
     {
       "spec": "Restauración",
       "rol": "Sanador",
       "puntos": "0 / 10 / 41",
       "clave": "Riptide, Thundering Strikes 5/5, Purification 5/5, Healing Way 3/3",
-      "por_que": "Healing Wave y curas críticas más fuertes; Riptide y Restorative Totems para curar al grupo.",
-      "fuente": "Rankedboost · Metammo (21 nov): las dos dan 0/10/41"
+      "por_que": "Healing Wave y curas críticas más fuertes; Riptide y Restorative Totems para curar al grupo. Para mazmorras, 0/17/34: Improved Ghost Wolf 2/2 (Ghost Wolf instantáneo y en interiores) y Guardian Totems 2/2 a cambio de Restorative Totems y 2 puntos de Tidal Focus. Timesaver usa ese reparto también en banda.",
+      "fuente": "Rankedboost · Metammo (21 nov) · Conquest Capped (Sibop, 1 dic): las tres dan 0/10/41 · Timesaver (5 dic): 0/17/34"
     }
   ],
   "pvp_bg": {
@@ -532,6 +532,55 @@
       "autor": "Metammo",
       "fecha": "2026-11-21",
       "url": "https://metammo.com/wow-forever/builds",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Elemental Shaman talents (banda, apoyo y mazmorra)",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-elemental-shaman-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Enhancement Shaman talents (banda y mazmorra)",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-enhancement-shaman-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Restoration Shaman talents (banda y mazmorra)",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-restoration-shaman-talents/",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Elemental Shaman guide (31/9/11, probado hasta el 30 en beta)",
+      "autor": "Tiqqle (Mobalytics)",
+      "fecha": "2026-10-25",
+      "url": "https://mobalytics.gg/wow-forever/profile/tiqqle-wwhr2p/classes/elemental-shaman-guide-talents-rotation-stats-and-more",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Elemental Shaman talents",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/shaman/elemental/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Enhancement Shaman talents",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/shaman/enhancement/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Restoration Shaman talents",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/shaman/restoration/talents",
       "tipo": "guia"
     }
   ],

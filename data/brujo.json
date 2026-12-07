@@ -385,24 +385,24 @@
       "rol": "DPS a distancia (DoTs)",
       "puntos": "35 / 11 / 5",
       "clave": "Wrack, Demonic Sacrifice, Improved Shadow Bolt 5/5, Pandemic 3/3, Malevolence 5/5, Suppression 5/5, Improved Corruption 5/5, Soul Siphon 3/3, Shadow Mastery 5/5",
-      "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas.",
-      "fuente": "Rankedboost · Metammo casi igual: 37/11/3"
+      "por_que": "Corruption y Siphon Life en un objetivo, y drenajes que crecen con ellos. Para peleas largas. Es el reparto más usado a 60 (42 % de los brujos de Aflicción); el segundo es 40/11/0 (23 %).",
+      "fuente": "Rankedboost · Conquest Capped (1 dic): mismo 35/11/5 · Metammo casi igual: 37/11/3 · uso: aotc.gg"
     },
     {
       "spec": "Demonología",
       "rol": "DPS a distancia con súcubo",
       "puntos": "2 / 31 / 18",
       "clave": "Demonic Pact, Agonizing Flames 3/3, Unholy Power 5/5, Master Demonologist 5/5, Demonic Knowledge 3/3, Decimation 2/2, Ruin 5/5, Improved Shadow Bolt 5/5, Bane 5/5",
-      "por_que": "Shadow Bolt con la súcubo pegando al lado; muchos bonus dependen de que el demonio siga fuera.",
-      "fuente": "Rankedboost"
+      "por_que": "Shadow Bolt con la súcubo pegando al lado; muchos bonus dependen de que el demonio siga fuera. La llevan el 42 % de los brujos de Demonología a 60.",
+      "fuente": "Rankedboost · uso: aotc.gg"
     },
     {
       "spec": "Destrucción",
       "rol": "DPS a distancia (fuego)",
       "puntos": "7 / 11 / 33",
       "clave": "Incinerate, Demonic Sacrifice, Suppression 5/5, Shadow and Flame 5/5, Aftermath 5/5, Fire and Brimstone 3/3, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3, Bane 5/5",
-      "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible. Desde el 23 nov Intensity también funciona con Incinerate. Metammo (21 nov) va por 5/11/35.",
-      "fuente": "Rankedboost"
+      "por_que": "Immolate primero, luego Conflagrate e Incinerate. Rotación corta y repetible. Desde el 23 nov Intensity también funciona con Incinerate. Metammo (21 nov) va por 5/11/35. Es el reparto más usado a 60 (27 %). Warcraft Tavern (3 nov, simulaciones) prefiere 14/4/33 con la súcubo fuera en vez de sacrificarla.",
+      "fuente": "Rankedboost · Warcraft Tavern · uso: aotc.gg"
     }
   ],
   "pvp_bg": {
@@ -412,16 +412,23 @@
         "nombre": "Demonología PvP (Skill Capped)",
         "puntos": "7 / 33 / 11",
         "clave": "Demonic Pact, Soul Link, Demonic Sacrifice, Fel Domination, Master Demonologist, Demonic Knowledge, Decimation, Shadowburn, Molten Skin, Improved Corruption",
-        "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador.",
-        "fuente": "Skill Capped (19 nov)",
+        "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador. La llevan el 11 % del top 100 de Demonología en BG.",
+        "fuente": "Skill Capped (19 nov) · uso: aotc.gg",
         "aviso": "Desde el 20 nov Demonic Aegis ya no se puede guardar en Demon Armor/Skin al quitar talentos."
       },
       {
         "nombre": "Soul Link / Siphon Life (Kargoz)",
         "puntos": "Híbrido Aflicción/Demonología",
         "clave": "Soul Link, Siphon Life, Fel Concentration, Amplify Curse, Curse of Exhaustion, Pandemic, Drain Life, Demonic Brand",
-        "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte.",
-        "fuente": "Kargoz (Mobalytics, 13 oct) · Skill Capped (21/30/0, sin probar) · Metammo (20/31/0)"
+        "por_que": "DoTs que pueden ser críticos, Soul Link para aguantar y drenajes para curarte. En el top 100 de Demonología en BG, 20/31/0 es el reparto más usado (21 %) y 21/30/0 lo llevan el 10 %.",
+        "fuente": "Kargoz (Mobalytics, 13 oct) · Skill Capped (21/30/0, sin probar) · Metammo (20/31/0) · uso: aotc.gg"
+      },
+      {
+        "nombre": "Aflicción PvP",
+        "puntos": "35 / 11 / 5",
+        "clave": "Wrack, Siphon Life, Amplify Curse, Pandemic 3/3, Malevolence 5/5, Soul Siphon 3/3, Shadow Mastery 5/5, Demonic Sacrifice, Demonic Embrace 5/5, Demonic Aegis 2/2, Improved Shadow Bolt 5/5",
+        "por_que": "DoTs en varios objetivos y Fear; sacrificas al demonio, así que te quedas sin su disipar ni su corte. La llevan el 31 % del top 100 de Aflicción en BG. Alternativa 40/11/0 (22 %): sin Improved Shadow Bolt, con Grim Reach, Fel Concentration y Curse of Exhaustion.",
+        "fuente": "Timesaver (5 dic) · uso: aotc.gg"
       },
       {
         "nombre": "Destrucción PvP",
@@ -431,7 +438,7 @@
         "fuente": "Rankedboost"
       }
     ],
-    "tiers": "Leprestore (beta 30): Soul Link S en duelos, A en premades, B en mundo. Debilidades: depende del demonio y sufre contra ráfagas coordinadas e interrupciones."
+    "tiers": "Leprestore (beta 30): Soul Link S en duelos, A en premades, B en mundo. Debilidades: depende del demonio y sufre contra ráfagas coordinadas e interrupciones. Conquest Capped (5 dic, partidas a 60): Aflicción y Demonología A, Destrucción C por el maná."
   },
   "pvp_mundo": {
     "resumen": "B en mundo abierto: muy fuerte una vez empieza la pelea, pero sufre si pierde el demonio o se queda sin maná y vida.",
@@ -441,7 +448,8 @@
         "puntos": "20 / 31 / 0 (Kargoz)",
         "clave": "Soul Link, Siphon Life, Curse of Exhaustion",
         "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
-        "fuente": "Kargoz · Leprestore"
+        "fuente": "Kargoz · Leprestore",
+        "aviso": "Sin verificar: el orden de talentos de Kargoz (20/31/0) no incluye Siphon Life. Si lo quieres, usa la 21/30/0 de abajo."
       },
       {
         "nombre": "SL/SL Demonología-Aflicción (Timesaver)",
@@ -449,7 +457,7 @@
         "clave": "Improved Corruption 5/5, Siphon Life, Soul Link, Master Demonologist 5/5, Demonic Embrace 5/5, Demonic Aegis 2/2",
         "por_que": "Variante de la de Kargoz con Demonic Aegis para reforzar Demon Armor. Manáfago de normal y Voidwalker contra cuerpo a cuerpo.",
         "fuente": "Timesaver (2 dic)",
-        "aviso": "Sin verificar: solo comprobada en la calculadora. Publicada antes del arreglo de Demonic Aegis del 3 dic."
+        "aviso": "El reparto 21/30/0 ya se juega a 60 (10 % del top 100 de Demonología en BG, aotc.gg), pero los rangos exactos de esta variante siguen sin verificar en juego. Timesaver la mantiene tras repasar los hotfixes el 5 dic, sin mencionar el arreglo de Demonic Aegis del 3 dic."
       }
     ],
     "consejos": [
@@ -584,6 +592,69 @@
       "fecha": "2026-12-03",
       "url": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/",
       "tipo": "oficial"
+    },
+    {
+      "titulo": "Affliction Warlock PvP Guide",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/warlock/affliction/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Affliction Warlock Talents: Raid & Dungeon Builds",
+      "autor": "Sibop (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-affliction-warlock-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Tier List (BG a 60)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Destruction Warlock Guide",
+      "autor": "Zephan (Warcraft Tavern)",
+      "fecha": "2026-11-03",
+      "url": "https://www.warcrafttavern.com/forever/guides/destruction-warlock/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/warlock/affliction/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/warlock/demonology/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-04",
+      "url": "https://www.aotc.gg/forever/warlock/affliction",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-02",
+      "url": "https://www.aotc.gg/forever/warlock/demonology",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-02",
+      "url": "https://www.aotc.gg/forever/warlock/destruction",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {

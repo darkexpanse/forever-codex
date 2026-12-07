@@ -382,15 +382,16 @@
       "puntos": "32 / 17 / 2",
       "clave": "Mortal Strike, Reckless Swings, Improved Bloodrage 2/2, Bloodthrill 2/2, Spearing Strike, Improved Execute 1/2, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Two-Handed Weapon Specialization 3/3, Improved Slam 2/2",
       "por_que": "Rend siempre puesto y Overpower cuando salte; Sweeping Strikes para grupos de dos.",
-      "fuente": "Rankedboost"
+      "fuente": "Rankedboost · Conquest Capped (Dmitro, 26 nov) · Timesaver (5 dic)"
     },
     {
       "spec": "Protección",
       "rol": "Tanque",
-      "puntos": "13 / 0 / 38",
-      "clave": "Shield Slam, Anger Management, Shield Specialization 5/5, Bastion 5/5, Deflection 5/5, Improved Revenge 3/3, Iron Will 5/5, Master of Defense 2/2, Defiance 3/3, Improved Shield Wall 2/2, Focused Rage 3/3",
-      "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza. Metammo (21 nov) va por 0/9/42 (Bastion, Defiance, Focused Rage) sin nada en Armas: dos opciones.",
-      "fuente": "Rankedboost"
+      "puntos": "4 / 15 / 32",
+      "clave": "Shield Slam, Bastion 5/5, Shield Specialization 5/5, Anticipation 5/5, Defiance 3/3, Improved Shield Wall 2/2 · Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5 · Deflection 4/5",
+      "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza; los 15 de Furia suman daño y amenaza. En mazmorras, Timesaver baja Anticipation a 2/5 y mete Improved Thunder Clap 3/3; Conquest Capped va por 2/17/32. Alternativas: 17/2/32 con Impale (Conquest Capped), 8/5/38 (Rankedboost, antes 13/0/38) y 0/9/42 (Metammo).",
+      "fuente": "Conquest Capped (Dmitro, 1 dic) · Timesaver (dic) · Rankedboost (8/5/38)",
+      "aviso": "No probada en banda (abren el 9 dic). El reparto 4/15/32 sí se juega ya a 60 en BG."
     }
   ],
   "pvp_bg": {
@@ -400,8 +401,8 @@
         "nombre": "Armas PvP (Skill Capped)",
         "puntos": "35 / 16 / 0",
         "clave": "Mortal Strike, Sweeping Strikes, Bloodthrill, Spearing Strike, Weaponmaster, Deep Wounds, Impale, Improved Overpower, Improved Hamstring, Piercing Howl, Enrage",
-        "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho. Metammo (21 nov) va por 35/11/5 con Iron Will.",
-        "fuente": "Skill Capped (25 nov) · Metammo (35/11/5)",
+        "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho. Metammo (21 nov) va por 35/11/5 con Iron Will. A 60 no hay consenso: entre los 38 mejores Armas en BG de la clasificación de Timesaver, 32/19/0 lo llevan el 26 % y 35/16/0 el 21 %.",
+        "fuente": "Skill Capped (25 nov) · Timesaver (5 dic) · Metammo (35/11/5)",
         "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro)."
       },
       {
@@ -409,7 +410,8 @@
         "puntos": "31 / 20 / 0",
         "clave": "Mortal Strike, Furious Precision, Improved Hamstring 3/3, Improved Overpower 2/2, Improved Rend 3/3, Deep Wounds 3/3, Improved Slam 2/2, Bloodthrill 2/2, Improved Tactical Mastery 3/3, Lingering Rage 5/5",
         "por_que": "Cortar curación y frenar. Abre con paciencia y comprométete cuando el objetivo esté fijado.",
-        "fuente": "Rankedboost"
+        "fuente": "Rankedboost",
+        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo. A 60 se ven las dos en BG: 11 % y 8 % de los 38 mejores Armas (Timesaver, 5 dic)."
       },
       {
         "nombre": "Armas/Protección (Kargoz)",
@@ -417,9 +419,23 @@
         "clave": "Mortal Strike, Sweeping Strikes, Spearing Strike, Improved Hamstring, Sword Specialization, Shield Specialization, Master of Defense, Last Stand, Shield Wall",
         "por_que": "Más aguante para cuando el sanador no llega.",
         "fuente": "Kargoz (Mobalytics, 13 oct)"
+      },
+      {
+        "nombre": "Protección PvP (Timesaver)",
+        "puntos": "4 / 15 / 32",
+        "clave": "Deflection 4/5 · Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5 · Shield Specialization 5/5, Anticipation 5/5, Improved Revenge 3/3, Last Stand, Master of Defense 2/2, Defiance 3/3, Vanguard, Improved Shield Wall 2/2, Concussion Blow, Focused Rage 3/3, Bastion 5/5, Shield Slam",
+        "por_que": "Para aguantar nodos: el mismo reparto que en PvE. Es el más usado a 60: 30 % de los 70 mejores Protección en BG (53 % de victorias de mediana). Piercing Howl es el cambio más habitual.",
+        "fuente": "Timesaver (5 dic, datos de jugadores de 60)"
+      },
+      {
+        "nombre": "Furia PvP (Timesaver)",
+        "puntos": "17 / 34 / 0",
+        "clave": "Improved Heroic Strike 3/3, Improved Rend 3/3, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management, Deep Wounds 3/3, Impale 2/2 · Cruelty 5/5, Unbridled Wrath 5/5, Furious Precision 3/3, Enrage 4/5, Dual Wield Specialization 5/5, Reckless Swings, Improved Execute 2/2, Improved Berserker Rage 2/2, Death Wish, Improved Whirlwind 2/2, Flurry 3/3, Bloodthirst",
+        "por_que": "La lleva el 52 % de los 100 mejores Furia en BG (52 % de victorias de mediana). Buena en peleas de grupo con sanador; sin Mortal Strike ni escape, floja sola.",
+        "fuente": "Timesaver (5 dic, datos de jugadores de 60)"
       }
     ],
-    "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento."
+    "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento. A 60, las fuentes no coinciden con el orden de Kargoz: Conquest Capped (5 dic, BG en solitario) pone Protección B, Furia C y Armas D, aunque Armas es muy peligrosa con uno o dos sanadores detrás; Timesaver (5 dic) da Armas B y Furia C."
   },
   "pvp_mundo": {
     "resumen": "B con apoyo, C en solitario. Con un sanador o alguien que disipe es una picadora; solo, cualquier clase que kitee te gana.",
@@ -429,7 +445,8 @@
         "puntos": "31 / 20 / 0",
         "clave": "La build Armas PvP",
         "por_que": "Improved Hamstring y Tactical Mastery para no soltar al objetivo.",
-        "fuente": "Rankedboost · Leprestore"
+        "fuente": "Rankedboost · Leprestore",
+        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo."
       }
     ],
     "consejos": [
@@ -459,7 +476,7 @@
   "equipo": {
     "stats": "Armas y Furia: Golpe, Fuerza y crítico. Protección: Defensa, bloqueo y Aguante.",
     "profesiones": "Minería + Herrería o Ingeniería (las guías aún no publican recetas clave de Forever para guerrero).",
-    "notas": "Equipo de 60 aún oculto en el juego."
+    "notas": "Equipo de 60 aún oculto en el juego. Tier 1 según los datos del cliente del 4 dic (ForeverChanges, sin confirmar): Battleplate of Glory, 3 piezas, Challenging Shout 5 min antes, y 5 piezas, Last Stand 60 s antes; Battlegear of Glory, 5 piezas, Bloodrage 30 s antes."
   },
   "exoticos": [
     {
@@ -547,6 +564,69 @@
       "fecha": "2026-11-26",
       "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-fury-warrior-talents/",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Protection Warrior talents (4/15/32, 17/2/32 y 2/17/32)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-warrior-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Arms Warrior talents (32/17/2)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-11-26",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-arms-warrior-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Arms Warrior PvP (datos de jugadores de 60)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/warrior/arms/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Fury Warrior PvP (datos de jugadores de 60)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/warrior/fury/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Protection Warrior PvP (datos de jugadores de 60)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/warrior/protection/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP tier list (BG a 60)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Notas de parche con datos del cliente (Tier 1 del guerrero)",
+      "autor": "ForeverChanges",
+      "fecha": "2026-12-04",
+      "url": "https://foreverchanges.pro/patch-notes",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP tier list de nivel 60",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Protection Warrior Talents (4/15/32)",
+      "autor": "Timesaver",
+      "fecha": "2026-12",
+      "url": "https://timesaver.gg/guides/wow-forever/warrior/protection/talents",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -579,7 +659,7 @@
       },
       {
         "contra": "Paladín",
-        "plan": "Mortal Strike le corta la cura: es el enfrentamiento donde más brillas."
+        "plan": "Mortal Strike le corta la cura: es el enfrentamiento donde más brillas. Timesaver (5 dic) lo ve difícil: Blessing of Freedom y Cleanse le quitan tus frenos; guarda Recklessness para después de Divine Shield."
       },
       {
         "contra": "Chamán",

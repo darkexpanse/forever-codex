@@ -359,18 +359,36 @@
     {
       "spec": "Sagrado",
       "rol": "Sanador",
+      "puntos": "31 / 7 / 13",
+      "clave": "Light's Vigil, Illumination, Holy Power, Infusion of Light, Oath of Light, Boundless Light, Purifying Power 2/2, Divine Intellect, Benediction, Conviction, Sanctified Judgement",
+      "por_que": "Todo el árbol Sagrado y el resto en maná y en abaratar hechizos. Es el reparto más usado a 60 (31 % de los paladines Sagrados). Muy parecidas: 32/7/12 (Warcraft Tavern) y 31/8/12 (Timesaver). En mazmorra, 34/5/12 añade daño entre grupos.",
+      "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · Timesaver (4 dic) · uso: aotc.gg",
+      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+    },
+    {
+      "spec": "Sagrado (alternativa defensiva)",
+      "rol": "Sanador",
       "puntos": "31 / 20 / 0",
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
-      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil.",
+      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost",
       "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
     },
     {
       "spec": "Protección",
       "rol": "Tanque",
+      "puntos": "0 / 35 / 16",
+      "clave": "Shieldsworn, Holy Shield, Anticipation 5/5, Toughness 3/5, Iron Creed, Improved Righteous Fury, Templar's Bulwark, Reckoning, Sacred Arbiter, Sanctified Judgement, Improved Judgement, Pursuit of Justice",
+      "por_que": "Defensa y amenaza de Protección, con Reprensión para el maná y la velocidad. Es el reparto más usado a 60 (58 % de los paladines Protección). En mazmorra, 0/32/19 cambia Anticipation por Guardian's Favor y Vindication.",
+      "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · uso: aotc.gg",
+      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño)."
+    },
+    {
+      "spec": "Protección (árbol completo)",
+      "rol": "Tanque",
       "puntos": "0 / 44 / 7",
       "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
-      "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia.",
+      "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost · Metammo casi igual: 0/43/8",
       "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño)."
     },
@@ -379,8 +397,8 @@
       "rol": "DPS cuerpo a cuerpo (dos manos)",
       "puntos": "12 / 8 / 31",
       "clave": "Unsealed Wrath, Holy Conduit 2/2, Precision 3/3, Conviction 3/3, Vengeance 3/3, Champion of the Light 5/5, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Improved Seals 5/5",
-      "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño.",
-      "fuente": "Rankedboost · Metammo casi igual: 10/8/33",
+      "por_que": "Daño a dos manos que crece con los críticos; Judgement y sellos añaden daño. Lo llevan el 69 % de los paladines Reprensión a 60. En mazmorra, Conquest Capped usa 16/4/31 con Reverence y Purifying Power.",
+      "fuente": "Rankedboost · Conquest Capped (1 dic): mismo 12/8/31 · Metammo casi igual: 10/8/33 · uso: aotc.gg",
       "aviso": "Desde el 19 nov Two-Handed Weapon Specialization sube todo el daño Sagrado con arma a dos manos, y desde el 25 nov Exorcism puede ser crítico. Desde el 3 dic Sanctified Judgements ya no devuelve maná de más con Benediction, y Eye for an Eye golpea a quien te pega (Blizzard)."
     }
   ],
@@ -404,15 +422,39 @@
         "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
       },
       {
+        "nombre": "Sagrado PvP (Conquest Capped)",
+        "puntos": "30 / 21 / 0",
+        "clave": "Holy Shield, Templar's Bulwark, Shield Specialization, Improved Righteous Fury, Guardian's Favor, Improved Hammer of Justice",
+        "por_que": "Sanador con escudo que aguanta el foco; deja fuera Light's Vigil. Para grupos pequeños y mundo, la misma guía usa 30/0/21 con Repentance y Pursuit of Justice. Ojo: los Sagrados del top 100 por muertes en BG llevan sobre todo el reparto de PvE (31/7/13, 28 %; 32/7/12, 22 %).",
+        "fuente": "Kir (Conquest Capped, 6 dic) · uso: aotc.gg",
+        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %."
+      },
+      {
+        "nombre": "Reprensión PvP",
+        "puntos": "12 / 8 / 31",
+        "clave": "Unsealed Wrath, Repentance, Seal of Command, Pursuit of Justice 2/2, Champion of the Light 5/5, Vengeance 3/3, Improved Seals 5/5, Holy Conduit 2/2, Divine Intellect 5/5, Precision 3/3",
+        "por_que": "El mismo reparto que en PvE, y el más usado a 60: 53 % del top 100 de Reprensión en BG según aotc.gg y 57 % según Timesaver. Más daño que 9/11/31, pero con menos herramientas para proteger.",
+        "fuente": "Timesaver (consultada el 6 dic) · uso: aotc.gg",
+        "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard)."
+      },
+      {
         "nombre": "Reprensión PvP (Skill Capped)",
         "puntos": "9 / 11 / 31",
         "clave": "Unsealed Wrath, Repentance, Seal of Command, Sacred Arbiter, Improved Seals, Templar's Bulwark, Guardian's Favor, Vengeance, Pursuit of Justice, Sanctified Judgement",
-        "por_que": "Cuida a tu sanador y quita polimorfias y miedos; Repentance para tomar nodos. Unsealed Wrath guarda hasta 3 cargas de tu Seal y las cobras al cambiar de Seal.",
-        "fuente": "Skill Capped (19 nov)",
+        "por_que": "Cuida a tu sanador y quita polimorfias y miedos; Repentance para tomar nodos. Unsealed Wrath guarda hasta 3 cargas de tu Seal y las cobras al cambiar de Seal. La llevan el 4 % del top 100 en BG.",
+        "fuente": "Skill Capped (19 nov) · Conquest Capped (1 dic): mismo reparto para mundo y duelos · uso: aotc.gg",
         "aviso": "Desde el 3 dic Sanctified Judgements devuelve menos maná junto a Benediction (Blizzard)."
+      },
+      {
+        "nombre": "Shockadin",
+        "puntos": "21 / 0 / 30",
+        "clave": "Holy Shock, Divine Favor, Divine Precision 2/2, Oath of Light, Purifying Power 2/2, Improved Seals 5/5, Seal of Command, Repentance, Vengeance 3/3, Champion of the Light 5/5",
+        "por_que": "Ráfaga con Holy Shock a cambio de Unsealed Wrath. La llevan unos 10-11 del top 100 de Reprensión; frente a 12/8/31 matan menos por cada muerte propia (mediana 8,2 contra 9,7) pero ganan más (61 % contra 56 %). Conquest Capped usa 23/0/28.",
+        "fuente": "Timesaver (5 dic) · Conquest Capped (1 dic) · uso: aotc.gg",
+        "aviso": "Muestra pequeña: la propia Timesaver avisa de que no demuestra que sea más fuerte."
       }
     ],
-    "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo. Skill Capped (19 nov): Sagrado y Reprensión en B; su build de Sagrado a 60 aún no está publicada."
+    "tiers": "Leprestore (beta 30): Sagrado B en duelos y premades, C en mundo; Reprensión C en todo. Debilidades: poco daño, sin quemar maná ni control ofensivo. Skill Capped (19 nov): Sagrado y Reprensión en B; su build de Sagrado a 60 aún no está publicada. Conquest Capped (5 dic, partidas a 60): Reprensión A, Sagrado y Protección B."
   },
   "pvp_mundo": {
     "resumen": "C en mundo abierto, tanto Sagrado como Reprensión: cuesta mucho matarte, pero también te cuesta matar. Brilla protegiendo a un amigo.",
@@ -424,6 +466,13 @@
         "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
         "fuente": "Rankedboost · Leprestore",
         "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más."
+      },
+      {
+        "nombre": "Reprensión para mundo y duelos",
+        "puntos": "9 / 11 / 31",
+        "clave": "Unsealed Wrath, Repentance, Pursuit of Justice 2/2, Templar's Bulwark, Guardian's Favor, Precision, Divine Strength, Improved Seals",
+        "por_que": "Para ir solo: daño de Reprensión completo con escudo de emergencia y Blessing of Protection más a menudo.",
+        "fuente": "Dmitro (Conquest Capped, 1 dic) · Skill Capped (19 nov): mismo 9/11/31"
       }
     ],
     "consejos": [
@@ -458,10 +507,10 @@
   "exoticos": [
     {
       "nombre": "Shockadin (Sagrado de daño)",
-      "que": "Build de daño sagrado con Holy Shock para emboscar en mundo abierto; hay vídeos de partidas a 60 (Zanjutsu, 24 nov) pero ninguna guía seria la recoge.",
-      "como": "Talentos de Sagrado.",
-      "confianza": "Sin confirmar: sin consenso en guías serias",
-      "fuente": "https://www.youtube.com/watch?v=xpbDcPtseVY"
+      "que": "Build de daño sagrado con Holy Shock para emboscar en mundo abierto. Ya la recogen Timesaver, Conquest Capped, Wowhead y Method, y la llevan unos 10-11 del top 100 de Reprensión en BG.",
+      "como": "21/0/30 (Timesaver) o 23/0/28 (Conquest Capped): talentos en la pestaña PvP en BG. Vídeo de partidas a 60: Zanjutsu (24 nov).",
+      "confianza": "Confirmado que se juega a 60; que supere a 12/8/31, sin confirmar",
+      "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin"
     },
     {
       "nombre": "Granja de oro en área con Protección (13/33/5)",
@@ -555,6 +604,132 @@
       "fecha": "2026-12-03",
       "url": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-3-2026/",
       "tipo": "oficial"
+    },
+    {
+      "titulo": "Shockadin Build (21/0/30)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-05",
+      "url": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Retribution Paladin PvP Guide (fecha de consulta)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-06",
+      "url": "https://timesaver.gg/guides/wow-forever/paladin/retribution/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Paladin Guide (Sagrado 31/8/12)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-04",
+      "url": "https://timesaver.gg/guides/wow-forever/paladin",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Paladin Talents: Raid & Dungeon Builds",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-paladin-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Protection Paladin Talents: Raid & Dungeon Builds",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Retribution Paladin Talents: Raid & Dungeon Builds",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-retribution-paladin-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Paladin PvP Talents",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-06",
+      "url": "https://conquestcapped.com/guides/wow-forever/holy-paladin-pvp-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Retribution Paladin PvP Talents",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-01",
+      "url": "https://conquestcapped.com/guides/wow-forever/retribution-paladin-pvp-talents/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "PvP Tier List (BG a 60)",
+      "autor": "Dmitro (Conquest Capped)",
+      "fecha": "2026-12-05",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-pvp-tier-list/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Paladin Guide (32/7/12; página sin fecha, es la de consulta)",
+      "autor": "Passion (Warcraft Tavern)",
+      "fecha": "2026-12-06",
+      "url": "https://www.warcrafttavern.com/forever/guides/holy-paladin/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Protection Paladin Guide (0/35/16; página sin fecha, es la de consulta)",
+      "autor": "Passion (Warcraft Tavern)",
+      "fecha": "2026-12-06",
+      "url": "https://www.warcrafttavern.com/forever/guides/protection-paladin/",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Retribution Paladin Talent Builds (incluye Shockadin)",
+      "autor": "Surveillant (Wowhead)",
+      "fecha": "2026-11-24",
+      "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Retribution Paladin talents (incluye Holy Shock DPS)",
+      "autor": "Jurdi (Method)",
+      "fecha": "2026-11-09",
+      "url": "https://www.method.gg/wow-forever/class-guides/retribution-paladin/talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/paladin/holy",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-02",
+      "url": "https://www.aotc.gg/forever/paladin/protection",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/paladin/retribution",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-07",
+      "url": "https://www.aotc.gg/forever/paladin/holy/pvp",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Talentos de los personajes de nivel 60 y del top 100 en BG (la página no lleva fecha; es la de consulta)",
+      "autor": "aotc.gg",
+      "fecha": "2026-12-05",
+      "url": "https://www.aotc.gg/forever/paladin/retribution/pvp",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {

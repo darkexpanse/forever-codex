@@ -1,12 +1,12 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-05",
-  "version_juego": "1.60.1 (build 71139)",
+  "actualizado": "2026-12-07",
+  "version_juego": "1.60.1 (build 71309)",
   "aviso": {
     "nivel": "alerta",
     "titulo": "HAY PARCHE QUE AFECTA A CAZADOR, Y EL 7 DIC A PÍCARO, PALADÍN, DRUIDA, SACERDOTE Y CHAMÁN",
-    "texto": "Hotfix del 4 dic (ya activo): nerf a todos los cazadores para bajar la ráfaga en PvP. Arcane Shot hace un 30 % menos, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia (antes 143 y 100), Lone Wolf baja al 15 %, Summon Hawk hace un 25 % menos, Volley pasa a 30 s de reutilización y Strider Kick comparte tiempo con Aimed Shot y Multi-Shot. Anunciado para el lunes 7 dic: subidas a los pícaros (venenos, Eviscerate, Rupture, Mutilate, Aggression, Hemorrhage), Sombras y chamanes Elemental/Mejora; paladín mixto (menos daño de Seal of Fury, Judgement of Fury y Holy Shield; más amenaza y más cura con Holy Shock) y oso más duro pero con menos amenaza. Ninguna guía ha cambiado todavía sus builds: los repartos de talentos siguen igual, pero el ranking de daño puede moverse. Del 3 dic siguen pendientes Reprensión y Relentless Strikes. El 9 dic abren las bandas.",
+    "texto": "Hotfix del 4 dic (ya activo): nerf a todos los cazadores para bajar la ráfaga en PvP. Arcane Shot hace un 30 % menos, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia (antes 143 y 100), Lone Wolf baja al 15 %, Summon Hawk hace un 25 % menos, Volley pasa a 30 s de reutilización y Strider Kick comparte tiempo con Aimed Shot y Multi-Shot. Anunciado para el lunes 7 dic: subidas a los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), Sombras y chamanes Elemental/Mejora; paladín mixto (menos daño de Seal of Fury, Judgement of Fury y Holy Shield; más amenaza y más cura con Holy Shock) y oso más duro pero con menos amenaza. En la última copia leída de las notas oficiales (6 dic) estos ajustes aún no salían como activos, aunque alguna web ya los da por puestos. Cambio de build por el nerf: Puntería PvE pasa a jugar con mascota (7/39/5). Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
     "afecta": [
       "cazador",
       "picaro",
@@ -20,8 +20,8 @@
     {
       "fecha": "2026-12-07",
       "clase": "Pícaro",
-      "cambio": "Anunciado para el 7 dic: Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture +18 %. Mutilate pasa al 100 % de daño de arma (antes 90 %) y +50 % contra objetivos envenenados (antes 20 %). Aggression sube a 10/20/30 %. Hemorrhage pasa a 145 % (210 % con daga) y sube Rupture y Garrote un 40 % (antes 15 %). Boot Knife abarata 10 de energía el siguiente remate y Death Mark guarda un 50 % más de daño.",
-      "impacto": "Subida para las tres ramas; Sutileza de sangrados (Hemorrhage) y Asesinato con venenos son las que más ganan. Las builds no cambian de momento.",
+      "cambio": "Anunciado para el 7 dic: Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %. Mutilate pasa al 100 % de daño de arma (antes 90 %) y +50 % contra objetivos envenenados (antes 20 %). Aggression sube a 10/20/30 %. Hemorrhage pasa a 145 % (210 % con daga) y sube Rupture y Garrote un 40 % (antes 15 %). Boot Knife abarata 10 de energía el siguiente remate y Death Mark guarda un 50 % más de daño.",
+      "impacto": "Subida para las tres ramas; Sutileza de sangrados (Hemorrhage) y Asesinato con venenos son las que más ganan. Conquest Capped pone ya Sutileza 12/8/31 por delante de Hemo Seal Fate.",
       "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
     },
     {
@@ -55,8 +55,8 @@
     {
       "fecha": "2026-12-04",
       "clase": "Cazador",
-      "cambio": "Nerf a todas las ramas: Arcane Shot hace un 30 % menos en todos los rangos; Hunter's Mark da 90 de poder de ataque a distancia en el rango máximo (antes 143) y Trueshot Aura 90 (antes 100); Lone Wolf sube el daño sin mascota un 15 % (antes 20 %); Summon Hawk hace un 25 % menos; Volley tiene 30 s de reutilización; Strider Kick comparte reutilización con Aimed Shot y Multi-Shot.",
-      "impacto": "Menos ráfaga en PvP (es lo que busca Blizzard) y menos daño en general; Puntería sin mascota es la que más pierde. Las builds siguen siendo las mismas mientras las guías no digan otra cosa.",
+      "cambio": "Nerf a todas las ramas: Arcane Shot hace un 30 % menos en todos los rangos; Hunter's Mark da 90 de poder de ataque a distancia en el rango máximo (antes 143) y Trueshot Aura 90 (antes 100); Lone Wolf sube el daño sin mascota un 15 % (antes 20 %); Summon Hawk hace un 25 % menos; Volley tiene 30 s de reutilización; Strider Kick comparte reutilización con Aimed Shot y Multi-Shot (Strider Kick los deja en 8 s y ellos a Strider Kick en 6 s, según ForeverChanges).",
+      "impacto": "Menos ráfaga en PvP (es lo que busca Blizzard) y menos daño en general; Puntería sin mascota es la que más pierde. Puntería PvE pasa a recomendarse con mascota (7/39/5); Bestias y Supervivencia mantienen su reparto.",
       "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
     },
     {
