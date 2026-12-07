@@ -72,3 +72,16 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - Las tarjetas de PvE y PvP llevan `arbol` con `arbol_de` (de qué fuente salen los 51 puntos y qué cambia) o, si nadie los publica, `equivale` con el `id` de la build parecida. Si cambias el reparto de una tarjeta, cambia también su `arbol`.
 - Prioridad ahora: sustituir los «criterio de Codex» de PvP por lo que publiquen jugadores de 60, y el orden de leveo de Equilibrio, Puntería, Arcano y Fuego (el reparto es de fuente; el orden, de Codex).
 - Escribe los talentos y habilidades con su nombre en inglés: la web los enseña en castellano con `glosario.json`, sacado de Wowhead en español. Si aparece uno nuevo, añádelo ahí.
+
+## Repaso final (obligatorio antes de cada push)
+
+Hazlo cuando creas que ya has terminado, leyendo el `git diff` entero como si lo hubiera escrito otra persona:
+
+1. **Datos contra la fuente.** Vuelve a abrir la fuente de cada cifra, reparto, talento y fecha que hayas cambiado y compáralos. Lo que no puedas volver a ver escrito se quita o se marca «sin verificar».
+2. **Coherencia.** Si cambia una build o una habilidad, busca su nombre en todo `data/`: tarjetas, `especs`, leveo, macros, enfrentamientos y `general.json` no pueden contradecirse.
+3. **Textos contra el árbol.** Lo que se manda pulsar tiene que llevarlo la build. El comprobador mira apertura, prioridad y área; `nota`, `errores` y las tarjetas, míralos tú.
+4. **Anuncios caducados.** Busca «anunciado» y «abren el»: si la fecha ya ha pasado, confirma en una fuente si está activo y cambia el texto. Si no hay confirmación, déjalo como anunciado.
+5. **Pruebas.** `python3 tools/comprobar.py` y `python3 tools/revisar_web.py` tienen que salir sin fallos. Si algo falla y no sabes arreglarlo, deshaz ese cambio y publica el resto.
+6. **Después del push**, comprueba con `git status -sb` que `main` está al día con `origin/main`.
+
+Sin navegador para leer los códigos de Timesaver, Skill Capped o Rankedboost, no toques los `arbol` que salen de ellos: apunta en el resumen qué build habría que actualizar. Los de wowsims sí se pueden leer clonando su repo.
