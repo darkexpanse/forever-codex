@@ -60,6 +60,12 @@
     "fuente": "wowsims (simulador, 7 dic)",
     "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-07"
+   },
+   "25520022135211351-0050203001-": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
    }
   },
   "cazador": {
@@ -582,6 +588,12 @@
    "002x5 001x4 103x1 103x4 113x2 000x2 012x2 012x1 021x3 023x3 042x3 041x1 030x5 020x2 031x2 001x1 112x3 052x5 122x2": {
     "fuente": "Maxroll (3 nov) vía Timesaver",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "002x5 102x5 103x1 110x2 112x2 121x1 112x1 113x2 122x1 122x1 132x1 130x2 133x1 141x1 133x1 142x3 152x5 001x3 010x2 022x1 020x2 023x2 032x1 030x2 031x2 041x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
    "102x5 103x1 110x2 112x2 121x1 112x1 113x2 122x2 132x1 130x2 133x1 141x1 133x1 142x3 152x5 001x3 002x5 010x2 022x1 020x2 023x2 032x1 030x2 031x2 041x1": {

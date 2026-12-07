@@ -7,7 +7,7 @@
    "id": "war4",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "brujo/afliccion/leveo": {
@@ -4112,6 +4112,439 @@
     {
      "n": "Improved Gouge",
      "por": "Gouge más largo para recuperar energía o vendarte."
+    }
+   ]
+  },
+  "brujo/war5-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: Improved Corruption pasa del 43 al 10.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Soul Link pasa del 30 al 35; Demonic Embrace (15 % de aguante) está a 19."
+    ],
+    "control": [
+     "correcta",
+     "Curse of Exhaustion no puede llegar antes del 55 con este reparto."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Corruption mejorada desde el principio: es tu daño contra todo."
+    ],
+    "pronto": [
+     "correcta",
+     "Lo ofensivo, a 14; lo defensivo, entre 15 y 35."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Corruption",
+     "por": "con la regla fija llegaba a 43-47: treinta niveles lanzando la Corruption lenta."
+    },
+    {
+     "n": "Soul Link",
+     "por": "el 30 % del daño que recibes va al demonio: a 35."
+    },
+    {
+     "n": "Curse of Exhaustion",
+     "por": "frena un 30 %: pide 15 puntos en Aflicción y por eso queda para el 55."
+    }
+   ],
+   "orden": "A 20: Corruption y aguante. A 30: Demonic Sacrifice y demonio barato de invocar. A 40: Soul Link y Demonic Knowledge. Del 45 al 60, el resto de Aflicción."
+  },
+  "brujo/war4-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El mismo daño con un freno, más alcance y menos cortes.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Curse of Exhaustion; sigue sin demonio."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Más alcance y Wrack sin tantos cortes."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Curse of Exhaustion",
+     "por": "30 % de freno: un cuerpo a cuerpo tarda más en llegarte."
+    },
+    {
+     "n": "Grim Reach",
+     "por": "20 % más de alcance en todo lo de Aflicción."
+    },
+    {
+     "n": "Fel Concentration",
+     "por": "Wrack y Drain Life aguantan los golpes."
+    }
+   ]
+  },
+  "brujo/war1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Aflicción con demonio que tanquea: ruta de fuente, sin apenas paradas.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Improved Corruption a 14 y Unholy Power a 23; Siphon Life no llega hasta el 40."
+    ],
+    "paradas": [
+     "fuerte",
+     "Improved Life Tap, Improved Drains y Fel Concentration: te curas drenando y sacas maná de la vida."
+    ],
+    "seguridad": [
+     "fuerte",
+     "El demonio recibe los golpes y Demonic Energies lo cura con tu daño."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Corruption",
+     "por": "Corruption más rápida y un 10 % más fuerte: lo que lanzas a todo."
+    },
+    {
+     "n": "Fel Concentration",
+     "por": "que los golpes no te corten Drain Life."
+    },
+    {
+     "n": "Suppression",
+     "por": "4 puntos de golpe y menos amenaza a 15-18: discutible tan pronto, aunque ayuda a que el demonio no pierda al enemigo."
+    }
+   ],
+   "orden": "A 20: Corruption mejorada y demonio más fuerte. A 30: Life Tap e Improved Drains. A 40: Pandemic, Soul Siphon y Siphon Life. Adelantaría Improved Drains a Suppression, pero no lo veo tan claro como para proponer otra ruta."
+  },
+  "brujo/war4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Mucho daño periódico, pero lleva 5 puntos de banda y se queda sin herramientas para que no le lleguen.",
+   "notas": {
+    "control": [
+     "floja",
+     "Sacrificas al demonio (pierdes su corte y su disipar) y no lleva Curse of Exhaustion."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Demonic Embrace 5/5 y Siphon Life."
+    ],
+    "remate": [
+     "fuerte",
+     "Wrack con Soul Siphon y Shadow Bolt gratis con Nightfall."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Shadow Bolt",
+     "por": "los críticos de Shadow Bolt suben el daño de Sombras al objetivo: en esta build Shadow Bolt solo sale con Nightfall, y el objetivo cambia cada pocos segundos."
+    },
+    {
+     "n": "Demonic Sacrifice",
+     "por": "cambias al demonio por un bufo fijo."
+    }
+   ],
+   "orden": "La lleva el 31 % del top 100. Mira la alternativa de IA: esos 5 puntos van a Curse of Exhaustion, alcance y Fel Concentration."
+  },
+  "brujo/war5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "SL/SL: la clásica para aguantar y ganar por desgaste.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin ráfaga: abres con efectos periódicos y miedo."
+    ],
+    "huida": [
+     "fuerte",
+     "Soul Link, Demonic Embrace y Curse of Exhaustion para que no te sigan."
+    ],
+    "control": [
+     "correcta",
+     "Fear y Death Coil de base, Curse of Exhaustion y el demonio."
+    ],
+    "solo": [
+     "fuerte",
+     "Siphon Life, Drain Life y un demonio que comparte el daño."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Soul Link",
+     "por": "reparte con el demonio el 30 % de lo que recibes."
+    },
+    {
+     "n": "Master Demonologist",
+     "por": "un beneficio distinto según el demonio que lleves."
+    }
+   ]
+  },
+  "brujo/war7": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Demonología de fuente: el demonio hace el trabajo.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Unholy Power a 14 y Demonic Brand a 25-27; Corruption mejorada no llega hasta el 41."
+    ],
+    "paradas": [
+     "fuerte",
+     "Demonic Energies y Fel Vitality: más maná y demonio curado con tu daño."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Soul Link a 30."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Unholy Power",
+     "por": "10 % más de daño de todos tus demonios."
+    },
+    {
+     "n": "Demonic Brand",
+     "por": "Searing Pain marca al objetivo y el demonio le pega más."
+    }
+   ],
+   "orden": "A 20: demonio más fuerte y más maná. A 30: Demonic Sacrifice y Soul Link. A 40: Master Demonologist y Demonic Pact."
+  },
+  "brujo/war6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta de fuente pensada para PvP: demonio fuerte y Soul Link a 31.",
+   "notas": {
+    "huida": [
+     "fuerte",
+     "Improved Voidwalker a 18-20 (su Sacrifice te da un escudo mayor) y Soul Link a 31."
+    ],
+    "control": [
+     "correcta",
+     "Improved Sayaad a 22-24 mejora a la súcuba; Fear de base."
+    ],
+    "ritmo": [
+     "correcta",
+     "Unholy Power a 15 y un solo punto en Improved Corruption."
+    ],
+    "pronto": [
+     "fuerte",
+     "A nivel 20 ya tienes el escudo del Voidwalker mejorado."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Voidwalker",
+     "por": "Sacrifice un 30 % mayor: tu botón de emergencia a nivel bajo."
+    },
+    {
+     "n": "Fel Domination",
+     "por": "volver a invocar al demonio al instante cuando te lo matan."
+    }
+   ],
+   "orden": "A 20: Unholy Power e Improved Voidwalker. A 30: Demonic Brand y Fel Domination. A 40: Soul Link y Master Demonologist. No la cambio."
+  },
+  "brujo/war11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Demonología para aguantar en el centro con el Felhunter.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Felhunter mejorado para cortar y disipar; Fear de base."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Soul Link, Demonic Embrace y Molten Skin 5/5: 10 % menos de daño recibido."
+    ],
+    "remate": [
+     "correcta",
+     "Shadowburn y Demonic Knowledge; no es una build de ráfaga."
+    ],
+    "equipo": [
+     "fuerte",
+     "El Felhunter quita efectos mágicos a los tuyos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Molten Skin",
+     "por": "10 % menos de todo el daño: por eso los 11 puntos en Destrucción."
+    },
+    {
+     "n": "Improved Felhunter",
+     "por": "su disipar cura más y debilita más."
+    }
+   ]
+  },
+  "brujo/war12": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Demonología con media rama de Aflicción para drenar y frenar.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Efectos periódicos y demonio; sin ráfaga."
+    ],
+    "huida": [
+     "fuerte",
+     "Soul Link y Curse of Exhaustion."
+    ],
+    "control": [
+     "correcta",
+     "Curse of Exhaustion, Fear y Felhunter."
+    ],
+    "solo": [
+     "fuerte",
+     "Improved Drains y Fel Concentration: te curas drenando aunque te peguen."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Fel Concentration",
+     "por": "Drain Life sin cortes mientras te pegan."
+    },
+    {
+     "n": "Curse of Exhaustion",
+     "por": "30 % de freno."
+    }
+   ]
+  },
+  "brujo/war13": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Destrucción de fuente: pega fuerte y bebe mucho.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Bane (lanzas más rápido) a 14, Shadowburn a 20 y Conflagrate a 25."
+    ],
+    "paradas": [
+     "floja",
+     "Gasta mucho maná; Improved Life Tap y Improved Drains llegan a 36-40."
+    ],
+    "seguridad": [
+     "correcta",
+     "El demonio tanquea con Unholy Power desde el 26."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Bane",
+     "por": "Shadow Bolt e Immolate más rápidos."
+    },
+    {
+     "n": "Aftermath",
+     "por": "más daño inicial de Immolate, y Conflagrate frena al objetivo."
+    }
+   ],
+   "orden": "A 20: Bane, Aftermath y Shadowburn. A 30: Conflagrate y demonio más fuerte. A 40: maná y drenajes. Aflicción sube con menos paradas."
+  },
+  "brujo/war17-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija es defendible: Destrucción primero para matar, Demonología después para aguantar.",
+   "notas": {
+    "huida": [
+     "floja",
+     "Soul Link no llega hasta el 60: pide 20 puntos en Demonología."
+    ],
+    "control": [
+     "correcta",
+     "Conflagrate frena con Aftermath desde el 25."
+    ],
+    "ritmo": [
+     "fuerte",
+     "Bane, Ruin y Conflagrate antes del 30."
+    ],
+    "pronto": [
+     "correcta",
+     "Intensity a 29-32 para lanzar mientras te pegan."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Intensity",
+     "por": "los golpes casi no te retrasan los hechizos de Destrucción."
+    },
+    {
+     "n": "Soul Link",
+     "por": "lo mejor de la mitad de Demonología llega con el último punto."
+    }
+   ],
+   "orden": "A 20: Bane y Shadowburn. A 30: Ruin y Conflagrate. A 40: Shadow and Flame. Si te cazan mucho, la ruta de Demonología tiene Soul Link a 31."
+  },
+  "brujo/war16": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Destrucción con Soul Link: ráfaga y aguante a la vez.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Conflagrate frena; Fear y Death Coil de base. No lleva Pyroclasm."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Soul Link y Demonic Embrace."
+    ],
+    "remate": [
+     "fuerte",
+     "Conflagrate, Shadowburn y Ruin."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Shadowburn",
+     "por": "remate instantáneo."
+    },
+    {
+     "n": "Soul Link",
+     "por": "lo que te deja quedarte a lanzar."
+    }
+   ]
+  },
+  "brujo/war17": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma de campos de batalla.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Immolate, Conflagrate y Shadowburn seguidos."
+    ],
+    "huida": [
+     "correcta",
+     "Soul Link y freno de Conflagrate."
+    ],
+    "control": [
+     "correcta",
+     "Fear, Death Coil y el demonio."
+    ],
+    "solo": [
+     "correcta",
+     "Aguantas con Soul Link, pero no te curas como Aflicción."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Aftermath",
+     "por": "Conflagrate frena al objetivo."
     }
    ]
   }
