@@ -262,7 +262,7 @@
    "id": "sha4",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "chaman/elemental/leveo": {
@@ -290,7 +290,7 @@
    "id": "sha5",
    "tipo": "unica",
    "auto": true,
-   "motivo": "",
+   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
    "fecha": "2026-12-07"
   },
   "chaman/elemental/raid": {
@@ -4981,6 +4981,466 @@
     }
    ],
    "orden": "Mira la alternativa de IA."
+  },
+  "chaman/sha15-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Orden rehecho por juicio: los 17 puntos de Mejora van primero.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Improved Ghost Wolf a 25-26 en lugar de a 59-60. Nature's Swiftness se retrasa del 30 al 47."
+    ],
+    "control": [
+     "correcta",
+     "Choques un 45 % más baratos desde el 24 y Grounding Totem más a menudo."
+    ],
+    "ritmo": [
+     "correcta",
+     "Crítico, Intelecto y choques baratos del 10 al 26, cuando los talentos de Restauración solo mejoran curas."
+    ],
+    "pronto": [
+     "fuerte",
+     "El lobo rápido y los choques baratos, antes del 27."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Ghost Wolf",
+     "por": "tu escape, treinta niveles antes."
+    },
+    {
+     "n": "Shamanistic Focus",
+     "por": "Earth Shock y Frost Shock casi a mitad de precio."
+    },
+    {
+     "n": "Nature's Swiftness",
+     "por": "pasa del 30 al 47: es el precio."
+    }
+   ],
+   "orden": "A 20: crítico e Intelecto. A 30: lobo rápido y choques baratos; empieza Restauración. A 40: Water Shield y Healing Focus. Nature's Swiftness a 47."
+  },
+  "chaman/sha4-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El mismo daño de rayos, con raíces en área.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Earthbind Totem inmoviliza 5 s al ponerlo, además de frenar."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Más alcance y un tótem que te quita a los cuerpo a cuerpo de encima."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Earthbound",
+     "por": "raíces de 5 s alrededor del tótem: despegarte o sujetar a quien huye."
+    },
+    {
+     "n": "Elemental Reach",
+     "por": "más alcance para Lightning Bolt y Chain Lightning."
+    }
+   ]
+  },
+  "chaman/sha5-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El mismo daño de rayos, con raíces en área.",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Earthbind Totem inmoviliza 5 s al ponerlo."
+    ],
+    "huida": [
+     "correcta",
+     "Raíces en área para irte en lobo."
+    ],
+    "remate": [
+     "fuerte",
+     "Igual que la de fuente."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Earthbound",
+     "por": "raíces de 5 s alrededor del tótem: despegarte o sujetar a quien huye."
+    },
+    {
+     "n": "Elemental Reach",
+     "por": "más alcance para Lightning Bolt y Chain Lightning."
+    }
+   ]
+  },
+  "chaman/sha6": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Mejora de fuente: la forma cómoda de subir un chamán.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Crítico y poder de ataque por Intelecto antes del 18; Elemental Weapons a 20-22 y Stormstrike a 25."
+    ],
+    "paradas": [
+     "correcta",
+     "Shamanistic Focus abarata los choques; Improved Stormstrike regenera maná desde el 30."
+    ],
+    "movimiento": [
+     "fuerte",
+     "Improved Ghost Wolf a 26-27."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Mental Dexterity",
+     "por": "tu Intelecto cuenta como poder de ataque: con equipo de misiones es mucho."
+    },
+    {
+     "n": "Elemental Weapons",
+     "por": "Rockbiter y Windfury más fuertes."
+    },
+    {
+     "n": "Improved Ghost Wolf",
+     "por": "lobo casi instantáneo: viajar y escapar."
+    }
+   ],
+   "orden": "A 20: crítico y Mental Dexterity. A 30: armas elementales, Stormstrike y lobo rápido. A 40: Improved Stormstrike y Mental Quickness. No la cambio."
+  },
+  "chaman/sha10-lv": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "El orden de la regla fija sigue casi el de la ruta de fuente de PvE: Mejora primero.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Improved Ghost Wolf a 28-29; lo antes posible sería el 25."
+    ],
+    "control": [
+     "correcta",
+     "Choques más baratos desde el 20: Earth Shock corta y Frost Shock frena."
+    ],
+    "ritmo": [
+     "fuerte",
+     "El mismo núcleo que el leveo de Mejora."
+    ],
+    "pronto": [
+     "correcta",
+     "Nada específico de PvP antes del lobo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Shamanistic Focus",
+     "por": "choques un 45 % más baratos: puedes cortar y frenar sin quedarte seco."
+    },
+    {
+     "n": "Improved Ghost Wolf",
+     "por": "tu escape."
+    }
+   ],
+   "orden": "A 20: crítico e Intelecto. A 30: Stormstrike y lobo rápido. A 40: Maelstrom Weapon. No lo cambio."
+  },
+  "chaman/sha9": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Mejora de pelea: choques muy seguidos y ráfaga.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Reverberation 5/5: Earth Shock y Frost Shock vuelven un segundo antes."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Spirit Weapons (parada) y curas instantáneas con Maelstrom Weapon."
+    ],
+    "remate": [
+     "fuerte",
+     "Stormstrike, Maelstrom Weapon 5/5 y Rage of the Farseer."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Improved Ghost Wolf."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Maelstrom Weapon",
+     "por": "hechizos instantáneos tras pegar: un Lightning Bolt o una cura sin pararte."
+    },
+    {
+     "n": "Reverberation",
+     "por": "más cortes y más frenos por pelea."
+    }
+   ]
+  },
+  "chaman/sha10": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Mitad Mejora, mitad Elemental: choques y fuego.",
+   "notas": {
+    "apertura": [
+     "correcta",
+     "Sin sigilo: lobo, Stormstrike y choque."
+    ],
+    "huida": [
+     "correcta",
+     "Improved Ghost Wolf."
+    ],
+    "control": [
+     "correcta",
+     "Choques más seguidos con Reverberation 3/5."
+    ],
+    "solo": [
+     "correcta",
+     "Curas propias y Mindfulness para el maná."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Ghost Wolf",
+     "por": "entrar y salir de la pelea."
+    },
+    {
+     "n": "Call of Flame",
+     "por": "Flame Shock, Fire Nova y tótems de fuego un 15 % más fuertes."
+    }
+   ]
+  },
+  "chaman/sha1-e": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Elemental empieza por Restauración para tener maná: lento hasta el 25, muy estable después.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Ningún talento de daño hasta Concussion, a 21-25."
+    ],
+    "paradas": [
+     "fuerte",
+     "Tidal Focus, Mindfulness y Water Shield a 20: es lo que evita beber cada dos enemigos."
+    ],
+    "seguridad": [
+     "correcta",
+     "Eye of the Storm a 36-38 para lanzar mientras te pegan."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Water Shield",
+     "por": "maná de vuelta cuando te pegan o haces crítico: por eso los primeros 11 puntos van a Restauración."
+    },
+    {
+     "n": "Elemental Alacrity",
+     "por": "Lightning Bolt y Chain Lightning más rápidos."
+    }
+   ],
+   "orden": "A 20: maná y Water Shield. A 30: Concussion y lanzar más rápido. A 40: Eye of the Storm y Earthbound. Es la única ruta publicada; no veo una mejora clara."
+  },
+  "chaman/sha1": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma ruta: el control llega a 39.",
+   "notas": {
+    "huida": [
+     "correcta",
+     "Lobo de base y curas propias."
+    ],
+    "control": [
+     "correcta",
+     "Choques de base; Earthbound (Earthbind Totem inmoviliza 5 s al ponerlo) a 39."
+    ],
+    "ritmo": [
+     "correcta",
+     "Como en PvE."
+    ],
+    "pronto": [
+     "floja",
+     "Antes del 36 no hay nada de talentos para PvP."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Earthbound",
+     "por": "raíces en área alrededor del tótem: lo mejor del árbol contra cuerpo a cuerpo."
+    },
+    {
+     "n": "Eye of the Storm",
+     "por": "Lightning Bolt y Chain Lightning casi no se retrasan con los golpes."
+    }
+   ],
+   "orden": "A 40: Eye of the Storm y Earthbound. No la cambio: adelantar Earthbound obligaría a renunciar al maná de Restauración."
+  },
+  "chaman/sha4": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "Es el reparto de banda: mucho daño y sin las raíces de Earthbound.",
+   "notas": {
+    "control": [
+     "correcta",
+     "Choques de base. No lleva Earthbound."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Eye of the Storm para lanzar bajo presión."
+    ],
+    "remate": [
+     "fuerte",
+     "Chain Lightning sin reutilización con Lightning Mastery, Lightning Overload y Elemental Fury."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Trial by Fire",
+     "por": "Fire Nova y Magma Totem mejorados: daño en área contra grupos de enemigos."
+    },
+    {
+     "n": "Lightning Mastery",
+     "por": "la ventana de ráfaga."
+    }
+   ],
+   "orden": "Mira la alternativa de IA: Trial by Fire fuera; Earthbound y Elemental Reach dentro."
+  },
+  "chaman/sha5": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "mejorable",
+   "resumen": "La misma de campos de batalla.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Ráfaga de rayos desde lejos."
+    ],
+    "huida": [
+     "correcta",
+     "Lobo y curas."
+    ],
+    "control": [
+     "correcta",
+     "Sin Earthbound."
+    ],
+    "remate": [
+     "fuerte",
+     "Lightning Mastery."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Elemental Fury",
+     "por": "críticos al doble."
+    }
+   ],
+   "orden": "Mira la alternativa de IA."
+  },
+  "chaman/sha11": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Ruta para subir sanando mazmorras.",
+   "notas": {
+    "grupo": [
+     "fuerte",
+     "Mana Tide Totem a 25, Nature's Swiftness a 31 y Riptide a 40."
+    ],
+    "ritmo": [
+     "floja",
+     "Sin talentos de daño."
+    ],
+    "paradas": [
+     "fuerte",
+     "Tidal Focus, Mindfulness y Water Shield."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "una Healing Wave instantánea."
+    },
+    {
+     "n": "Riptide",
+     "por": "cura periódica instantánea, a 40."
+    }
+   ],
+   "orden": "A 20: maná. A 30: Healing Wave rápida y Mana Tide Totem. A 40: Purification y Riptide. Para subir solo, Mejora."
+  },
+  "chaman/sha14": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "Sanador con tótems defensivos y lobo rápido.",
+   "notas": {
+    "equipo": [
+     "fuerte",
+     "Riptide, Nature's Swiftness, Mana Tide Totem y Grounding Totem más a menudo."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Healing Focus para curar mientras te pegan e Improved Ghost Wolf."
+    ],
+    "control": [
+     "correcta",
+     "Choques baratos con Shamanistic Focus."
+    ],
+    "movilidad": [
+     "fuerte",
+     "Improved Ghost Wolf."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Guardian Totems",
+     "por": "Grounding Totem vuelve antes: se come un hechizo dirigido a tu grupo."
+    },
+    {
+     "n": "Healing Focus",
+     "por": "las curas no se retrasan con los golpes."
+    }
+   ]
+  },
+  "chaman/sha15": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "veredicto": "buena",
+   "resumen": "La misma: en pareja funciona; solo, no mata.",
+   "notas": {
+    "apertura": [
+     "floja",
+     "Poco daño."
+    ],
+    "huida": [
+     "fuerte",
+     "Lobo rápido, Nature's Swiftness y Grounding Totem."
+    ],
+    "control": [
+     "correcta",
+     "Choques baratos."
+    ],
+    "solo": [
+     "floja",
+     "Aguantas mucho, pero no rematas."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Nature's Swiftness",
+     "por": "cura instantánea de emergencia."
+    }
+   ]
   }
  },
  "historial": [

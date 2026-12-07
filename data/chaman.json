@@ -899,6 +899,40 @@
               "Earth Shock para cortar."
             ],
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+          },
+          {
+            "id": "sha4-ia",
+            "titulo": "Elemental con raíces",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Eye of the Storm": 3,
+              "Earthbound": 1,
+              "Elemental Reach": 1,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "puntos": "32 / 11 / 8",
+            "prioridad": [
+              "Purge antes de la ráfaga.",
+              "Lightning Mastery y Chain Lightning al grupo.",
+              "Grounding Totem para el hechizo que importa.",
+              "Earth Shock para cortar."
+            ],
+            "evidencia": "Es el reparto de Timesaver (32/11/8) con un cambio: los 2 puntos de Trial by Fire van a Earthbound y a un punto de Elemental Reach. Trial by Fire mejora Fire Nova y Magma Totem, que es daño en área contra grupos de enemigos. Earthbound hace que Earthbind Totem inmovilice 5 s a todo lo que tenga cerca al ponerlo: es el control que le falta a la build contra cuerpo a cuerpo. Elemental Reach añade alcance a los rayos.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
         "mundo": [
@@ -934,6 +968,42 @@
             ],
             "nota": "No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 31/20/0.",
             "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+          },
+          {
+            "id": "sha5-ia",
+            "titulo": "Elemental con raíces",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Convection": 5,
+              "Concussion": 5,
+              "Elemental Alacrity": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Eye of the Storm": 3,
+              "Earthbound": 1,
+              "Elemental Reach": 1,
+              "Call of Thunder": 1,
+              "Lightning Overload": 3,
+              "Elemental Fury": 5,
+              "Lightning Mastery": 1,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Shamanistic Focus": 1,
+              "Tidal Focus": 5,
+              "Mindfulness": 3
+            },
+            "puntos": "32 / 11 / 8",
+            "apertura": [
+              "Lightning Bolt al máximo alcance y Flame Shock."
+            ],
+            "prioridad": [
+              "Earthbind Totem entre tú y el que viene.",
+              "Frost Shock y distancia.",
+              "Cúrate si alargan la pelea."
+            ],
+            "evidencia": "Es el reparto de Timesaver (32/11/8) con un cambio: los 2 puntos de Trial by Fire van a Earthbound y a un punto de Elemental Reach. Trial by Fire mejora Fire Nova y Magma Totem, que es daño en área contra grupos de enemigos. Earthbound hace que Earthbind Totem inmovilice 5 s a todo lo que tenga cerca al ponerlo: es el control que le falta a la build contra cuerpo a cuerpo. Elemental Reach añade alcance a los rayos.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
@@ -1584,193 +1654,184 @@
           {
             "id": "sha15-lv",
             "titulo": "Leveo PvP de mundo",
-            "puntos": "0 / 17 / 34",
+            "origen": "ia-juicio",
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Improved Healing Wave 1→5 · Tidal Focus 1→3 · Mindfulness 1→2",
+                "talentos": "Thundering Strikes 1→5 · Ancestral Knowledge 1→5",
                 "detalle": [
                   {
                     "niveles": "10-14",
-                    "talento": "Improved Healing Wave",
+                    "talento": "Thundering Strikes",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "15-17",
-                    "talento": "Tidal Focus",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "18-19",
-                    "talento": "Mindfulness",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "15-19",
+                    "talento": "Ancestral Knowledge",
+                    "rango": "1→5",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Crítico e Intelecto: sirven para pegar y para curar.",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Water Shield 1 · Mindfulness 3 · Ancestral Healing 1→3 · Mana Tide Totem 1 · Healing Focus 1→3 · Tidal Mastery 1",
+                "talentos": "Earth's Grasp 1→2 · Guardian Totems 1→2 · Shamanistic Focus 1 · Improved Ghost Wolf 1→2 · Tidal Focus 1→3",
                 "detalle": [
                   {
-                    "niveles": "20",
-                    "talento": "Water Shield",
+                    "niveles": "20-21",
+                    "talento": "Earth's Grasp",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "22-23",
+                    "talento": "Guardian Totems",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Shamanistic Focus",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "21",
-                    "talento": "Mindfulness",
-                    "rango": "3",
-                    "codex": false
+                    "niveles": "25-26",
+                    "talento": "Improved Ghost Wolf",
+                    "rango": "1→2",
+                    "codex": true
                   },
                   {
-                    "niveles": "22-24",
-                    "talento": "Ancestral Healing",
+                    "niveles": "27-29",
+                    "talento": "Tidal Focus",
                     "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "25",
-                    "talento": "Mana Tide Totem",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "26-28",
-                    "talento": "Healing Focus",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "29",
-                    "talento": "Tidal Mastery",
-                    "rango": "1",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Tótems, choques baratos y lobo rápido a 25-26; después empieza Restauración.",
                 "nota": ""
               },
               {
                 "niveles": "30-39",
-                "talentos": "Nature's Swiftness 1 · Tidal Mastery 2→5 · Healing Way 1→3 · Purification 1→2",
+                "talentos": "Improved Healing Wave 1→5 · Mindfulness 1→2 · Water Shield 1 · Healing Focus 1→2",
                 "detalle": [
                   {
-                    "niveles": "30",
-                    "talento": "Nature's Swiftness",
+                    "niveles": "30-34",
+                    "talento": "Improved Healing Wave",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "35-36",
+                    "talento": "Mindfulness",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "37",
+                    "talento": "Water Shield",
                     "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "31-34",
-                    "talento": "Tidal Mastery",
-                    "rango": "2→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "35-37",
-                    "talento": "Healing Way",
-                    "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "38-39",
-                    "talento": "Purification",
+                    "talento": "Healing Focus",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Healing Wave rápida, Water Shield y Healing Focus.",
                 "nota": ""
               },
               {
                 "niveles": "40-49",
-                "talentos": "Riptide 1 · Purification 3→5 · Earth's Grasp 1→2 · Thundering Strikes 1→4",
+                "talentos": "Healing Focus 3 · Mindfulness 3 · Mana Tide Totem 1 · Tidal Mastery 1→5 · Nature's Swiftness 1 · Ancestral Healing 1",
                 "detalle": [
                   {
                     "niveles": "40",
-                    "talento": "Riptide",
+                    "talento": "Healing Focus",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "41",
+                    "talento": "Mindfulness",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "42",
+                    "talento": "Mana Tide Totem",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "41-43",
-                    "talento": "Purification",
-                    "rango": "3→5",
-                    "codex": false
+                    "niveles": "43-47",
+                    "talento": "Tidal Mastery",
+                    "rango": "1→5",
+                    "codex": true
                   },
                   {
-                    "niveles": "44-45",
-                    "talento": "Earth's Grasp",
-                    "rango": "1→2",
-                    "codex": false
+                    "niveles": "48",
+                    "talento": "Nature's Swiftness",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
-                    "niveles": "46-49",
-                    "talento": "Thundering Strikes",
-                    "rango": "1→4",
-                    "codex": false
+                    "niveles": "49",
+                    "talento": "Ancestral Healing",
+                    "rango": "1",
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Mana Tide Totem, Tidal Mastery y Nature's Swiftness a 47.",
                 "nota": ""
               },
               {
                 "niveles": "50-60",
-                "talentos": "Thundering Strikes 5 · Ancestral Knowledge 1→3 · Shamanistic Focus 1 · Ancestral Knowledge 4→5 · Guardian Totems 1→2 · Improved Ghost Wolf 1→2",
+                "talentos": "Ancestral Healing 2→3 · Healing Way 1→3 · Purification 1→5 · Riptide 1",
                 "detalle": [
                   {
-                    "niveles": "50",
-                    "talento": "Thundering Strikes",
-                    "rango": "5",
-                    "codex": false
+                    "niveles": "50-51",
+                    "talento": "Ancestral Healing",
+                    "rango": "2→3",
+                    "codex": true
                   },
                   {
-                    "niveles": "51-53",
-                    "talento": "Ancestral Knowledge",
+                    "niveles": "52-54",
+                    "talento": "Healing Way",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "54",
-                    "talento": "Shamanistic Focus",
+                    "niveles": "55-59",
+                    "talento": "Purification",
+                    "rango": "1→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Riptide",
                     "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "55-56",
-                    "talento": "Ancestral Knowledge",
-                    "rango": "4→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "57-58",
-                    "talento": "Guardian Totems",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "59-60",
-                    "talento": "Improved Ghost Wolf",
-                    "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Healing Way, Purification y Riptide.",
                 "nota": ""
               }
             ],
+            "puntos": "0 / 17 / 34",
             "prioridad": [
               "Earthbind Totem para proteger a tu compañero.",
               "Frost Shock y Purge mientras él pega."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
+            "evidencia": "Mismo reparto final que publica Timesaver (0/17/34). Cambia el orden: los 17 puntos de Mejora, que la regla fija dejaba para el 44-60, van primero. Dan crítico, choques un 45 % más baratos e Improved Ghost Wolf a 25-26, en los niveles en que los primeros talentos de Restauración solo mejoran curas. A cambio, Water Shield pasa del 20 al 37 y Nature's Swiftness del 30 al 47.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
+            "arbol_de": "Timesaver (dic)",
+            "fuente": "Árbol: Timesaver (dic) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
         ],
         "mazmorras": [

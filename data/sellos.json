@@ -183,6 +183,12 @@
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
     "visto": "2026-12-07"
    },
+   "5500331003111351-05500001-053": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-07"
+   },
    "5500331023001351-05500001-053": {
     "fuente": "Timesaver (dic) y wowsims (simulador, 7 dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -671,6 +677,12 @@
    "101x5 102x3 111x2 122x1 111x1 120x3 132x1 131x2 133x2 140x1 141x2 142x2 152x1 002x4 002x1 010x3 011x2 020x1 011x1 013x2 013x1 030x2 202x5 210x3": {
     "fuente": "Timesaver (dic), variante 17/26/8 (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "101x5 102x5 100x2 110x2 122x1 133x2 202x3 201x5 210x2 222x1 221x2 221x1 210x1 232x1 230x5 242x1 220x1 220x2 241x3 252x5 261x1": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
     "visto": "2026-12-07"
    },
    "101x5 111x3 112x2 120x3 122x1 123x1 132x1 133x2 131x2 142x2 141x2 140x1 002x5 010x3 013x3 020x1 001x3 030x2 033x1 202x5 210x3": {
