@@ -78,6 +78,17 @@ def completa(arboles, x):
     return err
 
 
+def menciones(arboles, c, b, bs):
+    """Lo que se manda pulsar tiene que estar en el árbol: ningún talento que la build no lleve."""
+    L = b if "tramos" in b else c["leveo"].get(b.get("ruta")) or next((x for *_, x in bs if x["id"] == b.get("ruta")), {})
+    lleva = {norm(n) for n in b.get("arbol", {})} | {norm(d["talento"]) for t in L.get("tramos", []) for d in t["detalle"]}
+    talentos = {t["n"] for a in arboles for t in a["talentos"]}
+    nombres = sorted(talentos | {x["en"] for x in leer("glosario")["lista"]}, key=len, reverse=True)  # «Bane of Agony» no es «Bane»
+    rx = re.compile(r"(?<![A-Za-z])(" + "|".join(map(re.escape, nombres)) + r")(?![A-Za-z])")
+    return [f"manda usar {n} y la build no lo lleva: «{f}»" for k in ("apertura", "prioridad", "area")
+            for f in b.get(k, []) for n in rx.findall(f) if n in talentos and norm(n) not in lleva]
+
+
 def especs(arboles, c):
     """Páginas de especialización: árboles, rutas y enlaces a tarjetas que existan."""
     casos, bs = [], [(e["id"], m, b) for e in c.get("especs", []) for m, l in e["modos"].items() for b in l]
@@ -93,6 +104,7 @@ def especs(arboles, c):
         if "ruta" in b and b["ruta"] not in rutas: err.append(f"no existe la ruta {b['ruta']}")
         err += [f"no existe la tarjeta {t}" for t in b.get("tarjetas", []) if t not in tarjetas]
         if "arbol" in b: err += completa(arboles, b)
+        err += menciones(arboles, c, b, bs)
         if "tramos" in b: err += ruta(arboles, {**b, "puntos_final": b["puntos"]})
         casos.append((f"especs {e}/{m} «{b['titulo']}»", err))
     return casos

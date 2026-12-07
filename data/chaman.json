@@ -766,11 +766,11 @@
     {
       "id": "elemental",
       "nombre": "Elemental",
-      "resumen": "Rayos a distancia con Lightning Overload y Elemental Mastery.",
+      "resumen": "Rayos a distancia con Lightning Overload y Lightning Mastery.",
       "stats": "Por punto: Celeridad y Golpe > Poder con hechizos > Crítico > Intelecto. La penetración de hechizos también vale mucho.",
       "errores": [
         "Dejar caer Flame Shock.",
-        "Elemental Mastery sin Flame Shock puesto.",
+        "Lightning Mastery sin Flame Shock puesto.",
         "No reponer los tótems."
       ],
       "modos": {
@@ -842,11 +842,11 @@
               "Mindfulness": 3
             },
             "apertura": [
-              "Water Shield y los cuatro tótems antes de empezar."
+              "Lightning Shield y los cuatro tótems antes de empezar."
             ],
             "prioridad": [
               "Tótems siempre puestos.",
-              "Elemental Mastery con Flame Shock activo.",
+              "Lightning Mastery con Flame Shock activo.",
               "Chain Lightning en cuanto vuelva.",
               "Flame Shock siempre puesto.",
               "Lightning Bolt de relleno."
@@ -881,7 +881,7 @@
             },
             "prioridad": [
               "Purge antes de la ráfaga.",
-              "Elemental Mastery y Chain Lightning al grupo.",
+              "Lightning Mastery y Chain Lightning al grupo.",
               "Grounding Totem para el hechizo que importa.",
               "Earth Shock para cortar."
             ],
@@ -1011,7 +1011,7 @@
               "Rage of the Farseer": 1
             },
             "apertura": [
-              "Water Shield y tótems: Windfury, Strength of Earth, Mana Spring y Magma."
+              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
             ],
             "prioridad": [
               "Tótems puestos.",

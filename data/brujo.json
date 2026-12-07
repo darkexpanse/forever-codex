@@ -556,31 +556,7 @@
         "por_que": "Aguantas más que nadie y Fear da la vuelta a las peleas de 2 contra 1.",
         "fuente": "Kargoz · Leprestore",
         "aviso": "Sin verificar: el orden de talentos de Kargoz (20/31/0) no incluye Siphon Life. Si lo quieres, usa la 21/30/0 de abajo.",
-        "arbol": {
-          "Improved Corruption": 5,
-          "Grim Reach": 2,
-          "Improved Drains": 3,
-          "Fel Concentration": 3,
-          "Amplify Curse": 1,
-          "Pandemic": 3,
-          "Nightfall": 2,
-          "Curse of Exhaustion": 1,
-          "Demonic Embrace": 5,
-          "Demonic Aegis": 2,
-          "Improved Voidwalker": 3,
-          "Fel Vitality": 3,
-          "Demonic Energies": 2,
-          "Demonic Sacrifice": 1,
-          "Master Summoner": 2,
-          "Fel Domination": 1,
-          "Demonic Brand": 1,
-          "Improved Felhunter": 3,
-          "Soul Link": 1,
-          "Demonic Knowledge": 1,
-          "Master Demonologist": 5,
-          "Demonic Pact": 1
-        },
-        "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Siphon Life"
+        "equivale": "war5"
       },
       {
         "nombre": "SL/SL Demonología-Aflicción (Timesaver)",
@@ -1050,7 +1026,7 @@
             ],
             "prioridad": [
               "Daños en el tiempo, Fear y drena.",
-              "Voidwalker contra cuerpo a cuerpo; manáfago contra lanzadores.",
+              "Abisario contra cuerpo a cuerpo; manáfago contra lanzadores.",
               "Con dos enemigos: Fear a uno y daños al otro."
             ],
             "fuente": "Timesaver (dic) (SL/SL 21/30/0)"

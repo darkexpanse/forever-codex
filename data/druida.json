@@ -1162,14 +1162,15 @@
             ],
             "prioridad": [
               "Oso: Faerie Fire y Demoralizing Roar puestos, Primal Bite en cuanto vuelva, Lacerate entre medias y Maul solo si te sobra ira para el siguiente Primal Bite.",
-              "Gato: Rake, Rip con 5 puntos de combo y Claw para generar (este reparto no lleva Shredding Attacks).",
+              "Gato: Rake, Rip con 5 puntos de combo y Claw para generar.",
               "Shifting Power cuando bajes de unos 50 de energía."
             ],
             "area": [
               "Oso: Swipe para sujetar al grupo, y Lacerate y Primal Bite al que más pegue (criterio de Codex)."
             ],
             "aviso": "El ajuste anunciado para el 7 dic baja la amenaza del oso: deja un par de segundos antes de que el grupo pegue.",
-            "fuente": "wowsims (simulador, 7 dic)"
+            "fuente": "wowsims (simulador, 7 dic)",
+            "nota": "Este reparto no lleva Shredding Attacks: por eso genera con Claw y no con Shred."
           }
         ],
         "raid": [
@@ -1911,7 +1912,6 @@
               "Rejuvenation y Regrowth en los tanques activos.",
               "Rejuvenation por delante a quien vaya a recibir daño.",
               "Wild Growth al grupo más tocado.",
-              "Insect Swarm en el jefe si te sobra tiempo.",
               "Innervate cuando lleves buena parte del maná gastado."
             ],
             "aviso": "Sin datos reales de banda todavía (abren el 10 dic a las 00:00).",

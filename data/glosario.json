@@ -162,6 +162,11 @@
    "verificado": true
   },
   {
+   "en": "Auto Shot",
+   "es": "Tiro automático",
+   "verificado": true
+  },
+  {
    "en": "Backstab",
    "es": "Puñalada",
    "verificado": true
@@ -564,6 +569,11 @@
   {
    "en": "Dark Inspiration",
    "es": "Inspiración macabra",
+   "verificado": true
+  },
+  {
+   "en": "Dark Sacrifice",
+   "es": "Sacrificio oscuro",
    "verificado": true
   },
   {
@@ -997,6 +1007,11 @@
    "verificado": true
   },
   {
+   "en": "Fire Nova",
+   "es": "Nova de Fuego",
+   "verificado": true
+  },
+  {
    "en": "Fire Power",
    "es": "Poder de Fuego",
    "verificado": true
@@ -1074,6 +1089,11 @@
   {
    "en": "Frenzy",
    "es": "Frenesí",
+   "verificado": true
+  },
+  {
+   "en": "Frigid Power",
+   "es": "Poder gélido",
    "verificado": true
   },
   {
@@ -1864,6 +1884,11 @@
   {
    "en": "Judgement",
    "es": "Sentencia",
+   "verificado": true
+  },
+  {
+   "en": "Judgement of Wisdom",
+   "es": "Sentencia de Sabiduría",
    "verificado": true
   },
   {
@@ -2662,6 +2687,16 @@
    "verificado": true
   },
   {
+   "en": "Seal of Fury",
+   "es": "Sello de furia",
+   "verificado": true
+  },
+  {
+   "en": "Seal of Light",
+   "es": "Sello de luz",
+   "verificado": true
+  },
+  {
    "en": "Seal of Righteousness",
    "es": "Sello de rectitud",
    "verificado": true
@@ -3199,6 +3234,11 @@
   {
    "en": "Venom",
    "es": "Veneno",
+   "verificado": true
+  },
+  {
+   "en": "Victory Rush",
+   "es": "Ataque de la victoria",
    "verificado": true
   },
   {

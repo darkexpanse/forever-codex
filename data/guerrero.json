@@ -937,7 +937,7 @@
               "Improved Bloodrage": 2
             },
             "apertura": [
-              "Bloodrage y Battle Shout 3 s antes. Death Wish con la ráfaga."
+              "Bloodrage y Battle Shout 3 s antes."
             ],
             "prioridad": [
               "Overpower cuando salte.",
@@ -1255,7 +1255,6 @@
               "Bloodthirst": 1
             },
             "prioridad": [
-              "Sweeping Strikes.",
               "Whirlwind lo primero.",
               "Cleave con 25 o más de ira.",
               "Bloodthirst."
@@ -1591,7 +1590,6 @@
             },
             "prioridad": [
               "Thunder Clap con 2 o más enemigos.",
-              "Sweeping Strikes si la tienes.",
               "Revenge y Shield Slam alternando objetivos."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"

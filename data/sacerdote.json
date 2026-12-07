@@ -584,26 +584,7 @@
         "por_que": "Más daño para cerrar peleas antes de que lleguen refuerzos. Hozitojones dice que es el reparto con el que juega PvP a 60 (sus talentos exactos solo salen en el vídeo).",
         "fuente": "Rankedboost (Shadow DPS) · Hozitojones (YouTube, 21 nov): 15/3/33",
         "aviso": "Kargoz avisa: Sombras pierde defensas tipo Cloak of Shadows y la piedra de hechizo del brujo. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
-        "arbol": {
-          "Twin Disciplines": 5,
-          "Silent Resolve": 3,
-          "Mental Strength": 4,
-          "Meditation": 3,
-          "Twilight Focus": 3,
-          "Shadow Focus": 5,
-          "Improved Mind Blast": 4,
-          "Improved Shadow Word: Pain": 2,
-          "Shadow Reach": 2,
-          "Mind Flay": 1,
-          "Improved Mind Flay": 2,
-          "Dark Inspiration": 5,
-          "Vampiric Embrace": 1,
-          "Shadow Weaving": 3,
-          "Devouring Contagion": 2,
-          "Darkness": 5,
-          "Shadowform": 1
-        },
-        "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Blackout"
+        "equivale": "som-mundo"
       },
       {
         "nombre": "Sombras de duelo y solitario (Hydra)",
@@ -612,28 +593,7 @@
         "por_que": "Pones Shadow Word: Pain y Devouring Plague a 25-30 m y rematas con Mind Blast y Shadow Word: Death; ponte el escudo antes, porque Shadow Word: Death te devuelve parte del daño.",
         "fuente": "Hydra (Hydramist, Mobalytics, 20 nov)",
         "aviso": "Alternativa de un creador, sin verificar a 60. Un comentario de la guía duda de si las etiquetas de BG y solitario están cambiadas. Anunciado para el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %).",
-        "arbol": {
-          "Twin Disciplines": 5,
-          "Silent Resolve": 3,
-          "Mental Strength": 2,
-          "Inner Focus": 1,
-          "Meditation": 3,
-          "Twilight Focus": 3,
-          "Shadow Focus": 5,
-          "Improved Mind Blast": 4,
-          "Improved Shadow Word: Pain": 2,
-          "Shadow Reach": 2,
-          "Mind Flay": 1,
-          "Improved Mind Flay": 2,
-          "Dark Inspiration": 5,
-          "Vampiric Embrace": 1,
-          "Shadow Weaving": 3,
-          "Silence": 1,
-          "Devouring Contagion": 2,
-          "Darkness": 5,
-          "Shadowform": 1
-        },
-        "arbol_de": "wowsims (simulador, 7 dic); mismo reparto, pero cambia Blackout, Shadow Focus, Improved Psychic Scream"
+        "equivale": "som-mundo"
       },
       {
         "nombre": "Disciplina de desgaste",
@@ -1589,7 +1549,7 @@
               "Spiritual Healing": 3
             },
             "apertura": [
-              "Escudo al tanque antes de cada grupo y Prayer of Mending unos 2 s antes."
+              "Power Word: Shield al tanque antes de cada grupo."
             ],
             "prioridad": [
               "Renew en el tanque.",
