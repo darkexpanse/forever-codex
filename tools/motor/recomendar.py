@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Convierte la evidencia en lo que ve el jugador: qué build recomienda Codex en cada actividad y las variantes de IA.
+
+  python3 tools/motor/recomendar.py            aplica (idempotente): data/juicios.json, data/<clase>.json y data/sellos.json
+  python3 tools/motor/recomendar.py --ver      solo enseña lo que cambiaría
+
+1. Builds que pone el motor en Raid, con su sello, y que retira si dejan de cumplir:
+   - `<espec>-preset`: el preset de wowsims, si mide más que todas las builds de la guía por encima del umbral. Es de fuente.
+   - `<espec>-ia`: la variante que encontró la búsqueda (data/evidencia.json → «variante»). Origen «ia-sim», con su evidencia.
+2. Recomendaciones: una por especialización y actividad. Las automáticas (simulación o build única) se rehacen
+   siempre; las manuales (consenso o juicio) se conservan y se exige que existan donde hay varias builds.
+Reglas y umbrales: CURACION.md, «Motor de evidencia». No necesita el simulador: solo lee data/.
+"""
+import datetime, json, pathlib, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+from comprobar import DATA, codigo_arbol, leer, menciones, norm
+
+HOY = datetime.date.today().isoformat()
+MODOS = ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo")
+PAPELES = {"tanque": ("Si vas a tanquear", "tanque"), "sanador": ("Si vas a sanar", "sanador"), "bandera": ("Si llevas la bandera", "bandera")}
+def num(x, d=0):
+    """Como lo escribe la web: coma decimal y punto de millar solo a partir de 10 000."""
+    s = f"{x:,.{d}f}" if abs(x) >= 10000 else f"{x:.{d}f}"
+    return s.replace(",", "·").replace(".", ",").replace("·", ".")
+def escribir(n, d):
+    """Las clases van con sangría de 2 y sin salto final, como están; el resto, con sangría de 1."""
+    clase = n in leer("meta")["clases"]
+    (DATA / f"{n}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2 if clase else 1) + ("" if clase else "\n"), encoding="utf-8")
+
+
+def de_sim(orden, cadena):
+    return {t: int(x) for a, c in zip(orden, (cadena.split("-") + ["", ""])[:3]) for t, x in zip(a, c) if x != "0"}
+
+
+def variantes(ev, ver):
+    """Publica o retira las builds `<espec>-preset` y `<espec>-ia` según la evidencia."""
+    A, S, cambios = leer("arboles")["clases"], leer("sellos"), []
+    sim, M = ev["simulador"], ev["metodo"]
+    for k, r in sorted(ev["especs"].items()):
+        clase, espec = k.split("/")
+        c = leer(clase)
+        e = next(x for x in c["especs"] if x["id"] == espec)
+        raid, v, top = e["modos"]["raid"], r.get("variante"), r["builds"][0]
+        propias = [b for b in raid if not b.get("puesta_por") and b.get("origen") != "ia-sim"]
+        d = lambda b: b["dps"][b["escenario"]][0]
+        pts = lambda arbol: " / ".join(str(sum(arbol.get(t["n"], 0) for t in a["talentos"])) for a in A[clase])
+        juego = lambda base, arbol: {q: [f for f in base[q] if not menciones(A[clase], c, {"arbol": arbol, q: [f]}, [])] for q in ("apertura", "prioridad", "area") if base.get(q)}
+        nuevas = {}
+        # 1) el preset de wowsims, si ninguna build de la guía lo iguala
+        guia = [b for b in r["builds"] if any(i in b["guia"] for i in (x["id"] for x in propias))]
+        if not set(top["guia"]) & {x["id"] for x in propias} and top["preset"] and (not guia or d(top) >= d(guia[0]) * (1 + M["publicar_pct"] / 100)):
+            arbol, base = de_sim(r["orden_talentos"], top["codigo"]), propias[0]
+            esc = next(x for x in r["escenarios"] if x["id"] == top["escenario"])
+            nuevas[f"{espec}-preset"] = {"id": f"{espec}-preset", "titulo": "Preset del simulador", "puesta_por": "motor", "puntos": pts(arbol), "arbol": arbol, **juego(base, arbol),
+                "nota": f"La añade el motor de Codex: es el reparto que trae wowsims para «{esc['nombre']}» y mide más que las builds que había en la guía"
+                        + (f" ({num(d(top))} dps frente a {num(d(guia[0]))} de «{next(x['titulo'] for x in propias if x['id'] in guia[0]['guia'])}»)." if guia else ".") + f" La prioridad es la de «{base['titulo']}», sin lo que esta build no lleva.",
+                "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
+                "fuente": f"wowsims (preset del simulador, {sim['version']}) · Juego: criterio de Codex"}
+            S["repartos"].setdefault(clase, {}).setdefault(codigo_arbol(A[clase], arbol), {"fuente": f"wowsims (preset del simulador, {sim['version']})", "url": sim["url"], "visto": r["fecha"]})
+        # 2) la variante de la búsqueda
+        if v and v["estado"] != "descartada":
+            arbol = de_sim(r["orden_talentos"], v["codigo"])
+            ids = next(x for x in r["builds"] if x["codigo"] == v["desde"])["guia"]
+            base = next((b for b in propias if b["id"] in ids), nuevas.get(f"{espec}-preset") or propias[0])
+            pasos = "; ".join(f"1 punto de {p['quita']} a {p['pon']}" for p in v["pasos"])
+            nuevas[f"{espec}-ia"] = {"id": f"{espec}-ia", "titulo": "Variante del motor", "origen": "ia-sim", "puntos": pts(arbol), "arbol": arbol, **juego(base, arbol),
+                "nota": f"Se juega igual que «{base['titulo']}», de la que sale.",
+                "evidencia": f"Sale de «{base['titulo']}» moviendo {pasos}. En el simulador hace un {num(v['gana_pct'], 2)} % más de daño a un objetivo "
+                             f"({num(v['dps_antes'][0])} → {num(v['dps_despues'][0])} dps, con {num(v['iteraciones'])} combates por build)."
+                             + (f" Quita puntos de {', '.join(v['no_medidos'])}, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra." if v["no_medidos"] else ""),
+                "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+                "fuente": f"Codex IA · simulación con wowsims {sim['version']}"}
+            S["repartos"].setdefault(clase, {})[codigo_arbol(A[clase], arbol)] = {"fuente": f"Codex IA · simulación (wowsims {sim['version']})", "url": "data/evidencia.json", "visto": r["fecha"], "origen": "ia-sim"}
+        viejas = {b["id"]: b for b in raid if b not in propias}
+        if nuevas != viejas:
+            for i in sorted(set(nuevas) | set(viejas)):
+                if nuevas.get(i) != viejas.get(i): cambios.append(f"{k}: {'retira' if i not in nuevas else 'publica' if i not in viejas else 'actualiza'} «{i}»")
+            e["modos"]["raid"] = propias + list(nuevas.values())
+            if not ver: escribir(clase, c)
+    # sellos de IA que ya no usa ninguna build
+    vivos = {(cl, codigo_arbol(A[cl], b["arbol"])) for cl in leer("meta")["clases"] for e in leer(cl)["especs"] for l in e["modos"].values() for b in l if "arbol" in b}
+    for cl, d in S["repartos"].items():
+        for cod in [cod for cod, s in d.items() if s.get("origen") == "ia-sim" and (cl, cod) not in vivos]: d.pop(cod)
+    if not ver: (DATA / "sellos.json").write_text(json.dumps(S, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return cambios
+
+
+def recomendaciones(ev, ver):
+    J = leer("juicios") if (DATA / "juicios.json").exists() else {"version": 1, "recomendaciones": {}, "builds": {}, "historial": []}
+    K, M = leer("criterios")["version"], ev["metodo"]
+    viejas, nuevas, pend, cambios = J["recomendaciones"], {}, [], []
+    for clase in leer("meta")["clases"]:
+        c = leer(clase)
+        for e in c["especs"]:
+            r = ev["especs"].get(f"{clase}/{e['id']}")
+            dps = {i: (b["dps"][b["escenario"]], b) for b in (r["builds"] if r else []) for i in b["guia"]}
+            v = (r or {}).get("variante")
+            if v and v["estado"] != "descartada": dps[f"{e['id']}-ia"] = ([v["dps_despues"][0], v["dps_despues"][1]], None)
+            if r and any(b["id"] == f"{e['id']}-preset" for b in e["modos"]["raid"]): dps.setdefault(f"{e['id']}-preset", (r["builds"][0]["dps"][r["builds"][0]["escenario"]], None))
+            for m in MODOS:
+                L, k = e["modos"][m], f"{clase}/{e['id']}/{m}"
+                C = [b for b in L if not b.get("papel")] or L
+                C = [b for b in C if b.get("origen") != "ia-sim" or v["estado"] == "recomendada"] or C
+                tit = {b["id"]: b["titulo"] for b in L}
+                ant = viejas.get(k)
+                medidas = sorted((b["id"] for b in C if b["id"] in dps), key=lambda i: -dps[i][0][0])
+                if m == "raid" and medidas:
+                    i = medidas[0]
+                    if ant and ant.get("auto") and ant["id"] in medidas and ant["id"] != i and dps[i][0][0] < dps[ant["id"]][0][0] * (1 + M["publicar_pct"] / 100):
+                        i = ant["id"]   # no se cambia de recomendada por una diferencia que no llega al umbral
+                    if len(medidas) > 1:
+                        o = next(x for x in medidas if x != i)
+                        dif = 100 * (dps[i][0][0] / dps[o][0][0] - 1)
+                        mot = f"Es la que más daño hace en el simulador: {num(dps[i][0][0])} dps a un objetivo, un {num(dif, 1)} % más que «{tit[o]}» ({num(dps[o][0][0])})."
+                        if abs(dif) < M["recomendar_pct"]: mot += " Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas."
+                    else:
+                        mot = f"Medida en el simulador: {num(dps[i][0][0])} dps a un objetivo."
+                    if v and v["estado"] == "alternativa" and any(b["id"] == f"{e['id']}-ia" for b in L):
+                        mot += f" La variante del motor gana un {num(v['gana_pct'], 1)} %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa."
+                    elif not v or v["estado"] == "descartada":
+                        mot += f" El motor probó {r['cambios_probados']} cambios de un punto y ninguno pasa el umbral para publicarse."
+                    rec = {"id": i, "tipo": "simulacion", "motivo": mot, "auto": True}
+                elif len(C) == 1:
+                    rec = {"id": C[0]["id"], "tipo": "unica", "auto": True,
+                           "motivo": "Es la build general de esta actividad; las otras son para un papel concreto." if len(L) > 1 else f"Medida contra un solo objetivo: {num(dps[C[0]['id']][0][0])} dps. El simulador no mide grupos de enemigos." if m == "mazmorras" and C[0]["id"] in dps else ""}
+                elif ant and not ant.get("auto") and ant["id"] in tit and ant.get("criterios") == K:
+                    rec = ant
+                else:
+                    pend.append(k); continue
+                pap = [{"si": PAPELES[b["papel"]][0], "corto": PAPELES[b["papel"]][1], "id": b["id"]} for b in L if b.get("papel") and b["id"] != rec["id"]]
+                if pap: rec["papeles"] = pap
+                else: rec.pop("papeles", None)
+                igual = ant and {q: x for q, x in ant.items() if q != "fecha"} == {q: x for q, x in rec.items() if q != "fecha"}
+                rec["fecha"] = ant["fecha"] if igual else rec.get("fecha") if not rec.get("auto") else HOY
+                if ant and ant["id"] != rec["id"]:
+                    cambios.append(f"{k}: «{ant['id']}» → «{rec['id']}» ({rec['tipo']})")
+                    J["historial"].append({"fecha": HOY, "donde": k, "antes": ant["id"], "despues": rec["id"], "tipo": rec["tipo"], "motivo": rec["motivo"]})
+                nuevas[k] = rec
+    J["recomendaciones"], J["criterios"] = dict(sorted(nuevas.items())), K
+    ids = {f"{cl}/{b['id']}" for cl in leer("meta")["clases"] for e in leer(cl)["especs"] for l in e["modos"].values() for b in l}
+    J["builds"] = {k: x for k, x in J.get("builds", {}).items() if k in ids}
+    if not ver: escribir("juicios", J)
+    return cambios, pend
+
+
+def main():
+    ver = "--ver" in sys.argv
+    ev = leer("evidencia")
+    cv = variantes(ev, ver)
+    cr, pend = recomendaciones(leer("evidencia"), ver)
+    for x in cv + cr: print(("cambiaría: " if ver else "cambio: ") + x)
+    for k in pend: print(f"✗ {k}: hay varias builds y falta el juicio manual (data/juicios.json → recomendaciones, con «criterios» al día)")
+    print("Sin cambios" if not cv + cr + pend else "")
+    return 1 if pend else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

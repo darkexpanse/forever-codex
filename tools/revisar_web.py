@@ -28,8 +28,10 @@ def main():
             pag.goto(base); pag.wait_for_selector("#view *")
             if not pag.evaluate("!!state.arboles && state.glos.length > 600"):
                 mal.append("no cargan los árboles o el glosario")
+            if not pag.evaluate("!!state.ev && !!state.juicios && !!state.criterios"):
+                mal.append("no cargan la evidencia, los juicios o la rúbrica")
             secs = pag.evaluate("['general', ...state.meta.clases].flatMap(c => secsDe(c).map(s => c + '/' + s[0]))")
-            builds = pag.evaluate("state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).flatMap(x => ['talentos/60', 'juego/60', 'equipo/37'].map(v => `${c}/guia/${x.id}/${v.split('/')[1]}/${v.split('/')[0]}`)))")
+            builds = pag.evaluate("state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).flatMap(x => ['talentos/60', 'juego/60', 'equipo/37', 'porque/60'].map(v => `${c}/guia/${x.id}/${v.split('/')[1]}/${v.split('/')[0]}`)))")
             modos = pag.evaluate("state.meta.clases.flatMap(c => state.clases[c].especs.flatMap(e => [`${c}/guia/${e.id}`, ...Object.keys(MODOS).map(m => `${c}/guia/${e.id}/${m}`)]))")
             for r in secs + modos + builds:
                 n += 1
@@ -41,6 +43,21 @@ def main():
                 if r.endswith("talentos") and pag.locator(".tal.max").count() < 5: mal.append(f"{modo} {r}: árbol sin puntos")
             mal += pag.evaluate("""state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).filter(x => {const o = ordenDe(c, x.id);
                 return o.length !== 51 || !legal(talentosDe(c), o)}).map(x => `${c} ${x.id}: no suma 51 puntos legales`))""")
+            # donde hay varias builds: una (y solo una) lleva la insignia de recomendada, hay motivo y ninguna viene elegida
+            for r in pag.evaluate("state.meta.clases.flatMap(c => state.clases[c].especs.flatMap(e => Object.keys(e.modos).filter(m => e.modos[m].length > 1).map(m => `${c}/guia/${e.id}/${m}`)))"):
+                n += 1
+                pag.goto("about:blank"); pag.goto(f"{base}#{r}"); pag.wait_for_selector(".pasos")
+                if pag.locator(".paso-b .rec:not(.alt):not(.ia)").count() != 1: mal.append(f"{modo} {r}: tiene que haber exactamente una build recomendada a la vista")
+                if pag.locator(".recbox").count() != 1 or len(pag.inner_text(".recbox")) < 60: mal.append(f"{modo} {r}: falta el motivo de la recomendación")
+                if pag.evaluate("calc.ruta !== null"): mal.append(f"{modo} {r}: hay varias builds y una viene elegida")
+                if pag.evaluate("document.documentElement.scrollWidth > innerWidth"): mal.append(f"{modo} {r}: se sale de la pantalla")
+            # las builds de IA se ven como tales en el botón, en Talentos y en Por qué
+            for r in pag.evaluate("state.meta.clases.flatMap(c => rutasDe(c).filter(x => esIA(x.b)).map(x => `${c}/guia/${x.id}/60/`))"):
+                n += 1
+                for v in ("talentos", "juego", "porque"):
+                    pag.goto(f"{base}#{r}{v}"); pag.wait_for_selector("#gv")
+                    if pag.locator("#gv .etq.ia").count() < 1: mal.append(f"{modo} {r}{v}: build de IA sin su etiqueta")
+                if pag.locator(".paso-b .rec.ia").count() < 1: mal.append(f"{modo} {r}: build de IA sin marca en el botón")
             # al entrar sin haber elegido nada, la web no puede traer una build puesta
             pag.evaluate("localStorage.clear()"); pag.goto("about:blank"); pag.goto(base); pag.wait_for_selector(".pasos")
             if pag.evaluate("calc.ruta !== null || calc.espec !== null"): mal.append(f"{modo}: entra con una build ya elegida")

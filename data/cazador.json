@@ -2451,6 +2451,42 @@
             ],
             "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic)"
+          },
+          {
+            "id": "supervivencia-ia",
+            "titulo": "Variante del motor",
+            "origen": "ia-sim",
+            "puntos": "0 / 19 / 32",
+            "arbol": {
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Careful Aim": 5,
+              "Improved Arcane Shot": 1,
+              "Lone Wolf": 1,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 3,
+              "Improved Tracking": 5,
+              "Savage Strikes": 2,
+              "Survivalist": 3,
+              "Clever Traps": 2,
+              "Surefooted": 3,
+              "Predator's Edge": 5,
+              "Resourcefulness": 2,
+              "Expose Prey": 2,
+              "Survivalist's Discipline": 2,
+              "Lightning Reflexes": 5,
+              "Lacerating Strikes": 1
+            },
+            "prioridad": [
+              "Sale Auto Shot: entra y pega. Has pegado: sal y dispara.",
+              "Dentro: Raptor Strike, Mongoose Bite, Immolation Trap y Wing Clip.",
+              "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
+              "Rapid Fire a distancia, a partir de los 5 s."
+            ],
+            "nota": "Se juega igual que «Alternando disparos y golpes, sin mascota», de la que sale.",
+            "evidencia": "Sale de «Alternando disparos y golpes, sin mascota» moviendo 1 punto de Mortal Shots a Survivalist's Discipline. En el simulador hace un 0,67 % más de daño a un objetivo (1064 → 1071 dps, con 50.000 combates por build).",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.33"
           }
         ],
         "bg": [

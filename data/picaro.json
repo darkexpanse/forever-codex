@@ -1878,6 +1878,46 @@
             "nota": "Con dagas, el simulador usa 13/33/5 y Backstab.",
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          },
+          {
+            "id": "combate-preset",
+            "titulo": "Preset del simulador",
+            "puesta_por": "motor",
+            "puntos": "21 / 30 / 0",
+            "arbol": {
+              "Malice": 5,
+              "Ruthlessness": 3,
+              "Improved Slice and Dice": 3,
+              "Vigor": 2,
+              "Lethality": 2,
+              "Vile Poisons": 4,
+              "Cold Blood": 1,
+              "Venom": 1,
+              "Coup de Grace": 3,
+              "Efficient Strikes": 2,
+              "Deflection": 1,
+              "Precision": 3,
+              "Improved Sprint": 2,
+              "Endurance": 2,
+              "Composure": 2,
+              "Flawless Execution": 1,
+              "Weapon Expertise": 2,
+              "Aggression": 3,
+              "Dual Wield Specialization": 2,
+              "Blade Flurry": 1,
+              "Hack and Slash": 1,
+              "Flash of Steel": 5
+            },
+            "apertura": [],
+            "prioridad": [
+              "Slice and Dice siempre activo.",
+              "Rupture si compensa.",
+              "Eviscerate con 5 puntos.",
+              "Sinister Strike para generar."
+            ],
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1031 dps frente a 1000 de «Un objetivo»). La prioridad es la de «Un objetivo», sin lo que esta build no lleva.",
+            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
+            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: criterio de Codex"
           }
         ],
         "bg": [

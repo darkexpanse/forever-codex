@@ -1,0 +1,1390 @@
+{
+ "version": 1,
+ "criterios": 1,
+ "nota": "Qué build recomienda Codex en cada especialización y actividad, y los juicios escritos con la rúbrica de data/criterios.json. Las entradas con «auto» las rehace tools/motor/recomendar.py; las demás las escribe la IA de Codex en las revisiones (CURACION.md, «Motor de evidencia»).",
+ "recomendaciones": {
+  "brujo/afliccion/bg": {
+   "id": "war4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/afliccion/leveo": {
+   "id": "war1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/afliccion/leveo_pvp": {
+   "id": "war5-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/afliccion/mazmorras": {
+   "id": "war2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 829 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "brujo/afliccion/mundo": {
+   "id": "war5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/afliccion/raid": {
+   "id": "war3",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 976 dps a un objetivo. El motor probó 44 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/bg": {
+   "id": "war11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/leveo": {
+   "id": "war7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/leveo_pvp": {
+   "id": "war6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/mazmorras": {
+   "id": "war8",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 957 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/mundo": {
+   "id": "war12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/demonologia/raid": {
+   "id": "war10",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 961 dps a un objetivo, un 0,4 % más que «Un objetivo (fuego)» (957). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/bg": {
+   "id": "war16",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/leveo": {
+   "id": "war13",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/leveo_pvp": {
+   "id": "war17-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/mazmorras": {
+   "id": "war14",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 894 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/mundo": {
+   "id": "war17",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "brujo/destruccion/raid": {
+   "id": "destruccion-preset",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 911 dps a un objetivo, un 0,5 % más que «Un objetivo» (906). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/bg": {
+   "id": "bm-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/leveo": {
+   "id": "bm-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/leveo_pvp": {
+   "id": "bm-lvp",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/mazmorras": {
+   "id": "bm-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 959 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/mundo": {
+   "id": "bm-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/bestias/raid": {
+   "id": "bm-raid",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 959 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "cazador/punteria/bg": {
+   "id": "mm-bg",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "motivo": "Por la rúbrica: en campos de batalla lo clave es el control y aguantar el foco, y esta build lleva Scatter Shot, Entrapment y Deterrence, que «Puntería pura» no tiene. Los datos de uso apuntan a lo mismo, pero con poca muestra: la llevan 7 de los 100 mejores Puntería en BG con un 64 % de victorias de mediana, frente a un 50 % de la pura, que es la más usada (Timesaver, 5 dic). «Puntería pura» hace más daño: elígela si juegas siempre detrás de tu grupo y con sanador."
+  },
+  "cazador/punteria/leveo": {
+   "id": "mm-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/punteria/leveo_pvp": {
+   "id": "mm-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/punteria/mazmorras": {
+   "id": "mm-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 975 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "cazador/punteria/mundo": {
+   "id": "mm-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/punteria/raid": {
+   "id": "mm-raid",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 975 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/bg": {
+   "id": "sv-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/leveo": {
+   "id": "sv-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/leveo_pvp": {
+   "id": "sv-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/mazmorras": {
+   "id": "sv-melee",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 1002 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/mundo": {
+   "id": "sv-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "cazador/supervivencia/raid": {
+   "id": "sv-weave",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 1064 dps a un objetivo, un 12,0 % más que «Solo a distancia, sin mascota» (950). La variante del motor gana un 0,7 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/bg": {
+   "id": "sha4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/leveo": {
+   "id": "sha1-e",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/leveo_pvp": {
+   "id": "sha1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/mazmorras": {
+   "id": "sha2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 879 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/mundo": {
+   "id": "sha5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/elemental/raid": {
+   "id": "sha3",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 879 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/bg": {
+   "id": "sha9",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/leveo": {
+   "id": "sha6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/leveo_pvp": {
+   "id": "sha10-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/mazmorras": {
+   "id": "sha7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 848 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/mundo": {
+   "id": "sha10",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/mejora/raid": {
+   "id": "mejora-preset",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 1007 dps a un objetivo, un 3,2 % más que «Un objetivo» (976). La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/bg": {
+   "id": "sha14",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/leveo": {
+   "id": "sha11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/leveo_pvp": {
+   "id": "sha15-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/mazmorras": {
+   "id": "sha12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/mundo": {
+   "id": "sha15",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "chaman/restauracion/raid": {
+   "id": "sha13",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/bg": {
+   "id": "eq-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/leveo": {
+   "id": "eq-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/leveo_pvp": {
+   "id": "eq-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/mazmorras": {
+   "id": "eq-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 878 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/mundo": {
+   "id": "eq-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/equilibrio/raid": {
+   "id": "eq-raid",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 882 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/bg": {
+   "id": "feral-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Es la build general de esta actividad; las otras son para un papel concreto.",
+   "papeles": [
+    {
+     "si": "Si llevas la bandera",
+     "corto": "bandera",
+     "id": "feral-fc"
+    }
+   ],
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/leveo": {
+   "id": "feral-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/leveo_pvp": {
+   "id": "feral-lvp",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/mazmorras": {
+   "id": "feral-hib",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 952 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/mundo": {
+   "id": "feral-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/feral/raid": {
+   "id": "feral-cat",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 1010 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "auto": true,
+   "papeles": [
+    {
+     "si": "Si vas a tanquear",
+     "corto": "tanque",
+     "id": "feral-oso"
+    }
+   ],
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/bg": {
+   "id": "resto-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Es la build general de esta actividad; las otras son para un papel concreto.",
+   "papeles": [
+    {
+     "si": "Si llevas la bandera",
+     "corto": "bandera",
+     "id": "resto-fc"
+    }
+   ],
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/leveo": {
+   "id": "resto-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/leveo_pvp": {
+   "id": "resto-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/mazmorras": {
+   "id": "resto-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/mundo": {
+   "id": "resto-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "druida/restauracion/raid": {
+   "id": "resto-raid",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/bg": {
+   "id": "war4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/leveo": {
+   "id": "war1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/leveo_pvp": {
+   "id": "war1-p",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/mazmorras": {
+   "id": "war2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 918 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/mundo": {
+   "id": "war5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/armas/raid": {
+   "id": "war3",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 920 dps a un objetivo. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/bg": {
+   "id": "war9",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/leveo": {
+   "id": "war6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/leveo_pvp": {
+   "id": "war10-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/mazmorras": {
+   "id": "war7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 974 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/mundo": {
+   "id": "war10",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/furia/raid": {
+   "id": "war8",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 974 dps a un objetivo. El motor probó 37 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/bg": {
+   "id": "war14",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/leveo": {
+   "id": "war11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/leveo_pvp": {
+   "id": "war15-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/mazmorras": {
+   "id": "war12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/mundo": {
+   "id": "war15",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "guerrero/proteccion/raid": {
+   "id": "war13",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/bg": {
+   "id": "mag4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/leveo": {
+   "id": "mag1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/leveo_pvp": {
+   "id": "mag5-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/mazmorras": {
+   "id": "mag2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 932 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/mundo": {
+   "id": "mag5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/arcano/raid": {
+   "id": "mag3",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 932 dps a un objetivo. El motor probó 78 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/bg": {
+   "id": "mag14",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/leveo": {
+   "id": "mag11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/leveo_pvp": {
+   "id": "mag11-p",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/mazmorras": {
+   "id": "mag12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 876 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/mundo": {
+   "id": "mag15",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/escarcha/raid": {
+   "id": "mag13",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 876 dps a un objetivo. El motor probó 41 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/bg": {
+   "id": "mag9",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/leveo": {
+   "id": "mag6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/leveo_pvp": {
+   "id": "mag10-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/mazmorras": {
+   "id": "mag7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 946 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/mundo": {
+   "id": "mag10",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "mago/fuego/raid": {
+   "id": "mag8",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 946 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/bg": {
+   "id": "pal9",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/leveo": {
+   "id": "pal6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/leveo_pvp": {
+   "id": "pal10-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/mazmorras": {
+   "id": "pal7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/mundo": {
+   "id": "pal10",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/proteccion/raid": {
+   "id": "pal8",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/reprension/bg": {
+   "id": "pal14",
+   "tipo": "consenso",
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "motivo": "Es la que lleva más de la mitad de los mejores: 53 % del top 100 de Reprensión en BG según aotc.gg y 57 % según Timesaver. «Shockadin» gana algo más en su muestra (61 % frente a 56 %), pero la llevan unos 10 jugadores y la propia Timesaver avisa de que eso no demuestra que sea más fuerte. Si la diferencia se mantiene con más muestra, esta recomendación cambia."
+  },
+  "paladin/reprension/leveo": {
+   "id": "pal11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/reprension/leveo_pvp": {
+   "id": "pal11-p",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/reprension/mazmorras": {
+   "id": "pal12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 971 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "paladin/reprension/mundo": {
+   "id": "pal16",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/reprension/raid": {
+   "id": "pal13",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 971 dps a un objetivo. El motor probó 30 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/bg": {
+   "id": "pal4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/leveo": {
+   "id": "pal1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/leveo_pvp": {
+   "id": "pal5-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/mazmorras": {
+   "id": "pal2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/mundo": {
+   "id": "pal5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "paladin/sagrado/raid": {
+   "id": "pal3",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/bg": {
+   "id": "rog4",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/leveo": {
+   "id": "rog1",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/leveo_pvp": {
+   "id": "rog5-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/mazmorras": {
+   "id": "rog2",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 1042 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/mundo": {
+   "id": "rog5",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/asesinato/raid": {
+   "id": "rog3",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 1042 dps a un objetivo. El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/bg": {
+   "id": "rog9",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/leveo": {
+   "id": "rog6",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/leveo_pvp": {
+   "id": "rog10-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/mazmorras": {
+   "id": "rog7",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 1000 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/mundo": {
+   "id": "rog10",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/combate/raid": {
+   "id": "combate-preset",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 1031 dps a un objetivo, un 3,0 % más que «Un objetivo» (1000). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "picaro/sutileza/bg": {
+   "id": "rog14",
+   "tipo": "consenso",
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "motivo": "Coinciden las fuentes y el uso: Skill Capped la pone como la mejor para campos de batalla y duelos, y es la más usada a 60 (33 % de los 98 mejores Sutileza en BG, con un 54 % de victorias de mediana; Timesaver, 5 dic). La rúbrica no lo contradice: su daño de golpe no depende de estar a la espalda. «Backstab» controla a un objetivo más con Sap, pero pide espalda: mejor si tu grupo te sujeta al objetivo."
+  },
+  "picaro/sutileza/leveo": {
+   "id": "rog11-e",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/sutileza/leveo_pvp": {
+   "id": "rog11",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/sutileza/mazmorras": {
+   "id": "rog12",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 1126 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "picaro/sutileza/mundo": {
+   "id": "rog16",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "picaro/sutileza/raid": {
+   "id": "rog13",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 1131 dps a un objetivo. El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/bg": {
+   "id": "disc-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/leveo": {
+   "id": "disc-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/leveo_pvp": {
+   "id": "disc-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/mazmorras": {
+   "id": "disc-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/mundo": {
+   "id": "disc-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/disciplina/raid": {
+   "id": "disc-raid",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/bg": {
+   "id": "sag-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/leveo": {
+   "id": "sag-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/leveo_pvp": {
+   "id": "sag-mundo-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/mazmorras": {
+   "id": "sag-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/mundo": {
+   "id": "sag-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sagrado/raid": {
+   "id": "sag-raid",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/bg": {
+   "id": "som-bg",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/leveo": {
+   "id": "som-lv",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/leveo_pvp": {
+   "id": "som-lvp",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/mazmorras": {
+   "id": "som-maz",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "Medida contra un solo objetivo: 904 dps. El simulador no mide grupos de enemigos.",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/mundo": {
+   "id": "som-mundo",
+   "tipo": "unica",
+   "auto": true,
+   "motivo": "",
+   "fecha": "2026-12-07"
+  },
+  "sacerdote/sombras/raid": {
+   "id": "som-raid",
+   "tipo": "simulacion",
+   "motivo": "Medida en el simulador: 906 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "auto": true,
+   "fecha": "2026-12-07"
+  }
+ },
+ "builds": {
+  "cazador/mm-bg": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Scatter Shot para el que se te echa encima y trampas que enraízan con Entrapment 5/5 y Clever Traps 2/2."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Deterrence contra el cuerpo a cuerpo y los talentos defensivos de Supervivencia (Survivalist 3/5, Surefooted 3/3)."
+    ],
+    "remate": [
+     "correcta",
+     "Conserva Lethal Attacks, Careful Aim y Mortal Shots 4/5, pero deja fuera Sniper Shot y Ranged Weapon Specialization."
+    ],
+    "equipo": [
+     "correcta",
+     "Trueshot Aura para tu grupo y trampas para defender una base o un paso."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Scatter Shot",
+     "por": "tu respuesta al que llega al cuerpo a cuerpo: te da el tiempo de poner trampa y distancia. Es lo primero que echas de menos en la pura."
+    },
+    {
+     "n": "Entrapment",
+     "por": "convierte las trampas en raíces. Desde que las trampas se ponen en combate, es control que repites en cada pelea."
+    },
+    {
+     "n": "Deterrence",
+     "por": "el defensivo contra pícaros y guerreros, que son quienes te buscan en un campo de batalla."
+    },
+    {
+     "n": "Hawk Eye",
+     "por": "más alcance: empiezas a disparar antes de que te alcancen."
+    }
+   ]
+  },
+  "cazador/mm-pura": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "floja",
+     "No lleva Scatter Shot ni Entrapment: se queda con el control de base de la clase."
+    ],
+    "supervivencia": [
+     "floja",
+     "Sin Deterrence ni talentos defensivos: si te llegan, dependes de tu sanador."
+    ],
+    "remate": [
+     "fuerte",
+     "Sniper Shot, Ranged Weapon Specialization 5/5 e Improved Arcane Shot 5/5. Como referencia de PvE, en el simulador Sniper Shot solo vale un 6 % del daño de la build de banda."
+    ],
+    "equipo": [
+     "correcta",
+     "Trueshot Aura para tu grupo."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Sniper Shot",
+     "por": "el talento de 41 puntos: es lo que ganas a cambio de todo el paquete de control."
+    },
+    {
+     "n": "Ranged Weapon Specialization",
+     "por": "daño plano a distancia; rinde siempre, pero no te salva cuando te eligen."
+    }
+   ]
+  },
+  "picaro/rog14": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "correcta",
+     "Cheap Shot, Kidney Shot, Blind y Sap, con Preparation para repetir Blind."
+    ],
+    "supervivencia": [
+     "fuerte",
+     "Ghostly Strike y Elusiveness, y Preparation te devuelve Vanish y Sprint."
+    ],
+    "remate": [
+     "fuerte",
+     "Cold Blood asegura un crítico y Hemorrhage no pide posición: el daño sale aunque el objetivo se gire."
+    ],
+    "movilidad": [
+     "correcta",
+     "Improved Sprint 2/2 quita los frenos al esprintar."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Cold Blood",
+     "por": "un crítico seguro para el remate dentro de la ventana de Kidney Shot."
+    },
+    {
+     "n": "Hemorrhage",
+     "por": "golpe principal que no necesita espalda: lo que hace la build fiable en una pelea que se mueve."
+    },
+    {
+     "n": "Ghostly Strike",
+     "por": "esquiva extra justo cuando un cuerpo a cuerpo te elige."
+    },
+    {
+     "n": "Preparation",
+     "por": "segundo Vanish, Blind y Sprint: en la práctica, una segunda pelea."
+    }
+   ]
+  },
+  "picaro/rog15": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "fuerte",
+     "Quick Getaway 2/2: Sap a un objetivo más, según la tarjeta de la fuente. El resto del control es el mismo."
+    ],
+    "supervivencia": [
+     "correcta",
+     "Mantiene Elusiveness y Preparation, pero pierde Ghostly Strike."
+    ],
+    "remate": [
+     "correcta",
+     "Backstab con Puncturing Wounds 3/3 pega más por golpe, pero solo por la espalda."
+    ],
+    "movilidad": [
+     "correcta",
+     "Improved Sprint 2/2, igual que la otra."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Puncturing Wounds",
+     "por": "más crítico para Backstab: es de donde sale su daño."
+    },
+    {
+     "n": "Quick Getaway",
+     "por": "el segundo punto es lo que la diferencia: un Sap más antes de abrir."
+    }
+   ]
+  },
+  "paladin/pal14": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "correcta",
+     "Hammer of Justice y Repentance, lo mismo que «Shockadin»."
+    ],
+    "remate": [
+     "fuerte",
+     "Unsealed Wrath guarda hasta 3 cargas del sello y las cobra de golpe al cambiar de sello."
+    ],
+    "equipo": [
+     "correcta",
+     "Blessing of Freedom, Blessing of Protection y disipar sobre tu sanador; nada de eso depende de talentos."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Unsealed Wrath",
+     "por": "la ráfaga de esta build: acumulas cargas y las sueltas tras Hammer of Justice."
+    },
+    {
+     "n": "Repentance",
+     "por": "control a distancia para tomar una base o parar a un sanador."
+    }
+   ]
+  },
+  "paladin/pal15": {
+   "criterios": 1,
+   "fecha": "2026-12-07",
+   "notas": {
+    "control": [
+     "correcta",
+     "Hammer of Justice y Repentance, lo mismo que la de 12/8/31."
+    ],
+    "remate": [
+     "fuerte",
+     "Holy Shock con Divine Favor: ráfaga instantánea y a distancia, a cambio de Unsealed Wrath."
+    ],
+    "equipo": [
+     "correcta",
+     "Holy Shock también sirve para una cura instantánea de emergencia."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Holy Shock",
+     "por": "daño o cura instantáneos a distancia: lo que define la variante."
+    },
+    {
+     "n": "Divine Favor",
+     "por": "asegura el crítico del siguiente Holy Shock."
+    }
+   ]
+  }
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-07",
+   "donde": "chaman/mejora/raid",
+   "antes": "sha8",
+   "despues": "mejora-preset",
+   "tipo": "simulacion",
+   "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 1007 dps a un objetivo, un 3,2 % más que «Un objetivo» (976). La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa."
+  },
+  {
+   "fecha": "2026-12-07",
+   "donde": "picaro/combate/raid",
+   "antes": "rog8",
+   "despues": "combate-preset",
+   "tipo": "simulacion",
+   "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 1031 dps a un objetivo, un 3,0 % más que «Un objetivo» (1000). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse."
+  },
+  {
+   "fecha": "2026-12-07",
+   "donde": "brujo/destruccion/raid",
+   "antes": "war15",
+   "despues": "destruccion-preset",
+   "tipo": "simulacion",
+   "motivo": "Primera pasada del motor. Es la que más daño hace en el simulador: 911 dps a un objetivo, un 0,5 % más que «Un objetivo» (906). Es menos de un 1 %: en la práctica van empatadas y pesa más el equipo que tengas. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse."
+  }
+ ]
+}

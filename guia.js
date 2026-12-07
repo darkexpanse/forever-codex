@@ -74,7 +74,7 @@ function pintarPasos(c){
   return `${e?"":`<p class="intro">${tx(c.resumen)}</p><br>`}<ol class="pasos"><li><h3>¿Qué especialización?</h3><div class="ops">${c.especs.map(x=>bot(x.id===calc.espec,`elegirEspec('${x.id}')`,x.nombre)).join("")}</div>${e?`<p class="small">${tx(e.resumen)}</p>`:""}</li>
   ${e?`<li><h3>¿Qué vas a hacer?</h3><div class="ops">${Object.entries(MODOS).filter(([m])=>m!=="otras"||R.some(x=>x.m==="otras")).map(([m,n])=>bot(m===calc.modo,`elegirModo('${m}')`,n)).join("")}${bot(calc.modo==="mia","elegirModo('mia')","Crear la mía")}</div></li>`:""}
   ${calc.modo==="otras"?`<li><h3>Otras builds de ${esc(e.nombre)}</h3><div class="grid">${l.map(x=>tarjeta(x.b,x)).join("")}</div></li>`
-   :l.length>1?`<li><h3>Elige build</h3><div class="ops">${l.map(x=>bot(x.id===calc.ruta,`elegirRuta('${x.id}')`,x.n,` <small>${esc(x.p)}</small>`)).join("")}</div></li>`:""}</ol>`;
+   :l.length>1?`<li><h3>Elige build</h3><div class="ops">${l.map(x=>bot(x.id===calc.ruta,`elegirRuta('${x.id}')`,x.n,` <small>${esc(x.p)}</small>${insignias(calc.clase,x)}`)).join("")}</div>${motivoRec(calc.clase,calc.espec,calc.modo)}</li>`:""}</ol>`;
 }
 function pintarGuia(){
   const c=state.clases[state.clase];
@@ -82,7 +82,7 @@ function pintarGuia(){
   if(calc.clase!==state.clase) abrirCalc();
   const h=pintarPasos(c);
   if(!calc.ruta) return h;
-  const x=calc.ruta==="x"?null:buscarRuta(calc.clase,calc.ruta), V=[["talentos","Talentos"],...(x?[["juego","Cómo se juega"]]:[]),["equipo","Equipo"]];
+  const x=calc.ruta==="x"?null:buscarRuta(calc.clase,calc.ruta), V=[["talentos","Talentos"],...(x?[["juego","Cómo se juega"]]:[]),["equipo","Equipo"],...(x?[["porque","Por qué"]]:[])];
   if(!V.some(v=>v[0]===calc.vista)) calc.vista="talentos";
   return h+`<h2 class="gt" id="gt">${x?`${esc(x.n)} <span class="pill">${esc(x.p)}</span>`:"Tu build"}</h2>
   <div class="cbar"><div class="nivel"><button class="cb" onclick="ponNivel(calc.nivel-1)" aria-label="Bajar un nivel">−</button>
@@ -93,13 +93,13 @@ function pintarGuia(){
       <button class="cb play" id="cplay" onclick="animar()"></button></div>
     <div class="sig" id="csig" aria-live="polite"></div>
     <div class="vistas" role="tablist">${V.map(([k,n])=>`<button role="tab" aria-selected="${k===calc.vista}" onclick="verVista('${k}')">${n}</button>`).join("")}</div></div>
-  <div id="gv">${calc.vista==="equipo"?`<div id="eq"></div>`:calc.vista==="juego"?pintarJuego(c,x):pintarTalentos(x)}</div>`;
+  <div id="gv">${calc.vista==="equipo"?`<div id="eq"></div>`:calc.vista==="juego"?pintarJuego(c,x):calc.vista==="porque"?pintarPorque(c,x):pintarTalentos(x)}</div>`;
 }
 function verVista(v){calc.vista=v;pintar();const b=$(".cbar");if(b.getBoundingClientRect().top<=0) $("#gt").scrollIntoView()}
 function pintarJuego(c,x){
   const b=x.b, e=c.especs.find(y=>y.id===x.e), li=(t,l,o)=>l?.length?`<div class="eb"><h4>${t}</h4><${o?"ol":"ul"}>${l.map(z=>`<li>${tx(z)}</li>`).join("")}</${o?"ol":"ul"}></div>`:"";
   const otra=x.m==="otras", pvp=["bg","mundo","leveo_pvp"].includes(x.m), P=x.m==="bg"?c.pvp_bg:c.pvp_mundo;
-  return `<section class="espec"><p>${/Codex/.test(b.fuente||"")?etq("op","en parte"):etq("fuente")} <span class="small">${esc(b.fuente)}</span></p>
+  return `<section class="espec"><p>${esIA(b)?etq("ia"):/Codex/.test(b.fuente||"")?etq("op","en parte"):etq("fuente")} <span class="small">${esc(b.fuente)}</span></p>
     ${b.aviso?`<div class="note2">${esc(b.aviso)}</div>`:""}
     ${otra?`<div class="box"><b>Talentos clave:</b> ${tx(b.clave)}</div><p>${tx(b.por_que)}</p>`:`<div class="ebs">${li("Apertura",b.apertura)}${li("Prioridad",b.prioridad,true)}${li("Contra varios",b.area)}</div>`}
     ${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>
@@ -128,7 +128,7 @@ function abrirCalc(id,nivel,vista){ // desde la URL o un botón; sin nada, lo ú
   if(id&&!calc.espec){const g=[0,0,0],T=talentosDe(calc.clase);calc.orden.forEach(i=>g[T[i].a]++);calc.espec=c.especs.find(x=>x.nombre===state.arboles.clases[calc.clase][g.indexOf(Math.max(...g))].nombre)?.id||null;if(!calc.orden.length) calc.espec=null}
   if(calc.espec&&calc.modo&&!calc.ruta&&!["otras","mia"].includes(calc.modo)){const l=rutasDe(calc.clase).filter(x=>x.e===calc.espec&&x.m===calc.modo);if(l.length===1) cargarRuta(l[0].id)}
   if(calc.modo==="mia"&&!calc.ruta) calc.ruta="x";
-  if(["talentos","juego","equipo"].includes(vista)) calc.vista=vista;
+  if(["talentos","juego","equipo","porque"].includes(vista)) calc.vista=vista;
   const n=parseInt(nivel||guardado("codex-nivel-"+calc.clase)||60,10);
   calc.nivel=Math.min(60,Math.max(1,n||60));
 }
@@ -190,7 +190,7 @@ const nom=n=>state.idioma==="en"?n:nombreEs(n)||n;
 function pintarTalentos(x){
   const L=x?.L, propio=x&&(x.B||/[Oo]rden[^·]*Codex/.test(x.b.fuente||"")||L?.tramos.some(t=>t.detalle?.some(d=>d.codex)));
   const notas=(L?.tramos||[]).flatMap(t=>[t.por_que,t.nota].filter(Boolean).map(z=>[t.niveles,z]));
-  return `<p class="etqs">${etq("ok","se puede poner en el juego")}${x?` ${etq("fuente",(x.b.arbol_de||L?.fuente||x.b.fuente||"").replace(/^Árbol: |^Ruta: /,"").split(" · ")[0])}${propio?" "+etq("op",x.B?"el orden lo pone una regla de Codex":"parte del orden es de Codex"):""}`:""}</p>
+  return `<p class="etqs">${etq("ok","se puede poner en el juego")}${x?` ${esIA(x.b)?etq("ia","hecha por la IA de Codex: mira «Por qué»"):etq("fuente",(x.b.arbol_de||L?.fuente||x.b.fuente||"").replace(/^Árbol: |^Ruta: /,"").split(" · ")[0])}${evDe(calc.clase,x.e)?.builds.some(b=>b.guia.includes(x.id))?" "+etq("sim","daño medido: mira «Por qué»"):""}${propio?" "+etq("op",x.B?"el orden lo pone una regla de Codex":"parte del orden es de Codex"):""}`:""}</p>
   <div class="cacc"><button class="stab" id="cquitar" onclick="calc.quitar=!calc.quitar;refrescar()">Quitar puntos</button>
     <button class="stab" onclick="vaciar()">Empezar de cero</button><button class="stab" onclick="copiarEnlace()">Copiar enlace</button>
     <span class="small">${tactil?"Toca un talento para poner un punto.":"Clic pone un punto, clic derecho lo quita. Pasa el ratón para ver qué hace (rango 1)."} Si tocas una ruta, sigues tú desde el nivel que estés viendo.</span></div>

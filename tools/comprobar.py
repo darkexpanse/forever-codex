@@ -41,7 +41,12 @@ def sellos(cid, arboles, c):
     bs += [(f"tarjeta «{x.get('spec') or x['nombre']}»", x) for x in [*c["pve60"], *c["pvp_bg"]["builds"], *c["pvp_mundo"]["builds"]]]
     bs += [(f"leveo {m}", L) for m, L in c["leveo"].items()]
     for n, b in bs:
-        if "arbol" in b and codigo_arbol(arboles, b["arbol"]) not in S["repartos"].get(cid, {}): casos.append((f"sello {n}", ["el reparto no coincide con ningún sello"]))
+        if "arbol" in b:
+            s = S["repartos"].get(cid, {}).get(codigo_arbol(arboles, b["arbol"]))
+            if not s: casos.append((f"sello {n}", ["el reparto no coincide con ningún sello"]))
+            # una build de fuente no puede apoyarse en un sello de IA, ni una de IA en uno de fuente
+            elif s.get("origen", "fuente") != b.get("origen", "fuente") and not (b.get("origen") and "origen" not in s):
+                casos.append((f"sello {n}", [f"la build es de origen «{b.get('origen', 'fuente')}» y su sello, de «{s.get('origen', 'fuente')}»"]))
         if "tramos" in b and codigo_orden(arboles, b) not in S["rutas"].get(cid, {}): casos.append((f"sello {n}", ["el orden de leveo no coincide con ningún sello"]))
     return casos
 
@@ -142,6 +147,60 @@ def especs(arboles, c):
     return casos
 
 
+ORIGENES = {"ia-sim": "variante hecha por el motor de simulación", "ia-juicio": "propuesta de la IA por rúbrica"}
+TIPOS = ("simulacion", "resultados", "consenso", "juicio", "unica")
+MODOS6 = ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo")
+
+
+def motor(cid, arboles, c):
+    """Evidencia, recomendaciones y builds de IA: nada de IA sin su prueba, y una recomendación por actividad."""
+    casos, falta = [], [n for n in ("evidencia", "juicios", "criterios") if not (DATA / f"{n}.json").exists()]
+    if falta: return [("motor", [f"falta data/{n}.json" for n in falta])]
+    EV, J, K = leer("evidencia"), leer("juicios"), leer("criterios")
+    talentos = {norm(t["n"]) for a in arboles for t in a["talentos"]}
+    for e in c["especs"]:
+        r = EV["especs"].get(f"{cid}/{e['id']}")
+        if r:   # lo medido tiene que poder ponerse en el juego
+            cods = [b["codigo"] for b in r["builds"]] + ([r["variante"]["codigo"]] if r.get("variante") else [])
+            for cod in cods:
+                arbol = {t: int(x) for a, s in zip(r["orden_talentos"], (cod.split("-") + ["", ""])[:3]) for t, x in zip(a, s) if x != "0"}
+                err = completa(arboles, {"arbol": arbol, "puntos": "/".join(str(sum(arbol.get(t["n"], 0) for t in a["talentos"])) for a in arboles)})
+                if err: casos.append((f"evidencia {e['id']} {cod}", err))
+        for m in MODOS6:
+            L, k = e["modos"].get(m, []), f"{cid}/{e['id']}/{m}"
+            ids, err, rec = {b["id"]: b for b in L}, [], J["recomendaciones"].get(k)
+            for b in L:
+                o = b.get("origen")
+                if o is None: continue
+                if o not in ORIGENES: err.append(f"{b['id']}: origen «{o}» desconocido")
+                if "IA" not in b.get("fuente", "") or not b.get("evidencia") or not b.get("aviso"): err.append(f"{b['id']}: una build de IA lleva «IA» en la fuente, `evidencia` y `aviso`")
+                v = (r or {}).get("variante")
+                if o == "ia-sim" and not (v and v["estado"] != "descartada" and "arbol" in b and
+                                          {norm(t): x for t, x in b["arbol"].items()} == {norm(t): int(x) for a, s in zip(r["orden_talentos"], (v["codigo"].split("-") + ["", ""])[:3]) for t, x in zip(a, s) if x != "0"}):
+                    err.append(f"{b['id']}: no coincide con una variante aceptada de data/evidencia.json")
+                if o == "ia-juicio" and f"{cid}/{b['id']}" not in J["builds"]: err.append(f"{b['id']}: una propuesta por rúbrica necesita su juicio escrito en data/juicios.json → builds")
+            if L and not rec: err.append("no tiene recomendación: python3 tools/motor/recomendar.py")
+            elif L:
+                if rec["id"] not in ids: err.append(f"recomienda «{rec['id']}», que no está en esta actividad")
+                if rec.get("tipo") not in TIPOS: err.append(f"tipo de recomendación desconocido: {rec.get('tipo')}")
+                if len(L) > 1 and rec.get("tipo") != "unica" and not rec.get("motivo"): err.append("hay varias builds y la recomendación no dice por qué")
+                if not rec.get("auto") and rec.get("criterios") != K["version"]: err.append(f"el juicio manual es de la rúbrica v{rec.get('criterios')} y la actual es la v{K['version']}: repásalo")
+                x = ids.get(rec["id"], {})
+                if x.get("origen") == "ia-sim" and (r or {}).get("variante", {}).get("estado") != "recomendada": err.append("recomienda una variante de IA que no pasa el umbral para sustituir a la de fuente")
+                if x.get("origen") == "ia-juicio" and any("origen" not in b for b in L): err.append("una propuesta por rúbrica no puede pasar por delante de una build de fuente")
+                err += [f"papel de «{p['id']}»: no está en esta actividad" for p in rec.get("papeles", []) if p["id"] not in ids]
+            for b in L:
+                j = J["builds"].get(f"{cid}/{b['id']}")
+                if not j: continue
+                crit = {x["id"] for x in K["actividades"][m]["criterios"]}
+                err += [f"juicio de {b['id']}: criterio «{q}» no existe en {m}" for q in j.get("notas", {}) if q not in crit]
+                err += [f"juicio de {b['id']}: nota «{v[0]}» no válida" for v in j.get("notas", {}).values() if v[0] not in K["notas_posibles"]]
+                err += [f"juicio de {b['id']}: {x['n']} no existe en el árbol" for x in j.get("talentos", []) if norm(x["n"]) not in talentos]
+                if j.get("criterios") != K["version"]: err.append(f"juicio de {b['id']}: es de la rúbrica v{j.get('criterios')}, la actual es la v{K['version']}")
+            if err: casos.append((f"motor {e['id']}/{m}", err))
+    return casos
+
+
 def main():
     A, mal, n = leer("arboles")["clases"], 0, 0
     for cid in leer("meta")["clases"]:
@@ -149,7 +208,7 @@ def main():
         casos = [(f"leveo {m}", ruta(A[cid], L)) for m, L in c["leveo"].items()]
         for sec, bs in (("pve60", c["pve60"]), ("pvp_bg", c["pvp_bg"]["builds"]), ("pvp_mundo", c["pvp_mundo"]["builds"])):
             casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
-        casos += especs(A[cid], c) + sellos(cid, A[cid], c)
+        casos += especs(A[cid], c) + sellos(cid, A[cid], c) + motor(cid, A[cid], c)
         faltan = [f"{e['id']}/{m}" for e in c["especs"] for m in ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo") if not e["modos"].get(m)]
         if faltan: casos.append(("modos", [f"sin ninguna build: {', '.join(faltan)}"]))
         for nombre, err in casos:

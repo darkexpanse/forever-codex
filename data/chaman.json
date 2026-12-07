@@ -1240,6 +1240,88 @@
             "nota": "Con menos de un 8 % de golpe, Conquest Capped usa 17/32/2.",
             "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+          },
+          {
+            "id": "mejora-preset",
+            "titulo": "Preset del simulador",
+            "puesta_por": "motor",
+            "puntos": "17 / 32 / 2",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 3,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 3,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Spirit Weapons": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1,
+              "Tidal Focus": 2
+            },
+            "apertura": [
+              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+            ],
+            "prioridad": [
+              "Tótems puestos.",
+              "Flame Shock.",
+              "Stormstrike.",
+              "Earth Shock.",
+              "Lightning Bolt con cargas de Maelstrom Weapon.",
+              "Fire Nova en los huecos."
+            ],
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1007 dps frente a 976 de «Un objetivo»). La prioridad es la de «Un objetivo», sin lo que esta build no lleva.",
+            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
+            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: criterio de Codex"
+          },
+          {
+            "id": "mejora-ia",
+            "titulo": "Variante del motor",
+            "origen": "ia-sim",
+            "puntos": "18 / 31 / 2",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 4,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 3,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 3,
+              "Shamanistic Focus": 1,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 2,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1,
+              "Tidal Focus": 2
+            },
+            "apertura": [
+              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+            ],
+            "prioridad": [
+              "Tótems puestos.",
+              "Flame Shock.",
+              "Stormstrike.",
+              "Earth Shock.",
+              "Lightning Bolt con cargas de Maelstrom Weapon.",
+              "Fire Nova en los huecos."
+            ],
+            "nota": "Se juega igual que «Preset del simulador», de la que sale.",
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,58 % más de daño a un objetivo (1007 → 1013 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.33"
           }
         ],
         "bg": [

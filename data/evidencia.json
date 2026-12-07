@@ -1,0 +1,4942 @@
+{
+ "combate": "Un objetivo, jefe de nivel 63, 180 s ± 5, con los consumibles, bufos y perjuicios de banda del preset de wowsims. Equipo: el conjunto previo a banda de cada preset.",
+ "especs": {
+  "brujo/afliccion": {
+   "builds": [
+    {
+     "codigo": "25500020135201351-0050203001-05",
+     "dps": {
+      "aff_wrack": [
+       976.5,
+       0.3
+      ],
+      "sm_ruin": [
+       679.7,
+       0.3
+      ]
+     },
+     "escenario": "aff_wrack",
+     "guia": [
+      "war3"
+     ],
+     "preset": [
+      "warlock/dps/builds/aff_wrack.build.json"
+     ]
+    },
+    {
+     "codigo": "2550002013520105--0550205003",
+     "dps": {
+      "aff_wrack": [
+       360.5,
+       0.2
+      ],
+      "sm_ruin": [
+       831.3,
+       0.5
+      ]
+     },
+     "escenario": "sm_ruin",
+     "guia": [],
+     "preset": [
+      "warlock/dps/builds/sm_ruin.build.json"
+     ]
+    },
+    {
+     "codigo": "2550001013520105--0550205103",
+     "dps": {
+      "aff_wrack": [
+       354.6,
+       0.2
+      ],
+      "sm_ruin": [
+       829.4,
+       0.5
+      ]
+     },
+     "escenario": "sm_ruin",
+     "guia": [
+      "war2"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 44,
+   "escenarios": [
+    {
+     "id": "aff_wrack",
+     "nombre": "Aflicción, Wrack",
+     "preset": "warlock/dps/builds/aff_wrack.build.json"
+    },
+    {
+     "id": "sm_ruin",
+     "nombre": "SM/Ruin",
+     "preset": "warlock/dps/builds/sm_ruin.build.json"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "1250996f938e8039",
+   "iter_cribado": 1500,
+   "mejor_fuente": "25500020135201351-0050203001-05",
+   "orden_talentos": [
+    [
+     "Improved Life Tap",
+     "Suppression",
+     "Improved Corruption",
+     "Grim Reach",
+     "Soul Harvest",
+     "Improved Drains",
+     "Improved Bane of Agony",
+     "Fel Concentration",
+     "Amplify Curse",
+     "Pandemic",
+     "Malevolence",
+     "Nightfall",
+     "Curse of Exhaustion",
+     "Siphon Life",
+     "Soul Siphon",
+     "Shadow Mastery",
+     "Wrack"
+    ],
+    [
+     "Improved Health Funnel",
+     "Improved Imp",
+     "Demonic Embrace",
+     "Unholy Power",
+     "Demonic Aegis",
+     "Improved Voidwalker",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Improved Sayaad",
+     "Demonic Sacrifice",
+     "Master Summoner",
+     "Decimation",
+     "Fel Domination",
+     "Demonic Brand",
+     "Improved Felhunter",
+     "Soul Link",
+     "Demonic Knowledge",
+     "Master Demonologist",
+     "Demonic Pact"
+    ],
+    [
+     "Destructive Reach",
+     "Improved Shadow Bolt",
+     "Bane",
+     "Molten Skin",
+     "Cataclysm",
+     "Aftermath",
+     "Ruin",
+     "Shadowburn",
+     "Intensity",
+     "Agonizing Flames",
+     "Conflagrate",
+     "Pyroclasm",
+     "Bane of Havoc",
+     "Fire and Brimstone",
+     "Shadow and Flame",
+     "Incinerate"
+    ]
+   ],
+   "talentos": {
+    "codigo": "25500020135201351-0050203001-05",
+    "escenario": "aff_wrack",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Wrack",
+      "pct": -65.14,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Soul Siphon",
+      "pct": -9.34,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Shadow Mastery",
+      "pct": -9.09,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Pandemic",
+      "pct": -7.62,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Sacrifice",
+      "pct": -6.74,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Siphon Life",
+      "pct": -5.11,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Malevolence",
+      "pct": -4.42,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Corruption",
+      "pct": -3.81,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Suppression",
+      "pct": -2.96,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Bane of Agony",
+      "pct": -2.37,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Amplify Curse",
+      "pct": -1.94,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Shadow Bolt",
+      "pct": -1.64,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Fel Vitality",
+      "pct": -0.63,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Life Tap",
+      "pct": -0.37,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nightfall",
+      "pct": -0.14,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Embrace",
+      "pct": 0.0,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Aegis",
+      "pct": 0.0,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.12
+   }
+  },
+  "brujo/demonologia": {
+   "builds": [
+    {
+     "codigo": "011-0005003231220301351-0550005003",
+     "dps": {
+      "demo_fuego": [
+       914.9,
+       0.3
+      ],
+      "demo_sombra": [
+       960.8,
+       0.5
+      ]
+     },
+     "escenario": "demo_sombra",
+     "guia": [
+      "war10"
+     ],
+     "preset": [
+      "warlock/dps/builds/demo_shadow_brand.build.json"
+     ]
+    },
+    {
+     "codigo": "011-0305003201220301351-0050055003",
+     "dps": {
+      "demo_fuego": [
+       957.0,
+       0.3
+      ],
+      "demo_sombra": [
+       894.7,
+       0.4
+      ]
+     },
+     "escenario": "demo_fuego",
+     "guia": [
+      "war9",
+      "war8"
+     ],
+     "preset": [
+      "warlock/dps/builds/demo_fire_brand.build.json"
+     ]
+    }
+   ],
+   "cambios_probados": 35,
+   "escenarios": [
+    {
+     "id": "demo_sombra",
+     "nombre": "Demonología, marca de sombra",
+     "preset": "warlock/dps/builds/demo_shadow_brand.build.json"
+    },
+    {
+     "id": "demo_fuego",
+     "nombre": "Demonología, marca de fuego",
+     "preset": "warlock/dps/builds/demo_fire_brand.build.json"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "95bdc14caf917f26",
+   "iter_cribado": 2368,
+   "mejor_fuente": "011-0005003231220301351-0550005003",
+   "orden_talentos": [
+    [
+     "Improved Life Tap",
+     "Suppression",
+     "Improved Corruption",
+     "Grim Reach",
+     "Soul Harvest",
+     "Improved Drains",
+     "Improved Bane of Agony",
+     "Fel Concentration",
+     "Amplify Curse",
+     "Pandemic",
+     "Malevolence",
+     "Nightfall",
+     "Curse of Exhaustion",
+     "Siphon Life",
+     "Soul Siphon",
+     "Shadow Mastery",
+     "Wrack"
+    ],
+    [
+     "Improved Health Funnel",
+     "Improved Imp",
+     "Demonic Embrace",
+     "Unholy Power",
+     "Demonic Aegis",
+     "Improved Voidwalker",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Improved Sayaad",
+     "Demonic Sacrifice",
+     "Master Summoner",
+     "Decimation",
+     "Fel Domination",
+     "Demonic Brand",
+     "Improved Felhunter",
+     "Soul Link",
+     "Demonic Knowledge",
+     "Master Demonologist",
+     "Demonic Pact"
+    ],
+    [
+     "Destructive Reach",
+     "Improved Shadow Bolt",
+     "Bane",
+     "Molten Skin",
+     "Cataclysm",
+     "Aftermath",
+     "Ruin",
+     "Shadowburn",
+     "Intensity",
+     "Agonizing Flames",
+     "Conflagrate",
+     "Pyroclasm",
+     "Bane of Havoc",
+     "Fire and Brimstone",
+     "Shadow and Flame",
+     "Incinerate"
+    ]
+   ],
+   "talentos": {
+    "codigo": "011-0005003231220301351-0550005003",
+    "escenario": "demo_sombra",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Demonic Pact",
+      "pct": -30.77,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Brand",
+      "pct": -17.93,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Sacrifice",
+      "pct": -9.74,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Bane",
+      "pct": -8.26,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Master Demonologist",
+      "pct": -7.83,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Shadow Bolt",
+      "pct": -6.44,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Agonizing Flames",
+      "pct": -5.64,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Knowledge",
+      "pct": -5.43,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ruin",
+      "pct": -5.22,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Decimation",
+      "pct": -3.29,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Soul Link",
+      "pct": -2.9,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Corruption",
+      "pct": -2.15,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Unholy Power",
+      "pct": -1.59,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Suppression",
+      "pct": -1.02,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Fel Vitality",
+      "pct": -0.7,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Sayaad",
+      "pct": -0.42,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Demonic Energies",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Master Summoner",
+      "pct": 0.0,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.15
+   }
+  },
+  "brujo/destruccion": {
+   "builds": [
+    {
+     "codigo": "2550002013--0050355103101351",
+     "dps": {
+      "destro": [
+       911.1,
+       0.4
+      ],
+      "sm_ruin": [
+       597.7,
+       0.3
+      ]
+     },
+     "escenario": "destro",
+     "guia": [],
+     "preset": [
+      "warlock/dps/builds/destro.build.json"
+     ]
+    },
+    {
+     "codigo": "2530000013-0004-0050355103101351",
+     "dps": {
+      "destro": [
+       906.3,
+       0.4
+      ],
+      "sm_ruin": [
+       600.8,
+       0.3
+      ]
+     },
+     "escenario": "destro",
+     "guia": [
+      "war15"
+     ],
+     "preset": []
+    },
+    {
+     "codigo": "2350000013-0004-0050355103101351",
+     "dps": {
+      "destro": [
+       893.9,
+       0.4
+      ],
+      "sm_ruin": [
+       589.3,
+       0.3
+      ]
+     },
+     "escenario": "destro",
+     "guia": [
+      "war14"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 43,
+   "escenarios": [
+    {
+     "id": "sm_ruin",
+     "nombre": "SM/Ruin",
+     "preset": "warlock/dps/builds/sm_ruin.build.json"
+    },
+    {
+     "id": "destro",
+     "nombre": "Destrucción",
+     "preset": "warlock/dps/builds/destro.build.json"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "1d9aafac1b561811",
+   "iter_cribado": 1000,
+   "mejor_fuente": "2550002013--0050355103101351",
+   "orden_talentos": [
+    [
+     "Improved Life Tap",
+     "Suppression",
+     "Improved Corruption",
+     "Grim Reach",
+     "Soul Harvest",
+     "Improved Drains",
+     "Improved Bane of Agony",
+     "Fel Concentration",
+     "Amplify Curse",
+     "Pandemic",
+     "Malevolence",
+     "Nightfall",
+     "Curse of Exhaustion",
+     "Siphon Life",
+     "Soul Siphon",
+     "Shadow Mastery",
+     "Wrack"
+    ],
+    [
+     "Improved Health Funnel",
+     "Improved Imp",
+     "Demonic Embrace",
+     "Unholy Power",
+     "Demonic Aegis",
+     "Improved Voidwalker",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Improved Sayaad",
+     "Demonic Sacrifice",
+     "Master Summoner",
+     "Decimation",
+     "Fel Domination",
+     "Demonic Brand",
+     "Improved Felhunter",
+     "Soul Link",
+     "Demonic Knowledge",
+     "Master Demonologist",
+     "Demonic Pact"
+    ],
+    [
+     "Destructive Reach",
+     "Improved Shadow Bolt",
+     "Bane",
+     "Molten Skin",
+     "Cataclysm",
+     "Aftermath",
+     "Ruin",
+     "Shadowburn",
+     "Intensity",
+     "Agonizing Flames",
+     "Conflagrate",
+     "Pyroclasm",
+     "Bane of Havoc",
+     "Fire and Brimstone",
+     "Shadow and Flame",
+     "Incinerate"
+    ]
+   ],
+   "talentos": {
+    "codigo": "2550002013--0050355103101351",
+    "escenario": "destro",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Shadow and Flame",
+      "pct": -18.64,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Incinerate",
+      "pct": -11.35,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Shadowburn",
+      "pct": -9.03,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Bane",
+      "pct": -7.97,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Agonizing Flames",
+      "pct": -6.2,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ruin",
+      "pct": -6.09,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Conflagrate",
+      "pct": -5.67,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Suppression",
+      "pct": -5.26,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Corruption",
+      "pct": -2.95,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Pandemic",
+      "pct": -1.92,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Fire and Brimstone",
+      "pct": -1.85,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Aftermath",
+      "pct": -1.68,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Cataclysm",
+      "pct": -1.52,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Life Tap",
+      "pct": -1.38,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Amplify Curse",
+      "pct": -0.87,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Bane of Agony",
+      "pct": -0.42,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Bane of Havoc",
+      "pct": 0.0,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.18
+   }
+  },
+  "cazador/bestias": {
+   "builds": [
+    {
+     "codigo": "5320001505101251-00530502014",
+     "dps": {
+      "bm": [
+       958.8,
+       0.3
+      ]
+     },
+     "escenario": "bm",
+     "guia": [
+      "bm-raid",
+      "bm-maz"
+     ],
+     "preset": [
+      "hunter/dps/builds/bm.siml"
+     ]
+    }
+   ],
+   "cambios_probados": 34,
+   "escenarios": [
+    {
+     "id": "bm",
+     "nombre": "Bestias, torreta",
+     "preset": "hunter/dps/builds/bm.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "b3bbc852aacd41ee",
+   "iter_cribado": 1500,
+   "mejor_fuente": "5320001505101251-00530502014",
+   "orden_talentos": [
+    [
+     "Deadly Aspects",
+     "Endurance Training",
+     "Focused Fire",
+     "Improved Aspect of the Monkey",
+     "Improved Revive Pet",
+     "Pathfinding",
+     "Bestial Swiftness",
+     "Unleashed Fury",
+     "Improved Mend Pet",
+     "Ferocity",
+     "Summon Hawk",
+     "Spirit Bond",
+     "Intimidation",
+     "Bestial Discipline",
+     "Frenzy",
+     "Bestial Wrath"
+    ],
+    [
+     "Hawk Eye",
+     "Improved Concussive Shot",
+     "Lethal Attacks",
+     "Improved Stings",
+     "Efficiency",
+     "Careful Aim",
+     "Rapid Killing",
+     "Improved Arcane Shot",
+     "Lone Wolf",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Rapid Recuperation",
+     "Barrage",
+     "Scatter Shot",
+     "Ranged Weapon Specialization",
+     "Sniper Shot"
+    ],
+    [
+     "Improved Tracking",
+     "Deflection",
+     "Entrapment",
+     "Savage Strikes",
+     "Survivalist",
+     "Improved Wing Clip",
+     "Clever Traps",
+     "Surefooted",
+     "Deterrence",
+     "Survival Tactics",
+     "Predator's Edge",
+     "Counterattack",
+     "Resourcefulness",
+     "Expose Prey",
+     "Survivalist's Discipline",
+     "Strider Kick",
+     "Lightning Reflexes",
+     "Lacerating Strikes"
+    ]
+   ],
+   "talentos": {
+    "codigo": "5320001505101251-00530502014",
+    "escenario": "bm",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Deadly Aspects",
+      "pct": -5.0,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Careful Aim",
+      "pct": -4.64,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Lethal Attacks",
+      "pct": -4.63,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Frenzy",
+      "pct": -4.59,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Unleashed Fury",
+      "pct": -4.44,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Bestial Discipline",
+      "pct": -3.67,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Ferocity",
+      "pct": -3.37,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Summon Hawk",
+      "pct": -3.33,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Mortal Shots",
+      "pct": -2.86,
+      "r": 4
+     },
+     {
+      "modelado": true,
+      "n": "Bestial Wrath",
+      "pct": -2.51,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Trueshot Aura",
+      "pct": -2.03,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Stings",
+      "pct": -1.98,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Focused Fire",
+      "pct": -1.91,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Arcane Shot",
+      "pct": -0.3,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Endurance Training",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Bestial Swiftness",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Intimidation",
+      "pct": 0.0,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.11
+   }
+  },
+  "cazador/punteria": {
+   "builds": [
+    {
+     "codigo": "502-0053552501520051-5",
+     "dps": {
+      "mm": [
+       974.8,
+       0.3
+      ]
+     },
+     "escenario": "mm",
+     "guia": [
+      "mm-raid",
+      "mm-maz"
+     ],
+     "preset": [
+      "hunter/dps/builds/mm.siml"
+     ]
+    }
+   ],
+   "cambios_probados": 36,
+   "escenarios": [
+    {
+     "id": "mm",
+     "nombre": "Puntería, torreta",
+     "preset": "hunter/dps/builds/mm.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "5f15b2d57bddbdd0",
+   "iter_cribado": 1500,
+   "mejor_fuente": "502-0053552501520051-5",
+   "orden_talentos": [
+    [
+     "Deadly Aspects",
+     "Endurance Training",
+     "Focused Fire",
+     "Improved Aspect of the Monkey",
+     "Improved Revive Pet",
+     "Pathfinding",
+     "Bestial Swiftness",
+     "Unleashed Fury",
+     "Improved Mend Pet",
+     "Ferocity",
+     "Summon Hawk",
+     "Spirit Bond",
+     "Intimidation",
+     "Bestial Discipline",
+     "Frenzy",
+     "Bestial Wrath"
+    ],
+    [
+     "Hawk Eye",
+     "Improved Concussive Shot",
+     "Lethal Attacks",
+     "Improved Stings",
+     "Efficiency",
+     "Careful Aim",
+     "Rapid Killing",
+     "Improved Arcane Shot",
+     "Lone Wolf",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Rapid Recuperation",
+     "Barrage",
+     "Scatter Shot",
+     "Ranged Weapon Specialization",
+     "Sniper Shot"
+    ],
+    [
+     "Improved Tracking",
+     "Deflection",
+     "Entrapment",
+     "Savage Strikes",
+     "Survivalist",
+     "Improved Wing Clip",
+     "Clever Traps",
+     "Surefooted",
+     "Deterrence",
+     "Survival Tactics",
+     "Predator's Edge",
+     "Counterattack",
+     "Resourcefulness",
+     "Expose Prey",
+     "Survivalist's Discipline",
+     "Strider Kick",
+     "Lightning Reflexes",
+     "Lacerating Strikes"
+    ]
+   ],
+   "talentos": {
+    "codigo": "502-0053552501520051-5",
+    "escenario": "mm",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Sniper Shot",
+      "pct": -6.34,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Efficiency",
+      "pct": -6.17,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Careful Aim",
+      "pct": -5.06,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Mortal Shots",
+      "pct": -4.8,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Lethal Attacks",
+      "pct": -4.77,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Deadly Aspects",
+      "pct": -4.35,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Rapid Recuperation",
+      "pct": -4.14,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Tracking",
+      "pct": -4.04,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ranged Weapon Specialization",
+      "pct": -3.95,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Arcane Shot",
+      "pct": -2.65,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Trueshot Aura",
+      "pct": -2.21,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Stings",
+      "pct": -2.11,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Focused Fire",
+      "pct": -1.94,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Rapid Killing",
+      "pct": 0.0,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.12
+   }
+  },
+  "cazador/supervivencia": {
+   "builds": [
+    {
+     "codigo": "-00530501114-500230230050221051",
+     "dps": {
+      "sv": [
+       808.1,
+       0.3
+      ],
+      "sv_melee": [
+       813.6,
+       0.3
+      ],
+      "sv_weave": [
+       1063.8,
+       0.4
+      ]
+     },
+     "escenario": "sv_weave",
+     "guia": [
+      "sv-weave"
+     ],
+     "preset": [
+      "hunter/dps/builds/sv_weave.siml"
+     ]
+    },
+    {
+     "codigo": "53200005001-005005-5002302300500221",
+     "dps": {
+      "sv": [
+       609.2,
+       0.2
+      ],
+      "sv_melee": [
+       1001.5,
+       0.4
+      ],
+      "sv_weave": [
+       804.2,
+       0.3
+      ]
+     },
+     "escenario": "sv_melee",
+     "guia": [
+      "sv-melee"
+     ],
+     "preset": [
+      "hunter/dps/builds/sv_melee.siml"
+     ]
+    },
+    {
+     "codigo": "3-00510503113-52225303000021004",
+     "dps": {
+      "sv": [
+       814.9,
+       0.3
+      ],
+      "sv_melee": [
+       742.4,
+       0.3
+      ],
+      "sv_weave": [
+       949.8,
+       0.4
+      ]
+     },
+     "escenario": "sv_weave",
+     "guia": [
+      "sv-dist"
+     ],
+     "preset": [
+      "hunter/dps/builds/sv.siml"
+     ]
+    }
+   ],
+   "cambios_probados": 70,
+   "escenarios": [
+    {
+     "id": "sv",
+     "nombre": "Supervivencia a distancia",
+     "preset": "hunter/dps/builds/sv.siml"
+    },
+    {
+     "id": "sv_weave",
+     "nombre": "Supervivencia alternando cuerpo a cuerpo",
+     "preset": "hunter/dps/builds/sv_weave.siml"
+    },
+    {
+     "id": "sv_melee",
+     "nombre": "Supervivencia cuerpo a cuerpo",
+     "preset": "hunter/dps/builds/sv_melee.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "b3e62ec4de4f3e6e",
+   "iter_cribado": 1656,
+   "mejor_fuente": "-00530501114-500230230050221051",
+   "orden_talentos": [
+    [
+     "Deadly Aspects",
+     "Endurance Training",
+     "Focused Fire",
+     "Improved Aspect of the Monkey",
+     "Improved Revive Pet",
+     "Pathfinding",
+     "Bestial Swiftness",
+     "Unleashed Fury",
+     "Improved Mend Pet",
+     "Ferocity",
+     "Summon Hawk",
+     "Spirit Bond",
+     "Intimidation",
+     "Bestial Discipline",
+     "Frenzy",
+     "Bestial Wrath"
+    ],
+    [
+     "Hawk Eye",
+     "Improved Concussive Shot",
+     "Lethal Attacks",
+     "Improved Stings",
+     "Efficiency",
+     "Careful Aim",
+     "Rapid Killing",
+     "Improved Arcane Shot",
+     "Lone Wolf",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Rapid Recuperation",
+     "Barrage",
+     "Scatter Shot",
+     "Ranged Weapon Specialization",
+     "Sniper Shot"
+    ],
+    [
+     "Improved Tracking",
+     "Deflection",
+     "Entrapment",
+     "Savage Strikes",
+     "Survivalist",
+     "Improved Wing Clip",
+     "Clever Traps",
+     "Surefooted",
+     "Deterrence",
+     "Survival Tactics",
+     "Predator's Edge",
+     "Counterattack",
+     "Resourcefulness",
+     "Expose Prey",
+     "Survivalist's Discipline",
+     "Strider Kick",
+     "Lightning Reflexes",
+     "Lacerating Strikes"
+    ]
+   ],
+   "talentos": {
+    "codigo": "-00530501114-500230230050221051",
+    "escenario": "sv_weave",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Lone Wolf",
+      "pct": -12.94,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Resourcefulness",
+      "pct": -8.59,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Expose Prey",
+      "pct": -7.69,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Careful Aim",
+      "pct": -5.66,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Lightning Reflexes",
+      "pct": -5.4,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Tracking",
+      "pct": -4.73,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Lethal Attacks",
+      "pct": -4.56,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Surefooted",
+      "pct": -2.69,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Mortal Shots",
+      "pct": -2.65,
+      "r": 4
+     },
+     {
+      "modelado": true,
+      "n": "Predator's Edge",
+      "pct": -2.55,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Stings",
+      "pct": -2.19,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Lacerating Strikes",
+      "pct": -1.71,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Trueshot Aura",
+      "pct": -1.49,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Clever Traps",
+      "pct": -1.25,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Savage Strikes",
+      "pct": -0.97,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Survivalist's Discipline",
+      "pct": -0.54,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Arcane Shot",
+      "pct": -0.13,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Survivalist",
+      "pct": 0.0,
+      "r": 3
+     }
+    ],
+    "ruido_pct": 0.14
+   },
+   "variante": {
+    "codigo": "-00530501113-500230230050222051",
+    "desde": "-00530501114-500230230050221051",
+    "dps_antes": [
+     1063.7,
+     0.19
+    ],
+    "dps_despues": [
+     1070.9,
+     0.18
+    ],
+    "escenario": "sv_weave",
+    "estado": "alternativa",
+    "gana_pct": 0.67,
+    "iteraciones": 50000,
+    "no_medidos": [],
+    "pasos": [
+     {
+      "gana": 7.5,
+      "pon": "Survivalist's Discipline",
+      "quita": "Mortal Shots",
+      "utilidad": false
+     }
+    ],
+    "z": 27.2
+   }
+  },
+  "chaman/elemental": {
+   "builds": [
+    {
+     "codigo": "5500331023001351-05500001-053",
+     "dps": {
+      "elemental": [
+       879.3,
+       0.4
+      ]
+     },
+     "escenario": "elemental",
+     "guia": [
+      "sha3",
+      "sha2"
+     ],
+     "preset": [
+      "shaman/elemental/defaults.siml"
+     ]
+    },
+    {
+     "codigo": "5500331013001351-04-053150001001",
+     "dps": {
+      "elemental": [
+       866.2,
+       0.4
+      ]
+     },
+     "escenario": "elemental",
+     "guia": [],
+     "preset": [
+      "shaman (otro preset)"
+     ]
+    }
+   ],
+   "cambios_probados": 39,
+   "escenarios": [
+    {
+     "id": "elemental",
+     "nombre": "Elemental",
+     "preset": "shaman/elemental/defaults.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "9cb79fe2a115b4ad",
+   "iter_cribado": 1650,
+   "mejor_fuente": "5500331023001351-05500001-053",
+   "orden_talentos": [
+    [
+     "Convection",
+     "Concussion",
+     "Elemental Devastation",
+     "Reverberation",
+     "Elemental Alacrity",
+     "Call of Flame",
+     "Elemental Focus",
+     "Elemental Warding",
+     "Trial by Fire",
+     "Eye of the Storm",
+     "Earthbound",
+     "Elemental Reach",
+     "Call of Thunder",
+     "Lightning Overload",
+     "Elemental Fury",
+     "Lightning Mastery"
+    ],
+    [
+     "Earth's Grasp",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Guardian Totems",
+     "Mental Dexterity",
+     "Improved Lightning Shield",
+     "Elemental Weapons",
+     "Shamanistic Focus",
+     "Anticipation",
+     "Toughness",
+     "Flurry",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Maelstrom Weapon",
+     "Rage of the Farseer"
+    ],
+    [
+     "Improved Healing Wave",
+     "Tidal Focus",
+     "Mindfulness",
+     "Natural Grace",
+     "Totemic Focus",
+     "Improved Reincarnation",
+     "Ancestral Healing",
+     "Healing Focus",
+     "Water Shield",
+     "Tidal Mastery",
+     "Restorative Totems",
+     "Mana Tide Totem",
+     "Healing Way",
+     "Nature's Swiftness",
+     "Purification",
+     "Riptide"
+    ]
+   ],
+   "talentos": {
+    "codigo": "5500331023001351-05500001-053",
+    "escenario": "elemental",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Elemental Alacrity",
+      "pct": -17.76,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Call of Thunder",
+      "pct": -11.8,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Elemental Fury",
+      "pct": -10.39,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Lightning Overload",
+      "pct": -9.17,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Lightning Mastery",
+      "pct": -5.9,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Tidal Focus",
+      "pct": -5.59,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Call of Flame",
+      "pct": -4.73,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Concussion",
+      "pct": -4.07,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Thundering Strikes",
+      "pct": -3.93,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ancestral Knowledge",
+      "pct": -0.47,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Trial by Fire",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Eye of the Storm",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Shamanistic Focus",
+      "pct": 0.01,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Convection",
+      "pct": 0.02,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Mindfulness",
+      "pct": 0.02,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Elemental Focus",
+      "pct": 0.21,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "chaman/mejora": {
+   "builds": [
+    {
+     "codigo": "053303102-053030310051012251-02",
+     "dps": {
+      "mejora": [
+       1007.2,
+       0.6
+      ]
+     },
+     "escenario": "mejora",
+     "guia": [
+      "mejora-preset"
+     ],
+     "preset": [
+      "shaman/enhancement/builds/default.build.json"
+     ]
+    },
+    {
+     "codigo": "053303102-053030310051212251",
+     "dps": {
+      "mejora": [
+       976.2,
+       0.6
+      ]
+     },
+     "escenario": "mejora",
+     "guia": [
+      "sha8"
+     ],
+     "preset": []
+    },
+    {
+     "codigo": "053303102-05303031002121221-053",
+     "dps": {
+      "mejora": [
+       848.2,
+       0.5
+      ]
+     },
+     "escenario": "mejora",
+     "guia": [
+      "sha7"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 73,
+   "escenarios": [
+    {
+     "id": "mejora",
+     "nombre": "Mejora",
+     "preset": "shaman/enhancement/builds/default.build.json"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "d2c1d2d31b5696ee",
+   "iter_cribado": 3926,
+   "mejor_fuente": "053303102-053030310051012251-02",
+   "orden_talentos": [
+    [
+     "Convection",
+     "Concussion",
+     "Elemental Devastation",
+     "Reverberation",
+     "Elemental Alacrity",
+     "Call of Flame",
+     "Elemental Focus",
+     "Elemental Warding",
+     "Trial by Fire",
+     "Eye of the Storm",
+     "Earthbound",
+     "Elemental Reach",
+     "Call of Thunder",
+     "Lightning Overload",
+     "Elemental Fury",
+     "Lightning Mastery"
+    ],
+    [
+     "Earth's Grasp",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Guardian Totems",
+     "Mental Dexterity",
+     "Improved Lightning Shield",
+     "Elemental Weapons",
+     "Shamanistic Focus",
+     "Anticipation",
+     "Toughness",
+     "Flurry",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Maelstrom Weapon",
+     "Rage of the Farseer"
+    ],
+    [
+     "Improved Healing Wave",
+     "Tidal Focus",
+     "Mindfulness",
+     "Natural Grace",
+     "Totemic Focus",
+     "Improved Reincarnation",
+     "Ancestral Healing",
+     "Healing Focus",
+     "Water Shield",
+     "Tidal Mastery",
+     "Restorative Totems",
+     "Mana Tide Totem",
+     "Healing Way",
+     "Nature's Swiftness",
+     "Purification",
+     "Riptide"
+    ]
+   ],
+   "talentos": {
+    "codigo": "053303102-053030310051012251-02",
+    "escenario": "mejora",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Stormstrike",
+      "pct": -19.44,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Maelstrom Weapon",
+      "pct": -17.23,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Flurry",
+      "pct": -9.66,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Mental Dexterity",
+      "pct": -5.61,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Shamanistic Focus",
+      "pct": -5.11,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Thundering Strikes",
+      "pct": -4.39,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Call of Flame",
+      "pct": -4.38,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Trial by Fire",
+      "pct": -3.51,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Tidal Focus",
+      "pct": -3.21,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Mental Quickness",
+      "pct": -3.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Elemental Devastation",
+      "pct": -2.48,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Reverberation",
+      "pct": -2.17,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Rage of the Farseer",
+      "pct": -2.04,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Stormstrike",
+      "pct": -1.8,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Concussion",
+      "pct": -1.3,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Elemental Focus",
+      "pct": -1.21,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Elemental Weapons",
+      "pct": -0.72,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ancestral Knowledge",
+      "pct": -0.7,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Spirit Weapons",
+      "pct": 0.0,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.14
+   },
+   "variante": {
+    "codigo": "053403102-053030310051002251-02",
+    "desde": "053303102-053030310051012251-02",
+    "dps_antes": [
+     1007.2,
+     0.28
+    ],
+    "dps_despues": [
+     1013.0,
+     0.28
+    ],
+    "escenario": "mejora",
+    "estado": "alternativa",
+    "gana_pct": 0.58,
+    "iteraciones": 50000,
+    "no_medidos": [
+     "Spirit Weapons"
+    ],
+    "pasos": [
+     {
+      "gana": 6.0,
+      "pon": "Reverberation",
+      "quita": "Spirit Weapons",
+      "utilidad": true
+     }
+    ],
+    "z": 14.5
+   }
+  },
+  "druida/equilibrio": {
+   "builds": [
+    {
+     "codigo": "5532220115001321--5553",
+     "dps": {
+      "equilibrio": [
+       882.3,
+       0.4
+      ]
+     },
+     "escenario": "equilibrio",
+     "guia": [
+      "eq-raid"
+     ],
+     "preset": [
+      "druid/balance/defaults.siml"
+     ]
+    },
+    {
+     "codigo": "5532223115221301--5053",
+     "dps": {
+      "equilibrio": [
+       878.1,
+       0.4
+      ]
+     },
+     "escenario": "equilibrio",
+     "guia": [
+      "eq-maz"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 42,
+   "escenarios": [
+    {
+     "id": "equilibrio",
+     "nombre": "Equilibrio",
+     "preset": "druid/balance/defaults.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "22c18e3ce3916dd8",
+   "iter_cribado": 2063,
+   "mejor_fuente": "5532220115001321--5553",
+   "orden_talentos": [
+    [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Improved Entangling Roots",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Vengeance",
+     "Improved Starfire",
+     "Overgrowth",
+     "Nature's Grace",
+     "Eclipse",
+     "Dreamstate",
+     "Moonkin Form"
+    ],
+    [
+     "Ferocity",
+     "Furor",
+     "Feral Swiftness",
+     "Feral Instinct",
+     "Brutal Impact",
+     "Thick Hide",
+     "Shredding Attacks",
+     "Savage Fury",
+     "Feral Charge",
+     "Sharpened Claws",
+     "Predatory Strikes",
+     "Lacerate",
+     "Predatory Discipline",
+     "Blood Frenzy",
+     "Leader of the Pack",
+     "Natural Instinct",
+     "Rend and Tear",
+     "Natural Reaction",
+     "Primal Bite",
+     "Shifting Power"
+    ],
+    [
+     "Nature's Focus",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Natural Shapeshifter",
+     "Subtlety",
+     "Gift of Nature",
+     "Bloom",
+     "Tranquil Spirit",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Tranquility",
+     "Improved Regrowth",
+     "Wild Growth"
+    ]
+   ],
+   "talentos": {
+    "codigo": "5532220115001321--5553",
+    "escenario": "equilibrio",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Starlight Wrath",
+      "pct": -13.69,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Moonkin Form",
+      "pct": -11.47,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Eclipse",
+      "pct": -10.91,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Vengeance",
+      "pct": -10.1,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Naturalist",
+      "pct": -9.09,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Insect Swarm",
+      "pct": -6.46,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Reach",
+      "pct": -3.93,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Majesty",
+      "pct": -3.44,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Grace",
+      "pct": -3.03,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Moon and Stars",
+      "pct": -2.54,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Splendor",
+      "pct": -2.32,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Genesis",
+      "pct": -2.31,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Moonglow",
+      "pct": -0.69,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Heart of the Wild",
+      "pct": -0.53,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Reflection",
+      "pct": -0.46,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Dreamstate",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Focus",
+      "pct": 0.0,
+      "r": 5
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "druida/feral": {
+   "builds": [
+    {
+     "codigo": "050021-53200032123012125001-055",
+     "dps": {
+      "gato": [
+       1009.6,
+       0.3
+      ],
+      "gato_hibrido": [
+       859.6,
+       0.3
+      ]
+     },
+     "escenario": "gato",
+     "guia": [
+      "feral-cat"
+     ],
+     "preset": [
+      "druid/feralcat (Cat)"
+     ]
+    },
+    {
+     "codigo": "050012-50230302123110125011-055",
+     "dps": {
+      "gato": [
+       951.6,
+       0.3
+      ],
+      "gato_hibrido": [
+       826.2,
+       0.3
+      ]
+     },
+     "escenario": "gato",
+     "guia": [
+      "feral-hib"
+     ],
+     "preset": [
+      "druid/feralcat (Hybrid)"
+     ]
+    }
+   ],
+   "cambios_probados": 83,
+   "escenarios": [
+    {
+     "id": "gato",
+     "nombre": "Felino",
+     "preset": "druid/feralcat (Cat)"
+    },
+    {
+     "id": "gato_hibrido",
+     "nombre": "Felino con equipo híbrido",
+     "preset": "druid/feralcat (Hybrid)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "5258e4c8db8b7d95",
+   "iter_cribado": 1500,
+   "mejor_fuente": "050021-53200032123012125001-055",
+   "orden_talentos": [
+    [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Improved Entangling Roots",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Vengeance",
+     "Improved Starfire",
+     "Overgrowth",
+     "Nature's Grace",
+     "Eclipse",
+     "Dreamstate",
+     "Moonkin Form"
+    ],
+    [
+     "Ferocity",
+     "Furor",
+     "Feral Swiftness",
+     "Feral Instinct",
+     "Brutal Impact",
+     "Thick Hide",
+     "Shredding Attacks",
+     "Savage Fury",
+     "Feral Charge",
+     "Sharpened Claws",
+     "Predatory Strikes",
+     "Lacerate",
+     "Predatory Discipline",
+     "Blood Frenzy",
+     "Leader of the Pack",
+     "Natural Instinct",
+     "Rend and Tear",
+     "Natural Reaction",
+     "Primal Bite",
+     "Shifting Power"
+    ],
+    [
+     "Nature's Focus",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Natural Shapeshifter",
+     "Subtlety",
+     "Gift of Nature",
+     "Bloom",
+     "Tranquil Spirit",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Tranquility",
+     "Improved Regrowth",
+     "Wild Growth"
+    ]
+   ],
+   "talentos": {
+    "codigo": "050021-53200032123012125001-055",
+    "escenario": "gato",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Shifting Power",
+      "pct": -14.68,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Naturalist",
+      "pct": -8.96,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Rend and Tear",
+      "pct": -8.7,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Sharpened Claws",
+      "pct": -4.97,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Natural Instinct",
+      "pct": -3.86,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Savage Fury",
+      "pct": -3.53,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Majesty",
+      "pct": -3.43,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Shredding Attacks",
+      "pct": -3.33,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Genesis",
+      "pct": -3.02,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Leader of the Pack",
+      "pct": -2.6,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Predatory Strikes",
+      "pct": -2.45,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Heart of the Wild",
+      "pct": -2.08,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ferocity",
+      "pct": -1.33,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Blood Frenzy",
+      "pct": -1.32,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Nature's Reach",
+      "pct": -1.16,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Predatory Discipline",
+      "pct": -0.98,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Furor",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Feral Swiftness",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Feral Charge",
+      "pct": 0.0,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.12
+   },
+   "variante": {
+    "codigo": "050022-53200032023012125001-055",
+    "desde": "050021-53200032123012125001-055",
+    "dps_antes": [
+     1009.7,
+     0.15
+    ],
+    "dps_despues": [
+     1021.8,
+     0.15
+    ],
+    "escenario": "gato",
+    "estado": "alternativa",
+    "gana_pct": 1.2,
+    "iteraciones": 50000,
+    "no_medidos": [
+     "Feral Charge"
+    ],
+    "pasos": [
+     {
+      "gana": 13.0,
+      "pon": "Nature's Reach",
+      "quita": "Feral Charge",
+      "utilidad": true
+     }
+    ],
+    "z": 58.0
+   }
+  },
+  "guerrero/armas": {
+   "builds": [
+    {
+     "codigo": "30303213132215201-55050000002-2",
+     "dps": {
+      "armas": [
+       919.7,
+       0.6
+      ]
+     },
+     "escenario": "armas",
+     "guia": [
+      "war3"
+     ],
+     "preset": [
+      "warrior/dps (Arms)"
+     ]
+    },
+    {
+     "codigo": "30303213132215201-05500005002-2",
+     "dps": {
+      "armas": [
+       918.3,
+       0.6
+      ]
+     },
+     "escenario": "armas",
+     "guia": [
+      "war2"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 35,
+   "escenarios": [
+    {
+     "id": "armas",
+     "nombre": "Armas",
+     "preset": "warrior/dps (Arms)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "7423182e1fb4b596",
+   "iter_cribado": 4343,
+   "mejor_fuente": "30303213132215201-55050000002-2",
+   "orden_talentos": [
+    [
+     "Improved Heroic Strike",
+     "Deflection",
+     "Improved Rend",
+     "Improved Charge",
+     "Improved Tactical Mastery",
+     "Improved Overpower",
+     "Anger Management",
+     "Deep Wounds",
+     "Spearing Strike",
+     "Two-Handed Weapon Specialization",
+     "Impale",
+     "Bloodthrill",
+     "Sweeping Strikes",
+     "Weaponmaster",
+     "Improved Slam",
+     "Improved Hamstring",
+     "Mortal Strike"
+    ],
+    [
+     "Booming Voice",
+     "Cruelty",
+     "Lingering Rage",
+     "Unbridled Wrath",
+     "Furious Precision",
+     "Piercing Howl",
+     "Blood Craze",
+     "Enrage",
+     "Dual Wield Specialization",
+     "Reckless Swings",
+     "Improved Execute",
+     "Improved Berserker Rage",
+     "Death Wish",
+     "Gore Drinker",
+     "Improved Intercept",
+     "Improved Whirlwind",
+     "Flurry",
+     "Bloodthirst"
+    ],
+    [
+     "Improved Bloodrage",
+     "Shield Specialization",
+     "Iron Will",
+     "Anticipation",
+     "Improved Revenge",
+     "Improved Thunder Clap",
+     "Last Stand",
+     "Master of Defense",
+     "Improved Disarm",
+     "Defiance",
+     "Improved Sunder Armor",
+     "Vanguard",
+     "Improved Shield Bash",
+     "Improved Shield Wall",
+     "Concussion Blow",
+     "Focused Rage",
+     "Bastion",
+     "Shield Slam"
+    ]
+   ],
+   "talentos": {
+    "codigo": "30303213132215201-55050000002-2",
+    "escenario": "armas",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Mortal Strike",
+      "pct": -9.65,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Weaponmaster",
+      "pct": -7.83,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Slam",
+      "pct": -5.36,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Cruelty",
+      "pct": -4.89,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Deep Wounds",
+      "pct": -4.87,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Overpower",
+      "pct": -4.6,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Bloodthrill",
+      "pct": -4.6,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Impale",
+      "pct": -2.71,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Spearing Strike",
+      "pct": -1.86,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Execute",
+      "pct": -0.83,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Rend",
+      "pct": -0.82,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Anger Management",
+      "pct": -0.53,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Unbridled Wrath",
+      "pct": -0.41,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Bloodrage",
+      "pct": -0.38,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Tactical Mastery",
+      "pct": -0.12,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Heroic Strike",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": false,
+      "n": "Two-Handed Weapon Specialization",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Sweeping Strikes",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Booming Voice",
+      "pct": 0.04,
+      "r": 5
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "guerrero/furia": {
+   "builds": [
+    {
+     "codigo": "30303213002-050530045122100231",
+     "dps": {
+      "furia": [
+       973.9,
+       0.5
+      ],
+      "furia_2m": [
+       915.9,
+       0.6
+      ]
+     },
+     "escenario": "furia",
+     "guia": [
+      "war8"
+     ],
+     "preset": [
+      "warrior/dps (Fury)"
+     ]
+    },
+    {
+     "codigo": "30303213002-051530055120100231",
+     "dps": {
+      "furia": [
+       973.9,
+       0.5
+      ],
+      "furia_2m": [
+       916.4,
+       0.6
+      ]
+     },
+     "escenario": "furia",
+     "guia": [
+      "war7"
+     ],
+     "preset": []
+    },
+    {
+     "codigo": "30303213102-050530035122100231",
+     "dps": {
+      "furia": [
+       972.7,
+       0.5
+      ],
+      "furia_2m": [
+       921.4,
+       0.6
+      ]
+     },
+     "escenario": "furia",
+     "guia": [],
+     "preset": [
+      "warrior (otro preset)"
+     ]
+    },
+    {
+     "codigo": "30303213032-050500350122110231",
+     "dps": {
+      "furia": [
+       899.5,
+       0.5
+      ],
+      "furia_2m": [
+       966.2,
+       0.6
+      ]
+     },
+     "escenario": "furia_2m",
+     "guia": [],
+     "preset": [
+      "warrior/dps (Fury 2H)"
+     ]
+    }
+   ],
+   "cambios_probados": 37,
+   "escenarios": [
+    {
+     "id": "furia",
+     "nombre": "Furia, dos armas",
+     "preset": "warrior/dps (Fury)"
+    },
+    {
+     "id": "furia_2m",
+     "nombre": "Furia, arma de dos manos",
+     "preset": "warrior/dps (Fury 2H)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "c396e39045acc2b6",
+   "iter_cribado": 2875,
+   "mejor_fuente": "30303213002-050530045122100231",
+   "orden_talentos": [
+    [
+     "Improved Heroic Strike",
+     "Deflection",
+     "Improved Rend",
+     "Improved Charge",
+     "Improved Tactical Mastery",
+     "Improved Overpower",
+     "Anger Management",
+     "Deep Wounds",
+     "Spearing Strike",
+     "Two-Handed Weapon Specialization",
+     "Impale",
+     "Bloodthrill",
+     "Sweeping Strikes",
+     "Weaponmaster",
+     "Improved Slam",
+     "Improved Hamstring",
+     "Mortal Strike"
+    ],
+    [
+     "Booming Voice",
+     "Cruelty",
+     "Lingering Rage",
+     "Unbridled Wrath",
+     "Furious Precision",
+     "Piercing Howl",
+     "Blood Craze",
+     "Enrage",
+     "Dual Wield Specialization",
+     "Reckless Swings",
+     "Improved Execute",
+     "Improved Berserker Rage",
+     "Death Wish",
+     "Gore Drinker",
+     "Improved Intercept",
+     "Improved Whirlwind",
+     "Flurry",
+     "Bloodthirst"
+    ],
+    [
+     "Improved Bloodrage",
+     "Shield Specialization",
+     "Iron Will",
+     "Anticipation",
+     "Improved Revenge",
+     "Improved Thunder Clap",
+     "Last Stand",
+     "Master of Defense",
+     "Improved Disarm",
+     "Defiance",
+     "Improved Sunder Armor",
+     "Vanguard",
+     "Improved Shield Bash",
+     "Improved Shield Wall",
+     "Concussion Blow",
+     "Focused Rage",
+     "Bastion",
+     "Shield Slam"
+    ]
+   ],
+   "talentos": {
+    "codigo": "30303213002-050530045122100231",
+    "escenario": "furia",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Flurry",
+      "pct": -12.81,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Bloodthirst",
+      "pct": -6.87,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Cruelty",
+      "pct": -6.12,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Dual Wield Specialization",
+      "pct": -5.54,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Deep Wounds",
+      "pct": -4.61,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Tactical Mastery",
+      "pct": -3.25,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Death Wish",
+      "pct": -3.06,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Impale",
+      "pct": -2.82,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Whirlwind",
+      "pct": -2.66,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Overpower",
+      "pct": -2.64,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Furious Precision",
+      "pct": -2.54,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Execute",
+      "pct": -1.66,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Unbridled Wrath",
+      "pct": -1.31,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Reckless Swings",
+      "pct": -1.18,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Anger Management",
+      "pct": -0.84,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Rend",
+      "pct": -0.64,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Heroic Strike",
+      "pct": -0.49,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Enrage",
+      "pct": -0.2,
+      "r": 4
+     },
+     {
+      "modelado": true,
+      "n": "Improved Berserker Rage",
+      "pct": -0.06,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "mago/arcano": {
+   "builds": [
+    {
+     "codigo": "050205203100311531-525000012001-003",
+     "dps": {
+      "arcano": [
+       817.0,
+       0.4
+      ],
+      "arcano_fuego": [
+       932.5,
+       0.4
+      ]
+     },
+     "escenario": "arcano_fuego",
+     "guia": [
+      "mag3",
+      "mag2"
+     ],
+     "preset": [
+      "mage/dps (Arcane Fire)"
+     ]
+    },
+    {
+     "codigo": "050205223101311531-5500003-003",
+     "dps": {
+      "arcano": [
+       821.4,
+       0.4
+      ],
+      "arcano_fuego": [
+       807.7,
+       0.4
+      ]
+     },
+     "escenario": "arcano",
+     "guia": [],
+     "preset": [
+      "mage/dps (Arcane)"
+     ]
+    }
+   ],
+   "cambios_probados": 78,
+   "escenarios": [
+    {
+     "id": "arcano",
+     "nombre": "Arcano",
+     "preset": "mage/dps (Arcane)"
+    },
+    {
+     "id": "arcano_fuego",
+     "nombre": "Arcano con relleno de fuego",
+     "preset": "mage/dps (Arcane Fire)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "51deeec27560a277",
+   "iter_cribado": 1995,
+   "mejor_fuente": "050205203100311531-525000012001-003",
+   "orden_talentos": [
+    [
+     "Wand Specialization",
+     "Improved Channeling",
+     "Arcane Resilience",
+     "Arcane Subtlety",
+     "Magic Absorption",
+     "Arcane Concentration",
+     "Missile Barrage",
+     "Arcane Geometry",
+     "Arcane Impact",
+     "Arcane Blast",
+     "Arcane Shielding",
+     "Improved Counterspell",
+     "Arcane Meditation",
+     "Arcane Wrath",
+     "Presence of Mind",
+     "Arcane Mind",
+     "Arcane Instability",
+     "Arcane Power"
+    ],
+    [
+     "Incineration",
+     "Accelerant",
+     "Ignite",
+     "Flame Throwing",
+     "Impact",
+     "Burning Soul",
+     "Improved Flamestrike",
+     "Pyroblast",
+     "Improved Fire Blast",
+     "Improved Scorch",
+     "Improved Fire Ward",
+     "Heating Up",
+     "Master of Elements",
+     "Critical Mass",
+     "Blast Wave",
+     "Fire Power",
+     "Combustion"
+    ],
+    [
+     "Frost Warding",
+     "Improved Frostbolt",
+     "Precision",
+     "Ice Shards",
+     "Frostbite",
+     "Improved Frost Nova",
+     "Permafrost",
+     "Frost Channeling",
+     "Improved Blizzard",
+     "Ice Lance",
+     "Arctic Reach",
+     "Ice Block",
+     "Shatter",
+     "Improved Cone of Cold",
+     "Cold Snap",
+     "Fingers of Frost",
+     "Winter's Chill",
+     "Ice Barrier"
+    ]
+   ],
+   "talentos": {
+    "codigo": "050205203100311531-525000012001-003",
+    "escenario": "arcano_fuego",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Heating Up",
+      "pct": -51.22,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Missile Barrage",
+      "pct": -24.51,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Blast",
+      "pct": -14.98,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Pyroblast",
+      "pct": -10.32,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Mind",
+      "pct": -9.51,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -6.65,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Instability",
+      "pct": -4.81,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ignite",
+      "pct": -4.69,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Presence of Mind",
+      "pct": -4.54,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Wrath",
+      "pct": -4.16,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Incineration",
+      "pct": -3.3,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Fire Blast",
+      "pct": -2.83,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Subtlety",
+      "pct": -2.68,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Power",
+      "pct": -2.64,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Concentration",
+      "pct": -2.09,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Impact",
+      "pct": -1.99,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Meditation",
+      "pct": -1.53,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Accelerant",
+      "pct": -0.91,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Channeling",
+      "pct": 0.0,
+      "r": 5
+     }
+    ],
+    "ruido_pct": 0.14
+   },
+   "variante": {
+    "codigo": "050205203100211531-535000012001-003",
+    "desde": "050205203100311531-525000012001-003",
+    "dps_antes": [
+     933.5,
+     0.19
+    ],
+    "dps_despues": [
+     935.1,
+     0.2
+    ],
+    "escenario": "arcano_fuego",
+    "estado": "descartada",
+    "gana_pct": 0.17,
+    "iteraciones": 50000,
+    "no_medidos": [
+     "Arcane Meditation"
+    ],
+    "pasos": [
+     {
+      "gana": 4.0,
+      "pon": "Accelerant",
+      "quita": "Arcane Meditation",
+      "utilidad": true
+     }
+    ],
+    "z": 5.7
+   }
+  },
+  "mago/escarcha": {
+   "builds": [
+    {
+     "codigo": "2032250100003--053530001100331251",
+     "dps": {
+      "escarcha": [
+       875.7,
+       0.5
+      ],
+      "ffb": [
+       431.8,
+       0.2
+      ]
+     },
+     "escenario": "escarcha",
+     "guia": [
+      "mag12"
+     ],
+     "preset": []
+    },
+    {
+     "codigo": "2032250100003--053500001121331251",
+     "dps": {
+      "escarcha": [
+       875.6,
+       0.5
+      ],
+      "ffb": [
+       431.7,
+       0.2
+      ]
+     },
+     "escenario": "escarcha",
+     "guia": [
+      "mag13"
+     ],
+     "preset": [
+      "mage (otro preset)"
+     ]
+    },
+    {
+     "codigo": "203205-5-053500011121331251",
+     "dps": {
+      "escarcha": [
+       874.5,
+       0.6
+      ],
+      "ffb": [
+       442.0,
+       0.2
+      ]
+     },
+     "escenario": "escarcha",
+     "guia": [],
+     "preset": [
+      "mage/dps (Frost Incin)"
+     ]
+    }
+   ],
+   "cambios_probados": 41,
+   "escenarios": [
+    {
+     "id": "ffb",
+     "nombre": "Fuego y Escarcha (FFB)",
+     "preset": "mage/dps (FFB)"
+    },
+    {
+     "id": "escarcha",
+     "nombre": "Escarcha",
+     "preset": "mage/dps (Frost Incin)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "70df8308bf0e139f",
+   "iter_cribado": 3652,
+   "mejor_fuente": "2032250100003--053530001100331251",
+   "orden_talentos": [
+    [
+     "Wand Specialization",
+     "Improved Channeling",
+     "Arcane Resilience",
+     "Arcane Subtlety",
+     "Magic Absorption",
+     "Arcane Concentration",
+     "Missile Barrage",
+     "Arcane Geometry",
+     "Arcane Impact",
+     "Arcane Blast",
+     "Arcane Shielding",
+     "Improved Counterspell",
+     "Arcane Meditation",
+     "Arcane Wrath",
+     "Presence of Mind",
+     "Arcane Mind",
+     "Arcane Instability",
+     "Arcane Power"
+    ],
+    [
+     "Incineration",
+     "Accelerant",
+     "Ignite",
+     "Flame Throwing",
+     "Impact",
+     "Burning Soul",
+     "Improved Flamestrike",
+     "Pyroblast",
+     "Improved Fire Blast",
+     "Improved Scorch",
+     "Improved Fire Ward",
+     "Heating Up",
+     "Master of Elements",
+     "Critical Mass",
+     "Blast Wave",
+     "Fire Power",
+     "Combustion"
+    ],
+    [
+     "Frost Warding",
+     "Improved Frostbolt",
+     "Precision",
+     "Ice Shards",
+     "Frostbite",
+     "Improved Frost Nova",
+     "Permafrost",
+     "Frost Channeling",
+     "Improved Blizzard",
+     "Ice Lance",
+     "Arctic Reach",
+     "Ice Block",
+     "Shatter",
+     "Improved Cone of Cold",
+     "Cold Snap",
+     "Fingers of Frost",
+     "Winter's Chill",
+     "Ice Barrier"
+    ]
+   ],
+   "talentos": {
+    "codigo": "2032250100003--053530001100331251",
+    "escenario": "escarcha",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Fingers of Frost",
+      "pct": -23.68,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Winter's Chill",
+      "pct": -18.05,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ice Barrier",
+      "pct": -15.11,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Frostbolt",
+      "pct": -14.37,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ice Shards",
+      "pct": -12.58,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Shatter",
+      "pct": -11.67,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -7.42,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Cone of Cold",
+      "pct": -6.68,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ice Lance",
+      "pct": -3.45,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Subtlety",
+      "pct": -2.61,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Meditation",
+      "pct": -0.82,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Concentration",
+      "pct": -0.27,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Cold Snap",
+      "pct": -0.01,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Wand Specialization",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Resilience",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Magic Absorption",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Geometry",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Blizzard",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Frostbite",
+      "pct": 0.07,
+      "r": 3
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "mago/fuego": {
+   "builds": [
+    {
+     "codigo": "0502052001001-55500001230133031-003",
+     "dps": {
+      "ffb": [
+       848.7,
+       0.5
+      ],
+      "fuego": [
+       946.3,
+       0.5
+      ]
+     },
+     "escenario": "fuego",
+     "guia": [
+      "mag8",
+      "mag7"
+     ],
+     "preset": [
+      "mage/dps (Fire)"
+     ]
+    },
+    {
+     "codigo": "0502052011001-54500001230133031-003",
+     "dps": {
+      "ffb": [
+       840.7,
+       0.5
+      ],
+      "fuego": [
+       937.0,
+       0.5
+      ]
+     },
+     "escenario": "fuego",
+     "guia": [],
+     "preset": [
+      "mage (otro preset)"
+     ]
+    },
+    {
+     "codigo": "0502052001002-54500001230133031-003",
+     "dps": {
+      "ffb": [
+       841.4,
+       0.5
+      ],
+      "fuego": [
+       936.0,
+       0.5
+      ]
+     },
+     "escenario": "fuego",
+     "guia": [],
+     "preset": [
+      "mage (otro preset)"
+     ]
+    },
+    {
+     "codigo": "-5550000123011303-2035010311013002",
+     "dps": {
+      "ffb": [
+       904.8,
+       0.6
+      ],
+      "fuego": [
+       699.0,
+       0.4
+      ]
+     },
+     "escenario": "ffb",
+     "guia": [],
+     "preset": [
+      "mage/dps (FFB)"
+     ]
+    }
+   ],
+   "cambios_probados": 42,
+   "escenarios": [
+    {
+     "id": "fuego",
+     "nombre": "Fuego",
+     "preset": "mage/dps (Fire)"
+    },
+    {
+     "id": "ffb",
+     "nombre": "Fuego y Escarcha (FFB)",
+     "preset": "mage/dps (FFB)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "2f5f3f08c7f80729",
+   "iter_cribado": 2639,
+   "mejor_fuente": "0502052001001-55500001230133031-003",
+   "orden_talentos": [
+    [
+     "Wand Specialization",
+     "Improved Channeling",
+     "Arcane Resilience",
+     "Arcane Subtlety",
+     "Magic Absorption",
+     "Arcane Concentration",
+     "Missile Barrage",
+     "Arcane Geometry",
+     "Arcane Impact",
+     "Arcane Blast",
+     "Arcane Shielding",
+     "Improved Counterspell",
+     "Arcane Meditation",
+     "Arcane Wrath",
+     "Presence of Mind",
+     "Arcane Mind",
+     "Arcane Instability",
+     "Arcane Power"
+    ],
+    [
+     "Incineration",
+     "Accelerant",
+     "Ignite",
+     "Flame Throwing",
+     "Impact",
+     "Burning Soul",
+     "Improved Flamestrike",
+     "Pyroblast",
+     "Improved Fire Blast",
+     "Improved Scorch",
+     "Improved Fire Ward",
+     "Heating Up",
+     "Master of Elements",
+     "Critical Mass",
+     "Blast Wave",
+     "Fire Power",
+     "Combustion"
+    ],
+    [
+     "Frost Warding",
+     "Improved Frostbolt",
+     "Precision",
+     "Ice Shards",
+     "Frostbite",
+     "Improved Frost Nova",
+     "Permafrost",
+     "Frost Channeling",
+     "Improved Blizzard",
+     "Ice Lance",
+     "Arctic Reach",
+     "Ice Block",
+     "Shatter",
+     "Improved Cone of Cold",
+     "Cold Snap",
+     "Fingers of Frost",
+     "Winter's Chill",
+     "Ice Barrier"
+    ]
+   ],
+   "talentos": {
+    "codigo": "0502052001001-55500001230133031-003",
+    "escenario": "fuego",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Heating Up",
+      "pct": -50.1,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Missile Barrage",
+      "pct": -22.51,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Pyroblast",
+      "pct": -22.11,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Scorch",
+      "pct": -14.01,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ignite",
+      "pct": -11.53,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -7.02,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Fire Power",
+      "pct": -6.81,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Fire Blast",
+      "pct": -5.44,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Critical Mass",
+      "pct": -4.79,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Incineration",
+      "pct": -3.61,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Accelerant",
+      "pct": -3.33,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Subtlety",
+      "pct": -2.58,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Combustion",
+      "pct": -1.65,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Blast",
+      "pct": -0.12,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Channeling",
+      "pct": 0.0,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Meditation",
+      "pct": 0.03,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Master of Elements",
+      "pct": 0.07,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Arcane Concentration",
+      "pct": 0.18,
+      "r": 5
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "paladin/reprension": {
+   "builds": [
+    {
+     "codigo": "050050002-503-05233011201301351",
+     "dps": {
+      "ret_hs": [
+       950.2,
+       0.5
+      ],
+      "ret_uw": [
+       971.4,
+       0.6
+      ]
+     },
+     "escenario": "ret_uw",
+     "guia": [
+      "pal13",
+      "pal12"
+     ],
+     "preset": [
+      "paladin/retribution/builds/unsealed_wrath.siml"
+     ]
+    },
+    {
+     "codigo": "05025210221001--0523330110130035",
+     "dps": {
+      "ret_hs": [
+       939.9,
+       0.5
+      ],
+      "ret_uw": [
+       929.1,
+       0.5
+      ]
+     },
+     "escenario": "ret_hs",
+     "guia": [],
+     "preset": [
+      "paladin/retribution/builds/holy_shock.siml"
+     ]
+    }
+   ],
+   "cambios_probados": 30,
+   "escenarios": [
+    {
+     "id": "ret_uw",
+     "nombre": "Reprensión, Unsealed Wrath",
+     "preset": "paladin/retribution/builds/unsealed_wrath.siml"
+    },
+    {
+     "id": "ret_hs",
+     "nombre": "Reprensión, Holy Shock",
+     "preset": "paladin/retribution/builds/holy_shock.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "f59aa057165788c9",
+   "iter_cribado": 3284,
+   "mejor_fuente": "050050002-503-05233011201301351",
+   "orden_talentos": [
+    [
+     "Spiritual Focus",
+     "Divine Strength",
+     "Healing Light",
+     "Reverence",
+     "Improved Seals",
+     "Purifying Power",
+     "Divine Favor",
+     "Illumination",
+     "Holy Conduit",
+     "Divine Precision",
+     "Infusion of Light",
+     "Oath of Light",
+     "Consecrated Ground",
+     "Holy Shock",
+     "Boundless Light",
+     "Holy Power",
+     "Light's Vigil"
+    ],
+    [
+     "Divine Intellect",
+     "Redoubt",
+     "Precision",
+     "Guardian's Favor",
+     "Sacred Duty",
+     "Templar's Bulwark",
+     "Improved Hammer of Justice",
+     "Shield Specialization",
+     "Toughness",
+     "Swift Judgement",
+     "Improved Righteous Fury",
+     "Anticipation",
+     "Stoicism",
+     "Holy Shield",
+     "Reckoning",
+     "Iron Creed",
+     "Shieldsworn"
+    ],
+    [
+     "Deflection",
+     "Benediction",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Vindication",
+     "Unyielding Faith",
+     "Seal of Command",
+     "Pursuit of Justice",
+     "Eye for an Eye",
+     "Sacred Arbiter",
+     "Two-Handed Weapon Specialization",
+     "Turn Evil",
+     "Repentance",
+     "Vengeance",
+     "Champion of the Light",
+     "Unsealed Wrath"
+    ]
+   ],
+   "talentos": {
+    "codigo": "050050002-503-05233011201301351",
+    "escenario": "ret_uw",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Seal of Command",
+      "pct": -20.66,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Unsealed Wrath",
+      "pct": -12.32,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Vengeance",
+      "pct": -10.99,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Champion of the Light",
+      "pct": -8.97,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Seals",
+      "pct": -4.63,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Conviction",
+      "pct": -4.52,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Judgement",
+      "pct": -3.23,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -3.18,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Divine Strength",
+      "pct": -2.21,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Sacred Arbiter",
+      "pct": -1.5,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Divine Intellect",
+      "pct": -0.59,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Holy Conduit",
+      "pct": -0.17,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Benediction",
+      "pct": -0.06,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Pursuit of Justice",
+      "pct": -0.04,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Unyielding Faith",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": false,
+      "n": "Two-Handed Weapon Specialization",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": false,
+      "n": "Repentance",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Sanctified Judgement",
+      "pct": 0.06,
+      "r": 3
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "picaro/asesinato": {
+   "builds": [
+    {
+     "codigo": "00530311231251031-32030302020103-001",
+     "dps": {
+      "mutilar": [
+       1041.8,
+       0.5
+      ]
+     },
+     "escenario": "mutilar",
+     "guia": [
+      "rog3",
+      "rog2"
+     ],
+     "preset": [
+      "rogue/dps (Asn Muti)"
+     ]
+    }
+   ],
+   "cambios_probados": 33,
+   "escenarios": [
+    {
+     "id": "mutilar",
+     "nombre": "Asesinato, Mutilate",
+     "preset": "rogue/dps (Asn Muti)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "582228a17449a40f",
+   "iter_cribado": 2151,
+   "mejor_fuente": "00530311231251031-32030302020103-001",
+   "orden_talentos": [
+    [
+     "Improved Gouge",
+     "Remorseless Attacks",
+     "Malice",
+     "Ruthlessness",
+     "Improved Expose Armor",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Blood Splatter",
+     "Lethality",
+     "Vile Poisons",
+     "Cold Blood",
+     "Improved Poisons",
+     "Relentless Strikes",
+     "Venom",
+     "Improved Kidney Shot",
+     "Seal Fate",
+     "Mutilate"
+    ],
+    [
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Lightning Reflexes",
+     "Puncturing Wounds",
+     "Deflection",
+     "Precision",
+     "Improved Sprint",
+     "Endurance",
+     "Riposte",
+     "Composure",
+     "Improved Kick",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel",
+     "Adrenaline Rush"
+    ],
+    [
+     "Setup",
+     "Master of Deception",
+     "Opportunity",
+     "Dirty Deeds",
+     "Camouflage",
+     "Improved Ambush",
+     "Dirty Tricks",
+     "Initiative",
+     "Premeditation",
+     "Serrated Blades",
+     "Elusiveness",
+     "Ghostly Strike",
+     "Quick Getaway",
+     "Heightened Senses",
+     "Preparation",
+     "Hemorrhage",
+     "Boot Knife",
+     "Death Mark"
+    ]
+   ],
+   "talentos": {
+    "codigo": "00530311231251031-32030302020103-001",
+    "escenario": "mutilar",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Mutilate",
+      "pct": -16.17,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Relentless Strikes",
+      "pct": -13.08,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Flawless Execution",
+      "pct": -9.16,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Seal Fate",
+      "pct": -8.73,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Aggression",
+      "pct": -6.05,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ruthlessness",
+      "pct": -5.99,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Venom",
+      "pct": -5.62,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Puncturing Wounds",
+      "pct": -4.61,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Coup de Grace",
+      "pct": -4.37,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Malice",
+      "pct": -3.94,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Slice and Dice",
+      "pct": -2.94,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Vile Poisons",
+      "pct": -1.92,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -1.66,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Lethality",
+      "pct": -1.41,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Poisons",
+      "pct": -1.03,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Opportunity",
+      "pct": -0.91,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Cold Blood",
+      "pct": -0.44,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Vigor",
+      "pct": -0.42,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Blood Splatter",
+      "pct": -0.3,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Composure",
+      "pct": -0.29,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Efficient Strikes",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Endurance",
+      "pct": 0.0,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "picaro/combate": {
+   "builds": [
+    {
+     "codigo": "00530320241001-320013220201232115",
+     "dps": {
+      "combate_bs": [
+       880.9,
+       0.3
+      ],
+      "combate_ss": [
+       1030.6,
+       0.4
+      ]
+     },
+     "escenario": "combate_ss",
+     "guia": [],
+     "preset": [
+      "rogue (otro preset)"
+     ]
+    },
+    {
+     "codigo": "00530320201-3200132202012321551",
+     "dps": {
+      "combate_bs": [
+       830.6,
+       0.3
+      ],
+      "combate_ss": [
+       1000.1,
+       0.4
+      ]
+     },
+     "escenario": "combate_ss",
+     "guia": [
+      "rog8",
+      "rog7"
+     ],
+     "preset": [
+      "rogue/dps (Combat SS)"
+     ]
+    },
+    {
+     "codigo": "005303002-3203030202012321351-005",
+     "dps": {
+      "combate_bs": [
+       935.0,
+       0.3
+      ],
+      "combate_ss": [
+       974.1,
+       0.4
+      ]
+     },
+     "escenario": "combate_ss",
+     "guia": [],
+     "preset": [
+      "rogue/dps (Combat BS)"
+     ]
+    }
+   ],
+   "cambios_probados": 33,
+   "escenarios": [
+    {
+     "id": "combate_ss",
+     "nombre": "Combate, Sinister Strike",
+     "preset": "rogue/dps (Combat SS)"
+    },
+    {
+     "id": "combate_bs",
+     "nombre": "Combate, Backstab",
+     "preset": "rogue/dps (Combat BS)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "9b3fbf0323d5b9b7",
+   "iter_cribado": 1500,
+   "mejor_fuente": "00530320241001-320013220201232115",
+   "orden_talentos": [
+    [
+     "Improved Gouge",
+     "Remorseless Attacks",
+     "Malice",
+     "Ruthlessness",
+     "Improved Expose Armor",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Blood Splatter",
+     "Lethality",
+     "Vile Poisons",
+     "Cold Blood",
+     "Improved Poisons",
+     "Relentless Strikes",
+     "Venom",
+     "Improved Kidney Shot",
+     "Seal Fate",
+     "Mutilate"
+    ],
+    [
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Lightning Reflexes",
+     "Puncturing Wounds",
+     "Deflection",
+     "Precision",
+     "Improved Sprint",
+     "Endurance",
+     "Riposte",
+     "Composure",
+     "Improved Kick",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel",
+     "Adrenaline Rush"
+    ],
+    [
+     "Setup",
+     "Master of Deception",
+     "Opportunity",
+     "Dirty Deeds",
+     "Camouflage",
+     "Improved Ambush",
+     "Dirty Tricks",
+     "Initiative",
+     "Premeditation",
+     "Serrated Blades",
+     "Elusiveness",
+     "Ghostly Strike",
+     "Quick Getaway",
+     "Heightened Senses",
+     "Preparation",
+     "Hemorrhage",
+     "Boot Knife",
+     "Death Mark"
+    ]
+   ],
+   "talentos": {
+    "codigo": "00530320241001-320013220201232115",
+    "escenario": "combate_ss",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Flash of Steel",
+      "pct": -9.53,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Dual Wield Specialization",
+      "pct": -8.33,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Aggression",
+      "pct": -7.71,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Venom",
+      "pct": -7.04,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Efficient Strikes",
+      "pct": -4.89,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Malice",
+      "pct": -3.98,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Slice and Dice",
+      "pct": -3.18,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Flawless Execution",
+      "pct": -2.57,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Vile Poisons",
+      "pct": -2.47,
+      "r": 4
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -2.19,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Ruthlessness",
+      "pct": -2.13,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Coup de Grace",
+      "pct": -1.95,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Weapon Expertise",
+      "pct": -1.5,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Blade Flurry",
+      "pct": -1.12,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Lethality",
+      "pct": -1.02,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Hack and Slash",
+      "pct": -0.92,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Cold Blood",
+      "pct": -0.56,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Vigor",
+      "pct": -0.53,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Composure",
+      "pct": -0.39,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Deflection",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": false,
+      "n": "Improved Sprint",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Endurance",
+      "pct": 0.0,
+      "r": 2
+     }
+    ],
+    "ruido_pct": 0.14
+   }
+  },
+  "picaro/sutileza": {
+   "builds": [
+    {
+     "codigo": "005320011-320003-025210231321101151",
+     "dps": {
+      "hemo": [
+       1130.9,
+       0.4
+      ]
+     },
+     "escenario": "hemo",
+     "guia": [
+      "rog13"
+     ],
+     "preset": [
+      "rogue/dps (Subtlety Death Mark)"
+     ]
+    },
+    {
+     "codigo": "00530301-320003-005233031321001151",
+     "dps": {
+      "hemo": [
+       1125.7,
+       0.4
+      ]
+     },
+     "escenario": "hemo",
+     "guia": [
+      "rog12"
+     ],
+     "preset": []
+    },
+    {
+     "codigo": "0053031121135102-02-0052030313210001",
+     "dps": {
+      "hemo": [
+       1077.7,
+       0.4
+      ]
+     },
+     "escenario": "hemo",
+     "guia": [],
+     "preset": [
+      "rogue (otro preset)"
+     ]
+    }
+   ],
+   "cambios_probados": 33,
+   "escenarios": [
+    {
+     "id": "hemo",
+     "nombre": "Sutileza, Hemorrhage",
+     "preset": "rogue/dps (Subtlety Death Mark)"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "982e6b391cd889ba",
+   "iter_cribado": 1500,
+   "mejor_fuente": "005320011-320003-025210231321101151",
+   "orden_talentos": [
+    [
+     "Improved Gouge",
+     "Remorseless Attacks",
+     "Malice",
+     "Ruthlessness",
+     "Improved Expose Armor",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Blood Splatter",
+     "Lethality",
+     "Vile Poisons",
+     "Cold Blood",
+     "Improved Poisons",
+     "Relentless Strikes",
+     "Venom",
+     "Improved Kidney Shot",
+     "Seal Fate",
+     "Mutilate"
+    ],
+    [
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Lightning Reflexes",
+     "Puncturing Wounds",
+     "Deflection",
+     "Precision",
+     "Improved Sprint",
+     "Endurance",
+     "Riposte",
+     "Composure",
+     "Improved Kick",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel",
+     "Adrenaline Rush"
+    ],
+    [
+     "Setup",
+     "Master of Deception",
+     "Opportunity",
+     "Dirty Deeds",
+     "Camouflage",
+     "Improved Ambush",
+     "Dirty Tricks",
+     "Initiative",
+     "Premeditation",
+     "Serrated Blades",
+     "Elusiveness",
+     "Ghostly Strike",
+     "Quick Getaway",
+     "Heightened Senses",
+     "Preparation",
+     "Hemorrhage",
+     "Boot Knife",
+     "Death Mark"
+    ]
+   ],
+   "talentos": {
+    "codigo": "005320011-320003-025210231321101151",
+    "escenario": "hemo",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Hemorrhage",
+      "pct": -20.2,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Death Mark",
+      "pct": -14.8,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Boot Knife",
+      "pct": -12.72,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Dirty Deeds",
+      "pct": -12.15,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Ghostly Strike",
+      "pct": -6.72,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Blood Splatter",
+      "pct": -6.64,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Coup de Grace",
+      "pct": -4.63,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Efficient Strikes",
+      "pct": -4.37,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Serrated Blades",
+      "pct": -4.36,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Malice",
+      "pct": -3.98,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Ruthlessness",
+      "pct": -3.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Opportunity",
+      "pct": -2.39,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Precision",
+      "pct": -1.39,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Initiative",
+      "pct": -1.05,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Premeditation",
+      "pct": -0.65,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Lethality",
+      "pct": -0.46,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Preparation",
+      "pct": -0.07,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Improved Expose Armor",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Master of Deception",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Camouflage",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": false,
+      "n": "Dirty Tricks",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Elusiveness",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": false,
+      "n": "Quick Getaway",
+      "pct": 0.0,
+      "r": 1
+     }
+    ],
+    "ruido_pct": 0.12
+   }
+  },
+  "sacerdote/sombras": {
+   "builds": [
+    {
+     "codigo": "00530200103-3-50042201251312051",
+     "dps": {
+      "sombras": [
+       906.4,
+       0.3
+      ]
+     },
+     "escenario": "sombras",
+     "guia": [
+      "som-raid"
+     ],
+     "preset": [
+      "priest/dps/defaults.siml"
+     ]
+    },
+    {
+     "codigo": "00530200003--50542201251302051",
+     "dps": {
+      "sombras": [
+       904.0,
+       0.3
+      ]
+     },
+     "escenario": "sombras",
+     "guia": [
+      "som-maz"
+     ],
+     "preset": []
+    }
+   ],
+   "cambios_probados": 40,
+   "escenarios": [
+    {
+     "id": "sombras",
+     "nombre": "Sombras",
+     "preset": "priest/dps/defaults.siml"
+    }
+   ],
+   "fecha": "2026-12-07",
+   "huella": "da61466145bb0a9f",
+   "iter_cribado": 1500,
+   "mejor_fuente": "00530200103-3-50042201251312051",
+   "orden_talentos": [
+    [
+     "Power in Light",
+     "Wand Specialization",
+     "Twin Disciplines",
+     "Silent Resolve",
+     "Holy Precision",
+     "Mental Strength",
+     "Martyrdom",
+     "Mental Agility",
+     "Inner Focus",
+     "Improved Power Word: Shield",
+     "Meditation",
+     "Improved Inner Fire",
+     "Improved Mana Burn",
+     "Soul Warding",
+     "Penance",
+     "Renewed Hope",
+     "Divine Aegis",
+     "Power Infusion"
+    ],
+    [
+     "Twilight Focus",
+     "Improved Renew",
+     "Holy Specialization",
+     "Spell Warding",
+     "Divine Fury",
+     "Holy Nova",
+     "Blessed Recovery",
+     "Inspiration",
+     "Holy Reach",
+     "Improved Healing",
+     "Searing Light",
+     "Holy Binding",
+     "Litany of Light",
+     "Spirit of Redemption",
+     "Spiritual Guidance",
+     "Spiritual Healing",
+     "Prayer of Mending"
+    ],
+    [
+     "Shadow Focus",
+     "Blackout",
+     "Spirit Tap",
+     "Improved Mind Blast",
+     "Improved Shadow Word: Pain",
+     "Shadow Reach",
+     "Improved Psychic Scream",
+     "Mind Flay",
+     "Improved Mind Flay",
+     "Dark Inspiration",
+     "Vampiric Embrace",
+     "Shadow Weaving",
+     "Silence",
+     "Devouring Contagion",
+     "Early Demise",
+     "Darkness",
+     "Shadowform"
+    ]
+   ],
+   "talentos": {
+    "codigo": "00530200103-3-50042201251312051",
+    "escenario": "sombras",
+    "lista": [
+     {
+      "modelado": true,
+      "n": "Mind Flay",
+      "pct": -40.51,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Shadowform",
+      "pct": -31.68,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Shadow Weaving",
+      "pct": -12.86,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Improved Mind Flay",
+      "pct": -12.25,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Darkness",
+      "pct": -9.09,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Twin Disciplines",
+      "pct": -3.87,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Shadow Focus",
+      "pct": -3.43,
+      "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Improved Shadow Word: Pain",
+      "pct": -1.95,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Improved Mind Blast",
+      "pct": -1.84,
+      "r": 4
+     },
+     {
+      "modelado": true,
+      "n": "Meditation",
+      "pct": -0.55,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Inner Focus",
+      "pct": -0.21,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Mental Strength",
+      "pct": -0.18,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Devouring Contagion",
+      "pct": -0.16,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Silent Resolve",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Twilight Focus",
+      "pct": 0.0,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Shadow Reach",
+      "pct": 0.0,
+      "r": 2
+     },
+     {
+      "modelado": true,
+      "n": "Vampiric Embrace",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": false,
+      "n": "Silence",
+      "pct": 0.0,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Dark Inspiration",
+      "pct": 0.08,
+      "r": 5
+     }
+    ],
+    "ruido_pct": 0.11
+   }
+  }
+ },
+ "historial": [],
+ "metodo": {
+  "error_cribado_pct": 0.1,
+  "iter_confirmacion": 25000,
+  "iter_medida": 10000,
+  "paso_min_pct": 0.15,
+  "publicar_pct": 0.3,
+  "recomendar_pct": 1.0,
+  "rondas_max": 5,
+  "seg_por_medida": 4,
+  "semillas": [
+   20261207,
+   77003
+  ],
+  "version": 1,
+  "z_min": 4.0
+ },
+ "simulador": {
+  "commit": "97ea16a",
+  "fecha": "2026-12-07",
+  "nombre": "wowsims/forever",
+  "url": "https://github.com/wowsims/forever",
+  "version": "v1.0.33"
+ }
+}

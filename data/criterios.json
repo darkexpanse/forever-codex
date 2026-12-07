@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "fecha": "2026-12-07",
+ "nota": "Con qué vara mide Codex una build en cada actividad. Lo escribe la IA de Codex y es criterio, no un dato del juego: por eso va con versión y fecha. Si cambias un criterio o un peso, sube la versión y vuelve a pasar los juicios (CURACION.md, «Motor de evidencia»).",
+ "orden_de_pruebas": [
+  {
+   "id": "simulacion",
+   "nombre": "Simulación",
+   "vale": "Daño a un objetivo a nivel 60 medido con el simulador de wowsims, mismo equipo, combate y semilla para todas las builds. Decide en raid para las especializaciones de daño."
+  },
+  {
+   "id": "resultados",
+   "nombre": "Resultados reales",
+   "vale": "Registros de banda o porcentaje de victorias con muestra suficiente, publicados por una fuente. Pesan más que la simulación cuando existan."
+  },
+  {
+   "id": "consenso",
+   "nombre": "Consenso de fuentes",
+   "vale": "Dos o más fuentes independientes publican el mismo reparto, o datos de uso de los mejores jugadores."
+  },
+  {
+   "id": "juicio",
+   "nombre": "Juicio de IA",
+   "vale": "La rúbrica de esta página aplicada talento a talento. Sirve para ordenar builds de fuente y para proponer alternativas; sola no quita una build de fuente."
+  }
+ ],
+ "notas_posibles": {
+  "fuerte": "Cumple el criterio mejor que las alternativas de su especialización.",
+  "correcta": "Lo cumple sin destacar.",
+  "floja": "Es su punto débil: lo paga a cambio de otra cosa."
+ },
+ "regla": "Entre builds de la misma especialización y actividad gana la que no tiene ninguna nota «floja» en un criterio clave; si empatan, la que suma más «fuerte» en criterios clave y después en importantes. Si aun así empatan, manda el consenso de fuentes. Si dos builds son para papeles distintos (dañar o tanquear, pelear o llevar la bandera) no compiten: se recomienda una por papel.",
+ "actividades": {
+  "leveo": {
+   "nombre": "Leveo PvE",
+   "pregunta": "¿Subes más rápido de nivel con esta build, jugando solo y con equipo de misiones?",
+   "criterios": [
+    {
+     "id": "ritmo",
+     "nombre": "Ritmo de muertes",
+     "peso": "clave",
+     "mira": "Daño sostenido contra uno o dos enemigos de tu nivel, uno detrás de otro."
+    },
+    {
+     "id": "paradas",
+     "nombre": "Tiempo parado",
+     "peso": "clave",
+     "mira": "Maná, vida o recurso que te ahorras: menos beber, comer y esperar entre enemigos."
+    },
+    {
+     "id": "pronto",
+     "nombre": "Rinde pronto",
+     "peso": "importante",
+     "mira": "Los puntos que más se notan llegan antes del nivel 30 y no piden equipo que aún no tienes."
+    },
+    {
+     "id": "seguridad",
+     "nombre": "Margen de error",
+     "peso": "importante",
+     "mira": "Aguantar un enemigo de más, un élite o una huida sin morir."
+    },
+    {
+     "id": "movimiento",
+     "nombre": "Desplazamiento",
+     "peso": "secundario",
+     "mira": "Velocidad entre misiones y para entregar."
+    },
+    {
+     "id": "grupo",
+     "nombre": "Vale en mazmorra",
+     "peso": "secundario",
+     "mira": "Poder entrar a una mazmorra por el camino sin cambiar talentos."
+    }
+   ]
+  },
+  "leveo_pvp": {
+   "nombre": "Leveo PvP",
+   "pregunta": "¿Subes de nivel en un servidor PvP sin regalar muertes cuando te atacan a media pelea?",
+   "criterios": [
+    {
+     "id": "huida",
+     "nombre": "Sobrevivir a la emboscada",
+     "peso": "clave",
+     "mira": "Salir vivo cuando te abren con media vida o media barra: escapes, inmunidades, curas propias."
+    },
+    {
+     "id": "control",
+     "nombre": "Control",
+     "peso": "clave",
+     "mira": "Parar al que te ataca: raíces, miedos, aturdimientos, ralentizaciones y cortes de hechizo."
+    },
+    {
+     "id": "ritmo",
+     "nombre": "Ritmo de muertes",
+     "peso": "importante",
+     "mira": "Que siga subiendo de nivel a buen paso: una build solo de PvP que mata lento también se paga."
+    },
+    {
+     "id": "paradas",
+     "nombre": "Tiempo parado",
+     "peso": "importante",
+     "mira": "Llegar a la siguiente pelea con recursos, porque en PvP no eliges cuándo empieza."
+    },
+    {
+     "id": "pronto",
+     "nombre": "Herramientas pronto",
+     "peso": "importante",
+     "mira": "Que el control o el escape clave llegue a nivel bajo, que es cuando más te cazan."
+    },
+    {
+     "id": "remate",
+     "nombre": "Remate",
+     "peso": "secundario",
+     "mira": "Daño de golpe para acabar la pelea antes de que llegue otro."
+    }
+   ]
+  },
+  "mazmorras": {
+   "nombre": "Mazmorras",
+   "pregunta": "¿Aporta lo que pide su papel en un grupo de cinco, con grupos de enemigos y combates cortos?",
+   "criterios": [
+    {
+     "id": "area",
+     "nombre": "Grupos de enemigos",
+     "peso": "clave",
+     "mira": "Daño en área (o amenaza en área si tanqueas, o cura a varios si sanas) contra tiradas de 3 a 5 enemigos."
+    },
+    {
+     "id": "papel",
+     "nombre": "Lo básico de su papel",
+     "peso": "clave",
+     "mira": "Daño a un objetivo en jefes, mitigación del tanque o cura sostenida del sanador."
+    },
+    {
+     "id": "aguante",
+     "nombre": "Tiradas seguidas",
+     "peso": "importante",
+     "mira": "Recursos para encadenar tiradas sin parar al grupo."
+    },
+    {
+     "id": "control",
+     "nombre": "Control y cortes",
+     "peso": "importante",
+     "mira": "Controlar un enemigo, cortar un hechizo o quitar un efecto cuando hace falta."
+    },
+    {
+     "id": "amenaza",
+     "nombre": "Amenaza",
+     "peso": "secundario",
+     "mira": "No quitarle el enemigo al tanque, o cogerlo rápido si eres tú el tanque."
+    }
+   ]
+  },
+  "raid": {
+   "nombre": "Raid",
+   "pregunta": "¿Es la que más rinde en su papel contra un jefe, en un combate largo y con bufos de banda?",
+   "criterios": [
+    {
+     "id": "papel",
+     "nombre": "Rendimiento en su papel",
+     "peso": "clave",
+     "mira": "Daño sostenido a un objetivo (medido por simulación), amenaza y mitigación del tanque, o cura sostenida del sanador."
+    },
+    {
+     "id": "aporte",
+     "nombre": "Aporte a la banda",
+     "peso": "importante",
+     "mira": "Auras, perjuicios y bufos que suben el rendimiento de los demás y que la simulación de un solo jugador no cuenta."
+    },
+    {
+     "id": "aguante",
+     "nombre": "Combate largo",
+     "peso": "importante",
+     "mira": "Que el maná o el recurso llegue al final del combate."
+    },
+    {
+     "id": "amenaza",
+     "nombre": "Amenaza",
+     "peso": "secundario",
+     "mira": "No pasar al tanque en los primeros segundos."
+    },
+    {
+     "id": "seguridad",
+     "nombre": "Sobrevivir a la mecánica",
+     "peso": "secundario",
+     "mira": "Vida y herramientas defensivas que no cuestan rendimiento."
+    }
+   ]
+  },
+  "bg": {
+   "nombre": "Campos de batalla",
+   "pregunta": "¿Gana objetivos en equipo: banderas, bases y peleas de grupo?",
+   "criterios": [
+    {
+     "id": "control",
+     "nombre": "Control",
+     "peso": "clave",
+     "mira": "Sacar de la pelea a un sanador o a quien lleva la bandera: aturdir, silenciar, ralentizar, desarmar."
+    },
+    {
+     "id": "supervivencia",
+     "nombre": "Aguantar el foco",
+     "peso": "clave",
+     "mira": "No morir cuando tres te eligen: defensivos, escapes y resistencia al control."
+    },
+    {
+     "id": "remate",
+     "nombre": "Daño de golpe",
+     "peso": "importante",
+     "mira": "Matar a un objetivo marcado en una ventana corta, mejor si recorta curas."
+    },
+    {
+     "id": "movilidad",
+     "nombre": "Movilidad",
+     "peso": "importante",
+     "mira": "Llegar a la bandera o a la base, perseguir y despegarse."
+    },
+    {
+     "id": "equipo",
+     "nombre": "Utilidad de equipo",
+     "peso": "importante",
+     "mira": "Curas, disipaciones, auras y protección al compañero."
+    },
+    {
+     "id": "aguante",
+     "nombre": "Peleas largas",
+     "peso": "secundario",
+     "mira": "Recursos para una pelea de varios minutos sin volver al cementerio."
+    }
+   ]
+  },
+  "mundo": {
+   "nombre": "PvP de mundo",
+   "pregunta": "¿Gana peleas sin avisar, uno contra uno o en inferioridad, sin sanador ni bufos?",
+   "criterios": [
+    {
+     "id": "apertura",
+     "nombre": "Apertura",
+     "peso": "clave",
+     "mira": "Lo que haces en los primeros segundos cuando eliges tú la pelea."
+    },
+    {
+     "id": "huida",
+     "nombre": "Huir o reiniciar",
+     "peso": "clave",
+     "mira": "Cortar la pelea cuando sale mal y volver a empezarla en tus condiciones."
+    },
+    {
+     "id": "control",
+     "nombre": "Control",
+     "peso": "clave",
+     "mira": "Encadenar control sobre un objetivo y tener respuesta a un segundo enemigo."
+    },
+    {
+     "id": "solo",
+     "nombre": "Valerte solo",
+     "peso": "importante",
+     "mira": "Curarte, quitarte efectos y aguantar sin depender de nadie."
+    },
+    {
+     "id": "remate",
+     "nombre": "Daño de golpe",
+     "peso": "importante",
+     "mira": "Acabar antes de que llegue ayuda al rival."
+    },
+    {
+     "id": "equipo_normal",
+     "nombre": "Sin equipo de banda",
+     "peso": "secundario",
+     "mira": "Que funcione con equipo de mazmorra o de honor, no solo con el mejor."
+    }
+   ]
+  }
+ }
+}

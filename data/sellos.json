@@ -51,6 +51,11 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "2550002013--0050355103101351": {
+    "fuente": "wowsims (preset del simulador, v1.0.33)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
    "25500020135201351-0050203001-05": {
     "fuente": "wowsims (simulador, 7 dic)",
     "url": "https://github.com/wowsims/forever",
@@ -58,6 +63,12 @@
    }
   },
   "cazador": {
+   "-00530501113-500230230050222051": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+    "origen": "ia-sim",
+    "url": "data/evidencia.json",
+    "visto": "2026-12-07"
+   },
    "-00530501114-500230230050221051": {
     "fuente": "wowsims (simulador, 7 dic)",
     "url": "https://github.com/wowsims/forever",
@@ -145,9 +156,20 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "053303102-053030310051012251-02": {
+    "fuente": "wowsims (preset del simulador, v1.0.33)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
    "053303102-053030310051212251-": {
     "fuente": "Timesaver (dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
+    "visto": "2026-12-07"
+   },
+   "053403102-053030310051002251-02": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+    "origen": "ia-sim",
+    "url": "data/evidencia.json",
     "visto": "2026-12-07"
    },
    "1500331303121341-2552000103002-": {
@@ -205,6 +227,12 @@
    "050022-5023030212310112501-055": {
     "fuente": "wowsims (simulador, 7 dic)",
     "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-07"
+   },
+   "050022-53200032023012125001-055": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+    "origen": "ia-sim",
+    "url": "data/evidencia.json",
     "visto": "2026-12-07"
    },
    "050022-55000032023012125001-055": {
@@ -418,6 +446,11 @@
    "00530320201-3210330111012321551-": {
     "fuente": "Rankedboost (21 nov)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/build/",
+    "visto": "2026-12-07"
+   },
+   "00530320241001-320013220201232115-": {
+    "fuente": "wowsims (preset del simulador, v1.0.33)",
+    "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-07"
    },
    "005320011-320003-025210231321101151": {

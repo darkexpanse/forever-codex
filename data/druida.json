@@ -1254,7 +1254,50 @@
             ],
             "nota": "Contra inmunes a sangrados, Swipe en lugar de Lacerate.",
             "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
-            "fuente": "wowsims (simulador, 7 dic) · Method (1 dic): mismo reparto"
+            "fuente": "wowsims (simulador, 7 dic) · Method (1 dic): mismo reparto",
+            "papel": "tanque"
+          },
+          {
+            "id": "feral-ia",
+            "titulo": "Variante del motor",
+            "origen": "ia-sim",
+            "puntos": "9 / 32 / 10",
+            "arbol": {
+              "Genesis": 5,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Ferocity": 5,
+              "Furor": 3,
+              "Feral Swiftness": 2,
+              "Shredding Attacks": 3,
+              "Savage Fury": 2,
+              "Sharpened Claws": 2,
+              "Predatory Strikes": 3,
+              "Predatory Discipline": 1,
+              "Blood Frenzy": 2,
+              "Leader of the Pack": 1,
+              "Natural Instinct": 2,
+              "Rend and Tear": 5,
+              "Shifting Power": 1,
+              "Heart of the Wild": 5,
+              "Naturalist": 5
+            },
+            "apertura": [
+              "Prowl y Dash antes de empezar; Ravage al llegar."
+            ],
+            "prioridad": [
+              "Faerie Fire si no lo pone otro.",
+              "Si salta Clearcasting, Shred.",
+              "Rip con 5 puntos (4 si no te da la energía).",
+              "Rake cuando se caiga.",
+              "Shred para generar, siempre por detrás.",
+              "Ferocious Bite con 4-5 puntos si a Rip le quedan más de 4 s y tienes unos 60-65 de energía.",
+              "Shifting Power por debajo de unos 53 de energía."
+            ],
+            "nota": "Se juega igual que «Gato», de la que sale.",
+            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,20 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.33"
           }
         ],
         "bg": [
@@ -1323,7 +1366,8 @@
               "Nature's Swiftness para una cura gorda o unas raíces instantáneas.",
               "Swiftmend para remontar."
             ],
-            "fuente": "Skill Capped (29 nov)"
+            "fuente": "Skill Capped (29 nov)",
+            "papel": "bandera"
           }
         ],
         "mundo": [
@@ -2372,7 +2416,8 @@
               "Entra con Prowl, coge la bandera y corre en oso.",
               "Nature's Swiftness y Swiftmend para remontar."
             ],
-            "fuente": "Skill Capped (29 nov)"
+            "fuente": "Skill Capped (29 nov)",
+            "papel": "bandera"
           }
         ],
         "mundo": [
