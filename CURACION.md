@@ -140,6 +140,7 @@ Orden de pruebas, de más a menos fuerte: **resultados reales** con muestra (reg
 
 ### Rúbrica y juicios (lo que no se puede simular)
 
+- Una alternativa `ia-juicio` que gana un talento activo o que cambia una habilidad tiene que decir en `prioridad` cómo se usa, y en `aviso` si contradice lo que más se juega.
 - `data/criterios.json` es la vara de medir de cada actividad: criterios, peso (clave, importante, secundario) y la regla para comparar. Si cambias un criterio o un peso, sube `version`: `comprobar.py` obligará a repasar todos los juicios manuales.
 - Un **juicio** se guarda en `data/juicios.json → builds → "<clase>/<id de build>"`: `criterios`, `fecha`, `veredicto` (`buena`, `mejorable` o `dudosa`), `resumen` (una frase), `notas` (por criterio: `fuerte`, `correcta` o `floja`, y el motivo), `talentos` (talento a talento, una línea de por qué), `orden` (en leveo: qué tienes a 20, 30 y 40, que importa más que el árbol final) y `sin_determinar` (talentos cuyo efecto no has podido confirmar). Solo criterios de esa actividad y talentos del árbol: el comprobador lo mira.
 - **Qué hace cada talento:** las descripciones del juego están en el clon de wowsims, en `assets/db_inputs/spell_store_inputs.json` (gzip; `Descriptions` por id de hechizo, con los valores en `Effects`; el id de cada talento está en `data/arboles.json`). El código de `sim/<clase>/talents*.go` dice cómo lo aplica el simulador. Ojo: algunos valores salen del rango 1 o a cero; no cites una cifra que no cuadre. Si no puedes determinar un efecto, dilo en `sin_determinar`; no rellenes.

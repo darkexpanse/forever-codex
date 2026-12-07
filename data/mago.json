@@ -1363,12 +1363,13 @@
             },
             "puntos": "32 / 16 / 3",
             "prioridad": [
+              "Counterspell al sanador o al mago rival: corta el hechizo y, con Improved Counterspell, lo deja 4 s en silencio. Es tu ventana para la ráfaga.",
               "Presence of Mind y Pyroblast a un objetivo controlado.",
               "Fire Blast y Arcane Wrath para rematar.",
               "Polymorph al sanador."
             ],
             "evidencia": "Es el reparto de Timesaver (32/16/3) con un cambio: los 3 puntos de Arcane Meditation van a Improved Counterspell (2) y Arcane Geometry (1). Arcane Meditation regenera maná mientras lanzas, que importa en un combate de banda; Improved Counterspell añade 4 s de silencio a tu corte, que es el control que le falta a la build. La ráfaga (Presence of Mind, Pyroblast, Arcane Power) queda igual.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada. Ojo: el 69 % del top 100 de magos arcanos en BG juega el reparto original, así que tómala como algo que probar.",
             "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
@@ -1439,6 +1440,7 @@
               "Polymorph, aléjate y Pyroblast."
             ],
             "prioridad": [
+              "Counterspell al sanador o al mago rival: corta el hechizo y, con Improved Counterspell, lo deja 4 s en silencio. Es tu ventana para la ráfaga.",
               "Abre tú, con Arcane Power y Presence of Mind listos.",
               "Si no muere, Frost Nova, Blink y fuera."
             ],
@@ -1978,6 +1980,7 @@
             },
             "puntos": "16 / 32 / 3",
             "prioridad": [
+              "Blast Wave cuando se te pegue un cuerpo a cuerpo: lo frena un 50 % durante 6 s y te da tiempo a separarte.",
               "Dispara desde atrás: Scorch y Fire Blast son difíciles de cortar.",
               "Pyroblast instantáneo o acelerado cuando esté Heating Up.",
               "Polymorph y Counterspell al sanador."
@@ -2052,6 +2055,7 @@
               "Polymorph, Pyroblast."
             ],
             "prioridad": [
+              "Blast Wave cuando se te pegue un cuerpo a cuerpo: lo frena un 50 % durante 6 s y te da tiempo a separarte.",
               "Fire Blast y Scorch mientras te mueves.",
               "Frost Nova y Blink para volver a coger distancia."
             ],

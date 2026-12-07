@@ -1988,6 +1988,7 @@
             },
             "puntos": "16 / 35 / 0",
             "prioridad": [
+              "Kick a quien esté lanzando: con Improved Kick lo deja además 2 s en silencio.",
               "Pelea donde haya dos juntos: Blade Flurry y Adrenaline Rush.",
               "Kick y Gouge a los lanzadores."
             ],
@@ -2067,6 +2068,7 @@
               "Cheap Shot, Sinister Strike, Kidney Shot."
             ],
             "prioridad": [
+              "Kick a quien esté lanzando: con Improved Kick lo deja además 2 s en silencio.",
               "Evasion contra cuerpo a cuerpo.",
               "Adrenaline Rush para cerrar la pelea.",
               "Sprint o Vanish para irte."

@@ -2049,11 +2049,12 @@
             },
             "puntos": "4 / 15 / 32",
             "prioridad": [
+              "Shield Bash al lanzador: corta el hechizo y, con Improved Shield Bash, lo silencia 3 s. Disarm al cuerpo a cuerpo que te presione.",
               "Aguanta la bandera y molesta: Concussion Blow, Shield Bash e Intimidating Shout.",
               "Shield Slam al que intente capturar."
             ],
             "evidencia": "Es el reparto de Timesaver (4/15/32) con un cambio: los 3 puntos de Defiance van a Improved Shield Bash (2) e Improved Disarm (1). Defiance solo sube la amenaza en Defensive Stance, y los jugadores no tienen tabla de amenaza. Improved Shield Bash añade un silencio de 3 s a tu corte de hechizos e Improved Disarm acorta la reutilización de Disarm. El resto es idéntico.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada. Ojo: el reparto original es el más usado en BG, así que tómala como algo que probar.",
             "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
@@ -2112,6 +2113,7 @@
             },
             "puntos": "4 / 15 / 32",
             "prioridad": [
+              "Shield Bash al lanzador: corta el hechizo y, con Improved Shield Bash, lo silencia 3 s. Disarm al cuerpo a cuerpo que te presione.",
               "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
               "Concussion Blow para rematar o irte."
             ],
