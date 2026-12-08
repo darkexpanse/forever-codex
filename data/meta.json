@@ -1,12 +1,12 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
     "nivel": "alerta",
-    "titulo": "HAY PARCHE QUE AFECTA A CAZADOR, Y EL 7 DIC A PÍCARO, PALADÍN, DRUIDA, SACERDOTE Y CHAMÁN",
-    "texto": "Hotfix del 4 dic (ya activo): nerf a todos los cazadores para bajar la ráfaga en PvP. Arcane Shot hace un 30 % menos, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia (antes 143 y 100), Lone Wolf baja al 15 %, Summon Hawk hace un 25 % menos, Volley pasa a 30 s de reutilización y Strider Kick comparte tiempo con Aimed Shot y Multi-Shot. Anunciado para el lunes 7 dic: subidas a los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), Sombras y chamanes Elemental/Mejora; paladín mixto (menos daño de Seal of Fury, Judgement of Fury y Holy Shield; más amenaza y más cura con Holy Shock) y oso más duro pero con menos amenaza. En la última copia leída de las notas oficiales (6 dic) estos ajustes aún no salían como activos, aunque alguna web ya los da por puestos. Cambio de build por el nerf: Puntería PvE pasa a jugar con mascota (7/39/5). Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
+    "titulo": "HAY PARCHE QUE AFECTA A PÍCARO, PALADÍN, DRUIDA, SACERDOTE, CHAMÁN Y CAZADOR",
+    "texto": "Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las anunciadas y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5). Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
     "afecta": [
       "cazador",
       "picaro",
@@ -19,38 +19,52 @@
   "hotfixes": [
     {
       "fecha": "2026-12-07",
+      "clase": "Cazador / Sacerdote",
+      "cambio": "Cerrados unos talentos ocultos, restos del desarrollo, que se podían aprender por error. Los puntos gastados en ellos se devuelven. Blizzard no dice cuáles eran.",
+      "impacto": "Si usaste la macro de los talentos ocultos, tienes puntos por repartir. Las builds de la guía no los llevaban.",
+      "fuente": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+    },
+    {
+      "fecha": "2026-12-07",
+      "clase": "Todas (mazmorras y objetos)",
+      "cambio": "Los objetos que se ligan al recogerlos solo son para quien estaba presente cuando cayó el jefe, también en el cofre de Tributo de La Masacre. Las pociones Potion of Beast Slaying y Potion of Demon Slaying ya dan poder de ataque a distancia.",
+      "impacto": "Nadie puede entrar al final a llevarse el botín; los cazadores ya aprovechan esas pociones.",
+      "fuente": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+    },
+    {
+      "fecha": "2026-12-07",
       "clase": "Pícaro",
-      "cambio": "Anunciado para el 7 dic: Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %. Mutilate pasa al 100 % de daño de arma (antes 90 %) y +50 % contra objetivos envenenados (antes 20 %). Aggression sube a 10/20/30 %. Hemorrhage pasa a 145 % (210 % con daga) y sube Rupture y Garrote un 40 % (antes 15 %). Boot Knife abarata 10 de energía el siguiente remate y Death Mark guarda un 50 % más de daño.",
+      "cambio": "Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %. Mutilate pasa al 100 % de daño de arma (antes 90 %) y +50 % contra objetivos envenenados (antes 20 %). Aggression sube a 10/20/30 %. Hemorrhage pasa a 145 % (210 % con daga) y sube Rupture y Garrote un 40 % (antes 15 %). Boot Knife abarata 10 de energía el siguiente remate y Death Mark guarda un 50 % más de daño.",
       "impacto": "Subida para las tres ramas; Sutileza de sangrados (Hemorrhage) y Asesinato con venenos son las que más ganan. Conquest Capped pone ya Sutileza 12/8/31 por delante de Hemo Seal Fate.",
-      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040"
     },
     {
       "fecha": "2026-12-07",
       "clase": "Paladín",
-      "cambio": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza (antes 33 %) e Improved Righteous Fury reduce el daño 4/8/12 % (antes 3/6/9 %). Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos; Seal of Fury convierte en absorción el 100 % del daño (antes 50 %). Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "cambio": "Righteous Fury da un 80 % de amenaza (antes 33 %) e Improved Righteous Fury reduce el daño 4/8/12 % (antes 3/6/9 %). Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos; Seal of Fury convierte en absorción el 100 % del daño (antes 50 %). Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
       "impacto": "Protección tanquea mejor pero pega menos; Sagrado cura más. Reprensión no cambia directamente.",
-      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040"
     },
     {
       "fecha": "2026-12-07",
       "clase": "Druida",
-      "cambio": "Anunciado para el 7 dic: Natural Reaction da 2-10 % de esquiva (antes 1-5 %), Thick Hide 1/2/3 de armadura por nivel (antes 0,66/1,33/2) y Lacerate 20 % de daño de arma por acumulación (antes 10 %). Bajan los multiplicadores de amenaza de Maul (1,2), Lacerate (1,5 y 2,3 el sangrado) y Primal Bite (2,1).",
+      "cambio": "Natural Reaction da 2-10 % de esquiva (antes 1-5 %), Thick Hide 1/2/3 de armadura por nivel (antes 0,66/1,33/2) y Lacerate 20 % de daño de arma por acumulación (antes 10 %). Bajan los multiplicadores de amenaza de Maul (1,2), Lacerate (1,5 y 2,3 el sangrado) y Primal Bite (2,1).",
       "impacto": "El oso aguanta más y pega más con Lacerate, pero genera bastante menos amenaza: cuidado al abrir en mazmorras.",
-      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040"
     },
     {
       "fecha": "2026-12-07",
       "clase": "Sacerdote",
-      "cambio": "Anunciado para el 7 dic: Shadow Weaving da un 3 % de daño de Sombras por acumulación (antes 2 %) e Improved Mind Flay sube el daño de cada tick siguiente un 18/25 % (antes 10/20 %).",
+      "cambio": "Shadow Weaving da un 3 % de daño de Sombras por acumulación (antes 2 %) e Improved Mind Flay sube el daño de cada tick siguiente un 18/25 % (antes 10/20 %).",
       "impacto": "Pequeña subida de daño para Sombras; la build no cambia.",
-      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040"
     },
     {
       "fecha": "2026-12-07",
       "clase": "Chamán",
-      "cambio": "Anunciado para el 7 dic: Call of Thunder (Elemental) abarata un 50 % el maná de Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min. Maelstrom Weapon (Mejora) da 1-9 % de golpe con hechizos y sube el daño de Lightning Bolt un 3-15 % por acumulación.",
+      "cambio": "Call of Thunder (Elemental) abarata un 50 % el maná de Lightning Bolt y Chain Lightning, y Lightning Mastery baja a 2 min (antes 3). Maelstrom Weapon (Mejora) da 1-9 % de golpe con hechizos y sube el daño de Lightning Bolt un 3-15 % por acumulación.",
       "impacto": "Elemental gana mucho aguante de maná; Mejora saca más de Maelstrom Weapon. Las builds no cambian.",
-      "fuente": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/"
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040"
     },
     {
       "fecha": "2026-12-04",

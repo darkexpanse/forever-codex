@@ -446,8 +446,8 @@
       "puntos": "31 / 19 / 1",
       "clave": "Mutilate, Venom, Seal Fate 3/3, Relentless Strikes 5/5, Ruthlessness 3/3, Malice, Vile Poisons 3/5, Improved Poisons 2/5 · Puncturing Wounds, Aggression 3/3, Precision, Coup de Grace, Flawless Execution · Opportunity 1/5",
       "por_que": "Los venenos hacen el daño; Mutilate es el golpe principal y Seal Fate da más puntos de combo con los críticos. Conquest Capped y Timesaver coinciden en el reparto. Alternativas: 33/18/0 si te toca Expose Armor (Conquest Capped), 36/13/2 (Rankedboost) y 41/10/0 con dagas (Metammo).",
-      "fuente": "Conquest Capped (Sibop, 1 dic) · Timesaver (5 dic) · Rankedboost (36/13/2)",
-      "aviso": "Desde el 3 dic Relentless Strikes rinde según sus puntos reales (antes contaba siempre como 5/5): si no lo llevas a 5/5, ganas menos energía. Esta build lo lleva a 5/5. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Mutilate al 100 % y +50 % contra envenenados). Las guías no han cambiado esta build por ello. No probada en banda.",
+      "fuente": "Conquest Capped (Sibop, 1 dic) · Timesaver (8 dic) · Rankedboost (36/13/2)",
+      "aviso": "Desde el 3 dic Relentless Strikes rinde según sus puntos reales (antes contaba siempre como 5/5): si no lo llevas a 5/5, ganas menos energía. Esta build lo lleva a 5/5. Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Mutilate al 100 % y +50 % contra envenenados). Timesaver (8 dic, con los cambios ya activos) mantiene este reparto. No probada en banda.",
       "arbol": {
         "Malice": 5,
         "Ruthlessness": 3,
@@ -481,7 +481,7 @@
       "clave": "Adrenaline Rush, Cold Blood, Hack and Slash 5/5, Flash of Steel 5/5, Aggression 3/3, Dual Wield Specialization 1/2",
       "por_que": "Daño estable con las dos armas. Hack and Slash premia un tipo de arma concreto. Desde el 20 nov Blade Flurry hace que Shank golpee a un segundo objetivo. Conquest Capped da 15/36/0 para mazmorras y 13/33/5 con dagas.",
       "fuente": "Rankedboost · Conquest Capped (Sibop, 1 dic) · Timesaver (5 dic) · Metammo (15/36/0) · Leprestore (18/33/0)",
-      "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Aggression a 10/20/30 %). Las guías aún no han tocado las builds.",
+      "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Aggression a 10/20/30 %). A 5 dic las guías no habían tocado las builds.",
       "arbol": {
         "Coup de Grace": 3,
         "Cold Blood": 1,
@@ -514,8 +514,8 @@
       "puntos": "12 / 8 / 31",
       "clave": "Death Mark, Boot Knife 5/5, Hemorrhage, Preparation, Dirty Deeds 2/2, Camouflage 3/3 · Improved Slice and Dice 3/3, Ruthlessness 3/3, Blood Splatter · Precision",
       "por_que": "Sangrados (Garrote y Rupture siempre puestos) y Death Mark con 4 o más puntos de combo. Usa Shank y Premeditation en cuanto estén. Alternativas: 28/2/21 «Hemo Seal Fate», que se queda en Hemorrhage y baja por Asesinato (Relentless Strikes, Venom, Seal Fate), y 6/14/31 de <Progress>. Warcraft Tavern tiene además un estilo de críticos con Ambush.",
-      "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (5 dic) · Method (Reholy, 30 nov: nombra Deathmark y Hemo Seal Fate) · Mobalytics (<Progress> Djexde, 4 nov: 6/14/31)",
-      "aviso": "Ninguna build probada en banda: abren el 9 dic. Desde el 3 dic Preparation reinicia Shank. Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate.",
+      "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (8 dic) · Method (Reholy, 30 nov: nombra Deathmark y Hemo Seal Fate) · Mobalytics (<Progress> Djexde, 4 nov: 6/14/31)",
+      "aviso": "Ninguna build probada en banda: abren el 9 dic. Desde el 3 dic Preparation reinicia Shank. Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate.",
       "arbol": {
         "Malice": 5,
         "Ruthlessness": 3,
@@ -550,7 +550,7 @@
         "clave": "Preparation, Hemorrhage, Premeditation, Ghostly Strike, Initiative, Improved Ambush, Elusiveness, Dirty Deeds · Cold Blood, Blood Splatter, Improved Gouge · Improved Sprint",
         "por_que": "La mejor para BG y duelos según Skill Capped: abres con Premeditation e Initiative, Preparation te reinicia Vanish, Blind y Sprint, y Blood Splatter alarga Rupture y Garrote. Improved Sprint quita frenos. Es también la más usada a 60: 33 % de los 98 mejores Sutileza en BG de la clasificación de Timesaver (54 % de victorias de mediana).",
         "fuente": "Skill Capped (19 nov) · Timesaver (5 dic, datos de jugadores de 60)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
         "arbol": {
           "Improved Gouge": 3,
           "Malice": 5,
@@ -586,7 +586,7 @@
         "clave": "Puncturing Wounds, Endurance, Improved Sprint · Preparation, Premeditation, Dirty Tricks, Quick Getaway (Skill Capped) · Malice, Murder, Relentless Strikes como obligatorios (Perplexity)",
         "por_que": "Más utilidad: Sap y Blind más baratos (Dirty Tricks), Sap a un objetivo más (Quick Getaway) y Backstab con más crítico. Mejor en BG que en 1 contra 1.",
         "fuente": "Perplexity (Mobalytics, 28 oct) · Skill Capped",
-        "aviso": "Desde el 3 dic Relentless Strikes ya no cuenta como 5/5 si tienes menos puntos, y Preparation reinicia Shank (Blizzard). Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %).",
+        "aviso": "Desde el 3 dic Relentless Strikes ya no cuenta como 5/5 si tienes menos puntos, y Preparation reinicia Shank (Blizzard). Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %).",
         "equivale": "rog15"
       },
       {
@@ -595,7 +595,7 @@
         "clave": "Heightened Senses 2/2, Improved Kick 2/2, Malice 5/5, Initiative 3/3, Dirty Deeds 2/2, Elusiveness 2/2",
         "por_que": "Alternativa con Improved Kick, que silencia un momento al interrumpir.",
         "fuente": "Rankedboost (24 nov)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
         "arbol": {
           "Coup de Grace": 3,
           "Malice": 5,
@@ -627,11 +627,11 @@
         "clave": "Death Mark, Premeditation, Improved Ambush, Initiative, Preparation",
         "por_que": "Alternativa: Sutileza pura sin Combate, con Preparation para repetir los defensivos.",
         "fuente": "Metammo (21 nov)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
         "equivale": "rog14"
       }
     ],
-    "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades. Conquest Capped: A en PvP de mundo (S cazando). Debilidades: sin temple ni Cloak of Shadows; sufre contra magia sostenida, DoTs y daño en área. A 60, Conquest Capped (5 dic, BG en solitario): Sutileza S, Asesinato y Combate C. Timesaver (5 dic) coincide en Sutileza S, pero sube Asesinato a S y Combate a A contando ya las subidas anunciadas."
+    "tiers": "Leprestore (beta 30): A en duelos y mundo, B en premades. Conquest Capped: A en PvP de mundo (S cazando). Debilidades: sin temple ni Cloak of Shadows; sufre contra magia sostenida, DoTs y daño en área. A 60, Conquest Capped (5 dic, BG en solitario): Sutileza S, Asesinato y Combate C. Timesaver (8 dic, con las subidas ya activas) coincide en Sutileza S, pero pone Asesinato en S y Combate en A."
   },
   "pvp_mundo": {
     "resumen": "A en mundo abierto (Leprestore y Conquest Capped, que le da una S cazando): abres desde sigilo, te vas con Vanish y sacas partido del terreno y la información.",
@@ -642,7 +642,7 @@
         "clave": "La build de BG y duelos",
         "por_que": "Preparation te da un segundo Vanish y un segundo Blind: ganas o te vas.",
         "fuente": "Skill Capped",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
         "arbol": {
           "Improved Gouge": 3,
           "Malice": 5,
@@ -678,7 +678,7 @@
         "clave": "Hemorrhage y Setup, con Ghostly Strike en vez de Improved Ambush",
         "por_que": "Más daño sostenido si te cuesta conectar la apertura.",
         "fuente": "Perplexity (Mobalytics)",
-        "aviso": "Anunciado para el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
+        "aviso": "Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote).",
         "equivale": "rog16"
       }
     ],

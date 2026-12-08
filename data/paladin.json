@@ -363,7 +363,7 @@
       "clave": "Light's Vigil, Illumination, Holy Power, Infusion of Light, Oath of Light, Boundless Light, Purifying Power 2/2, Divine Intellect, Benediction, Conviction, Sanctified Judgement",
       "por_que": "Todo el árbol Sagrado y el resto en maná y en abaratar hechizos. Es el reparto más usado a 60 (31 % de los paladines Sagrados). Muy parecidas: 32/7/12 (Warcraft Tavern) y 31/8/12 (Timesaver). En mazmorra, 34/5/12 añade daño entre grupos.",
       "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · Timesaver (4 dic) · uso: aotc.gg",
-      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
       "arbol": {
         "Spiritual Focus": 5,
         "Healing Light": 3,
@@ -394,7 +394,7 @@
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
       "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost",
-      "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
       "equivale": "pal3"
     },
     {
@@ -404,7 +404,7 @@
       "clave": "Shieldsworn, Holy Shield, Anticipation 5/5, Toughness 3/5, Iron Creed, Improved Righteous Fury, Templar's Bulwark, Reckoning, Sacred Arbiter, Sanctified Judgement, Improved Judgement, Pursuit of Justice",
       "por_que": "Defensa y amenaza de Protección, con Reprensión para el maná y la velocidad. Es el reparto más usado a 60 (58 % de los paladines Protección). En mazmorra, 0/32/19 cambia Anticipation por Guardian's Favor y Vindication.",
       "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · uso: aotc.gg",
-      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
+      "aviso": "Desde el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
       "arbol": {
         "Redoubt": 5,
         "Precision": 3,
@@ -435,7 +435,7 @@
       "clave": "Shieldsworn, Deflection 5/5, Redoubt 5/5, Reckoning 5/5, Iron Creed 3/3, Shield Specialization 2/2",
       "por_que": "Amenaza con escudo: bloquear devuelve maná y da golpes extra. Templar's Bulwark como escudo de emergencia. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost · Metammo casi igual: 0/43/8",
-      "aviso": "Anunciado para el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
+      "aviso": "Desde el 7 dic: Righteous Fury da un 80 % de amenaza e Improved Righteous Fury reduce el daño 4/8/12 %, pero Seal of Fury, Judgement of Fury y Holy Shield hacen un 18 % menos (Seal of Fury absorbe el 100 % del daño).",
       "arbol": {
         "Divine Intellect": 5,
         "Templar's Bulwark": 1,
@@ -497,7 +497,7 @@
         "clave": "Stoicism 2/2, Holy Shock, Illumination 5/5, Spiritual Focus 5/5, Improved Hammer of Justice 3/3, Divine Precision 2/2",
         "por_que": "Seguir curando bajo presión: silencios y stuns más cortos sobre ti, lanzamientos protegidos, y el stun y Blessing of Protection vuelven antes.",
         "fuente": "Rankedboost",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
         "arbol": {
           "Holy Shock": 1,
           "Divine Precision": 2,
@@ -527,7 +527,7 @@
         "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
         "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
         "fuente": "Kargoz (Mobalytics, 13 oct)",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
         "equivale": "pal4"
       },
       {
@@ -536,7 +536,7 @@
         "clave": "Holy Shield, Templar's Bulwark, Shield Specialization, Improved Righteous Fury, Guardian's Favor, Improved Hammer of Justice",
         "por_que": "Sanador con escudo que aguanta el foco; deja fuera Light's Vigil. Para grupos pequeños y mundo, la misma guía usa 30/0/21 con Repentance y Pursuit of Justice. Ojo: los Sagrados del top 100 por muertes en BG llevan sobre todo el reparto de PvE (31/7/13, 28 %; 32/7/12, 22 %).",
         "fuente": "Kir (Conquest Capped, 6 dic) · uso: aotc.gg",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %.",
         "equivale": "pal4"
       },
       {
@@ -642,7 +642,7 @@
         "clave": "La build Sagrado PvP",
         "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
         "fuente": "Rankedboost · Leprestore",
-        "aviso": "Anunciado para el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
         "arbol": {
           "Holy Shock": 1,
           "Divine Precision": 2,
@@ -2060,7 +2060,7 @@
               "Holy Strike.",
               "Exorcism."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00). Los ajustes anunciados para el 7 dic dan más amenaza y menos daño.",
+            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00). Los ajustes del 7 dic dan más amenaza y menos daño.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
           }
         ],
