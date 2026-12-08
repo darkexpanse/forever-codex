@@ -117,6 +117,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 .recbox{margin:12px 0 0;padding:10px 14px;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 var(--r) var(--r) 0;font-size:.93rem;line-height:1.5}.recbox .small{display:block;margin-top:4px}
 .twrap{overflow-x:auto;margin:10px 0}.simt{border-collapse:collapse;font:14px system-ui,sans-serif;width:100%}.simt th,.simt td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .simt th{color:var(--muted);font-weight:600;font-size:13px}.simt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.simt td.b{font-weight:700;color:var(--ink)}.simt td.n{color:var(--muted)}.simt tr.yo td{background:var(--panel2)}.simt tr.yo td:first-child{box-shadow:inset 3px 0 var(--c)}
+.trc{display:flex;gap:12px;align-items:center}.trc img{width:40px;height:40px;border-radius:6px;border:1px solid var(--line)}.trm{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tr p{margin:8px 0}.trt{border-left:3px solid var(--gold2);padding-left:10px;margin:8px 0;line-height:1.5}.trf{display:flex;flex-wrap:wrap;gap:10px 14px;margin:12px 0;font:14px system-ui,sans-serif}.trf label{display:grid;gap:4px;color:var(--muted)}.trf input,.trf select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:16px system-ui,sans-serif;min-height:42px}.trf input{width:84px}.pn.az{color:#8fc1ff}.pn.ra{color:#d9a6ff}
 .pvpt td{line-height:1.5}.pvpt td.b{min-width:92px}.pn{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:700;font-size:12.5px;border:1px solid}.pn.ok{color:#7fd88a}.pn.me{color:#f0cf7a}.pn.ko{color:#ff9a8f}.ficha h3{margin-top:22px}.ficha h3:first-child{margin-top:0}
 .simt th{white-space:normal;text-transform:none;letter-spacing:0;vertical-align:bottom}.rub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;font:14px system-ui,sans-serif;margin:10px 0}.rub>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}.rub p{margin:0 0 4px}
 .peso{font-size:12px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}.peso.clave{color:var(--gold2);border-color:#6b5a2a}
@@ -172,7 +173,8 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
 <script src="guia.js?v=5"></script>
 <script src="evidencia.js?v=4"></script>
-<script src="pvp.js?v=1"></script>
+<script src="pvp.js?v=2"></script>
+<script src="trucos.js?v=1"></script>
 <script src="equipo.js?v=2"></script>
 <script>
 const SEC_CLASE=[
@@ -181,7 +183,7 @@ const SEC_CLASE=[
   ["instructor","Instructor y profesiones"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
 const SEC_GEN=[
-  ["consumibles","Consumibles y gadgets"],["raciales","Raciales"],["legado","Legado"],
+  ["trucos","Trucos y cacharros"],["consumibles","Mochila y capas"],["raciales","Raciales"],["legado","Legado"],
   ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["fuentes","Fuentes"]
 ];
 const state={meta:null,clases:{},clase:null,sec:"guia",glos:[],idioma:guardado("codex-idioma")==="en"?"en":"es"};
@@ -261,7 +263,8 @@ function listaFuentes(fs){
 }
 function pintarGeneral(c,s){
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
-  if(s==="consumibles"){const C=c.consumibles;
+  if(s==="trucos"){h+=pintarTrucos(c.trucos);}
+  else if(s==="consumibles"){const C=c.consumibles;
     h+=`<h3>Qué llevar en la mochila</h3><p>${esc(C.intro)}</p>`+tabla(["Objeto","Qué hace","Truco","De dónde"],C.items.map(i=>`<tr><td class="t">${esc(i.nombre)}</td><td>${esc(i.que)}</td><td class="small">${esc(i.truco)}</td><td class="small">${esc(i.tipo)}</td></tr>`))+
     `<h3>Capas (layering) y PvP de mundo</h3><ul class="tips">${C.capas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="small">Fuente: ${esc(C.fuente)}</p>`;}
   else if(s==="raciales"){const R=c.raciales;

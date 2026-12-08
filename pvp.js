@@ -8,5 +8,6 @@ function pintarFicha(c,x){
     <h3>Aperturas</h3>${tabla(["Cuándo","Qué pulsar"],f.apertura.map(([a,b])=>`<tr><td class="b">${tx(a)}</td><td>${tx(b)}</td></tr>`))}
     <h3>Contra quién</h3>${tabla(["Rival","Pelea","Plan"],Object.entries(f.contra).map(([r,[n,p]])=>`<tr><td class="b">${esc(state.clases[r]?.nombre||r)}</td><td><span class="pn ${NOTA[n][1]}">${NOTA[n][0]}</span></td><td>${tx(p)}</td></tr>`))}
     <div class="box"><b>Ten en cuenta:</b> ${tx(f.duda)}</div>
+    <p>¿Te falta algo contra uno de estos? <a href="#general/trucos" onclick="ir('general','trucos');return false">Trucos y cacharros</a>: pociones, abalorios y rarezas para cualquier clase.</p>
     <p class="small">${etq("juicio")} Los planes son criterio de la IA de Codex con el texto real de los talentos${f.url?`; los puntos débiles, de <a href="${esc(f.url)}" target="_blank" rel="noopener">Forever Battlegrounds</a>`:""}. ${fmtFecha(state.pvp.fecha)}.</p></section>`;
 }

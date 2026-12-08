@@ -35,7 +35,7 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - `data/meta.json`: aviso de parche, lista de hotfixes y clases activas.
 - `data/<clase>.json`: `leveo.pve` y `leveo.pvp` (tramos de 10 niveles), `pve60`, `pvp_bg`, `pvp_mundo`, `instructor`, `equipo`, `exoticos` y `fuentes`.
 - Cada clase lleva además `enfrentamientos` (huida y plan contra las otras 8), `macros` y, el cazador, `mascotas` (por raza y para después).
-- `data/general.json` es la pestaña General: `consumibles` (con capas), `raciales`, `legado`, `zonas`, `honor`, `doble_espec` y `fuentes`.
+- `data/general.json` es la pestaña General: `trucos`, `consumibles` (con capas), `raciales`, `legado`, `zonas`, `honor`, `doble_espec` y `fuentes`.
 - `data/glosario.json` tiene los nombres en castellano (`en`, `es`, `verificado`). En cada revisión completa, comprueba contra es.wowhead.com (sección Forever o Classic) los que estén en `verificado: false`, márcalos `true` o corrígelos, y añade los talentos y hechizos nuevos que aparezcan en la guía.
 - Para añadir una clase: crea `data/<clase>.json` con el mismo esquema y añádela a `meta.json → clases`.
 
@@ -157,6 +157,10 @@ En PvP no gana quien más daño hace, sino quien tiene respuesta a lo que le mat
 - Si una fuente de PvP ya publica una build que lo resuelve, usa esa y séllala con su fuente. Si no, haz una `ia-juicio`. En PvP la IA **sí** puede recomendar la suya por delante de la publicada, con motivo escrito a mano en `data/juicios.json` que diga cuándo es mejor la otra. En PvE, no.
 - Después de un parche, repasa primero las fichas de las clases tocadas. En cada revisión completa, repasa tres fichas, empezando por las más antiguas. Pendientes de contrastar con Forever Battlegrounds: las que no tienen `url`.
 - `comprobar.py` falla si falta una ficha, un plan o si «resuelve» cita un talento que ninguna build de PvP lleva.
+
+## Trucos y cacharros (`general.json` → `trucos`)
+
+Pociones, abalorios y rarezas que dan ventaja a cualquiera. En cada revisión completa busca novedades en las guías de PvP de los creadores, Reddit y foros, y mira en `spell_store_inputs.json` y `db.json` de wowsims los objetos con botón de uso que nadie comenta (`rara`). Cada objeto lleva su id de Wowhead, nivel, bando, reutilización, truco y dónde sale. El efecto tiene que estar confirmado en Wowhead o en los datos del juego; un combo que nadie ha probado lo dice. Si un parche toca uno, corrígelo o quítalo. Nada de bugs, exploits ni automatizaciones.
 
 ## Repaso final (obligatorio antes de cada push)
 
