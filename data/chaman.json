@@ -3,6 +3,13 @@
   "nombre": "Chamán",
   "color": "#0070dd",
   "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
+  "revision": {
+    "guia": "2026-12-09",
+    "enfrentamientos": "2026-12-09",
+    "macros": "2026-12-09",
+    "instructor": "2026-12-09",
+    "exoticos": "2026-12-09"
+  },
   "razas": "Novedad de Forever: rediseño de los tótems. Las guías aún no destacan una raza concreta.",
   "nombres_talentos": "Árboles en orden Elemental / Mejora / Restauración. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -567,7 +574,9 @@
       "que": "Desde el 13 nov da poder con hechizos en vez de Espíritu; puedes cambiar tu Blessed Band of Light por él.",
       "como": "Canje del anillo (ver hotfix del 13 nov).",
       "confianza": "Confirmado",
-      "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026"
+      "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
+      "estado": "vigente",
+      "revisado": "2026-12-09"
     }
   ],
   "fuentes": [

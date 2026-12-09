@@ -28,7 +28,7 @@ def main():
             pag.goto(base); pag.wait_for_selector("#view *")
             if not pag.evaluate("!!state.arboles && state.glos.length > 600"):
                 mal.append("no cargan los árboles o el glosario")
-            if not pag.evaluate("!!state.ev && !!state.juicios && !!state.criterios"):
+            if not pag.evaluate("!!state.ev && !!state.juicios && !!state.criterios && !!state.arnes"):
                 mal.append("no cargan la evidencia, los juicios o la rúbrica")
             secs = pag.evaluate("['general', ...state.meta.clases].flatMap(c => secsDe(c).map(s => c + '/' + s[0]))")
             builds = pag.evaluate("state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).flatMap(x => ['talentos/60', 'juego/60', 'equipo/37', 'porque/60'].map(v => `${c}/guia/${x.id}/${v.split('/')[1]}/${v.split('/')[0]}`)))")
@@ -40,6 +40,8 @@ def main():
                 texto = pag.inner_text("#view")
                 if len(texto) < 60 or any(x in texto for x in ("undefined", "[object", "NaN")): mal.append(f"{modo} {r}: contenido vacío o roto")
                 if pag.evaluate("document.documentElement.scrollWidth > innerWidth"): mal.append(f"{modo} {r}: se sale de la pantalla")
+                if r in secs and not r.endswith(("/fuentes", "/arnes")) and (pag.locator(".arnes.ok").count() != 1 or pag.locator(".arnes.ko").count()):
+                    mal.append(f"{modo} {r}: no enseña que está revisada contra el parche actual (arnés)")
                 if r.endswith("talentos") and pag.locator(".tal.max").count() < 5: mal.append(f"{modo} {r}: árbol sin puntos")
             mal += pag.evaluate("""state.meta.clases.flatMap(c => rutasDe(c).filter(x => x.L || x.B).filter(x => {const o = ordenDe(c, x.id);
                 return o.length !== 51 || !legal(talentosDe(c), o)}).map(x => `${c} ${x.id}: no suma 51 puntos legales`))""")

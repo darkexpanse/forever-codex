@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "intro": "Reglas que cumple todo lo que publica Codex, sea de la clase que sea. Un programa las comprueba antes de cada publicación: si algo no las cumple, no se publica.",
+ "reglas": [
+  "Cada sección dice cuándo se revisó por última vez. Esa fecha nunca puede ser anterior al último hotfix que le afecta: si sale uno nuevo, la sección se repasa contra él antes de volver a publicar.",
+  "Un hotfix afecta a una clase si la nombra, y a todo, General incluido, si es para todas.",
+  "Cada exótico y cada truco dice si sigue vigente, si cambió, si ya no vale o si está sin confirmar. Si cambió, dice qué y cuándo.",
+  "Los exóticos llevan su fuente enlazada.",
+  "Nada nombra un talento o hechizo retirado salvo para avisar de que ya no está.",
+  "Las builds, además, pasan el comprobador de talentos y los sellos de su fuente."
+ ],
+ "retirados": [
+  {"n": "Improved Thorns", "desde": "2026-10-30", "que": "Talento de Equilibrio quitado. Espinas pasó a subir con el poder con hechizos."},
+  {"n": "Improved Shifting Power", "desde": "2026-10-30", "que": "Quitado: su reducción de tiempo va ya dentro de Shifting Power."},
+  {"n": "Moonfury", "desde": "2026-11-25", "que": "Sustituido por Dreamstate en el rehecho de Equilibrio."}
+ ],
+ "si_dice_que_ya_no": "ya no|retirad|quitad|eliminad|sustitu|desaparec|no existe"
+}

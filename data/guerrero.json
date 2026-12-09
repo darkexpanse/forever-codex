@@ -3,6 +3,13 @@
   "nombre": "Guerrero",
   "color": "#c69b6d",
   "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
+  "revision": {
+    "guia": "2026-12-09",
+    "enfrentamientos": "2026-12-09",
+    "macros": "2026-12-09",
+    "instructor": "2026-12-09",
+    "exoticos": "2026-12-09"
+  },
   "razas": "Novedad de Forever: Victory Rush a nivel 20, golpe instantáneo cada 30 s tras matar algo que cura el 10 % de tu vida máxima. Las guías no destacan aún una raza por encima de las demás.",
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -633,14 +640,18 @@
       "que": "Anillo de Mr. Smite (Minas de la Muerte): al golpear, probabilidad de enfadarte y ganar +50 de Fuerza durante 10 s. Con su pareja (nivel 60, origen desconocido) suman 44 de Fuerza, hasta 94 con el efecto.",
       "como": "Minas de la Muerte, nivel ~17; el anillo de pareja quizá venga de una banda o mazmorra de 60.",
       "confianza": "Confirmado el anillo; la pareja, sin confirmar",
-      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
+      "estado": "vigente",
+      "revisado": "2026-12-09"
     },
     {
       "nombre": "Cold Flame Saber + mago de escarcha",
       "que": "Arma de nivel 21: los golpes hacen 98 de daño de Fuego extra contra objetivos congelados.",
       "como": "Blade of Silverlaine (Castillo de Colmillo Oscuro) + Scroll of the Saber, que solo descifra un mago.",
       "confianza": "Especulativo para guerrero",
-      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
+      "estado": "sin_confirmar",
+      "revisado": "2026-12-09"
     }
   ],
   "fuentes": [

@@ -119,6 +119,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 .simt th{color:var(--muted);font-weight:600;font-size:13px}.simt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.simt td.b{font-weight:700;color:var(--ink)}.simt td.n{color:var(--muted)}.simt tr.yo td{background:var(--panel2)}.simt tr.yo td:first-child{box-shadow:inset 3px 0 var(--c)}
 .trc{display:flex;gap:12px;align-items:center}.trc img{width:40px;height:40px;border-radius:6px;border:1px solid var(--line)}.trm{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tr p{margin:8px 0}.trt{border-left:3px solid var(--gold2);padding-left:10px;margin:8px 0;line-height:1.5}.trf{display:flex;flex-wrap:wrap;gap:10px 14px;margin:12px 0;font:14px system-ui,sans-serif}.trf label{display:grid;gap:4px;color:var(--muted)}.trf input,.trf select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:16px system-ui,sans-serif;min-height:42px}.trf input{width:84px}.pn.az{color:#8fc1ff}.pn.ra{color:#d9a6ff}
 .gpi{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.gpi button{min-height:42px}.gph{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.gph a{font:13px system-ui,sans-serif}.gp h3{scroll-margin-top:12px}
+.arnes{margin:22px 0 4px;padding:10px 12px;border-radius:8px;font:13px/1.5 system-ui,sans-serif;border:1px solid var(--line)}.arnes.ok{color:#9fd6a0}.arnes.ko{color:#ff9a8a;border-color:#ff9a8a}
 .pvpt td{line-height:1.5}.pvpt td.b{min-width:92px}.pn{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:700;font-size:12.5px;border:1px solid}.pn.ok{color:#7fd88a}.pn.me{color:#f0cf7a}.pn.ko{color:#ff9a8f}.ficha h3{margin-top:22px}.ficha h3:first-child{margin-top:0}
 .simt th{white-space:normal;text-transform:none;letter-spacing:0;vertical-align:bottom}.rub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;font:14px system-ui,sans-serif;margin:10px 0}.rub>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}.rub p{margin:0 0 4px}
 .peso{font-size:12px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}.peso.clave{color:var(--gold2);border-color:#6b5a2a}
@@ -175,7 +176,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 <script src="guia.js?v=6"></script>
 <script src="evidencia.js?v=4"></script>
 <script src="pvp.js?v=3"></script>
-<script src="trucos.js?v=1"></script>
+<script src="trucos.js?v=2"></script>
 <script src="equipo.js?v=2"></script>
 <script>
 const SEC_CLASE=[
@@ -185,7 +186,7 @@ const SEC_CLASE=[
 ];
 const SEC_GEN=[
   ["trucos","Trucos y cacharros"],["consumibles","Mochila y capas"],["raciales","Raciales"],["legado","Legado"],
-  ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["fuentes","Fuentes"]
+  ["zonas","Zonas calientes"],["honor","Honor y rangos"],["doble_espec","Doble espec (40)"],["arnes","Revisión de parche"],["fuentes","Fuentes"]
 ];
 const state={meta:null,clases:{},clase:null,sec:"guia",glos:[],idioma:guardado("codex-idioma")==="en"?"en":"es"};
 const $=s=>document.querySelector(s);
@@ -206,7 +207,7 @@ async function cargar(){
   state.orden=ids;
   await Promise.all(ids.map(async id=>{state.clases[id]=await j(`data/${id}.json`)}));
   try{state.arboles=await j("data/arboles.json")}catch(e){}
-  for(const [k,f] of [["ev","evidencia"],["juicios","juicios"],["criterios","criterios"],["pvp","pvp"]]) try{state[k]=await j(`data/${f}.json`,1)}catch(e){state[k]=null} // sin ellos la guía funciona igual, solo sin «Por qué»
+  for(const [k,f] of [["arnes","arnes"],["ev","evidencia"],["juicios","juicios"],["criterios","criterios"],["pvp","pvp"]]) try{state[k]=await j(`data/${f}.json`,1)}catch(e){state[k]=null} // sin ellos la guía funciona igual, solo sin «Por qué»
   try{const g=await j("data/glosario.json");state.glos=g.lista;
     g.lista.forEach(x=>glosMap[x.en]=x);
     const keys=g.lista.map(x=>x.en).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
@@ -282,12 +283,30 @@ function pintarGeneral(c,s){
   else if(s==="fuentes"){h+=listaFuentes(c.fuentes);}
   return h;
 }
+// ---------- arnés de parche (mismas reglas que tools/arnes.py) ----------
+const llano=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function umbralDe(cid){const n=cid==="general"?null:llano(state.clases[cid].nombre);
+  return state.meta.hotfixes.filter(h=>/^(todas|varias)/.test(llano(h.clase))||n&&llano(h.clase).includes(n)).sort((a,b)=>a.fecha<b.fecha?1:-1)[0]}
+const secArnes=s=>s==="guia"?"guia":s;
+function sello(cid,s){const f=state.clases[cid].revision?.[secArnes(s)]; if(!f||s==="fuentes"||s==="arnes") return "";
+  const u=umbralDe(cid), ok=!u||f>=u.fecha;
+  return `<p class="arnes ${ok?"ok":"ko"}">${ok?"✓":"⚠"} Revisado el ${fmtFecha(f)} contra el parche actual${u?`: el último cambio que afecta a esto es del ${fmtFecha(u.fecha)}`:""}. <a href="#general/arnes" onclick="ir('general','arnes');return false">Cómo se revisa</a></p>`}
+const ESTADO={vigente:["Vigente","ok"],cambiado:["Cambió con un parche","me"],desfasado:["Ya no vale","ko"],sin_confirmar:["Sin confirmar","ra"]};
+const estadoHtml=x=>x.estado&&x.estado!=="vigente"?`<span class="pn ${ESTADO[x.estado][1]}">${ESTADO[x.estado][0]}</span>`:"";
+const parcheHtml=x=>x.parche?`<div class="note2"><b>Parche:</b> ${tx(x.parche)}</div>`:"";
+function pintarArnes(){const A=state.arnes, F=[];
+  for(const cid of state.orden){const c=state.clases[cid],u=umbralDe(cid);
+    for(const [k,n] of secsDe(cid)){const f=c.revision?.[secArnes(k)]; if(!f) continue;
+      F.push(`<tr><td class="b">${esc(c.nombre)}</td><td>${esc(n)}</td><td>${fmtFecha(f)}</td><td>${u?`${fmtFecha(u.fecha)} · <span class="small">${esc(u.clase)}</span>`:"—"}</td><td><span class="pn ${!u||f>=u.fecha?"ok":"ko"}">${!u||f>=u.fecha?"Al día":"Pendiente"}</span></td></tr>`)}}
+  return `<h3>Revisión de parche</h3><p>${esc(A.intro)}</p><ol class="tips">${A.reglas.map(r=>`<li>${esc(r)}</li>`).join("")}</ol>
+   <h3>Retirado del juego</h3><div class="twrap"><table class="simt"><thead><tr><th>Qué</th><th>Desde</th><th>Por qué</th></tr></thead><tbody>${A.retirados.map(r=>`<tr><td class="b">${tx(r.n)}</td><td>${fmtFecha(r.desde)}</td><td>${tx(r.que)}</td></tr>`).join("")}</tbody></table></div>
+   <h3>Estado de cada sección</h3><div class="twrap"><table class="simt"><thead><tr><th>Dónde</th><th>Sección</th><th>Revisada</th><th>Último cambio que le afecta</th><th></th></tr></thead><tbody>${F.join("")}</tbody></table></div>`}
 function pintar(){
   const c=state.clases[state.clase], v=$("#view"), s=state.sec;
-  if(state.clase==="general"){v.innerHTML=pintarGeneral(c,s);return;}
-  if(s==="guia"){v.innerHTML=pintarGuia();if(calc.ruta) refrescar(); else history.replaceState(null,"",hashCalc());return;}
+  if(state.clase==="general"){v.innerHTML=(s==="arnes"&&state.arnes?pintarArnes():pintarGeneral(c,s))+sello("general",s);return;}
+  if(s==="guia"){v.innerHTML=pintarGuia()+sello(state.clase,s);if(calc.ruta) refrescar(); else history.replaceState(null,"",hashCalc());return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
-  if(s==="guia_pvp"){v.innerHTML=pintarGuiaPvp(c);return;}
+  if(s==="guia_pvp"){v.innerHTML=pintarGuiaPvp(c)+sello(state.clase,s);return;}
   if(s==="enfrentamientos"){const E=c.enfrentamientos;
     h+=`<h3>Cómo ganar a cada clase</h3><div class="box"><b>Tus botones de huida:</b> ${tx(E.huida)}</div>`+
     tabla(["Contra","Plan"],E.vs.map(e=>`<tr><td class="lv">${esc(e.contra)}</td><td>${tx(e.plan)}</td></tr>`))+`<p class="small">${esc(E.fuente)}</p>`;
@@ -307,10 +326,10 @@ function pintar(){
   }else if(s==="exoticos"){
     h+=`<h3>Builds exóticas y objetos que merecen el desvío</h3><div class="grid">${c.exoticos.map(e=>`<article class="card"><h4>${esc(e.nombre)}</h4>
       <div class="k"><b>Qué hace</b>${esc(e.que)}</div><div class="y"><b>Cómo</b>${esc(e.como)}</div>
-      <span class="conf ${/^confirmado/i.test(e.confianza)?"ok":"mid"}">${esc(e.confianza)}</span>
+      <span class="conf ${/^(confirmado|comprobado)/i.test(e.confianza)?"ok":"mid"}">${esc(e.confianza)}</span> ${estadoHtml(e)}${parcheHtml(e)}
       <div class="src"><a href="${esc(e.fuente)}" target="_blank" rel="noopener">${esc(host(e.fuente))}</a></div></article>`).join("")}</div>`;
   }else if(s==="fuentes"){h+=listaFuentes(c.fuentes);}
-  v.innerHTML=h;
+  v.innerHTML=h+sello(state.clase,s);
 }
 function copiar(i){const t=$("#mac"+i).textContent;navigator.clipboard?.writeText(t).then(()=>{const b=document.querySelectorAll(".copy")[i];b.textContent="¡Copiado!";setTimeout(()=>b.textContent="Copiar",1200)})}
 // ---------- buscador ----------
@@ -320,7 +339,7 @@ function construirIndice(){
   const recorrer=(o,cid,sec,ruta)=>{
     if(typeof o==="string"){if(o.length>2) indice.push({cid,sec,txt:o,ruta});return;}
     if(Array.isArray(o)){o.forEach(x=>recorrer(x,cid,sec,ruta));return;}
-    if(o&&typeof o==="object") for(const [k,v] of Object.entries(o)){ if(["url","fuente","color","id","tipo","fecha","ruta","puntos","niveles","rango"].includes(k)&&typeof v==="string"||k==="tarjetas") continue; recorrer(v,cid,sec,ruta);}
+    if(o&&typeof o==="object") for(const [k,v] of Object.entries(o)){ if(["url","fuente","color","id","tipo","fecha","ruta","puntos","niveles","rango","estado","revisado","ico","en"].includes(k)&&typeof v==="string"||k==="tarjetas") continue; recorrer(v,cid,sec,ruta);}
   };
   for(const id of state.orden){const c=state.clases[id];
     const secs=secsDe(id).map(x=>x[0]);

@@ -3,6 +3,13 @@
   "nombre": "Paladín",
   "color": "#f48cba",
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
+  "revision": {
+    "guia": "2026-12-09",
+    "enfrentamientos": "2026-12-09",
+    "macros": "2026-12-09",
+    "instructor": "2026-12-09",
+    "exoticos": "2026-12-09"
+  },
   "razas": "Novedad de Forever: hay paladines en la Horda (por ejemplo, no-muertos). Las guías aún no destacan una raza concreta.",
   "nombres_talentos": "Árboles en orden Sagrado / Protección / Reprensión. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -731,14 +738,20 @@
       "que": "Build de daño sagrado con Holy Shock para emboscar en mundo abierto. Ya la recogen Timesaver, Conquest Capped, Wowhead y Method, y la llevan unos 10-11 del top 100 de Reprensión en BG.",
       "como": "21/0/30 (Timesaver) o 23/0/28 (Conquest Capped): talentos en la pestaña PvP en BG. Vídeo de partidas a 60: Zanjutsu (24 nov).",
       "confianza": "Confirmado que se juega a 60; que supere a 12/8/31, sin confirmar",
-      "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin"
+      "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin",
+      "estado": "cambiado",
+      "revisado": "2026-12-09",
+      "parche": "Desde el 7 dic Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. El daño no cambia."
     },
     {
       "nombre": "Granja de oro en área con Protección (13/33/5)",
       "que": "Agrupar muchos enemigos y matarlos a la vez con Consecration y el bloqueo. Sitios señalados: Monasterio Escarlata (Armería y Catedral), Las Mazmorras de Ventormenta (solo Alianza), jefes de Maraudon y Dalson's Tears. Los jugadores hablan de unos 45-70 de oro por hora.",
       "como": "Redoubt 5/5, Shield Specialization 2/2, Iron Creed 3/3, Shieldsworn, Templar's Bulwark, Reverence 2/2, Holy Conduit 2/2 y Spiritual Focus 5/5 con Concentration Aura; Reckoning 2 puntos y Deflection en Reprensión. Sin Pursuit of Justice.",
       "confianza": "Sin verificar: build comprobada contra los datos de talentos, oro por hora según jugadores",
-      "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/"
+      "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
+      "estado": "cambiado",
+      "revisado": "2026-12-09",
+      "parche": "Va a rendir menos de lo que dice la fuente: desde el 7 dic Holy Shield, Seal of Fury y Judgement of Fury pegan un 18 % menos (a cambio, Seal of Fury convierte en absorción todo su daño); desde el 1 dic los enemigos de mazmorras de nivel 50 o más pegan un 10 % más, y desde el 20 nov solo hay 5 reinicios de mazmorra por hora."
     }
   ],
   "fuentes": [

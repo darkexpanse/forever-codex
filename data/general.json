@@ -3,6 +3,15 @@
   "nombre": "General",
   "color": "#d8b25e",
   "resumen": "Lo que sirve a todas las clases: qué llevar en la mochila para el PvP de mundo, raciales, talentos de legado, zonas calientes por nivel, honor y rangos, y qué doble especialización coger a 40.",
+  "revision": {
+    "trucos": "2026-12-09",
+    "consumibles": "2026-12-09",
+    "raciales": "2026-12-09",
+    "legado": "2026-12-09",
+    "zonas": "2026-12-09",
+    "honor": "2026-12-09",
+    "doble_espec": "2026-12-09"
+  },
   "trucos": {
     "fecha": "2026-12-09",
     "intro": "Cacharros, pociones y rarezas que ganan peleas y que cualquiera puede conseguir. Pon tu nivel y tu bando y mira qué puedes llevar ya.",
@@ -92,7 +101,9 @@
         "rara": false,
         "ico": "inv_misc_web_02",
         "q": 2,
-        "url": "https://www.chaosboost.com/articles/spider-trinket-in-wow-forever"
+        "url": "https://www.chaosboost.com/articles/spider-trinket-in-wow-forever",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 5816,
@@ -111,7 +122,9 @@
         "rara": false,
         "ico": "inv_potion_13",
         "q": 1,
-        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/"
+        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4984,
@@ -130,7 +143,9 @@
         "rara": false,
         "ico": "inv_misc_bone_elfskull_01",
         "q": 2,
-        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 2820,
@@ -149,7 +164,9 @@
         "rara": false,
         "ico": "inv_misc_pocketwatch_01",
         "q": 2,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 277844,
@@ -168,7 +185,9 @@
         "rara": false,
         "ico": "trade_archaeology_highbornesoulmirror",
         "q": 2,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 2459,
@@ -187,7 +206,9 @@
         "rara": false,
         "ico": "inv_potion_95",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 7189,
@@ -206,7 +227,9 @@
         "rara": false,
         "ico": "inv_gizmo_rocketboot_01",
         "q": 2,
-        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260828,
@@ -225,7 +248,9 @@
         "rara": false,
         "ico": "inv_gizmo_rocketbootextreme",
         "q": 2,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 7391,
@@ -243,7 +268,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_boots_08",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 3823,
@@ -262,7 +289,9 @@
         "rara": false,
         "ico": "inv_potion_18",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4397,
@@ -281,7 +310,9 @@
         "rara": false,
         "ico": "inv_gizmo_01",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 5634,
@@ -300,7 +331,9 @@
         "rara": false,
         "ico": "inv_potion_04",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 20008,
@@ -319,7 +352,9 @@
         "rara": false,
         "ico": "inv_potion_07",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 273089,
@@ -337,7 +372,9 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_belt_21",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4328,
@@ -356,7 +393,9 @@
         "rara": false,
         "ico": "inv_belt_25",
         "q": 2,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 9030,
@@ -375,7 +414,9 @@
         "rara": false,
         "ico": "inv_potion_01",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 3386,
@@ -394,7 +435,9 @@
         "rara": false,
         "ico": "inv_potion_12",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 19440,
@@ -413,7 +456,9 @@
         "rara": false,
         "ico": "inv_drink_14",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 19141,
@@ -431,7 +476,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_fabric_wool_01",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 10418,
@@ -450,7 +497,9 @@
         "rara": false,
         "ico": "inv_jewelry_talisman_02",
         "q": 2,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 13506,
@@ -469,7 +518,9 @@
         "rara": false,
         "ico": "inv_potion_26",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 18637,
@@ -487,7 +538,9 @@
         "nuevo": false,
         "rara": false,
         "ico": "inv_misc_enggizmos_09",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 2091,
@@ -506,7 +559,9 @@
         "rara": false,
         "ico": "inv_misc_dust_02",
         "q": 1,
-        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/"
+        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4941,
@@ -525,7 +580,9 @@
         "rara": false,
         "ico": "inv_potion_01",
         "q": 1,
-        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/"
+        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 3434,
@@ -543,7 +600,9 @@
         "nuevo": false,
         "rara": false,
         "ico": "inv_misc_dust_02",
-        "q": 1
+        "q": 1,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 10720,
@@ -562,7 +621,9 @@
         "rara": false,
         "ico": "inv_misc_net_01",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260824,
@@ -581,7 +642,9 @@
         "rara": false,
         "ico": "inv_misc_enggizmos_06",
         "q": 3,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 284231,
@@ -600,7 +663,9 @@
         "rara": false,
         "ico": "spell_shadow_charm",
         "q": 3,
-        "url": "https://www.skill-capped.com/wowarticles/forever/general/how-to-get-bis-pvp-gear/"
+        "url": "https://www.skill-capped.com/wowarticles/forever/general/how-to-get-bis-pvp-gear/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 1404,
@@ -619,7 +684,9 @@
         "rara": false,
         "ico": "inv_misc_rune_01",
         "q": 2,
-        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/"
+        "url": "https://pro-gamer.gg/world-of-warcraft-forever-tidal-charm-light-of-elune-magic-dust-prince-nazjak-guide/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 275009,
@@ -637,7 +704,9 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_misc_coin_10",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 274641,
@@ -655,7 +724,9 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_misc_stonetablet_03",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 9394,
@@ -673,7 +744,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_helmet_25",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 10588,
@@ -692,7 +765,9 @@
         "rara": false,
         "ico": "inv_helmet_49",
         "q": 2,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 287026,
@@ -710,7 +785,31 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_musket_02",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
+      },
+      {
+        "i": 4388,
+        "nombre": "Rayo desconcertador",
+        "en": "Discombobulator Ray",
+        "cat": "fuera",
+        "nivel": 32,
+        "bando": "",
+        "quien": "Ingeniero (160)",
+        "cd": "Sin confirmar",
+        "que": "Durante 12 s el objetivo se convierte en gnomo leproso: corre un 20 % menos y hace menos daño. Alcance de 20 m.",
+        "truco": "Desde el 3 dic vuelve a bajar de la montura a quien le das: perfecto para el que huye montado o para cortar al portador.",
+        "donde": "Ingeniería.",
+        "top": false,
+        "nuevo": false,
+        "rara": true,
+        "ico": "",
+        "q": 1,
+        "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/",
+        "estado": "cambiado",
+        "parche": "Desde el 3 dic vuelve a desmontar al objetivo, como en el juego original.",
+        "revisado": "2026-12-09"
       },
       {
         "i": 18537,
@@ -729,7 +828,10 @@
         "rara": false,
         "ico": "inv_stone_02",
         "q": 3,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "cambiado",
+        "revisado": "2026-12-09",
+        "parche": "Desde el 7 dic el botín del Tributo de La Masacre es solo para quien estaba allí al matar al jefe."
       },
       {
         "i": 5079,
@@ -747,7 +849,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_misc_eye_01",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 11905,
@@ -766,7 +870,9 @@
         "rara": false,
         "ico": "inv_weapon_shortblade_10",
         "q": 2,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4852,
@@ -785,7 +891,9 @@
         "rara": false,
         "ico": "inv_misc_ammo_bullet_01",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260816,
@@ -804,7 +912,9 @@
         "rara": false,
         "ico": "inv_misc_bomb_08",
         "q": 1,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260793,
@@ -822,7 +932,9 @@
         "nuevo": true,
         "rara": false,
         "ico": "inv_misc_bomb_09",
-        "q": 1
+        "q": 1,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260818,
@@ -841,7 +953,9 @@
         "rara": false,
         "ico": "spell_shadow_mindbomb",
         "q": 1,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260829,
@@ -860,7 +974,9 @@
         "rara": false,
         "ico": "inv_misc_magnet",
         "q": 2,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 3387,
@@ -879,7 +995,9 @@
         "rara": false,
         "ico": "inv_potion_62",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 241650,
@@ -898,7 +1016,10 @@
         "rara": false,
         "ico": "inv_potion_40",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide",
+        "estado": "cambiado",
+        "revisado": "2026-12-09",
+        "parche": "Desde el 1 dic las pociones de vida curan un 25 % más. La cifra de arriba es la de la descripción del objeto."
       },
       {
         "i": 11951,
@@ -917,7 +1038,9 @@
         "rara": false,
         "ico": "inv_misc_food_55",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 18634,
@@ -936,7 +1059,9 @@
         "rara": false,
         "ico": "inv_misc_enggizmos_02",
         "q": 3,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 17759,
@@ -954,7 +1079,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_jewelry_talisman_07",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 20071,
@@ -973,7 +1100,9 @@
         "rara": false,
         "ico": "inv_jewelry_talisman_05",
         "q": 3,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 282720,
@@ -992,7 +1121,9 @@
         "rara": false,
         "ico": "inv_misc_monsterspidercarapace_01",
         "q": 2,
-        "url": "https://www.chaosboost.com/articles/spider-trinket-in-wow-forever"
+        "url": "https://www.chaosboost.com/articles/spider-trinket-in-wow-forever",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 4391,
@@ -1011,7 +1142,9 @@
         "rara": false,
         "ico": "inv_helmet_08",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/priest-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260827,
@@ -1030,7 +1163,9 @@
         "rara": false,
         "ico": "inv_misc_enggizmos_04",
         "q": 2,
-        "url": "https://www.warcrafttavern.com/forever/news/new-engineering-schematics-for-world-of-warcraft-forever/"
+        "url": "https://www.warcrafttavern.com/forever/news/new-engineering-schematics-for-world-of-warcraft-forever/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 10625,
@@ -1049,7 +1184,9 @@
         "rara": true,
         "ico": "inv_sword_41",
         "q": 3,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 10592,
@@ -1068,7 +1205,9 @@
         "rara": false,
         "ico": "inv_potion_36",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 275671,
@@ -1086,7 +1225,9 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_potion_12",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 1973,
@@ -1104,7 +1245,9 @@
         "nuevo": false,
         "rara": false,
         "ico": "inv_misc_orb_02",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 277559,
@@ -1123,7 +1266,9 @@
         "rara": false,
         "ico": "inv_qirajidol_life",
         "q": 3,
-        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/"
+        "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 8529,
@@ -1142,7 +1287,9 @@
         "rara": false,
         "ico": "inv_potion_83",
         "q": 1,
-        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide"
+        "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 260825,
@@ -1161,7 +1308,9 @@
         "rara": false,
         "ico": "inv_misc_clothscrap_01",
         "q": 2,
-        "url": "https://www.warcrafttavern.com/forever/news/new-engineering-schematics-for-world-of-warcraft-forever/"
+        "url": "https://www.warcrafttavern.com/forever/news/new-engineering-schematics-for-world-of-warcraft-forever/",
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 9404,
@@ -1179,7 +1328,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_shield_02",
-        "q": 3
+        "q": 3,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 275729,
@@ -1197,7 +1348,9 @@
         "nuevo": true,
         "rara": true,
         "ico": "inv_sword_45",
-        "q": 2
+        "q": 2,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 8827,
@@ -1215,7 +1368,9 @@
         "nuevo": false,
         "rara": true,
         "ico": "inv_potion_15",
-        "q": 1
+        "q": 1,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       },
       {
         "i": 6372,
@@ -1233,7 +1388,9 @@
         "nuevo": false,
         "rara": false,
         "ico": "inv_potion_13",
-        "q": 1
+        "q": 1,
+        "estado": "vigente",
+        "revisado": "2026-12-09"
       }
     ],
     "extras": [
@@ -1333,7 +1490,7 @@
       },
       {
         "nombre": "Venda de paño rúnico pesado",
-        "que": "Cura 2000 en 8 s.",
+        "que": "Cura 2000 en 8 s según su descripción; desde el 1 dic las vendas curan un 25 % más.",
         "truco": "Cuando ya te has escapado.",
         "tipo": "Primeros auxilios"
       },

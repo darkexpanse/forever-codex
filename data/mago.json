@@ -3,6 +3,13 @@
   "nombre": "Mago",
   "color": "#3fc7eb",
   "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
+  "revision": {
+    "guia": "2026-12-09",
+    "enfrentamientos": "2026-12-09",
+    "macros": "2026-12-09",
+    "instructor": "2026-12-09",
+    "exoticos": "2026-12-09"
+  },
   "razas": "Las guías aún no destacan una raza concreta para mago en Forever.",
   "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
   "leveo": {
@@ -601,14 +608,18 @@
       "que": "Arma de nivel 21, velocidad 2 s: los golpes cuerpo a cuerpo hacen 98 de daño de Fuego extra contra objetivos congelados. Apunta a un mago de escarcha cuerpo a cuerpo con Fingers of Frost.",
       "como": "Blade of Silverlaine (Baron Silverlaine, Castillo de Colmillo Oscuro) + Scroll of the Saber, que se descifra con la habilidad de comprensión del mago.",
       "confianza": "Confirmado",
-      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
+      "estado": "vigente",
+      "revisado": "2026-12-09"
     },
     {
       "nombre": "Imbue Ice Knife",
       "que": "Pergamino que da a las dagas probabilidad de congelar al golpear: congelar a melé.",
       "como": "Origen no publicado todavía.",
       "confianza": "Sin confirmar",
-      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
+      "estado": "sin_confirmar",
+      "revisado": "2026-12-09"
     }
   ],
   "fuentes": [

@@ -7,6 +7,7 @@ Revisa las rutas de leveo (en orden) y las builds que llevan `arbol` (reparto co
 Sale con código 1 si hay errores: no publiques hasta que salga «Todo correcto».
 """
 import json, pathlib, re, sys
+import arnes
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 leer = lambda n: json.loads((DATA / f"{n}.json").read_text(encoding="utf-8"))
@@ -269,11 +270,14 @@ def main():
         if (DATA / "evidencia.json").exists(): casos += juego(cid, c, avisos)
         faltan = [f"{e['id']}/{m}" for e in c["especs"] for m in ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo") if not e["modos"].get(m)]
         if faltan: casos.append(("modos", [f"sin ninguna build: {', '.join(faltan)}"]))
+        casos.append(("arnés de parche", arnes.revisar(cid, c, leer("meta"), leer("arnes"))))
         for nombre, err in casos:
             n += 1
             if err:
                 mal += 1
                 print(f"✗ {cid} · {nombre}"); [print(f"    {e}") for e in err]
+    e = arnes.revisar("general", leer("general"), leer("meta"), leer("arnes")); n += 1
+    if e: mal += 1; print("✗ general · arnés de parche"); [print(f"    {x}") for x in e]
     for a in avisos: print("aviso:", a)
     print(f"{mal} de {n} builds con errores" if mal else f"Todo correcto: {n} builds comprobadas")
     return 1 if mal else 0

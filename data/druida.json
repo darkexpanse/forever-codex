@@ -3,6 +3,14 @@
   "nombre": "Druida",
   "color": "#ff7c0a",
   "resumen": "La clase más cambiada de Forever. Feral es el leveo más cómodo (velocidad en gato, sin bajones de maná); resto es la estrella del PvP de grupo y el mejor portador de bandera; en mundo abierto el druida es casi imposible de atrapar.",
+  "revision": {
+    "guia": "2026-12-09",
+    "guia_pvp": "2026-12-09",
+    "enfrentamientos": "2026-12-09",
+    "macros": "2026-12-09",
+    "instructor": "2026-12-09",
+    "exoticos": "2026-12-09"
+  },
   "razas": "Alianza: elfo de la noche o Skyborne (recomendado por Method para gato y equilibrio). Horda: tauren para PvP y oso. Resto: cualquiera.",
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
   "leveo": {
@@ -1044,14 +1052,29 @@
       "que": "5 piezas de Cuevas de los Lamentos. Bonus Dream Venom: probabilidad de aturdir 1 s. Además desbloquea transformarte en víbora (el color depende de tu raza; en sigilo te arrastras).",
       "como": "Farmear Cuevas de los Lamentos (nivel ~17-24).",
       "confianza": "Confirmado por Blizzard (Zirene)",
-      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered"
+      "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
+      "estado": "vigente",
+      "revisado": "2026-12-09"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
       "que": "Objeto reutilizable con bonus de experiencia acumulable.",
       "como": "Misión oculta desde nivel 14 (This Must Be The Place). Hay un secreto sin resolver que empieza donde está el saco.",
       "confianza": "Confirmado",
-      "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/"
+      "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
+      "estado": "cambiado",
+      "revisado": "2026-12-09",
+      "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
+    },
+    {
+      "nombre": "Oso de espinas con poder con hechizos",
+      "que": "Llenar al oso de poder con hechizos para que Espinas devuelva mucho daño. En la beta llegó a decirse que daba 1 de daño por cada punto de poder.",
+      "como": "Ya no merece la pena. Espinas hace 18 de daño por golpe recibido más un 6 % de tu poder con hechizos: con 300 de poder, 36. Ningún talento la mejora y ese equipo te quita armadura, aguante y agilidad. Si un druida sanador o Equilibrio te la pone, según wowsims usa su poder con hechizos, no el tuyo: pídesela.",
+      "confianza": "Comprobado en los datos del juego y en wowsims (6 % por golpe)",
+      "fuente": "https://eu.forums.blizzard.com/en/wow/t/thorns-nerfscalling/638519",
+      "estado": "desfasado",
+      "parche": "Antes del lanzamiento (30 oct) quitaron Improved Thorns y Espinas pasó a subir solo un 6 % de tu poder con hechizos. Lo comprobamos el 9 dic con los datos del juego y con el simulador.",
+      "revisado": "2026-12-09"
     }
   ],
   "fuentes": [

@@ -54,6 +54,16 @@ Condensar mucha información buena en tablas claras. Cada dato tiene que llevar 
 - **Consumibles:** comprueba si los cachivaches de ingeniería funcionan en el mundo de Forever.
 - **Raciales:** aplica cualquier ajuste nuevo de Blizzard.
 
+## Arnés de parche (vale para todas las clases y para General)
+
+Las reglas están en `data/arnes.json` y la web las enseña en General → Revisión de parche. `tools/arnes.py` las comprueba y `comprobar.py` lo ejecuta: si falla, no se publica.
+
+- Cada sección publicada lleva su fecha en `revision` (`guia`, que incluye las fichas de `pvp.json`, `guia_pvp`, `enfrentamientos`, `macros`, `mascotas`, `instructor`, `exoticos`; en General, `trucos`, `consumibles`, `raciales`, `legado`, `zonas`, `honor` y `doble_espec`). Esa fecha no puede ser anterior al último hotfix que le afecta: el que nombra la clase, o uno de «Todas» o «Varias».
+- **Cuando metas un hotfix en `meta.json`, en la misma pasada** repasa contra él cada sección afectada: busca en el texto lo que toca (habilidades, objetos, cifras), corrige o añade el aviso y luego actualiza la fecha. Poner la fecha sin repasar es mentir: no lo hagas.
+- Cada exótico y cada truco lleva `estado` (`vigente`, `cambiado`, `desfasado` o `sin_confirmar`) y `revisado`. Si es `cambiado` o `desfasado`, `parche` dice qué cambió y cuándo. Lo desfasado no se borra: se deja con su explicación, porque la gente lo seguirá leyendo en guías viejas.
+- `retirados`: talentos y hechizos que ya no existen. Ningún texto los nombra salvo para decir que ya no están. Si un parche quita otro, añádelo.
+- La web pone en cada sección «Revisado el …» y `revisar_web.py` falla si falta o si está atrasada.
+
 ## Calculadora y comprobador (obligatorio antes de cada push)
 
 - **Antes de cada commit que toque `data/`**, ejecuta `python3 tools/comprobar.py`. Si no sale «Todo correcto», arréglalo o deja la build como estaba: no se publica una ruta que el juego no permite.
