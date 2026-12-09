@@ -1,14 +1,15 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
     "nivel": "alerta",
-    "titulo": "HAY PARCHE QUE AFECTA A PÍCARO, PALADÍN, DRUIDA, SACERDOTE, CHAMÁN Y CAZADOR",
-    "texto": "Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las anunciadas y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5). Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
+    "titulo": "HAY PARCHE QUE AFECTA A CAZADOR, BRUJO, PÍCARO, PALADÍN, DRUIDA, SACERDOTE Y CHAMÁN",
+    "texto": "Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las anunciadas y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5); el 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Desde el 8 dic, las mascotas de cazador y los demonios de brujo tienen un 25 % más de vida y pegan un 20 % menos cuerpo a cuerpo (arreglo de un error); Mend Pet y Health Funnel curan un 25 % más. Piedras de salud, Whipper Root Tuber y recombobuladores curan un 25 % más, y los talismanes de Arathi absorben un 25 % más. Ninguna build cambia. Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
     "afecta": [
       "cazador",
+      "brujo",
       "picaro",
       "paladin",
       "druida",
@@ -17,6 +18,34 @@
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-08",
+      "clase": "Cazador",
+      "cambio": "El acierto de las mascotas sale ahora del acierto a distancia del cazador (antes ganaban de más). Se corrige el recorte de daño de Summon Hawk, que se aplicaba de más; Blizzard no da la cifra nueva. Mascotas: +25 % de vida base y de vida por nivel, −20 % de daño cuerpo a cuerpo (arregla un error que lo inflaba). Mend Pet cura un 25 % más.",
+      "impacto": "La mascota aguanta más y pega algo menos; el halcón recupera parte del nerf del 4 dic. Ningún reparto de talentos cambia.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
+    },
+    {
+      "fecha": "2026-12-08",
+      "clase": "Brujo",
+      "cambio": "Demonios: +25 % de vida base y de vida por nivel y −20 % de daño cuerpo a cuerpo (arregla un error que lo inflaba). Health Funnel cura un 25 % más. Arreglado que algunos brujos no aprendieran la equitación de aprendiz a nivel 40: se obtiene al montar la montura de clase con sus misiones hechas.",
+      "impacto": "El demonio sobrevive más en PvP y al levear; pega algo menos. Ninguna build cambia.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
+    },
+    {
+      "fecha": "2026-12-08",
+      "clase": "Paladín",
+      "cambio": "El encantamiento Revelation ya no se gasta con el primer Holy Shock o Light's Vigil, así que esos hechizos vuelven a poder ser críticos. Arreglado que algunos paladines no aprendieran la equitación de aprendiz a nivel 40: se obtiene al montar la montura de clase con sus misiones hechas.",
+      "impacto": "Arreglos de errores; ninguna build cambia.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
+    },
+    {
+      "fecha": "2026-12-08",
+      "clase": "Todas (objetos y raciales)",
+      "cambio": "Curan un 25 % más las piedras de salud, Whipper Root Tuber, las galletas de maná, Ankh of Life, los recombobuladores, Night Dragon's Breath y otros. Absorben un 25 % más Talisman of Arathor y Defiler's Talisman, Arena Grand Master, Mark of the Red Flight, Blazing Emblem y el cinturón de ingeniero Gnomish Harm Prevention Belt. Touch of the Grave (no-muertos) hace un 4 % de tu vida máxima de daño (antes 5 %) y cura un 25 % más. Los encargos de artesano (Craftsman's Writs) pasan a ser de una sola vez y dan más reputación y oro.",
+      "impacto": "Más vida a mano en PvP con piedra de salud, tubérculo y abalorios de absorción.",
+      "fuente": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
+    },
     {
       "fecha": "2026-12-07",
       "clase": "Cazador / Sacerdote",

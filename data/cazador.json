@@ -407,7 +407,7 @@
       "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)",
       "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.",
       "fuente": "Icy Veins (31 oct) · Rankedboost · Timesaver (5 dic) · Wowhead revisó su guía tras el nerf y mantiene lo que recomienda (4 dic)",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard).",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). El reparto de talentos no cambia; el daño, sí (Blizzard).",
       "arbol": {
         "Deadly Aspects": 5,
         "Endurance Training": 3,
@@ -436,7 +436,7 @@
       "clave": "Sniper Shot, Trueshot Aura, Improved Arcane Shot 5/5, Improved Stings, Deadly Aspects, Focused Fire 2/2, Improved Tracking",
       "por_que": "Cambio por el nerf: con Lone Wolf al 15 %, Wowhead, Conquest Capped y Timesaver ponen la mascota por delante. Sin mascota (Lone Wolf) quedan como alternativas 5/41/5 (Rankedboost, Conquest Capped), 5/46/0 (Warcraft Tavern) y 0/38/13 (Metammo): útiles si la mascota se te muere mucho. Para jugar solo, Conquest Capped da 16/31/4 con Summon Hawk.",
       "fuente": "Conquest Capped (Kir, 5 dic) · Timesaver (dic) · Wowhead (Docoda, 4 dic: mascota mejor que Lone Wolf)",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic.",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic.",
       "arbol": {
         "Deadly Aspects": 5,
         "Focused Fire": 2,
@@ -462,7 +462,7 @@
       "clave": "Lacerating Strikes, Predator's Edge 5/5, Expose Prey 2/2, Lightning Reflexes 5/5, Savage Strikes 2/2, Lone Wolf, Improved Tracking 5/5",
       "por_que": "Mongoose Bite con sangrado; Predator's Edge sube los críticos cuerpo a cuerpo. Icy Veins tiene además una versión que mezcla cuerpo a cuerpo y distancia, y otra solo a distancia.",
       "fuente": "Rankedboost · Icy Veins",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
       "arbol": {
         "Deadly Aspects": 5,
         "Strider Kick": 1,
@@ -491,7 +491,7 @@
       "clave": "Careful Aim, Lone Wolf, Trueshot Aura (o Mortal Shots 5/5 si otro cazador ya lleva el aura), Predator's Edge 5/5",
       "por_que": "La build que mejor sale en las simulaciones según Conquest Capped. Para mazmorras propone 16/4/31 con Summon Hawk, Deadly Aspects y Aspect of the Beast. Tras el nerf los simuladores no se ponen de acuerdo: en MythicSim Supervivencia sale 1.ª alternando disparos y golpes; en Forever Upgrades, 19.ª con una rotación sin Aimed Shot ni Multi-Shot (Kami Labs, 6 dic).",
       "fuente": "Conquest Capped (Kir, 1 dic)",
-      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
+      "aviso": "Alternativa: una sola fuente y basada en simulaciones, no probada en banda. Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). El reparto de talentos no cambia; el daño, sí (Blizzard). Strider Kick deja Aimed Shot y Multi-Shot en 8 s, y cualquiera de los dos deja Strider Kick en 6 s (foreverchanges.pro).",
       "arbol": {
         "Lethal Attacks": 5,
         "Improved Stings": 3,
@@ -724,7 +724,7 @@
     },
     {
       "nivel": "12",
-      "que": "Mend Pet."
+      "que": "Mend Pet (cura un 25 % más desde el 8 dic)."
     },
     {
       "nivel": "18",
@@ -1086,7 +1086,7 @@
     ]
   },
   "mascotas": {
-    "intro": "En Forever las mascotas escalan con tu equipo y heredan tu crítico, así que las que pegan más rápido hacen mucho más daño; además cada familia tiene una habilidad propia. Solo puedes domar bestias de tu nivel o inferior.",
+    "intro": "En Forever las mascotas escalan con tu equipo y heredan tu crítico, así que las que pegan más rápido hacen mucho más daño; además cada familia tiene una habilidad propia. Solo puedes domar bestias de tu nivel o inferior. Desde el 8 dic sacan el acierto del tuyo a distancia, tienen un 25 % más de vida y pegan un 20 % menos cuerpo a cuerpo (Blizzard arregla un error que lo inflaba).",
     "por_raza": [
       {
         "raza": "Enano y gnomo (Dun Morogh)",

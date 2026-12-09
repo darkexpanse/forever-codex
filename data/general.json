@@ -531,7 +531,7 @@
         "bando": "",
         "quien": "Ingeniero (275)",
         "cd": "5 min",
-        "que": "Quita Polymorph a un aliado y le da vida y maná.",
+        "que": "Quita Polymorph a un aliado y le da vida y maná (un 25 % más de vida desde el 8 dic).",
         "truco": "Para despertar a tu sanador. Hay uno menor con ingeniería 140.",
         "donde": "Ingeniería.",
         "top": false,
@@ -539,8 +539,9 @@
         "rara": false,
         "ico": "inv_misc_enggizmos_09",
         "q": 2,
-        "estado": "vigente",
-        "revisado": "2026-12-09"
+        "estado": "cambiado",
+        "revisado": "2026-12-09",
+        "parche": "8 dic: Blizzard sube un 25 % su curación."
       },
       {
         "i": 2091,
@@ -1030,7 +1031,7 @@
         "bando": "",
         "quien": "Todos",
         "cd": "2 min",
-        "que": "Cura 700-900.",
+        "que": "Cura 875-1125 (un 25 % más desde el 8 dic; antes 700-900).",
         "truco": "No comparte reutilización con las pociones, sino con la piedra de salud: son dos curas seguidas.",
         "donde": "Plantas de Frondavil.",
         "top": false,
@@ -1039,8 +1040,9 @@
         "ico": "inv_misc_food_55",
         "q": 1,
         "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
-        "estado": "vigente",
-        "revisado": "2026-12-09"
+        "estado": "cambiado",
+        "revisado": "2026-12-09",
+        "parche": "8 dic: Blizzard sube un 25 % su curación."
       },
       {
         "i": 18634,
@@ -1053,7 +1055,7 @@
         "cd": "5 min",
         "que": "Devuelven los hechizos durante 5 s. Hay de Escarcha, Fuego y Sombras.",
         "truco": "Contra un mago o un brujo que va a lanzar el gordo. No devuelven lo que ya está en el aire.",
-        "donde": "Ingeniería.",
+        "donde": "Ingeniería. Desde el 8 dic, el esquema del de Escarcha (Gyrofreeze) se vuelve a vender en Xizzer Fizzbolt.",
         "top": true,
         "nuevo": false,
         "rara": false,
@@ -1092,7 +1094,7 @@
         "bando": "",
         "quien": "Todos",
         "cd": "3 min",
-        "que": "Absorbe 554-678 de daño físico durante 15 s.",
+        "que": "Absorbe un 25 % más que antes (unos 690-850; antes 554-678) de daño físico durante 15 s.",
         "truco": "Vuelve cada 3 minutos y solo pide ser amistoso.",
         "donde": "Intendente de la Cuenca de Arathi.",
         "top": false,
@@ -1101,8 +1103,9 @@
         "ico": "inv_jewelry_talisman_05",
         "q": 3,
         "url": "https://conquestcapped.com/guides/wow-forever/pvp-trinkets/",
-        "estado": "vigente",
-        "revisado": "2026-12-09"
+        "estado": "cambiado",
+        "revisado": "2026-12-09",
+        "parche": "8 dic: Blizzard sube un 25 % su absorción."
       },
       {
         "i": 282720,
@@ -1402,7 +1405,7 @@
     "extras_url": "https://umbralmarket.com/forever/secrets"
   },
   "consumibles": {
-    "intro": "Todas las pociones comparten 2 minutos de reutilización. Desde nivel 48, lleva siempre: poción de acción libre, poción de rapidez, poción de curación superior y piedra de salud superior. Por debajo del 48, las curas que permita tu nivel.",
+    "intro": "Todas las pociones comparten 2 minutos de reutilización. Desde nivel 48, lleva siempre: poción de acción libre, poción de rapidez, poción de curación superior y piedra de salud superior (las piedras curan un 25 % más desde el 8 dic). Por debajo del 48, las curas que permita tu nivel.",
     "items": [
       {
         "nombre": "Poción de acción libre (Free Action Potion)",
@@ -1554,7 +1557,7 @@
       {
         "raza": "No-muerto",
         "activas": "Will of the Forsaken (rompe miedo y encantamientos) · Cannibalize",
-        "pasivas": "Underwater Breathing · Touch of the Grave",
+        "pasivas": "Underwater Breathing · Touch of the Grave (desde el 8 dic: daño del 4 % de tu vida máxima, antes 5 %, y cura un 25 % más)",
         "pvp": "Will of the Forsaken anula a brujos y sacerdotes."
       },
       {
