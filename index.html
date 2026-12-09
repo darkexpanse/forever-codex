@@ -120,6 +120,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 .trc{display:flex;gap:12px;align-items:center}.trc img{width:40px;height:40px;border-radius:6px;border:1px solid var(--line)}.trm{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tr p{margin:8px 0}.trt{border-left:3px solid var(--gold2);padding-left:10px;margin:8px 0;line-height:1.5}.trf{display:flex;flex-wrap:wrap;gap:10px 14px;margin:12px 0;font:14px system-ui,sans-serif}.trf label{display:grid;gap:4px;color:var(--muted)}.trf input,.trf select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:16px system-ui,sans-serif;min-height:42px}.trf input{width:84px}.pn.az{color:#8fc1ff}.pn.ra{color:#d9a6ff}
 .gpi{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.gpi button{min-height:42px}.gph{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.gph a{font:13px system-ui,sans-serif}.gp h3{scroll-margin-top:12px}
 .arnes{margin:22px 0 4px;padding:10px 12px;border-radius:8px;font:13px/1.5 system-ui,sans-serif;border:1px solid var(--line)}.arnes.ok{color:#9fd6a0}.arnes.ko{color:#ff9a8a;border-color:#ff9a8a}
+.rzg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.rz{margin:8px 0 0;padding-left:22px}.rz li{margin:0 0 10px;line-height:1.4}.rz li.best b{color:var(--gold2)}.rz li.nadie{opacity:.55}.rzd{opacity:.8}
 .pvpt td{line-height:1.5}.pvpt td.b{min-width:92px}.pn{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:700;font-size:12.5px;border:1px solid}.pn.ok{color:#7fd88a}.pn.me{color:#f0cf7a}.pn.ko{color:#ff9a8f}.ficha h3{margin-top:22px}.ficha h3:first-child{margin-top:0}
 .simt th{white-space:normal;text-transform:none;letter-spacing:0;vertical-align:bottom}.rub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;font:14px system-ui,sans-serif;margin:10px 0}.rub>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}.rub p{margin:0 0 4px}
 .peso{font-size:12px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}.peso.clave{color:var(--gold2);border-color:#6b5a2a}
@@ -178,10 +179,11 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 <script src="pvp.js?v=3"></script>
 <script src="trucos.js?v=2"></script>
 <script src="equipo.js?v=2"></script>
+<script src="razas.js?v=2"></script>
 <script>
 const SEC_CLASE=[
   ["guia","Guía"],["guia_pvp","Guía PvP"],
-  ["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
+  ["razas","Razas"],["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
   ["instructor","Instructor y profesiones"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
 const SEC_GEN=[
@@ -207,7 +209,7 @@ async function cargar(){
   state.orden=ids;
   await Promise.all(ids.map(async id=>{state.clases[id]=await j(`data/${id}.json`)}));
   try{state.arboles=await j("data/arboles.json")}catch(e){}
-  for(const [k,f] of [["arnes","arnes"],["ev","evidencia"],["juicios","juicios"],["criterios","criterios"],["pvp","pvp"]]) try{state[k]=await j(`data/${f}.json`,1)}catch(e){state[k]=null} // sin ellos la guía funciona igual, solo sin «Por qué»
+  for(const [k,f] of [["arnes","arnes"],["razas","razas"],["ev","evidencia"],["juicios","juicios"],["criterios","criterios"],["pvp","pvp"]]) try{state[k]=await j(`data/${f}.json`,1)}catch(e){state[k]=null} // sin ellos la guía funciona igual, solo sin «Por qué»
   try{const g=await j("data/glosario.json");state.glos=g.lista;
     g.lista.forEach(x=>glosMap[x.en]=x);
     const keys=g.lista.map(x=>x.en).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
@@ -307,6 +309,7 @@ function pintar(){
   if(s==="guia"){v.innerHTML=pintarGuia()+sello(state.clase,s);if(calc.ruta) refrescar(); else history.replaceState(null,"",hashCalc());return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
   if(s==="guia_pvp"){v.innerHTML=pintarGuiaPvp(c)+sello(state.clase,s);return;}
+  if(s==="razas"){v.innerHTML=pintarRazas(state.clase)+sello(state.clase,s);return;}
   if(s==="enfrentamientos"){const E=c.enfrentamientos;
     h+=`<h3>Cómo ganar a cada clase</h3><div class="box"><b>Tus botones de huida:</b> ${tx(E.huida)}</div>`+
     tabla(["Contra","Plan"],E.vs.map(e=>`<tr><td class="lv">${esc(e.contra)}</td><td>${tx(e.plan)}</td></tr>`))+`<p class="small">${esc(E.fuente)}</p>`;
@@ -322,7 +325,7 @@ function pintar(){
     `<div class="box"><b>PvP:</b> ${esc(P.pvp)}</div><p class="small">Fuente: ${esc(P.fuente)}</p>`;
   }else if(s==="instructor"){
     h+=`<h3>Qué aprender y cuándo</h3>`+tabla(["Nivel","Qué"],c.instructor.map(i=>`<tr><td class="lv">${esc(i.nivel)}</td><td>${tx(i.que)}</td></tr>`))+
-    `<h3>Profesiones y razas</h3><div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div><div class="box"><b>Razas:</b> ${esc(c.razas)}</div><div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
+    `<h3>Profesiones y razas</h3><div class="box"><b>Profesiones:</b> ${esc(c.equipo.profesiones)}</div><div class="box"><b>Razas:</b> <a href="#${c.id}/razas" onclick="ir(null,'razas');return false">mira la pestaña Razas</a>, con la mejor de cada bando y actividad.</div><div class="box"><b>Ojo:</b> ${esc(c.equipo.notas)}</div>`;
   }else if(s==="exoticos"){
     h+=`<h3>Builds exóticas y objetos que merecen el desvío</h3><div class="grid">${c.exoticos.map(e=>`<article class="card"><h4>${esc(e.nombre)}</h4>
       <div class="k"><b>Qué hace</b>${esc(e.que)}</div><div class="y"><b>Cómo</b>${esc(e.como)}</div>
@@ -343,7 +346,7 @@ function construirIndice(){
   };
   for(const id of state.orden){const c=state.clases[id];
     const secs=secsDe(id).map(x=>x[0]);
-    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"||k==="razas"?"instructor":["especs","leveo","pve60","pvp_bg","pvp_mundo"].includes(k)?"guia":null); if(sec) recorrer(v,id,sec);}
+    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"?"instructor":["especs","leveo","pve60","pvp_bg","pvp_mundo"].includes(k)?"guia":null); if(sec) recorrer(v,id,sec);}
   }
 }
 function buscar(q){

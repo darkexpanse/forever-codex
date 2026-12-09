@@ -9,9 +9,9 @@
     "macros": "2026-12-09",
     "mascotas": "2026-12-09",
     "instructor": "2026-12-09",
-    "exoticos": "2026-12-09"
+    "exoticos": "2026-12-09",
+    "razas": "2026-12-09"
   },
-  "razas": "Alianza: humano (2 % de crítico, quita aturdimientos, detecta sigilo) o elfo de la noche (+10 % crítico 15 s, Fusión de las sombras). También enano y Skyborne. Horda: orco (Blood Fury, crítico pasivo, aturdimientos más cortos).",
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
   "leveo": {
     "pve": {

@@ -172,6 +172,10 @@ En PvP no gana quien más daño hace, sino quien tiene respuesta a lo que le mat
 
 De momento, solo druida: el vídeo de MMARKERS del 2 dic resumido con nuestras palabras y en nuestro orden. `bloques` son tablas (`cab`, `f`) o listas (`lista`), y `s` es el segundo del vídeo. `builds` apunta por nombre a tarjetas de `pvp_bg` y `pvp_mundo`. «Contra cada clase» sale de `enfrentamientos`. Los tiempos de reutilización se comprueban en los datos del juego. Si un parche toca algo o MMARKERS publica otra guía, actualízala. Se puede hacer lo mismo con otra clase cuando haya un vídeo o guía igual de completo: la pestaña sale sola.
 
+## Razas (`data/razas.json`)
+
+Cada clase tiene su pestaña Razas: las razas que pueden ser esa clase, por bando, en tres listas (PvE, PvP y leveo), con ★ en la mejor. El orden no se escribe a mano: `razas.js` lo calcula con las listas de las fuentes (3 puntos si va primera, 2 si va segunda, 1 si va más abajo) y desempata con la clasificación general. El leveo sale de esa clasificación. En cada revisión completa mira si alguna fuente ha actualizado su lista, o si hay otra con fecha posterior al último cambio de raciales, y cópiala tal cual: grupos en orden, y varias razas en un grupo si empatan. Si un hotfix toca raciales, revisa el orden y las notas y pon la fecha en `revision.razas` de cada clase. El arnés comprueba que cada raza puede ser esa clase y que la fuente existe.
+
 ## Trucos y cacharros (`general.json` → `trucos`)
 
 Pociones, abalorios y rarezas que dan ventaja a cualquiera. En cada revisión completa busca novedades en las guías de PvP de los creadores, Reddit y foros, y mira en `spell_store_inputs.json` y `db.json` de wowsims los objetos con botón de uso que nadie comenta (`rara`). Cada objeto lleva su id de Wowhead, nivel, bando, reutilización, truco y dónde sale. El efecto tiene que estar confirmado en Wowhead o en los datos del juego; un combo que nadie ha probado lo dice. Si un parche toca uno, corrígelo o quítalo. Nada de bugs, exploits ni automatizaciones.

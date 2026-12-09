@@ -1,0 +1,990 @@
+{
+ "fecha": "2026-12-09",
+ "intro": "Qué raza elegir para cada clase, por bando y actividad. Solo salen las razas que pueden ser esa clase. ★ marca la mejor.",
+ "metodo": "Tres listas publicadas después del ajuste de raciales del 26-27 oct: Conquest Capped, Mobalytics y Timesaver. Cada raza suma 3 puntos por ir primera en una lista, 2 por ir segunda y 1 por ir más abajo. Si dos razas empatan, desempata la clasificación general de razas de Conquest Capped. El leveo sale de esa misma clasificación, porque es la única fuente que lo puntúa.",
+ "notas": [
+  "El 8 dic Touch of the Grave (no-muerto) pasó a pegar un poco menos y a curar un 25 % más. Es posterior a las tres listas, pero es un cambio pequeño y no altera el orden."
+ ],
+ "fuentes": [
+  {
+   "id": "cc",
+   "autor": "Conquest Capped",
+   "titulo": "Race tier list y mejor raza por clase",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-race-tier-list/",
+   "fecha": "2026-11-22"
+  },
+  {
+   "id": "mob",
+   "autor": "Mobalytics",
+   "titulo": "Races Tier List",
+   "url": "https://mobalytics.gg/wow-forever/tier-lists/races",
+   "fecha": "2026-11-04"
+  },
+  {
+   "id": "ts",
+   "autor": "Timesaver",
+   "titulo": "Best race for each class after the final racial changes",
+   "url": "https://timesaver.gg/blog/wow-forever-racial-changes-best-race-every-class",
+   "fecha": "2026-11-20"
+  }
+ ],
+ "razas": {
+  "hu": {
+   "n": "Humano",
+   "b": "A",
+   "pve": "Ruthless: +1 % de crítico, y +10 % de Espíritu",
+   "pvp": "Will to Survive quita aturdimientos y Perception ve el sigilo"
+  },
+  "en": {
+   "n": "Enano",
+   "b": "A",
+   "pve": "Artisan's Precision: +1 % de golpe",
+   "pvp": "Stoneform quita sangrados, venenos y enfermedades: rompe a pícaros y cazadores"
+  },
+  "ne": {
+   "n": "Elfo de la noche",
+   "b": "A",
+   "pve": "Elune's Light: +10 % de crítico 15 s",
+   "pvp": "Shadowmeld y Quickness para cortar la pelea"
+  },
+  "gn": {
+   "n": "Gnomo",
+   "b": "A",
+   "pve": "Eureka!: +10 % de daño 8 s y un 5 % más de recurso máximo",
+   "pvp": "Escape Artist quita raíces y frenos"
+  },
+  "ska": {
+   "n": "Skyborne (High Order)",
+   "b": "A",
+   "pve": "Wind Blessed: +2 % de celeridad siempre, y Read Leyline para el maná",
+   "pvp": "Nada decisivo: caída lenta y poco más"
+  },
+  "or": {
+   "n": "Orco",
+   "b": "H",
+   "pve": "Blood Fury cada 2 min y +5 % de daño de mascota",
+   "pvp": "Hardiness: aturdimientos un 20 % más cortos"
+  },
+  "nm": {
+   "n": "No-muerto",
+   "b": "H",
+   "pve": "Touch of the Grave: daño y cura extra",
+   "pvp": "Will of the Forsaken rompe miedo, encantamientos y sueño"
+  },
+  "ta": {
+   "n": "Tauren",
+   "b": "H",
+   "pve": "+5 % de vida",
+   "pvp": "War Stomp: aturdimiento en área"
+  },
+  "tr": {
+   "n": "Trol",
+   "b": "H",
+   "pve": "Berserking: celeridad durante 15 s",
+   "pvp": "Berserking y regeneración"
+  },
+  "skh": {
+   "n": "Skyborne (Windshaper)",
+   "b": "H",
+   "pve": "Wind Blessed: +2 % de celeridad siempre",
+   "pvp": "Skysight: velocidad para huir o perseguir"
+  }
+ },
+ "leveo": {
+  "nm": "S",
+  "tr": "S",
+  "ta": "S",
+  "ne": "A",
+  "ska": "A",
+  "skh": "A",
+  "or": "B",
+  "hu": "B",
+  "gn": "B",
+  "en": "B"
+ },
+ "general": {
+  "pve": {
+   "ska": "S",
+   "skh": "S",
+   "hu": "S",
+   "or": "S",
+   "ne": "S",
+   "en": "A",
+   "tr": "A",
+   "gn": "A",
+   "nm": "B",
+   "ta": "B"
+  },
+  "pvp": {
+   "hu": "S",
+   "gn": "S",
+   "nm": "S",
+   "or": "A",
+   "en": "A",
+   "ne": "A",
+   "ta": "B",
+   "tr": "B",
+   "ska": "B",
+   "skh": "B"
+  }
+ },
+ "clases": {
+  "druida": {
+   "A": [
+    "ne",
+    "ska"
+   ],
+   "H": [
+    "ta",
+    "skh"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "ska"
+      ]
+     ],
+     "H": [
+      [
+       "skh"
+      ],
+      [
+       "ta"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "ska"
+      ]
+     ],
+     "H": [
+      [
+       "skh"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "ta"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "ta"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "ta"
+      ]
+     ]
+    }
+   },
+   "nota": "Para tanque en la Horda, tauren: más vida y War Stomp (Conquest Capped). Para curar en la Alianza, Skyborne por Read Leyline."
+  },
+  "cazador": {
+   "A": [
+    "hu",
+    "en",
+    "ne",
+    "ska"
+   ],
+   "H": [
+    "or",
+    "ta",
+    "tr",
+    "skh"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "en"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "tr"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    }
+   },
+   "nota": "En la Horda todas coinciden: orco, porque Command sube un 5 % el daño de la mascota. El elfo de la noche se la contagia con Elune's Light."
+  },
+  "mago": {
+   "A": [
+    "hu",
+    "gn",
+    "ska"
+   ],
+   "H": [
+    "or",
+    "nm",
+    "tr"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "ska"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "tr"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ],
+      [
+       "tr"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    }
+   },
+   "nota": "En PvE de la Horda no hay acuerdo: cada fuente pone una raza distinta en cabeza. La diferencia es pequeña."
+  },
+  "paladin": {
+   "A": [
+    "hu",
+    "en"
+   ],
+   "H": [
+    "nm"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "hu"
+      ],
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "hu",
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    }
+   },
+   "nota": "Sagrado: humano, por el Espíritu. Protección y Reprensión: enano, por el golpe y Stoneform. En la Horda solo puede ser no-muerto."
+  },
+  "sacerdote": {
+   "A": [
+    "hu",
+    "en",
+    "ne",
+    "gn"
+   ],
+   "H": [
+    "nm",
+    "tr"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ],
+      [
+       "tr"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ],
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "tr"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "hu",
+       "gn"
+      ],
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ],
+      [
+       "tr"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ],
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "nm",
+       "tr"
+      ]
+     ]
+    }
+   },
+   "nota": "Sombras en la Horda: trol, por Berserking. Sombras en la Alianza: enano, por el golpe (Timesaver). Recuerda que cada raza da al sacerdote dos hechizos propios."
+  },
+  "picaro": {
+   "A": [
+    "hu",
+    "en",
+    "ne",
+    "gn",
+    "ska"
+   ],
+   "H": [
+    "or",
+    "nm",
+    "tr",
+    "skh"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "ne",
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ],
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "hu"
+      ],
+      [
+       "ne"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "en",
+       "hu"
+      ],
+      [
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "tr"
+      ],
+      [
+       "or"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ],
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "nm"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    }
+   },
+   "nota": "En PvP coincide con Perplexity y Skill Capped: gnomo o humano en la Alianza, y no-muerto u orco en la Horda. Orco si lo que te mata son los aturdimientos."
+  },
+  "chaman": {
+   "A": [
+    "en"
+   ],
+   "H": [
+    "or",
+    "ta",
+    "tr",
+    "skh"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "skh"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "skh"
+      ],
+      [
+       "tr"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "or",
+       "tr"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "ta"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "en"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    }
+   },
+   "nota": "En la Alianza solo puede ser enano. Timesaver: orco para Mejora y trol para Elemental y Restauración."
+  },
+  "brujo": {
+   "A": [
+    "hu",
+    "gn"
+   ],
+   "H": [
+    "or",
+    "nm",
+    "tr"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "nm"
+      ]
+     ]
+    },
+    "ts": {
+     "H": [
+      [
+       "nm"
+      ]
+     ]
+    }
+   },
+   "nota": "Orco en PvE por Command, que también sube el daño del demonio. En PvP de la Alianza, el humano es el único que se quita los aturdimientos."
+  },
+  "guerrero": {
+   "A": [
+    "hu",
+    "en",
+    "ne",
+    "gn",
+    "ska"
+   ],
+   "H": [
+    "or",
+    "nm",
+    "ta",
+    "tr",
+    "skh"
+   ],
+   "pve": {
+    "cc": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "ska"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "skh"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "ne"
+      ],
+      [
+       "hu"
+      ],
+      [
+       "ska"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ],
+      [
+       "nm"
+      ],
+      [
+       "skh"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "en"
+      ],
+      [
+       "gn"
+      ]
+     ],
+     "H": [
+      [
+       "or",
+       "tr"
+      ]
+     ]
+    }
+   },
+   "pvp": {
+    "cc": {
+     "A": [
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "mob": {
+     "A": [
+      [
+       "gn"
+      ],
+      [
+       "hu"
+      ]
+     ],
+     "H": [
+      [
+       "or"
+      ]
+     ]
+    },
+    "ts": {
+     "A": [
+      [
+       "hu"
+      ]
+     ]
+    }
+   },
+   "nota": "Para tanque, el enano aguanta mejor por Stoneform y el golpe. En la Horda, el orco gana en todo."
+  }
+ }
+}

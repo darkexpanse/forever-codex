@@ -17,7 +17,7 @@ DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 leer = lambda n: json.loads((DATA / f"{n}.json").read_text(encoding="utf-8"))
 llano = lambda s: unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode()
 ESTADOS = {"vigente", "cambiado", "desfasado", "sin_confirmar"}
-SEC_CLASE = ["guia", "guia_pvp", "enfrentamientos", "macros", "mascotas", "instructor", "exoticos"]
+SEC_CLASE = ["guia", "guia_pvp", "razas", "enfrentamientos", "macros", "mascotas", "instructor", "exoticos"]
 SEC_GEN = ["trucos", "consumibles", "raciales", "legado", "zonas", "honor", "doble_espec"]
 POR_ELEMENTO = {"exoticos": lambda c: c["exoticos"], "trucos": lambda c: c["trucos"]["items"]}
 
@@ -44,7 +44,7 @@ def revisar(cid, c, meta, A):
     u = umbral(meta, None if cid == "general" else c["nombre"])
     R = c.get("revision", {})
     for s in secs:
-        if s not in c and s != "guia": continue  # la Guía sale de `especs`, `leveo`, las tarjetas y pvp.json
+        if s not in c and s not in ("guia", "razas"): continue  # la Guía sale de `especs`, `leveo`, las tarjetas y pvp.json
         if s in POR_ELEMENTO:
             for x in POR_ELEMENTO[s](c):
                 n = x.get("nombre")
@@ -58,6 +58,17 @@ def revisar(cid, c, meta, A):
         if s not in POR_ELEMENTO or f:
             if f < u["fecha"]: errores.append(f"{s}: revisada {f or 'nunca'}, anterior al hotfix del {u['fecha']} ({u['clase']}). Repásala contra ese hotfix y pon la fecha en `revision`.")
             if f > hoy: errores.append(f"{s}: fecha de revisión futura")
+    if cid != "general":  # razas: solo las que pueden ser la clase, y fuentes conocidas
+        Z = leer("razas"); Rc = Z["clases"].get(cid)
+        if not Rc: errores.append("razas: falta la clase en data/razas.json")
+        else:
+            fs = {f["id"] for f in Z["fuentes"]}
+            for act in ("pve", "pvp"):
+                for s, L in Rc.get(act, {}).items():
+                    if s not in fs: errores.append(f"razas {act}: fuente desconocida {s}")
+                    for b, gr in L.items():
+                        for r in sum(gr, []):
+                            if r not in Rc[b]: errores.append(f"razas {act} {s}: {r} no puede ser esta clase en {b}")
     otros = [("pvp", leer("pvp")["especs"])] if cid != "general" else []
     for campo, t in [x for o in [c] + [v for _, v in otros] for x in textos(o if o is c else {k: w for k, w in o.items() if k.startswith(cid + "/")})]:
         for r in A["retirados"]:
