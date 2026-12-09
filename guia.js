@@ -84,7 +84,9 @@ function pintarGuia(){
   if(!calc.ruta) return h;
   const x=calc.ruta==="x"?null:buscarRuta(calc.clase,calc.ruta), V=[["talentos","Talentos"],...(x?[["juego","Cómo se juega"]]:[]),["equipo","Equipo"],...(x?[["porque","Por qué"]]:[])];
   if(!V.some(v=>v[0]===calc.vista)) calc.vista="talentos";
-  return h+`<h2 class="gt" id="gt">${x?`${esc(x.n)} <span class="pill">${esc(x.p)}</span>${esIA(x.b)?` <span class="rec ia" title="${ETQ.ia[1]}">IA</span>`:""}`:"Tu build"}</h2>
+  const D=x&&x.m.startsWith("leveo")&&state.clases[calc.clase].leveo_trucos?.decision;
+  const hd=!D?"":`<div class="box"><b>¿Armas o Protección?</b><div class="twrap"><table class="simt pvpt"><thead><tr>${D.cab.map(t=>`<th>${esc(t)}</th>`).join("")}</tr></thead><tbody>${D.filas.map(f=>`<tr>${f.map((v,i)=>`<td${i?"":` class="b"`}>${tx(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="small">${tx(D.nota)}</p></div>`;
+  return h+hd+`<h2 class="gt" id="gt">${x?`${esc(x.n)} <span class="pill">${esc(x.p)}</span>${esIA(x.b)?` <span class="rec ia" title="${ETQ.ia[1]}">IA</span>`:""}`:"Tu build"}</h2>
   <div class="cbar"><div class="nivel"><button class="cb" onclick="ponNivel(calc.nivel-1)" aria-label="Bajar un nivel">−</button>
       <div class="num"><small>Nivel</small><b id="cnum"></b></div>
       <button class="cb" onclick="ponNivel(calc.nivel+1)" aria-label="Subir un nivel">+</button>

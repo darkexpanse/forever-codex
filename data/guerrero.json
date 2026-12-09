@@ -386,7 +386,27 @@
       "Primeros auxilios siempre. Minería y Herrería para las piedras de afilar; Desollar da dinero pronto y un +2 % de crítico en el campamento.",
       "Legado: Thrill of Adventure 5/5. Saco de dormir acogedor: hasta un 3 % más de experiencia."
     ],
-    "fuente": "Method (14 nov), Conquest Capped (26 nov) y wowforeverleveling (9 nov)"
+    "fuente": "Method (14 nov), Conquest Capped (26 nov) y wowforeverleveling (9 nov)",
+    "decision": {
+      "cab": [
+        "Cómo subes",
+        "Antes del 40",
+        "Desde el 40"
+      ],
+      "filas": [
+        [
+          "Solo",
+          "Protección: aguanta las emboscadas y casi no paras entre peleas.",
+          "Doble especialización: Protección para subir y Armas para pelear."
+        ],
+        [
+          "Con sanadores",
+          "Armas: con alguien curando, pega más y Sweeping Strikes (30) limpia grupos.",
+          "Armas."
+        ]
+      ],
+      "nota": "El PvP de Armas depende de Mortal Strike, que llega al 40. Antes, un Armas solo es fácil de kitear y solo se cura con Victory Rush. Con apoyo, su gran debilidad desaparece: en el mundo el guerrero es B con apoyo y C en solitario. Criterio de Codex con Method (14 nov) y Conquest Capped (26 nov)."
+    }
   },
   "pve60": [
     {
@@ -929,7 +949,7 @@
             ],
             "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
             "nota": "La misma ruta vale para las dos cosas.",
-            "aviso": "Si subes solo en servidor PvP, Protección aguanta mejor las emboscadas. Esta es para cuando vas en grupo."
+            "aviso": "Para subir en grupo o con sanadores. Si subes solo en servidor PvP, Protección hasta el 40 y luego doble especialización (mira la tabla «Qué especialización»)."
           }
         ],
         "mazmorras": [
