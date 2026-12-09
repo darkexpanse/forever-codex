@@ -118,6 +118,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
 .twrap{overflow-x:auto;margin:10px 0}.simt{border-collapse:collapse;font:14px system-ui,sans-serif;width:100%}.simt th,.simt td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .simt th{color:var(--muted);font-weight:600;font-size:13px}.simt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.simt td.b{font-weight:700;color:var(--ink)}.simt td.n{color:var(--muted)}.simt tr.yo td{background:var(--panel2)}.simt tr.yo td:first-child{box-shadow:inset 3px 0 var(--c)}
 .trc{display:flex;gap:12px;align-items:center}.trc img{width:40px;height:40px;border-radius:6px;border:1px solid var(--line)}.trm{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tr p{margin:8px 0}.trt{border-left:3px solid var(--gold2);padding-left:10px;margin:8px 0;line-height:1.5}.trf{display:flex;flex-wrap:wrap;gap:10px 14px;margin:12px 0;font:14px system-ui,sans-serif}.trf label{display:grid;gap:4px;color:var(--muted)}.trf input,.trf select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:16px system-ui,sans-serif;min-height:42px}.trf input{width:84px}.pn.az{color:#8fc1ff}.pn.ra{color:#d9a6ff}
+.gpi{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.gpi button{min-height:42px}.gph{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.gph a{font:13px system-ui,sans-serif}.gp h3{scroll-margin-top:12px}
 .pvpt td{line-height:1.5}.pvpt td.b{min-width:92px}.pn{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:700;font-size:12.5px;border:1px solid}.pn.ok{color:#7fd88a}.pn.me{color:#f0cf7a}.pn.ko{color:#ff9a8f}.ficha h3{margin-top:22px}.ficha h3:first-child{margin-top:0}
 .simt th{white-space:normal;text-transform:none;letter-spacing:0;vertical-align:bottom}.rub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;font:14px system-ui,sans-serif;margin:10px 0}.rub>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}.rub p{margin:0 0 4px}
 .peso{font-size:12px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}.peso.clave{color:var(--gold2);border-color:#6b5a2a}
@@ -171,14 +172,14 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano son los de Wowhead; pasa el ratón para ver el inglés. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
-<script src="guia.js?v=5"></script>
+<script src="guia.js?v=6"></script>
 <script src="evidencia.js?v=4"></script>
-<script src="pvp.js?v=2"></script>
+<script src="pvp.js?v=3"></script>
 <script src="trucos.js?v=1"></script>
 <script src="equipo.js?v=2"></script>
 <script>
 const SEC_CLASE=[
-  ["guia","Guía"],
+  ["guia","Guía"],["guia_pvp","Guía PvP"],
   ["enfrentamientos","Enfrentamientos"],["macros","Macros"],["mascotas","Mascotas"],
   ["instructor","Instructor y profesiones"],["exoticos","Exóticos"],["fuentes","Fuentes"]
 ];
@@ -191,7 +192,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtFecha=f=>{if(!f)return"";const [y,m,d]=f.split("-");const mm=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];return d?`${+d} ${mm[m-1]} ${y}`:(m?`${mm[m-1]} ${y}`:y)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return u}};
-const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas"].includes(k)||state.clases[id]?.[k]);
+const secsDe=id=>id==="general"?SEC_GEN:SEC_CLASE.filter(([k])=>!["mascotas","guia_pvp"].includes(k)||state.clases[id]?.[k]);
 let glosRe=null,glosMap={};
 function tx(t){ // escapa y pone los talentos y habilidades en el idioma elegido; el otro nombre sale al pasar el ratón
   let h=esc(t); if(!glosRe||state.idioma==="en") return h;
@@ -286,6 +287,7 @@ function pintar(){
   if(state.clase==="general"){v.innerHTML=pintarGeneral(c,s);return;}
   if(s==="guia"){v.innerHTML=pintarGuia();if(calc.ruta) refrescar(); else history.replaceState(null,"",hashCalc());return;}
   let h=`<p class="intro">${esc(c.resumen)}</p>`;
+  if(s==="guia_pvp"){v.innerHTML=pintarGuiaPvp(c);return;}
   if(s==="enfrentamientos"){const E=c.enfrentamientos;
     h+=`<h3>Cómo ganar a cada clase</h3><div class="box"><b>Tus botones de huida:</b> ${tx(E.huida)}</div>`+
     tabla(["Contra","Plan"],E.vs.map(e=>`<tr><td class="lv">${esc(e.contra)}</td><td>${tx(e.plan)}</td></tr>`))+`<p class="small">${esc(E.fuente)}</p>`;

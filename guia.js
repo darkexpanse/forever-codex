@@ -105,6 +105,7 @@ function pintarJuego(c,x){
     ${b.juego_auto?`<p class="small">${etq("calc")} ${esc(b.juego_auto)}</p>`:""}${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>${pvp?pintarFicha(c,x):""}${pintarUso(c.id,x)}
   <section class="espec"><h3>Errores típicos</h3><ul class="tips">${e.errores.map(z=>`<li>${tx(z)}</li>`).join("")}</ul></section>
   ${pvp?`<section class="espec"><h3>${x.m==="bg"?"El "+esc(c.nombre.toLowerCase())+" en campos de batalla":"Cómo ganar fuera"}</h3><p>${tx(P.resumen)}</p>${P.consejos?`<ul class="tips">${P.consejos.map(z=>`<li>${tx(z)}</li>`).join("")}</ul>`:`<div class="box"><b>Tier y debilidades:</b> ${tx(P.tiers)}</div>`}
+    ${c.guia_pvp?`<p><a href="#${c.id}/guia_pvp" onclick="ir(null,'guia_pvp');return false">${esc(c.guia_pvp.titulo)}</a>: formas, control, curas, errores y campos de batalla.</p>`:""}
     <p class="small">Más: <a href="#${c.id}/enfrentamientos" onclick="ir(null,'enfrentamientos');return false">cómo ganar a cada clase</a>, <a href="#${c.id}/macros" onclick="ir(null,'macros');return false">macros</a> y <a href="#general/consumibles" onclick="ir('general','consumibles');return false">consumibles</a>.</p></section>`:""}`;
 }
 function cargarRuta(id){

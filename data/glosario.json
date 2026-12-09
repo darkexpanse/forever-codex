@@ -2,6 +2,11 @@
  "nota": "Nombres del cliente en castellano según Wowhead (Forever, es), leídos el 7 dic 2026. verificado=false: pendiente.",
  "lista": [
   {
+   "en": "Abolish Poison",
+   "es": "Suprimir veneno",
+   "verificado": true
+  },
+  {
    "en": "Accelerant",
    "es": "Acelerante",
    "verificado": true
@@ -372,11 +377,6 @@
    "verificado": true
   },
   {
-   "en": "Call Pet",
-   "es": "Llamar a mascota",
-   "verificado": true
-  },
-  {
    "en": "Call of Flame",
    "es": "Llamada de la llama",
    "verificado": true
@@ -384,6 +384,11 @@
   {
    "en": "Call of Thunder",
    "es": "Llamada del trueno",
+   "verificado": true
+  },
+  {
+   "en": "Call Pet",
+   "es": "Llamar a mascota",
    "verificado": true
   },
   {
@@ -1002,6 +1007,11 @@
    "verificado": true
   },
   {
+   "en": "Fire and Brimstone",
+   "es": "Fuego y azufre",
+   "verificado": true
+  },
+  {
    "en": "Fire Blast",
    "es": "Explosión de Fuego",
    "verificado": true
@@ -1014,11 +1024,6 @@
   {
    "en": "Fire Power",
    "es": "Poder de Fuego",
-   "verificado": true
-  },
-  {
-   "en": "Fire and Brimstone",
-   "es": "Fuego y azufre",
    "verificado": true
   },
   {
@@ -1289,6 +1294,11 @@
   {
    "en": "Heroic Strike",
    "es": "Golpe heroico",
+   "verificado": true
+  },
+  {
+   "en": "Hibernate",
+   "es": "Hibernar",
    "verificado": true
   },
   {
@@ -2067,11 +2077,6 @@
    "verificado": true
   },
   {
-   "en": "Master Summoner",
-   "es": "Maestro invocador",
-   "verificado": true
-  },
-  {
    "en": "Master of Deception",
    "es": "Maestro de la decepción",
    "verificado": true
@@ -2084,6 +2089,11 @@
   {
    "en": "Master of Elements",
    "es": "Maestro de los elementos",
+   "verificado": true
+  },
+  {
+   "en": "Master Summoner",
+   "es": "Maestro invocador",
    "verificado": true
   },
   {
@@ -2237,6 +2247,11 @@
    "verificado": true
   },
   {
+   "en": "Nature's Grasp",
+   "es": "Gracia de la naturaleza",
+   "verificado": true
+  },
+  {
    "en": "Nature's Majesty",
    "es": "Majestuosidad de la naturaleza",
    "verificado": true
@@ -2317,6 +2332,11 @@
    "verificado": true
   },
   {
+   "en": "Power in Light",
+   "es": "Poder en la Luz",
+   "verificado": true
+  },
+  {
    "en": "Power Infusion",
    "es": "Infusión de poder",
    "verificado": true
@@ -2329,11 +2349,6 @@
   {
    "en": "Power Word: Shield",
    "es": "Palabra de poder: escudo",
-   "verificado": true
-  },
-  {
-   "en": "Power in Light",
-   "es": "Poder en la Luz",
    "verificado": true
   },
   {
@@ -2737,6 +2752,11 @@
    "verificado": true
   },
   {
+   "en": "Shadow and Flame",
+   "es": "Sombras y llamas",
+   "verificado": true
+  },
+  {
    "en": "Shadow Bolt",
    "es": "Descarga de las Sombras",
    "verificado": true
@@ -2779,11 +2799,6 @@
   {
    "en": "Shadow Word: Pain",
    "es": "Palabra de las Sombras: dolor",
-   "verificado": true
-  },
-  {
-   "en": "Shadow and Flame",
-   "es": "Sombras y llamas",
    "verificado": true
   },
   {
@@ -2947,6 +2962,11 @@
    "verificado": true
   },
   {
+   "en": "Spirit of Redemption",
+   "es": "Espíritu de redención",
+   "verificado": true
+  },
+  {
    "en": "Spirit Tap",
    "es": "Transfusión de espíritu",
    "verificado": true
@@ -2954,11 +2974,6 @@
   {
    "en": "Spirit Weapons",
    "es": "Armas de espíritu",
-   "verificado": true
-  },
-  {
-   "en": "Spirit of Redemption",
-   "es": "Espíritu de redención",
    "verificado": true
   },
   {
@@ -3264,6 +3279,11 @@
   {
    "en": "Wand Specialization",
    "es": "Especialización en varitas",
+   "verificado": true
+  },
+  {
+   "en": "War Stomp",
+   "es": "Pisotón de guerra",
    "verificado": true
   },
   {

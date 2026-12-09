@@ -648,6 +648,94 @@
         "por_que": "Gift of the Earthmother quita 0,5 s al tiempo global de Rejuvenation, Swiftmend y Wild Growth. Raíces ya funcionan en interiores.",
         "fuente": "Kargoz (Mobalytics, 13 oct)",
         "equivale": "resto-bg"
+      },
+      {
+        "nombre": "Resto con Feral Charge (MMARKERS)",
+        "puntos": "5 / 11 / 35",
+        "clave": "Wild Growth, Improved Regrowth 5/5, Nature's Swiftness, Swiftmend, Feral Charge",
+        "por_que": "Para curar sin renunciar a Feral Charge. Improved Regrowth gana valor desde que todos tienen más vida.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Genesis": 5,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Feral Charge": 1,
+          "Nature's Focus": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Gift of Nature": 4,
+          "Bloom": 1,
+          "Improved Rejuvenation": 3,
+          "Swiftmend": 1,
+          "Nature's Swiftness": 1,
+          "Living Spirit": 3,
+          "Improved Regrowth": 5,
+          "Wild Growth": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Llevar la bandera (MMARKERS)",
+        "puntos": "0 / 30 / 21",
+        "clave": "Thick Hide 3/3, Natural Reaction 5/5, Nature's Swiftness, Swiftmend, Feral Charge",
+        "por_que": "Oso duro con dos curas instantáneas. Desde el 7 dic Thick Hide y Natural Reaction dan bastante más.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Thick Hide": 3,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 2,
+          "Predatory Discipline": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Natural Reaction": 5,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Improved Rejuvenation": 2,
+          "Swiftmend": 1,
+          "Nature's Swiftness": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Equilibrio PvP (MMARKERS)",
+        "puntos": "33 / 0 / 18",
+        "clave": "Moonkin Form, Eclipse, Improved Starfire 2/2, Nature's Focus, Swiftmend",
+        "por_que": "Starfire rápido que puede aturdir, detrás de tu grupo. No lleva Feral Charge.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Starlight Wrath": 5,
+          "Genesis": 5,
+          "Moonglow": 3,
+          "Moon and Stars": 2,
+          "Nature's Majesty": 2,
+          "Nature's Reach": 2,
+          "Nature's Splendor": 1,
+          "Insect Swarm": 1,
+          "Vengeance": 5,
+          "Improved Starfire": 2,
+          "Nature's Grace": 1,
+          "Eclipse": 3,
+          "Moonkin Form": 1,
+          "Nature's Focus": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Swiftmend": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
       }
     ],
     "tiers": "Leprestore (19 oct): resto en BG premade A; resto/feral en duelos B. Debilidades: sin Cyclone y feral sin reducción de curación tipo Golpe mortal."
@@ -752,6 +840,160 @@
           "Living Spirit": 3
         },
         "arbol_de": "Skill Capped (29 nov)"
+      },
+      {
+        "nombre": "Tri-spec equilibrada (MMARKERS)",
+        "puntos": "18 / 11 / 22",
+        "clave": "Insect Swarm, Feral Charge, Nature's Swiftness, Swiftmend, Improved Starfire 2/2",
+        "por_que": "Su favorita para todo: daño en el tiempo, oso para cortar y dos curas instantáneas. Skill Capped publica una casi igual (16/11/24).",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Genesis": 5,
+          "Moonglow": 3,
+          "Moon and Stars": 2,
+          "Nature's Majesty": 2,
+          "Nature's Reach": 2,
+          "Nature's Splendor": 1,
+          "Insect Swarm": 1,
+          "Improved Starfire": 2,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Feral Charge": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Improved Rejuvenation": 3,
+          "Swiftmend": 1,
+          "Nature's Swiftness": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Gato con curas (MMARKERS)",
+        "puntos": "11 / 23 / 17",
+        "clave": "Feral Charge, Leader of the Pack, Swiftmend, Natural Shapeshifter",
+        "por_que": "Más daño en gato y sigues teniendo Swiftmend. Pierde Nature's Swiftness. Con tanto daño suelto, aguantar en gato cuesta.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Genesis": 5,
+          "Moon and Stars": 1,
+          "Nature's Majesty": 2,
+          "Nature's Reach": 2,
+          "Nature's Splendor": 1,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Thick Hide": 1,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 1,
+          "Lacerate": 1,
+          "Predatory Discipline": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Heart of the Wild": 5,
+          "Naturalist": 4,
+          "Reflection": 3,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Swiftmend": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Feral a tope (MMARKERS)",
+        "puntos": "7 / 32 / 12",
+        "clave": "Rend and Tear 5/5, Primal Bite, Shifting Power, Feral Charge, Natural Shapeshifter",
+        "por_que": "Daño puro y sin curas de emergencia: abre tú siempre.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Genesis": 5,
+          "Nature's Reach": 2,
+          "Ferocity": 2,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 3,
+          "Predatory Discipline": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Rend and Tear": 5,
+          "Primal Bite": 1,
+          "Shifting Power": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 4,
+          "Natural Shapeshifter": 3
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Feral con Swiftmend (MMARKERS)",
+        "puntos": "0 / 35 / 16",
+        "clave": "Rend and Tear 5/5, Primal Bite, Shifting Power, Swiftmend, Feral Charge",
+        "por_que": "Casi todo el daño feral y una cura instantánea por si la apertura falla.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Ferocity": 5,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 3,
+          "Predatory Discipline": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Rend and Tear": 5,
+          "Primal Bite": 1,
+          "Shifting Power": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Reflection": 1,
+          "Natural Shapeshifter": 3,
+          "Bloom": 1,
+          "Swiftmend": 1
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
+      },
+      {
+        "nombre": "Oso (MMARKERS)",
+        "puntos": "0 / 38 / 13",
+        "clave": "Natural Reaction 5/5, Primal Bite, Lacerate, Rend and Tear 4/5, Feral Charge",
+        "por_que": "Pelea larga en oso dejando que los sangrados trabajen. El 7 dic subieron Natural Reaction y el golpe de Lacerate: ahora es mejor que cuando la publicó.",
+        "fuente": "MMARKERS (Talents Forever, 2 dic)",
+        "arbol": {
+          "Ferocity": 5,
+          "Furor": 5,
+          "Feral Swiftness": 2,
+          "Brutal Impact": 2,
+          "Savage Fury": 2,
+          "Feral Charge": 1,
+          "Sharpened Claws": 2,
+          "Predatory Strikes": 3,
+          "Lacerate": 1,
+          "Blood Frenzy": 2,
+          "Leader of the Pack": 1,
+          "Natural Instinct": 2,
+          "Rend and Tear": 4,
+          "Natural Reaction": 5,
+          "Primal Bite": 1,
+          "Heart of the Wild": 5,
+          "Naturalist": 5,
+          "Natural Shapeshifter": 3
+        },
+        "arbol_de": "MMARKERS en Talents Forever (visto el 9 dic)"
       }
     ],
     "consejos": [
@@ -1029,53 +1271,363 @@
       "fecha": "2026-12-05",
       "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/druid",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Complete Druid PvP Guide (vídeo)",
+      "autor": "MMARKERS",
+      "fecha": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=Z4Coz9Gts2I",
+      "tipo": "creador"
+    },
+    {
+      "titulo": "Todas sus builds de druida",
+      "autor": "MMARKERS (Talents Forever)",
+      "fecha": "2026-12-02",
+      "url": "https://talentsforever.com/creators/mmarkers",
+      "tipo": "creador"
     }
   ],
+  "guia_pvp": {
+    "titulo": "Guía PvP de druida",
+    "autor": "MMARKERS",
+    "url": "https://www.youtube.com/watch?v=Z4Coz9Gts2I",
+    "fecha": "2026-12-02",
+    "revisado": "2026-12-09",
+    "idea": "El druida no gana de un golpe: pone daño en el tiempo, se va, se cura y vuelve. Casi nadie te alcanza y casi nadie quita tus raíces. En mundo abierto, MMARKERS lo considera la mejor clase en uno contra uno, justo porque siempre puedes irte.",
+    "builds": [
+      [
+        "Todo: duelos, mundo y campos de batalla",
+        "Tri-spec equilibrada (MMARKERS)",
+        "18 / 11 / 22",
+        "pvp_mundo"
+      ],
+      [
+        "Segunda opción si te gusta el gato",
+        "Gato con curas (MMARKERS)",
+        "11 / 23 / 17",
+        "pvp_mundo"
+      ],
+      [
+        "Matar rápido desde sigilo",
+        "Feral a tope (MMARKERS)",
+        "7 / 32 / 12",
+        "pvp_mundo"
+      ],
+      [
+        "Feral con segunda vida",
+        "Feral con Swiftmend (MMARKERS)",
+        "0 / 35 / 16",
+        "pvp_mundo"
+      ],
+      [
+        "Pelear en oso",
+        "Oso (MMARKERS)",
+        "0 / 38 / 13",
+        "pvp_mundo"
+      ],
+      [
+        "Curar en campos de batalla",
+        "Resto con Feral Charge (MMARKERS)",
+        "5 / 11 / 35",
+        "pvp_bg"
+      ],
+      [
+        "Portador de bandera",
+        "Llevar la bandera (MMARKERS)",
+        "0 / 30 / 21",
+        "pvp_bg"
+      ],
+      [
+        "Daño a distancia",
+        "Equilibrio PvP (MMARKERS)",
+        "33 / 0 / 18",
+        "pvp_bg"
+      ]
+    ],
+    "bloques": [
+      {
+        "t": "Antes de pelear, cuatro preguntas",
+        "s": 240,
+        "cab": [
+          "Pregunta",
+          "Qué cambia"
+        ],
+        "f": [
+          [
+            "¿Quién va a recibir?",
+            "Pon las curas antes del golpe, no después. Contra un guerrero suele rendir más clavarlo con raíces que curar lo que pega."
+          ],
+          [
+            "¿Pega de golpe o poco a poco?",
+            "De golpe: oso antes de que llegue. Poco a poco: curas en el tiempo y distancia."
+          ],
+          [
+            "¿Quién me puede cortar?",
+            "Mago y brujo con manáfago son los peores. Si hay uno a la vista, ponte tras una esquina para lanzar."
+          ],
+          [
+            "¿Por dónde me voy?",
+            "Decídelo antes de entrar. Si sale mal: forma de viaje, cúrate, sigilo y empiezas otra vez con ventaja."
+          ]
+        ]
+      },
+      {
+        "t": "Qué forma y cuándo",
+        "s": 365,
+        "cab": [
+          "Forma",
+          "Para qué",
+          "Cuidado"
+        ],
+        "f": [
+          [
+            "Gato",
+            "Entrar, poner Rake y Rip, y salir. Quedarte solo si el rival lleva tela o ya gastó su aturdimiento.",
+            "Es muy blando. Sal antes de que te aturdan, no después."
+          ],
+          [
+            "Oso",
+            "Donde pasas casi todo el duelo: aguantas, pegas con Maul y los sangrados siguen. Entra antes de la carga del guerrero o del aturdimiento del pícaro.",
+            "Pon las curas antes de entrar, o tendrás que salir enseguida."
+          ],
+          [
+            "Normal",
+            "Curas, raíces, Moonfire e Insect Swarm.",
+            "Nunca delante de un guerrero o un pícaro que aún tenga su aturdimiento."
+          ],
+          [
+            "Viaje",
+            "Irte, cambiar de base y quitarte frenos.",
+            "Solo al aire libre. Dentro, usa el gato con Feral Swiftness."
+          ]
+        ]
+      },
+      {
+        "t": "Tus botones de control",
+        "s": 880,
+        "cab": [
+          "Botón",
+          "Cada",
+          "Cómo sacarle partido"
+        ],
+        "f": [
+          [
+            "Feral Charge (oso)",
+            "15 s",
+            "Corta el hechizo y clava 4 s. Guárdala para la cura o el hechizo importante. También sirve para alejarte: carga a otro enemigo, una mascota o un tótem."
+          ],
+          [
+            "Feral Charge (gato)",
+            "30 s",
+            "Salta, pero no corta, y te deja sin la de oso. Solo para rematar, por ejemplo tras el Blink del mago."
+          ],
+          [
+            "Bash",
+            "30 s con Brutal Impact",
+            "Con el talento dura 5 s. Como el abalorio tarda 5 minutos, casi nadie sale. Úsalo en cada pelea."
+          ],
+          [
+            "Entangling Roots",
+            "—",
+            "Lanza el rango 1: clava lo mismo y cuesta muy poco maná. Se rompen cuando quieren, así que no cuentes los segundos. Guerreros y pícaros no salen, salvo gnomos."
+          ],
+          [
+            "Nature's Grasp",
+            "1 min",
+            "Al primero que te pegue lo deja clavado. Se puede activar estando en forma."
+          ],
+          [
+            "Hibernate",
+            "—",
+            "Duerme a druidas en forma animal, chamanes en lobo y mascotas de cazador. Con Nature's Swiftness es instantáneo: MMARKERS durmió así a un druida que iba a coger la bandera."
+          ],
+          [
+            "Barkskin",
+            "1 min, dura 15 s",
+            "Que los golpes no retrasen tu lanzamiento. Actívalo antes de la cura, las raíces o el Hibernate que decide la pelea."
+          ]
+        ]
+      },
+      {
+        "t": "Curarte sin morir",
+        "s": 478,
+        "lista": [
+          "Regrowth antes de entrar, aunque estés al máximo: con Nature's Splendor dura casi 30 s y deja listo Swiftmend.",
+          "Rejuvenation no cura nada los primeros 3 s. No es una cura de emergencia: primero Regrowth o Swiftmend.",
+          "Ten siempre un botón instantáneo guardado, Swiftmend o Nature's Swiftness. Mientras lo tengas, puedes apretar más.",
+          "Frenzied Regeneration convierte ira en vida durante 10 s. Entra con la barra llena o con Enrage, y sigue pegando a lo que sea, aunque sea un tótem. Si te pegan varios, no hace falta Enrage, que baja la armadura.",
+          "Gánate el hueco: Feral Charge, Nature's Grasp, una columna o War Stomp si eres tauren. Luego lanza.",
+          "Si te cortan, no te quedes mirando: oso, Feral Charge y Bash hasta que vuelva la escuela.",
+          "Engaña el corte con Starfire. Es Arcano, así que tus curas de Naturaleza siguen libres. Con mago y brujo quedan unos 3 s de silencio igualmente."
+        ]
+      },
+      {
+        "t": "Hacer daño",
+        "s": 580,
+        "cab": [
+          "Contra",
+          "Apertura",
+          "Por qué"
+        ],
+        "f": [
+          [
+            "Placas y malla",
+            "Pounce → Rake → Rip → distancia → Moonfire",
+            "Los sangrados ignoran la armadura."
+          ],
+          [
+            "Tela",
+            "Ravage → Shred → Ferocious Bite",
+            "Sin armadura, el golpe directo pega más. El mago sale de Pounce con Blink."
+          ],
+          [
+            "Cualquiera, kiteando",
+            "Moonfire e Insect Swarm → raíces → Starfire mientras aguanten",
+            "Si no se rompen, repite."
+          ],
+          [
+            "Para rematar",
+            "Moonfire de rango bajo, repetido",
+            "Pega sin reiniciar el Moonfire bueno que ya tiene puesto."
+          ],
+          [
+            "Con Clearcasting",
+            "Shred si vas ganando; Regrowth o Healing Touch si no",
+            "Es una habilidad gratis: no la gastes en algo barato."
+          ]
+        ]
+      },
+      {
+        "t": "Los cinco fallos que más peleas cuestan",
+        "s": 1685,
+        "cab": [
+          "Fallo",
+          "Haz esto"
+        ],
+        "f": [
+          [
+            "Cambiar de forma sin parar",
+            "Te deja sin maná. Contra el mago, traga el freno y guarda el cambio para Frost Nova."
+          ],
+          [
+            "Que te pillen fuera de forma",
+            "Pícaro cerca o guerrero mirándote: oso ya."
+          ],
+          [
+            "Curarte tarde",
+            "Cúrate cuando aún tienes margen y con algo que actúe al momento, no con Rejuvenation."
+          ],
+          [
+            "Quedarte dentro de más",
+            "Sangrados puestos y fuera. Si no muere en esa ventana, oso o distancia."
+          ],
+          [
+            "Kitear tarde",
+            "Tus daños en el tiempo trabajan solos. Vete mientras te sobra vida."
+          ]
+        ]
+      },
+      {
+        "t": "Campos de batalla",
+        "s": 2630,
+        "cab": [
+          "Mapa",
+          "Tu trabajo"
+        ],
+        "f": [
+          [
+            "Garganta Grito de Guerra",
+            "Llevas la bandera. Si ya hay otro druida, lo escoltas. Si la lleva el rival, raíces sin parar."
+          ],
+          [
+            "Cuenca de Arathi",
+            "Flota entre dos bases y avisa pronto. Solo en una bandera, Barkskin y después Frenzied Regeneration en oso: ganas tiempo hasta que lleguen."
+          ],
+          [
+            "Islas Lanza Negra",
+            "Casi todos van al centro. Entra en sigilo en una base con un solo defensor."
+          ],
+          [
+            "Valle de Alterac",
+            "Cura y clava cerca de los objetivos. En sigilo llegas a torres y búnkeres."
+          ]
+        ]
+      },
+      {
+        "t": "Si llevas la bandera",
+        "s": 2730,
+        "lista": [
+          "Mira el mapa antes de cogerla y sal por donde no esté la pelea.",
+          "Pon una tecla a las marcas (ping) y señala por dónde vas. Pide por el chat a un sanador concreto.",
+          "Corre hacia tu gente y hacia tu cementerio, nunca al revés.",
+          "Feral Charge a cualquier cosa que tengas delante acorta camino, incluso rampa arriba.",
+          "Dentro del túnel no hay forma de viaje: gato con Feral Swiftness y Dash."
+        ]
+      },
+      {
+        "t": "Equipo, interfaz y maná",
+        "s": 2870,
+        "lista": [
+          "Rango 2: el abalorio de PvP, lo primero que debes comprar.",
+          "El bonus de 4 piezas del equipo de PvP: 15 % más de velocidad en gato, oso y viaje. MMARKERS lo pone por delante de todo.",
+          "Puedes mezclar: bonus feral y el resto con piezas de curar. Para Equilibrio también prefiere el conjunto de sanador, salvo que solo quieras pegar fuerte.",
+          "Addons que usa: SpellActivationOverlay para ver Clearcasting y BetterBlizzPlates para las placas de nombre. Con el modo edición puedes sacar el tiempo de tus curas junto a tu barra.",
+          "Faerie Fire es gratis en gato y oso. Siempre en pícaros, para que no desaparezcan, y en druidas.",
+          "Innervate pronto, pero no al 70 %: se desperdicia."
+        ]
+      }
+    ]
+  },
   "enfrentamientos": {
-    "fuente": "Síntesis de Codex a partir de Kargoz (13 oct), Leprestore (30 oct) y Conquest Capped (19 nov): puntos fuertes, debilidades y herramientas de huida de cada clase. Sin verificar a 60.",
+    "fuente": "MMARKERS, guía PvP de druida (2 dic), unida al criterio de Codex: abrir en sigilo, cuándo no pelear y qué ignorar.",
     "huida": "Forma de gato, Forma de viaje, Acechar, Carrera, Raíces enredadoras",
     "vs": [
       {
-        "contra": "Cazador",
-        "plan": "Acércate en sigilo y abre con Pounce: a melé gana el druida. Si te ve de lejos, no persigas a través de trampas: forma de viaje y vuelve por otro ángulo."
-      },
-      {
-        "contra": "Sacerdote",
-        "plan": "Presión constante en gato para que no pueda curarse; guarda Bash para cortar su cura gorda. Ojo a Psychic Scream: no te quedes en oso parado."
-      },
-      {
         "contra": "Guerrero",
-        "plan": "Kitea: raíces, forma de viaje y vuelve. Solo es peligroso si te alcanza con Hamstring; sin sanador, te lo comes a desgaste."
-      },
-      {
-        "contra": "Mago",
-        "plan": "Abre en sigilo pegado a él. Cambiar de forma rompe Polymorph y frenos: úsalo. Si te congela y se aleja, no persigas a ciegas."
+        "plan": "Regrowth puesto y oso antes de su carga. Mejor aún: cárgale tú primero y se queda sin esa ira. Raíces y distancia, las veces que haga falta. Con Mortal Strike encima no gastes curas grandes: espera en oso."
       },
       {
         "contra": "Pícaro",
-        "plan": "Duelo de sigilos: Perception humana o detectar ayuda. Si abre él, aguanta en oso y vuelve a gato cuando gaste los stuns."
+        "plan": "Si lo oyes o ves un Sap, oso y Demoralizing Roar, que lo saca del sigilo (la ira te la da Furor). Después Faerie Fire, para que no use Vanish, y raíces. Abolish Poison siempre puesto: quita su veneno y también Blind. Cuando calcules que tiene 5 puntos, oso para comerte Kidney Shot. No salgas de forma pegado a él."
       },
       {
-        "contra": "Brujo",
-        "plan": "Pégate a él (los melés le cuestan) y, si lleva Soul Link, rompe antes a la mascota. Cambiar de forma no rompe el Fear: abre cuando lo haya gastado o fuera de su alcance."
+        "contra": "Cazador",
+        "plan": "Quédate entre el cuerpo a cuerpo y los 8 m: ahí ni dispara ni pega. Barkskin, raíces al cazador, métete en ese hueco y mata a la mascota, o duérmela con Hibernate. No tiene corte. Si la mascota se pone roja (Bestial Wrath), vete: no se puede controlar."
       },
       {
         "contra": "Paladín",
-        "plan": "No lo vas a matar rápido: si no tiene compañero, ignóralo. Si lleva un DPS, ve a por el DPS."
+        "plan": "Da por hecho que te va a lanzar Hammer of Justice: cómetelo en oso. Cuando lo gaste, tienes un rato para apretar; a los 10-20 s, vuelve a kitear. Raíces después de su Freedom, tapadas con Moonfire de rango 1 e Insect Swarm para que tarde en disiparlas. Feral Charge y Bash para sus curas. Si va con un compañero que pega, ve a por el compañero."
+      },
+      {
+        "contra": "Mago",
+        "plan": "Abre con Ravage: en tela pegas mucho. Cambia de forma para salir de Frost Nova, porque clavado te revientan; los frenos normales a veces compensa tragarlos. Saca Counterspell con un Starfire antes de necesitar la cura. Guarda el salto del gato para su Blink."
+      },
+      {
+        "contra": "Brujo",
+        "plan": "Todo va de Fear. Ten un corte para cada uno: Feral Charge, Bash, granada y otra vez Feral Charge. Sin cortes, columna o fuera de alcance. Quita Curse of Tongues al momento. Solo te corta si lleva manáfago; con súcubo, lanza en su cara."
+      },
+      {
+        "contra": "Sacerdote",
+        "plan": "Solo Sombra puede cortarte. Si te disipa sin parar, gástale los disipes con curas de rango 1 y luego lanza la buena. Corta un hechizo de Sombras, como Mind Blast, y no podrá gritar; si le cortas una cura, sí. Contra Mana Burn, columna."
       },
       {
         "contra": "Chamán",
-        "plan": "Grounding Totem se come tus raíces: rómpelo antes. Pégate a él; Earthbind no frena en forma de viaje si cambias."
+        "plan": "Moonfire de rango 1 para matar Grounding Totem y los demás tótems. Earth Shock corta poco rato: lanza, que te corte y vuelve a lanzar. Contra Mejora, en cuerpo a cuerpo siempre en oso, por Windfury. Si se pone en lobo, Hibernate. Purge: igual que con el sacerdote, rangos 1."
       },
       {
         "contra": "Druida",
-        "plan": "Gana quien abre. Si te abren, oso y aguanta; el espejo se decide por los cooldowns."
+        "plan": "Entre dos buenos es tablas y pierde quien se queda sin maná. Raíces para obligarle a cambiar de forma, Faerie Fire para que no vuelva al sigilo y Hibernate si lo pillas despistado en forma de viaje."
       }
     ]
   },
   "macros": {
     "nota": "Sintaxis del cliente moderno ([@mouseover], [@focus]); Forever la admite (las guías de Forever ya la usan). Ajusta los nombres si juegas en castellano: el macro usa el nombre del hechizo tal y como sale en tu cliente.",
     "lista": [
+      {
+        "nombre": "Salir de forma",
+        "texto": "/cancelform",
+        "para": "La que más recomienda MMARKERS. Sales al instante y puedes volver a entrar: así te quitas dos frenos casi seguidos."
+      },
       {
         "nombre": "Pounce/Ravage según sigilo",
         "texto": "#showtooltip\n/cast [stealth] Pounce; Shred",

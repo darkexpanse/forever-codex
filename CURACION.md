@@ -158,6 +158,10 @@ En PvP no gana quien más daño hace, sino quien tiene respuesta a lo que le mat
 - Después de un parche, repasa primero las fichas de las clases tocadas. En cada revisión completa, repasa tres fichas, empezando por las más antiguas. Pendientes de contrastar con Forever Battlegrounds: las que no tienen `url`.
 - `comprobar.py` falla si falta una ficha, un plan o si «resuelve» cita un talento que ninguna build de PvP lleva.
 
+## Guía PvP de clase (`<clase>.json` → `guia_pvp`)
+
+De momento, solo druida: el vídeo de MMARKERS del 2 dic resumido con nuestras palabras y en nuestro orden. `bloques` son tablas (`cab`, `f`) o listas (`lista`), y `s` es el segundo del vídeo. `builds` apunta por nombre a tarjetas de `pvp_bg` y `pvp_mundo`. «Contra cada clase» sale de `enfrentamientos`. Los tiempos de reutilización se comprueban en los datos del juego. Si un parche toca algo o MMARKERS publica otra guía, actualízala. Se puede hacer lo mismo con otra clase cuando haya un vídeo o guía igual de completo: la pestaña sale sola.
+
 ## Trucos y cacharros (`general.json` → `trucos`)
 
 Pociones, abalorios y rarezas que dan ventaja a cualquiera. En cada revisión completa busca novedades en las guías de PvP de los creadores, Reddit y foros, y mira en `spell_store_inputs.json` y `db.json` de wowsims los objetos con botón de uso que nadie comenta (`rara`). Cada objeto lleva su id de Wowhead, nivel, bando, reutilización, truco y dónde sale. El efecto tiene que estar confirmado en Wowhead o en los datos del juego; un combo que nadie ha probado lo dice. Si un parche toca uno, corrígelo o quítalo. Nada de bugs, exploits ni automatizaciones.

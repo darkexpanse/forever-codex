@@ -10,6 +10,7 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Quién | De qué | Dónde |
 |---|---|---|
 | Kargoz | PvP, todas las clases | Mobalytics, YouTube |
+| MMARKERS | Druida: PvP, híbridos, curar y leveo | YouTube, Talents Forever (talentsforever.com/creators/mmarkers) |
 | Ruse Cruize | Druida feral y leveo | Mobalytics |
 | Visp (<Progress>) | Druida oso tanque | Mobalytics |
 | Celz (Honolulu) | Cazador, distancia | Method |
