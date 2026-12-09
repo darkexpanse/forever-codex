@@ -7,12 +7,25 @@
   "Cada exótico y cada truco dice si sigue vigente, si cambió, si ya no vale o si está sin confirmar. Si cambió, dice qué y cuándo.",
   "Los exóticos llevan su fuente enlazada.",
   "Nada nombra un talento o hechizo retirado salvo para avisar de que ya no está.",
+  "El resumen de cada build solo nombra talentos que la build lleva, con su rango exacto.",
   "Las builds, además, pasan el comprobador de talentos y los sellos de su fuente."
  ],
  "retirados": [
-  {"n": "Improved Thorns", "desde": "2026-10-30", "que": "Talento de Equilibrio quitado. Espinas pasó a subir con el poder con hechizos."},
-  {"n": "Improved Shifting Power", "desde": "2026-10-30", "que": "Quitado: su reducción de tiempo va ya dentro de Shifting Power."},
-  {"n": "Moonfury", "desde": "2026-11-25", "que": "Sustituido por Dreamstate en el rehecho de Equilibrio."}
+  {
+   "n": "Improved Thorns",
+   "desde": "2026-10-30",
+   "que": "Talento de Equilibrio quitado. Espinas pasó a subir con el poder con hechizos."
+  },
+  {
+   "n": "Improved Shifting Power",
+   "desde": "2026-10-30",
+   "que": "Quitado: su reducción de tiempo va ya dentro de Shifting Power."
+  },
+  {
+   "n": "Moonfury",
+   "desde": "2026-11-25",
+   "que": "Sustituido por Dreamstate en el rehecho de Equilibrio."
+  }
  ],
  "si_dice_que_ya_no": "ya no|retirad|quitad|eliminad|sustitu|desaparec|no existe"
 }

@@ -404,7 +404,7 @@
       "spec": "Bestias",
       "rol": "DPS a distancia con mascota",
       "puntos": "31 / 20 / 0",
-      "clave": "Bestial Wrath, Mortal Shots 5/5, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks, Careful Aim, Improved Stings + Rapid Killing (o Efficiency 5/5)",
+      "clave": "Bestial Wrath, Frenzy 5/5, Ferocity 5/5, Unleashed Fury 5/5, Deadly Aspects 5/5, Lethal Attacks 5/5, Careful Aim 5/5, Mortal Shots 4/5, Improved Stings 3/3, Trueshot Aura",
       "por_que": "Daño basado en la mascota. Icy Veins: Frenzy a 5 puntos para que siempre salte con crítico; Pathfinding fuera en bandas. Efficiency solo compensa en peleas seguidas de más de 2-3 minutos.",
       "fuente": "Icy Veins (31 oct) · Rankedboost · Timesaver (5 dic) · Wowhead revisó su guía tras el nerf y mantiene lo que recomienda (4 dic)",
       "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). El reparto de talentos no cambia; el daño, sí (Blizzard).",

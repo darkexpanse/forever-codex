@@ -386,8 +386,8 @@
       "spec": "Feral híbrido (oso + gato)",
       "rol": "Tanque y DPS sin cambiar talentos",
       "puntos": "7 / 39 / 5",
-      "clave": "Primal Bite, Heart of the Wild 5/5, Predatory Strikes 3/3, Savage Fury 2/2, Blood Frenzy 2/2, Natural Reaction 5/5, Rend and Tear 5/5, Furor 5/5, Nature's Majesty 2/2",
-      "por_que": "Una sola build para tanquear en oso o pegar en gato. Blood Frenzy da ira y puntos de combo; Natural Reaction, esquiva. Warcraft Tavern recomienda una casi igual (9/37/5), con Lacerate, Predatory Discipline, Leader of the Pack y Shifting Power.",
+      "clave": "Primal Bite, Heart of the Wild 5/5, Predatory Strikes 3/3, Savage Fury 2/2, Blood Frenzy 2/2, Thick Hide 2/3, Natural Instinct 2/2, Rend and Tear 5/5, Furor 5/5, Nature's Majesty 2/2",
+      "por_que": "Una sola build para tanquear en oso o pegar en gato. Blood Frenzy da ira y puntos de combo. Rankedboost publica el mismo reparto con Natural Reaction 5/5; aquí van Thick Hide 2/3 y Natural Instinct 2/2. Warcraft Tavern recomienda una casi igual (9/37/5), con Lacerate, Predatory Discipline, Leader of the Pack y Shifting Power.",
       "fuente": "Rankedboost · Warcraft Tavern",
       "aviso": "Desde el 7 dic: el oso aguanta más (Natural Reaction 2-10 % de esquiva, Thick Hide 1/2/3) y Lacerate pega el doble por acumulación, pero Maul, Lacerate y Primal Bite generan bastante menos amenaza.",
       "arbol": {
@@ -506,7 +506,7 @@
       "spec": "Equilibrio",
       "rol": "DPS a distancia",
       "puntos": "36 / 0 / 15",
-      "clave": "Starlight Wrath 5/5, Moon and Stars 2/2, Vengeance 5/5, Eclipse 3/3, Genesis 5/5, Dreamstate 5/5, Moonkin Form · Restauración: Naturalist 5/5, Nature's Focus 5/5, Reflection 3/3, Subtlety 2/3",
+      "clave": "Starlight Wrath 5/5, Moon and Stars 2/2, Vengeance 5/5, Eclipse 3/3, Genesis 5/5, Dreamstate 5/5, Moonkin Form · Restauración: Naturalist 5/5, Nature's Focus 5/5, Reflection 3/3, Heart of the Wild 2/5",
       "por_que": "Build ya hecha tras el rehecho del 25 nov: Improved Starfire se queda fuera en banda, Eclipse da +20 % de crítico a Wrath y Moonkin Form +10 % de daño Arcano y Naturaleza. Para mazmorras, Conquest Capped propone 38/0/13: Improved Starfire 2/2 y Heart of the Wild 5/5 en lugar de Nature's Focus y Subtlety. NeverFF coincide en 36/0/15 pero cambia Nature's Focus por Heart of the Wild y no coge Dreamstate. Otra opción para banda es 35/0/16, con Dreamstate 4/5 y Subtlety 3/3 (menos amenaza): la dan Wowhead y Timesaver, que en mazmorras coinciden en 38/0/13 pero con Improved Entangling Roots 3/3, Overgrowth 2/2 e Improved Starfire 2/2. Las simulaciones de wowsims (25 nov) dan al rehecho un +3 % de daño medio.",
       "fuente": "Conquest Capped (Sibop, 26 nov) · NeverFF (mismo reparto) · Wowhead (DrWonder, 26 nov) y Timesaver (5 dic): 35/0/16 · Blizzard (25 nov)",
       "aviso": "Sin verificar en juego: es teoría posterior al hotfix del 25 nov. Las builds de Rankedboost, Metammo y Leprestore con Moonfury o Improved Starfire 5/5 ya no son válidas.",
@@ -754,8 +754,8 @@
       {
         "nombre": "Feral cazador (para ir solo)",
         "puntos": "≈ 7 / 39 / 5 (el híbrido de PvE)",
-        "clave": "Feral Charge, Brutal Impact, Primal Bite, Leader of the Pack, Heart of the Wild",
-        "por_que": "Abres en sigilo, aturdes con Pounce y rematas; si va mal, forma de viaje y te vas.",
+        "clave": "Feral Charge, Primal Bite, Leader of the Pack, Heart of the Wild 5/5, Predatory Strikes 3/3",
+        "por_que": "Abres en sigilo, aturdes con Pounce y rematas; si va mal, forma de viaje y te vas. No lleva Brutal Impact: para un Bash de 5 s mira las builds de MMARKERS en la Guía PvP.",
         "fuente": "Rankedboost (Hybrid) · Leprestore",
         "arbol": {
           "Genesis": 5,

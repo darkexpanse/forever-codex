@@ -384,7 +384,9 @@
       "Misión de clase a 30: Whirlwind Axe, la mejor arma a dos manos de los 30 hasta el 40.",
       "Desde el 8 nov las mazmorras dan un 50 % más de experiencia por muerte: el guerrero sube muy bien en grupo.",
       "Primeros auxilios siempre. Minería y Herrería para las piedras de afilar; Desollar da dinero pronto y un +2 % de crítico en el campamento.",
-      "Legado: Thrill of Adventure 5/5. Saco de dormir acogedor: hasta un 3 % más de experiencia."
+      "Legado: Thrill of Adventure 5/5. Saco de dormir acogedor: hasta un 3 % más de experiencia.",
+      "Spearing Strike (talento de Armas, 28) baja de la montura al que huye montado. En servidor PvP es oro.",
+      "Berserker Rage, Pummel e Intercept solo funcionan en actitud rabiosa (desde el 30). En Armas o Protección tienes que cambiar de actitud para usarlos: guárdalos en una macro con [nostance:3] Berserker Stance."
     ],
     "fuente": "Method (14 nov), Conquest Capped (26 nov) y wowforeverleveling (9 nov)",
     "decision": {
@@ -610,33 +612,34 @@
     "resumen": "B con apoyo, C en solitario. Con un sanador o alguien que disipe es una picadora; solo, cualquier clase que kitee te gana.",
     "builds": [
       {
-        "nombre": "Armas PvP",
-        "puntos": "31 / 20 / 0",
-        "clave": "La build Armas PvP",
-        "por_que": "Improved Hamstring y Tactical Mastery para no soltar al objetivo.",
-        "fuente": "Rankedboost · Leprestore",
-        "aviso": "Rankedboost muestra ahora 34/17/0 para Armas PvP y deja 31/20/0 como leveo.",
+        "nombre": "Armas PvP (Skill Capped)",
+        "puntos": "35 / 16 / 0",
+        "clave": "Mortal Strike, Improved Hamstring 3/3, Piercing Howl, Spearing Strike, Sweeping Strikes, Weaponmaster 5/5, Deep Wounds 3/3, Improved Overpower 2/2, Enrage 5/5",
+        "por_que": "La de campos de batalla sirve igual fuera: Mortal Strike corta la curación, Improved Hamstring puede clavar y Piercing Howl frena a todos para que nadie se te escape. Spearing Strike desmonta al que huye montado. Antes aquí había un 31/20/0 de Rankedboost que ahora publica como leveo.",
+        "fuente": "Skill Capped (25 nov) · Leprestore",
         "arbol": {
-          "Enrage": 5,
-          "Blood Craze": 3,
-          "Unbridled Wrath": 5,
-          "Cruelty": 5,
-          "Mortal Strike": 1,
-          "Weaponmaster": 5,
-          "Sweeping Strikes": 1,
-          "Impale": 2,
-          "Two-Handed Weapon Specialization": 3,
-          "Deep Wounds": 3,
-          "Anger Management": 1,
-          "Improved Overpower": 2,
-          "Improved Tactical Mastery": 3,
-          "Improved Charge": 2,
+          "Deflection": 2,
           "Improved Rend": 3,
-          "Improved Heroic Strike": 3,
-          "Lingering Rage": 2,
-          "Improved Slam": 2
+          "Improved Charge": 1,
+          "Improved Tactical Mastery": 3,
+          "Improved Overpower": 2,
+          "Anger Management": 1,
+          "Deep Wounds": 3,
+          "Spearing Strike": 1,
+          "Two-Handed Weapon Specialization": 3,
+          "Impale": 2,
+          "Bloodthrill": 2,
+          "Sweeping Strikes": 1,
+          "Weaponmaster": 5,
+          "Improved Slam": 2,
+          "Improved Hamstring": 3,
+          "Mortal Strike": 1,
+          "Cruelty": 5,
+          "Lingering Rage": 5,
+          "Piercing Howl": 1,
+          "Enrage": 5
         },
-        "arbol_de": "Rankedboost (21 nov)"
+        "arbol_de": "Skill Capped (25 nov)"
       }
     ],
     "consejos": [
@@ -942,9 +945,10 @@
             "titulo": "Leveo PvP de mundo",
             "ruta": "pvp",
             "prioridad": [
-              "Charge para abrir y Rend.",
+              "Charge para abrir, Hamstring si es un jugador y Rend.",
               "Overpower cuando salte.",
-              "Mortal Strike desde el 40.",
+              "Spearing Strike (28) baja de la montura al que huye.",
+              "Mortal Strike desde el 40: mitad de curación al rival.",
               "Victory Rush tras cada muerte."
             ],
             "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
@@ -1472,7 +1476,8 @@
               }
             ],
             "prioridad": [
-              "Aguanta con escudo mientras te frenan y cambia a dos armas para pegar.",
+              "Hasta el 40: dos armas, Whirlwind (36) y Bloodthirst (40), que además te da velocidad.",
+              "Desde el 41 la ruta coge talentos de escudo: escudo mientras te frenan y dos armas para rematar.",
               "Piercing Howl y Hamstring para no soltar al objetivo."
             ],
             "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",

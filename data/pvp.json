@@ -774,11 +774,11 @@
     ],
     [
      "Contra lanzadores",
-     "Charge → Hamstring → Mortal Strike → Pummel a la cura → Intercept cuando se aleje."
+     "Charge → Hamstring → Mortal Strike → actitud rabiosa: Pummel a la cura e Intercept cuando se aleje."
     ],
     [
      "Si te abren",
-     "Berserker Rage si hay miedo → Intimidating Shout → Hamstring y a pegar."
+     "Actitud rabiosa y Berserker Rage si hay miedo → Intimidating Shout → Hamstring y a pegar."
     ]
    ],
    "contra": {
@@ -800,11 +800,11 @@
     ],
     "sacerdote": [
      "b",
-     "Berserker Rage contra el grito. Mortal Strike y Pummel."
+     "Berserker Rage (en actitud rabiosa) contra el grito. Mortal Strike y Pummel."
     ],
     "chaman": [
      "b",
-     "Rompe Earthbind Totem y pégate. Pummel a la cura."
+     "Rompe Earthbind Totem y pégate. Pummel a la cura (en actitud rabiosa)."
     ],
     "mago": [
      "m",
@@ -812,7 +812,7 @@
     ],
     "brujo": [
      "i",
-     "Berserker Rage contra el miedo. A él, no a la mascota."
+     "Berserker Rage (en actitud rabiosa) contra el miedo. A él, no a la mascota."
     ],
     "druida": [
      "i",
@@ -976,7 +976,7 @@
     ],
     "brujo": [
      "m",
-     "Berserker Rage contra el miedo. Muy larga."
+     "Iron Will acorta el miedo; si no, cambia a actitud rabiosa para Berserker Rage. Muy larga."
     ],
     "druida": [
      "i",

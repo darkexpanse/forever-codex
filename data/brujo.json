@@ -479,8 +479,8 @@
       {
         "nombre": "Demonología PvP (Skill Capped)",
         "puntos": "7 / 33 / 11",
-        "clave": "Demonic Pact, Soul Link, Demonic Sacrifice, Fel Domination, Master Demonologist, Demonic Knowledge, Decimation, Shadowburn, Molten Skin, Improved Corruption",
-        "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador. La llevan el 11 % del top 100 de Demonología en BG.",
+        "clave": "Demonic Pact, Soul Link, Demonic Sacrifice, Fel Domination, Master Demonologist, Demonic Knowledge, Shadowburn, Molten Skin, Improved Corruption",
+        "por_que": "DoTs instantáneos repartidos y Soul Link para aguantar; Demonic Pact mantiene el bonus de Demonic Sacrifice con la mascota fuera. Felhunter para quitar polimorfias a tu sanador. La llevan el 11 % del top 100 de Demonología en BG. Skill Capped lleva Decimation; esta versión no.",
         "fuente": "Skill Capped (19 nov) · uso: aotc.gg",
         "aviso": "Desde el 20 nov Demonic Aegis ya no se puede guardar en Demon Armor/Skin al quitar talentos.",
         "arbol": {

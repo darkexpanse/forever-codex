@@ -9,6 +9,7 @@ Las reglas están en data/arnes.json (la web las enseña en General → Revisió
      misma regla de fechas y, si cambió o ya no vale, `parche`: qué cambió y cuándo. Los exóticos llevan fuente enlazada.
   3. Nada publicado nombra un talento o hechizo retirado (`retirados`) salvo para decir que ya no está.
   4. Ninguna fecha de revisión es futura.
+  5. El resumen de cada build (`clave`) solo nombra talentos que la build lleva, y con el rango que lleva.
 comprobar.py lo ejecuta: si falla, no se publica.
 """
 import datetime, json, pathlib, re, sys, unicodedata
@@ -69,6 +70,19 @@ def revisar(cid, c, meta, A):
                     for b, gr in L.items():
                         for r in sum(gr, []):
                             if r not in Rc[b]: errores.append(f"razas {act} {s}: {r} no puede ser esta clase en {b}")
+    if cid != "general":
+        T = sorted({t["n"] for s in leer("arboles")["clases"][cid] for t in s["talentos"]}, key=len, reverse=True)
+        bs = [("pve60", b) for b in c.get("pve60", [])] + [("bg", b) for b in c.get("pvp_bg", {}).get("builds", [])] + [("mundo", b) for b in c.get("pvp_mundo", {}).get("builds", [])]
+        for w, b in bs:
+            if not b.get("arbol"): continue
+            txt = re.sub(r"\((?:o|u|or)\s[^)]*\)", "", b.get("clave", "") or "")  # alternativas entre paréntesis
+            for t in T:
+                pat = r"(?<![A-Za-z'])" + re.escape(t) + r"(?![A-Za-z'])"
+                for mm in re.finditer(pat + r"(?:\s+(\d)/\d)?", txt):
+                    n = b["arbol"].get(t, 0)
+                    if not n: errores.append(f"{w} «{b.get('nombre') or b.get('spec')}»: la clave nombra {t} y la build no lo lleva")
+                    elif mm.group(1) and int(mm.group(1)) != n: errores.append(f"{w} «{b.get('nombre') or b.get('spec')}»: la clave dice {t} {mm.group(1)} y la build lleva {n}")
+                txt = re.sub(pat, "#", txt)
     otros = [("pvp", leer("pvp")["especs"])] if cid != "general" else []
     for campo, t in [x for o in [c] + [v for _, v in otros] for x in textos(o if o is c else {k: w for k, w in o.items() if k.startswith(cid + "/")})]:
         for r in A["retirados"]:

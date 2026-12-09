@@ -61,6 +61,7 @@ Las reglas están en `data/arnes.json` y la web las enseña en General → Revis
 - Cada sección publicada lleva su fecha en `revision` (`guia`, que incluye las fichas de `pvp.json`, `guia_pvp`, `enfrentamientos`, `macros`, `mascotas`, `instructor`, `exoticos`; en General, `trucos`, `consumibles`, `raciales`, `legado`, `zonas`, `honor` y `doble_espec`). Esa fecha no puede ser anterior al último hotfix que le afecta: el que nombra la clase, o uno de «Todas» o «Varias».
 - **Cuando metas un hotfix en `meta.json`, en la misma pasada** repasa contra él cada sección afectada: busca en el texto lo que toca (habilidades, objetos, cifras), corrige o añade el aviso y luego actualiza la fecha. Poner la fecha sin repasar es mentir: no lo hagas.
 - Cada exótico y cada truco lleva `estado` (`vigente`, `cambiado`, `desfasado` o `sin_confirmar`) y `revisado`. Si es `cambiado` o `desfasado`, `parche` dice qué cambió y cuándo. Lo desfasado no se borra: se deja con su explicación, porque la gente lo seguirá leyendo en guías viejas.
+- La `clave` de cada build solo nombra talentos que la build lleva, y si da rango («4/5»), es el que lleva. Las alternativas van en `por_que` o entre paréntesis empezando por «o».
 - `retirados`: talentos y hechizos que ya no existen. Ningún texto los nombra salvo para decir que ya no están. Si un parche quita otro, añádelo.
 - La web pone en cada sección «Revisado el …» y `revisar_web.py` falla si falta o si está atrasada.
 
