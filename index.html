@@ -174,7 +174,7 @@ footer{max-width:1100px;margin:0 auto;padding:20px;color:var(--muted);font:13px 
   Se revisa sola cada día por si hay parche y a fondo cada 3 días. Los nombres en castellano son los de Wowhead; pasa el ratón para ver el inglés. Código y datos: <a href="https://github.com/darkexpanse/forever-codex">github.com/darkexpanse/forever-codex</a>.
 </footer>
 <script>const whTooltips={colorLinks:false,iconizeLinks:false,renameLinks:false};if(matchMedia("(hover: hover)").matches){const w=document.createElement("script");w.src="https://wow.zamimg.com/js/tooltips.js";w.async=true;document.head.append(w)}</script>
-<script src="guia.js?v=6"></script>
+<script src="guia.js?v=7"></script>
 <script src="evidencia.js?v=4"></script>
 <script src="pvp.js?v=3"></script>
 <script src="trucos.js?v=2"></script>
@@ -346,7 +346,7 @@ function construirIndice(){
   };
   for(const id of state.orden){const c=state.clases[id];
     const secs=secsDe(id).map(x=>x[0]);
-    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"?"instructor":["especs","leveo","pve60","pvp_bg","pvp_mundo"].includes(k)?"guia":null); if(sec) recorrer(v,id,sec);}
+    for(const [k,v] of Object.entries(c)){ const sec=secs.includes(k)?k:(k==="equipo"?"instructor":["especs","leveo","leveo_trucos","pve60","pvp_bg","pvp_mundo"].includes(k)?"guia":null); if(sec) recorrer(v,id,sec);}
   }
 }
 function buscar(q){

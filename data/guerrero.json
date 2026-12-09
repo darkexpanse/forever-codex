@@ -14,9 +14,9 @@
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
     "pve": {
-      "titulo": "Armas — leveo (Method)",
+      "titulo": "Armas — leveo en grupo (Method)",
       "puntos_final": "34 / 15 / 2",
-      "idea": "Rend y Overpower mejorados, Improved Tactical Mastery pronto, Deep Wounds y arma a dos manos; Mortal Strike a 40.",
+      "idea": "Para subir en grupo o con sanador. En solitario, Method (14 nov) y Conquest Capped (26 nov) prefieren Protección con arma de una mano y escudo desde el nivel 16, cuando llega Shield Block: recibes mucho menos daño, los bloqueos te dan ira y casi no paras entre peleas. Antes del 16, todas las especializaciones juegan igual. Con dos sanadores o en mazmorras, esta de Armas mata más rápido: Rend y Overpower mejorados, Deep Wounds, arma a dos manos y Mortal Strike a 40.",
       "fuente": "Method (4 nov) vía Timesaver, árboles comprobados el 13 nov",
       "tramos": [
         {
@@ -196,7 +196,7 @@
     "pvp": {
       "titulo": "Armas — PvP de mundo (mismo orden)",
       "puntos_final": "34 / 15 / 2",
-      "idea": "El leveo de Method ya es el de PvP: Improved Tactical Mastery a 17-19 para cambiar de actitud sin perder ira, Sweeping Strikes a 30 y Mortal Strike a 40. A 60 pasa a la build Armas PvP (Improved Hamstring 3/3) de la pestaña PvP en BG.",
+      "idea": "En servidor PvP, mientras subes solo, Protección aguanta mejor las emboscadas: escudo, más armadura y Shield Block. Si vas en grupo, usa este orden de Armas: Sweeping Strikes a 30 y Mortal Strike a 40. A 60 pasa a la build Armas PvP (Improved Hamstring 3/3) de la pestaña PvP en BG. Con la doble especialización a 40 puedes llevar las dos.",
       "fuente": "Method vía Timesaver · Rankedboost (Arms PvP)",
       "tramos": [
         {
@@ -373,6 +373,20 @@
         }
       ]
     }
+  },
+  "leveo_trucos": {
+    "lista": [
+      "Desde el 16, Protección: Shield Block → Revenge siempre que salga, y en grupos Thunder Clap y Demoralizing Shout. Coge 2 o 3 enemigos; 4 de tu nivel con equipo verde te pueden matar.",
+      "Victory Rush (20) cura un 10 % de tu vida tras cada muerte y no cuesta ira. Macro: #showtooltip Victory Rush · /cast Bloodrage · /cast Victory Rush.",
+      "Bloodrage antes de tirar del siguiente: no empieces nunca con la ira a cero.",
+      "La ira ya no depende de lo que pegues, sino de la velocidad del arma: un arma rápida de una mano (1,3-1,7) con piedra de afilar es de lo mejor al principio.",
+      "Entrena armas arrojadizas pronto: un ataque a distancia no se puede esquivar ni parar, y te sirve para atraer de uno en uno.",
+      "Misión de clase a 30: Whirlwind Axe, la mejor arma a dos manos de los 30 hasta el 40.",
+      "Desde el 8 nov las mazmorras dan un 50 % más de experiencia por muerte: el guerrero sube muy bien en grupo.",
+      "Primeros auxilios siempre. Minería y Herrería para las piedras de afilar; Desollar da dinero pronto y un +2 % de crítico en el campamento.",
+      "Legado: Thrill of Adventure 5/5. Saco de dormir acogedor: hasta un 3 % más de experiencia."
+    ],
+    "fuente": "Method (14 nov), Conquest Capped (26 nov) y wowforeverleveling (9 nov)"
   },
   "pve60": [
     {
@@ -801,6 +815,20 @@
       "fecha": "2026-12-07",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Warrior Leveling Guide and Talents",
+      "autor": "Method",
+      "fecha": "2026-11-14",
+      "url": "https://www.method.gg/wow-forever/wow-forever-warrior-leveling-guide-and-talents",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Warrior Leveling Guide",
+      "autor": "Conquest Capped",
+      "fecha": "2026-11-26",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-warrior-leveling/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -876,7 +904,7 @@
         "leveo": [
           {
             "id": "war1",
-            "titulo": "Leveo PvE",
+            "titulo": "Leveo en grupo",
             "ruta": "pve",
             "prioridad": [
               "Charge para abrir y Rend.",
@@ -884,7 +912,8 @@
               "Mortal Strike desde el 40.",
               "Victory Rush tras cada muerte."
             ],
-            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
+            "aviso": "Para subir con sanador o en mazmorras. Si vas solo, mejor Protección desde el 16: está en Protección → Leveo."
           }
         ],
         "leveo_pvp": [
@@ -899,7 +928,8 @@
               "Victory Rush tras cada muerte."
             ],
             "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
-            "nota": "La misma ruta vale para las dos cosas."
+            "nota": "La misma ruta vale para las dos cosas.",
+            "aviso": "Si subes solo en servidor PvP, Protección aguanta mejor las emboscadas. Esta es para cuando vas en grupo."
           }
         ],
         "mazmorras": [
@@ -1618,7 +1648,7 @@
         "leveo": [
           {
             "id": "war11",
-            "titulo": "Leveo tanqueando",
+            "titulo": "Leveo en solitario (recomendado)",
             "puntos": "10 / 10 / 31",
             "tramos": [
               {
@@ -1793,7 +1823,8 @@
               "Thunder Clap con varios."
             ],
             "nota": "Para ir de mazmorra en mazmorra.",
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "aviso": "Es la especialización que Method (14 nov) y Conquest Capped (26 nov) recomiendan para subir solo desde el nivel 16: escudo, Shield Block y Revenge. Con sanador o en mazmorras, la de Armas mata más rápido."
           }
         ],
         "leveo_pvp": [
