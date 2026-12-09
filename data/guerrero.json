@@ -1855,7 +1855,7 @@
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Shield Specialization 1→5 · Iron Will 1→5",
+                "talentos": "Shield Specialization 1→5 · Improved Revenge 1→3 · Iron Will 1→2",
                 "detalle": [
                   {
                     "niveles": "10-14",
@@ -1864,9 +1864,15 @@
                     "codex": true
                   },
                   {
-                    "niveles": "15-19",
+                    "niveles": "15-17",
+                    "talento": "Improved Revenge",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "18-19",
                     "talento": "Iron Will",
-                    "rango": "1→5",
+                    "rango": "1→2",
                     "codex": true
                   }
                 ],
@@ -1875,41 +1881,47 @@
               },
               {
                 "niveles": "20-29",
-                "talentos": "Last Stand 1 · Master of Defense 1→2 · Improved Revenge 1→3 · Vanguard 1 · Improved Shield Bash 1→2 · Improved Disarm 1",
+                "talentos": "Master of Defense 1→2 · Last Stand 1 · Iron Will 3→4 · Vanguard 1 · Improved Shield Bash 1→2 · Iron Will 5 · Improved Bloodrage 1",
                 "detalle": [
                   {
-                    "niveles": "20",
-                    "talento": "Last Stand",
-                    "rango": "1",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "21-22",
+                    "niveles": "20-21",
                     "talento": "Master of Defense",
                     "rango": "1→2",
                     "codex": true
                   },
                   {
-                    "niveles": "23-25",
-                    "talento": "Improved Revenge",
-                    "rango": "1→3",
+                    "niveles": "22",
+                    "talento": "Last Stand",
+                    "rango": "1",
                     "codex": true
                   },
                   {
-                    "niveles": "26",
+                    "niveles": "23-24",
+                    "talento": "Iron Will",
+                    "rango": "3→4",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "25",
                     "talento": "Vanguard",
                     "rango": "1",
                     "codex": true
                   },
                   {
-                    "niveles": "27-28",
+                    "niveles": "26-27",
                     "talento": "Improved Shield Bash",
                     "rango": "1→2",
                     "codex": true
                   },
                   {
+                    "niveles": "28",
+                    "talento": "Iron Will",
+                    "rango": "5",
+                    "codex": true
+                  },
+                  {
                     "niveles": "29",
-                    "talento": "Improved Disarm",
+                    "talento": "Improved Bloodrage",
                     "rango": "1",
                     "codex": true
                   }
@@ -1919,7 +1931,7 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Concussion Blow 1 · Improved Disarm 2→3 · Focused Rage 1→3 · Improved Shield Wall 1→2 · Bastion 1→2",
+                "talentos": "Concussion Blow 1 · Focused Rage 1→3 · Improved Bloodrage 2 · Bastion 1→5",
                 "detalle": [
                   {
                     "niveles": "30",
@@ -1928,27 +1940,21 @@
                     "codex": true
                   },
                   {
-                    "niveles": "31-32",
-                    "talento": "Improved Disarm",
-                    "rango": "2→3",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "33-35",
+                    "niveles": "31-33",
                     "talento": "Focused Rage",
                     "rango": "1→3",
                     "codex": true
                   },
                   {
-                    "niveles": "36-37",
-                    "talento": "Improved Shield Wall",
-                    "rango": "1→2",
+                    "niveles": "34",
+                    "talento": "Improved Bloodrage",
+                    "rango": "2",
                     "codex": true
                   },
                   {
-                    "niveles": "38-39",
+                    "niveles": "35-39",
                     "talento": "Bastion",
-                    "rango": "1→2",
+                    "rango": "1→5",
                     "codex": true
                   }
                 ],
@@ -1957,30 +1963,36 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Bastion 3→5 · Shield Slam 1 · Anticipation 1→5 · Improved Thunder Clap 1",
+                "talentos": "Shield Slam 1 · Improved Thunder Clap 1→3 · Improved Disarm 1→3 · Improved Shield Wall 1→2 · Deflection 1→5",
                 "detalle": [
                   {
-                    "niveles": "40-42",
-                    "talento": "Bastion",
-                    "rango": "3→5",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "43",
+                    "niveles": "40",
                     "talento": "Shield Slam",
                     "rango": "1",
                     "codex": true
                   },
                   {
-                    "niveles": "44-48",
-                    "talento": "Anticipation",
-                    "rango": "1→5",
+                    "niveles": "41-43",
+                    "talento": "Improved Thunder Clap",
+                    "rango": "1→3",
                     "codex": true
                   },
                   {
-                    "niveles": "49",
-                    "talento": "Improved Thunder Clap",
-                    "rango": "1",
+                    "niveles": "44-46",
+                    "talento": "Improved Disarm",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "47-48",
+                    "talento": "Improved Shield Wall",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "49-53",
+                    "talento": "Deflection",
+                    "rango": "1→5",
                     "codex": true
                   }
                 ],
@@ -1989,30 +2001,18 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Improved Thunder Clap 2→3 · Improved Bloodrage 1→2 · Deflection 1→5 · Improved Charge 1→2",
+                "talentos": "Improved Charge 1→2 · Anticipation 1→5",
                 "detalle": [
                   {
-                    "niveles": "50-51",
-                    "talento": "Improved Thunder Clap",
-                    "rango": "2→3",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "52-53",
-                    "talento": "Improved Bloodrage",
-                    "rango": "1→2",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "54-58",
-                    "talento": "Deflection",
-                    "rango": "1→5",
-                    "codex": true
-                  },
-                  {
-                    "niveles": "59-60",
+                    "niveles": "54-55",
                     "talento": "Improved Charge",
                     "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "56-60",
+                    "talento": "Anticipation",
+                    "rango": "1→5",
                     "codex": true
                   }
                 ],
@@ -2022,11 +2022,12 @@
             ],
             "puntos": "7 / 0 / 44",
             "prioridad": [
-              "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
-              "Concussion Blow para rematar o irte."
+              "Para subir: Shield Block → Revenge siempre que salga → Sunder Armor; Thunder Clap con varios.",
+              "Si te atacan: Concussion Blow (30) o Shield Bash, que silencia, para cortar la cura o el hechizo; Last Stand si vas mal.",
+              "Alarga la pelea: contra cuerpo a cuerpo ganas por desgaste."
             ],
-            "evidencia": "Iron Will, Last Stand y el silencio de Shield Bash llegan antes del 30, que es cuando más te cazan.",
-            "aviso": "Orden puesto por la IA de Codex a partir de la ficha PvP: ninguna fuente lo publica así.",
+            "evidencia": "Hasta el 40, primero lo que hace subir rápido: Improved Revenge, Master of Defense, Focused Rage y Bastion completo, como en las guías de leveo (Method, Conquest Capped). En los huecos obligatorios van Iron Will (aturdimientos y miedos más cortos), Last Stand y el silencio de Shield Bash, en vez de Anticipation, que solo da Defensa. Después del 40, Improved Thunder Clap, Disarm, Shield Wall y Defensa. A 60 queda la build de Forever Battlegrounds.",
+            "aviso": "Orden puesto por la IA de Codex a partir de las guías de leveo de Protección y de la ficha PvP: ninguna fuente publica este orden exacto. Revisado el 9 dic.",
             "arbol_de": "Forever Battlegrounds",
             "fuente": "Árbol: Forever Battlegrounds (dic) · Orden y juego: Codex IA (juicio, ficha PvP)"
           }

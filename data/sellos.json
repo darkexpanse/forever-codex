@@ -882,16 +882,16 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
-   "201x5 202x5 220x1 221x2 212x3 231x1 232x2 222x1 241x1 222x2 242x3 240x2 252x2 252x3 261x1 210x5 213x1 213x2 200x2 001x5 010x2": {
-    "fuente": "Codex IA · juicio (ficha PvP)",
-    "origen": "ia-juicio",
-    "url": "data/pvp.json",
-    "visto": "2026-12-08"
-   },
    "201x5 210x5 220x1 212x3 221x1 231x1 221x1 223x3 241x1 240x2 242x3 252x4 261x1 252x1 102x5 112x3 112x2 123x5 001x4": {
     "fuente": "Timesaver (dic) (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
+   },
+   "201x5 212x3 202x2 221x2 220x1 202x2 231x1 232x2 202x1 200x1 241x1 242x3 200x1 252x5 261x1 213x3 222x3 240x2 001x5 010x2 210x5": {
+    "fuente": "Codex IA · juicio (leveo Protección PvP, revisado el 9 dic con Method y Conquest Capped)",
+    "origen": "ia-juicio",
+    "url": "data/guerrero.json",
+    "visto": "2026-12-09"
    },
    "201x5 212x3 213x2 221x2 213x1 220x1 200x1 231x1 200x1 210x3 241x1 242x3 210x1 252x5 261x1 002x3 001x5 102x1 102x4 010x2 112x5": {
     "fuente": "Timesaver (dic)",
