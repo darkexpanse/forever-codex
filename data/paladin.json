@@ -1838,19 +1838,19 @@
                     "niveles": "10-14",
                     "talento": "Redoubt",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "15-17",
                     "talento": "Precision",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "18-19",
                     "talento": "Sacred Duty",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1858,43 +1858,37 @@
               },
               {
                 "niveles": "20-29",
-                "talentos": "Templar's Bulwark 1 · Shield Specialization 1→2 · Toughness 1→2 · Swift Judgement 1 · Toughness 3 · Improved Righteous Fury 1→3",
+                "talentos": "Templar's Bulwark 1 · Shield Specialization 1→2 · Toughness 1→3 · Swift Judgement 1 · Improved Righteous Fury 1→3",
                 "detalle": [
                   {
                     "niveles": "20",
                     "talento": "Templar's Bulwark",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "21-22",
                     "talento": "Shield Specialization",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "23-24",
+                    "niveles": "23-25",
                     "talento": "Toughness",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "25",
-                    "talento": "Swift Judgement",
-                    "rango": "1",
-                    "codex": false
+                    "rango": "1→3",
+                    "codex": true
                   },
                   {
                     "niveles": "26",
-                    "talento": "Toughness",
-                    "rango": "3",
-                    "codex": false
+                    "talento": "Swift Judgement",
+                    "rango": "1",
+                    "codex": true
                   },
                   {
                     "niveles": "27-29",
                     "talento": "Improved Righteous Fury",
                     "rango": "1→3",
-                    "codex": false
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1902,25 +1896,31 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Holy Shield 1 · Anticipation 1→5 · Reckoning 1→4",
+                "talentos": "Holy Shield 1 · Reckoning 1→5 · Iron Creed 1→3 · Anticipation 1",
                 "detalle": [
                   {
                     "niveles": "30",
                     "talento": "Holy Shield",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
                     "niveles": "31-35",
-                    "talento": "Anticipation",
+                    "talento": "Reckoning",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "36-39",
-                    "talento": "Reckoning",
-                    "rango": "1→4",
-                    "codex": false
+                    "niveles": "36-38",
+                    "talento": "Iron Creed",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "39",
+                    "talento": "Anticipation",
+                    "rango": "1",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1928,31 +1928,31 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Shieldsworn 1 · Reckoning 5 · Iron Creed 1→3 · Deflection 1→5",
+                "talentos": "Shieldsworn 1 · Deflection 1→5 · Conviction 1→3 · Improved Judgement 1→2",
                 "detalle": [
                   {
                     "niveles": "40",
                     "talento": "Shieldsworn",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "41",
-                    "talento": "Reckoning",
-                    "rango": "5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "42-44",
-                    "talento": "Iron Creed",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "45-49",
+                    "niveles": "41-45",
                     "talento": "Deflection",
                     "rango": "1→5",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "46-48",
+                    "talento": "Conviction",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "49-50",
+                    "talento": "Improved Judgement",
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1960,37 +1960,31 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Improved Judgement 1→2 · Conviction 1→3 · Sanctified Judgement 1→3 · Pursuit of Justice 1→2 · Sacred Arbiter 1",
+                "talentos": "Pursuit of Justice 1→2 · Sanctified Judgement 1→3 · Sacred Arbiter 1 · Anticipation 2→5",
                 "detalle": [
                   {
-                    "niveles": "50-51",
-                    "talento": "Improved Judgement",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "52-54",
-                    "talento": "Conviction",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "55-57",
-                    "talento": "Sanctified Judgement",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "58-59",
+                    "niveles": "51-52",
                     "talento": "Pursuit of Justice",
                     "rango": "1→2",
-                    "codex": false
+                    "codex": true
                   },
                   {
-                    "niveles": "60",
+                    "niveles": "53-55",
+                    "talento": "Sanctified Judgement",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "56",
                     "talento": "Sacred Arbiter",
                     "rango": "1",
-                    "codex": false
+                    "codex": true
+                  },
+                  {
+                    "niveles": "57-60",
+                    "talento": "Anticipation",
+                    "rango": "2→5",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
@@ -1998,11 +1992,14 @@
               }
             ],
             "prioridad": [
-              "Desgasta a los cuerpo a cuerpo: cada bloqueo les hace daño.",
-              "Cúrate tras Hammer of Justice."
+              "Holy Shield (30) y Holy Strike: cada bloqueo hace daño, así que los cuerpo a cuerpo se desgastan solos.",
+              "Hammer of Justice para cortar una cura o para irte; Templar's Bulwark (20) cuando te abran.",
+              "Blessing of Freedom contra raíces y frenos."
             ],
-            "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex · Orden: regla de Codex"
+            "fuente": "Árbol: Timesaver (dic) · Orden y juego: Codex IA (juicio)",
+            "origen": "ia-juicio",
+            "evidencia": "Mismo reparto final que publica Timesaver (0/35/16). Cambia el orden: antes salía de una regla fija que metía Anticipation, que solo da Defensa, en el 32-36. Ahora Reckoning (ataques extra al bloquear) va justo después de Holy Shield, Iron Creed y Shieldsworn están a 40, y la Defensa queda para el 57-60. Pursuit of Justice (velocidad) sube del 58 al 51.",
+            "aviso": "Orden puesto por la IA de Codex: ninguna fuente lo publica así. Revisado el 10 dic."
           }
         ],
         "mazmorras": [
@@ -2246,7 +2243,7 @@
             "prioridad": [
               "Sello, Judgement y vuelve a poner sello.",
               "Holy Strike.",
-              "Hammer of Wrath para rematar."
+              "Hammer of Wrath (44) para rematar."
             ],
             "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
           }
@@ -2257,12 +2254,11 @@
             "titulo": "Leveo PvP de mundo",
             "ruta": "pvp",
             "prioridad": [
-              "Sello, Judgement y vuelve a poner sello.",
-              "Holy Strike.",
-              "Hammer of Wrath para rematar."
+              "Sello, Judgement y vuelve a poner sello; Holy Strike.",
+              "Contra jugadores: Hammer of Justice para cortar la cura o rematar, Repentance (33) para quitarte a uno de encima y Blessing of Freedom contra raíces y frenos.",
+              "Hammer of Wrath (44) para rematar al que huye."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex",
-            "nota": "La misma ruta vale para las dos cosas."
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
           }
         ],
         "mazmorras": [

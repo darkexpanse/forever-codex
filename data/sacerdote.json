@@ -2313,8 +2313,9 @@
             "titulo": "Leveo PvP de mundo",
             "ruta": "pvp",
             "prioridad": [
-              "Blackout desde el 10: cada hechizo de Sombras puede aturdir.",
-              "Pon los daños en el tiempo a distancia y guarda Psychic Scream."
+              "Blackout desde el 10: cada hechizo de Sombras puede aturdir 3 s.",
+              "Pon los daños en el tiempo a distancia, escudo y Mind Flay para frenarlo.",
+              "Psychic Scream (14) cuando se te eche encima; Silence (34) a la cura o al hechizo largo."
             ],
             "fuente": "Ruta: Maxroll y Codex · Icy Veins (17 oct)"
           }
