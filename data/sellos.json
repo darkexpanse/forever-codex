@@ -75,10 +75,10 @@
   },
   "cazador": {
    "-00530501113-500230230050222051": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.36)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-07"
+    "visto": "2026-12-10"
    },
    "-00530501114-500230230050221051": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -158,9 +158,9 @@
     "visto": "2026-12-07"
    },
    "-2552000100002-5330003315013151": {
-    "fuente": "Timesaver (dic)",
-    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
-    "visto": "2026-12-07"
+    "fuente": "Timesaver (chamán Restauración, banda y mazmorras)",
+    "url": "https://timesaver.gg/guides/wow-forever/shaman/restoration/talents",
+    "visto": "2026-12-10"
    },
    "0505001-054030310051212251-05": {
     "fuente": "Skill Capped (19 nov)",
@@ -187,11 +187,16 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
-   "053403102-053030310051002251-02": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+   "053303102-055030110051212151-01": {
+    "fuente": "wowsims (preset del simulador, v1.0.36)",
+    "url": "https://github.com/wowsims/forever",
+    "visto": "2026-12-10"
+   },
+   "053503102-055030110051102151-01": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.36)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-07"
+    "visto": "2026-12-10"
    },
    "1500331303121341-2552000103002-": {
     "fuente": "Rankedboost (21 nov)",
@@ -237,6 +242,11 @@
     "origen": "ia-juicio",
     "url": "data/pvp.json",
     "visto": "2026-12-08"
+   },
+   "-5023033212310212551-055": {
+    "fuente": "Timesaver (tanque feral)",
+    "url": "https://timesaver.gg/guides/wow-forever/druid/builds/feral-tank",
+    "visto": "2026-12-10"
    },
    "-53202032123112125-55500000001": {
     "fuente": "Skill Capped (29 nov)",
@@ -294,10 +304,10 @@
     "visto": "2026-12-07"
    },
    "050022-53200032023012125001-055": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.33)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.36)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-07"
+    "visto": "2026-12-10"
    },
    "050022-55000032023012125001-055": {
     "fuente": "Rankedboost (21 nov)",

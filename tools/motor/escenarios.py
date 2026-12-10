@@ -173,7 +173,7 @@ ESCENARIOS = {
     ],
     "chaman": [
         dict(id="elemental", nombre="Elemental", para=["elemental"], preset="shaman/elemental/defaults.siml", f=lambda: _siml("shaman/elemental/defaults.siml")),
-        dict(id="mejora", nombre="Mejora", para=["mejora"], preset="shaman/enhancement/builds/default.build.json", f=lambda: _build_json("shaman/enhancement/builds/default.build.json")),
+        dict(id="mejora", nombre="Mejora", para=["mejora"], preset="shaman/enhancement/defaults.siml", f=lambda: _siml("shaman/enhancement/defaults.siml")),
     ],
     "brujo": [
         dict(id="aff_wrack", nombre="Aflicción, Wrack", para=["afliccion"], preset="warlock/dps/builds/aff_wrack.build.json", f=lambda: _build_json("warlock/dps/builds/aff_wrack.build.json")),
@@ -193,7 +193,7 @@ ESCENARIOS = {
         dict(id="mutilar", nombre="Asesinato, Mutilate", para=["asesinato"], preset="rogue/dps (Asn Muti)", f=lambda: _picaro("muti", "00530311231251031-32030302020103-001")),
         dict(id="combate_ss", nombre="Combate, Sinister Strike", para=["combate"], preset="rogue/dps (Combat SS)", f=lambda: _picaro("sinister", "00530320201-3200132202012321551")),
         dict(id="combate_bs", nombre="Combate, Backstab", para=["combate"], preset="rogue/dps (Combat BS)", f=lambda: _picaro("backstab", "005303002-3203030202012321351-005", True)),
-        dict(id="hemo", nombre="Sutileza, Hemorrhage", para=["sutileza"], preset="rogue/dps (Subtlety Death Mark)", f=lambda: _picaro("hemo", "005320011-320003-025210231321101151")),
+        dict(id="hemo", nombre="Sutileza, Hemorrhage", para=["sutileza"], preset="rogue/dps (Subtlety Death Mark)", f=lambda: _picaro("hemo", "00530301-320003-025210231321101151")),
     ],
     "guerrero": [
         dict(id="furia", nombre="Furia, dos armas", para=["furia"], preset="warrior/dps (Fury)", f=lambda: _guerrero("prebis_fury", "fury", "30303213002-050530045122100231", False)),
@@ -228,7 +228,7 @@ def escenario(clase, eid, talentos=None):
 # huella de esos archivos el día que se transcribieron (wowsims v1.0.33). Si wowsims los cambia, `transcripcion_al_dia`
 # falla: compara el archivo nuevo con las funciones _mago, _picaro, _guerrero y _gato, corrige lo que haya cambiado
 # (talentos del preset, consumibles, bufos, equipo, rotación) y apunta aquí la huella nueva.
-TS_VISTO = {"mago": "0efb3010829e", "picaro": "df0046ce8aab", "guerrero": "c2f09b97a7a7", "druida": "4e5aea9036df"}
+TS_VISTO = {"mago": "0efb3010829e", "picaro": "dd15d923b518", "guerrero": "c2f09b97a7a7", "druida": "4e5aea9036df"}
 
 
 def transcripcion_al_dia(clase):

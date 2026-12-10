@@ -4,7 +4,7 @@
   "color": "#aad372",
   "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería era de lo más fuerte en daño hasta el nerf del 4 dic; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "mascotas": "2026-12-09",
@@ -436,7 +436,7 @@
       "clave": "Sniper Shot, Trueshot Aura, Improved Arcane Shot 5/5, Improved Stings, Deadly Aspects, Focused Fire 2/2, Improved Tracking",
       "por_que": "Cambio por el nerf: con Lone Wolf al 15 %, Wowhead, Conquest Capped y Timesaver ponen la mascota por delante. Sin mascota (Lone Wolf) quedan como alternativas 5/41/5 (Rankedboost, Conquest Capped), 5/46/0 (Warcraft Tavern) y 0/38/13 (Metammo): útiles si la mascota se te muere mucho. Para jugar solo, Conquest Capped da 16/31/4 con Summon Hawk.",
       "fuente": "Conquest Capped (Kir, 5 dic) · Timesaver (dic) · Wowhead (Docoda, 4 dic: mascota mejor que Lone Wolf)",
-      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). La build recomendada pasa de sin mascota a con mascota. No probada en banda: abren el 9 dic.",
+      "aviso": "Desde el 4 dic: nerf a los cazadores (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90 de poder de ataque, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s). El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más, y retocó las mascotas (+25 % de vida, −20 % de daño cuerpo a cuerpo por un error). La build recomendada pasa de sin mascota a con mascota. No probada en banda todavía: abrieron el 9 dic.",
       "arbol": {
         "Deadly Aspects": 5,
         "Focused Fire": 2,
@@ -1011,7 +1011,7 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
     },
@@ -1020,6 +1020,20 @@
       "autor": "Timesaver",
       "fecha": "2026-12-05",
       "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/hunter",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Survival Hunter guide (0/20/31 alternando, revisada tras los hotfixes del 9 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-08",
+      "url": "https://timesaver.gg/guides/wow-forever/hunter/survival",
       "tipo": "guia"
     }
   ],
@@ -1578,7 +1592,7 @@
               "Entre medias: Summon Hawk, Summon Hawk, Arcane Shot."
             ],
             "nota": "El simulador usa un felino. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Icy Veins, Rankedboost y Timesaver: mismo reparto"
           }
         ],
@@ -2090,7 +2104,7 @@
               "Sniper Shot solo si no hay otro disparo listo."
             ],
             "nota": "El simulador usa un raptor. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (5 dic) y Timesaver: mismo reparto"
           }
         ],
@@ -2645,8 +2659,8 @@
               "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
               "Rapid Fire a distancia, a partir de los 5 s."
             ],
-            "nota": "Pide un arma a dos manos lenta y un arco lento. Los simuladores no se ponen de acuerdo en cuánto rinde tras el nerf.",
-            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "nota": "Pide un arma a dos manos lenta y un arco lento. Los simuladores no se ponen de acuerdo en cuánto rinde tras el nerf. Timesaver (8 dic, revisada tras los hotfixes del 9 dic) publica el mismo 0/20/31 con Improved Arcane Shot 2/5 en lugar de Lone Wolf. Lone Wolf solo rinde sin mascota, que es como la juega el simulador; si sacas mascota, pon ese punto en Improved Arcane Shot.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (1 dic): mismo reparto"
           },
           {
@@ -2678,7 +2692,7 @@
               "Arcane Shot.",
               "Aimed Shot."
             ],
-            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic)"
           },
           {
@@ -2712,11 +2726,11 @@
               "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
               "Rapid Fire a distancia, a partir de los 5 s."
             ],
+            "juego_revisado": true,
             "nota": "Sale de «Alternando disparos y golpes, sin mascota» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Alternando disparos y golpes, sin mascota» moviendo 1 punto de Mortal Shots a Survivalist's Discipline. En el simulador hace un 0,67 % más de daño a un objetivo (1064 → 1071 dps, con 50.000 combates por build).",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.33",
-            "juego_revisado": true
+            "fuente": "Codex IA · simulación con wowsims v1.0.36"
           }
         ],
         "bg": [

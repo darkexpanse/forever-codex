@@ -4,7 +4,7 @@
   "color": "#e8e8e8",
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "instructor": "2026-12-09",
@@ -895,7 +895,7 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
     },
@@ -904,6 +904,13 @@
       "autor": "Timesaver",
       "fecha": "2026-12-05",
       "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/priest",
+      "tipo": "guia"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
       "tipo": "guia"
     }
   ],
@@ -1449,7 +1456,7 @@
               "Heal sobre objetivos escudados.",
               "Power Infusion al mejor lanzador, cuando vaya a soltar su daño."
             ],
-            "aviso": "Simulador en pruebas y sin datos reales de banda (abren el 10 dic a las 00:00).",
+            "aviso": "Simulador en pruebas y sin datos reales de banda todavía (abrieron el 9 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic): 31/20/0"
           }
         ],
@@ -1995,7 +2002,7 @@
               "Inner Focus con Prayer of Healing, en cuanto esté."
             ],
             "nota": "Fade antes de una Prayer of Healing grande al principio del combate.",
-            "aviso": "Sin datos reales de banda todavía (abren el 10 dic a las 00:00).",
+            "aviso": "Sin datos reales de banda todavía: abrieron el 9 dic y aún no hay registros publicados por especialización.",
             "fuente": "Conquest Capped (Sibop, 1 dic), mismo reparto · árbol: wowsims (simulador, 7 dic)"
           }
         ],
@@ -2383,7 +2390,7 @@
               "Dark Sacrifice por debajo de 2000 de maná."
             ],
             "nota": "Conquest Capped (5 dic) da 15/3/33 y Metammo, 14/3/34.",
-            "aviso": "Simulación contra un jefe de banda: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],

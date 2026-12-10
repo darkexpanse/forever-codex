@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-10",
  "nota": "Ficha PvP de cada especialización: qué te mata, qué lo resuelve, aperturas y plan contra cada clase. Los puntos débiles salen de Forever Battlegrounds donde hay `url`; el resto, los planes y las notas son criterio de la IA de Codex con el texto real de los talentos. Notas: b buena, i igualada, m mala.",
  "especs": {
   "druida/feral": {
@@ -571,7 +571,7 @@
      "Flare y Hunter's Mark: marcado no se esconde."
     ]
    },
-   "duda": "El ajuste del 4 de diciembre bajó el daño de Summon Hawk y de los disparos. El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Sigue siendo el cazador más seguro en solitario.",
+   "duda": "El ajuste del 4 de diciembre bajó el daño de Summon Hawk y de los disparos. El 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Sigue siendo el cazador más seguro en solitario. Desde el 8 dic la mascota tiene un 25 % más de vida, Mend Pet cura un 25 % más y la mascota pega un 20 % menos cuerpo a cuerpo (arreglo de un error): cuesta más matártela.",
    "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/"
   },
   "cazador/punteria": {
@@ -1388,7 +1388,7 @@
      "No persigas al oso. Sprint si se va en forma de viaje."
     ]
    },
-   "duda": "El silencio de Kick es ajuste de la IA: la fuente lleva Weapon Expertise."
+   "duda": "El silencio de Kick es ajuste de la IA: Timesaver lleva Weapon Expertise. La «Adrenaline Riposte» de Conquest Capped (Kir, 4 dic) para duelos y mundo también lleva Improved Kick, aunque no publica los 51 puntos."
   },
   "picaro/sutileza": {
    "mata": [
@@ -1640,7 +1640,7 @@
      "Daños que no puede quitarse. Fear al gato."
     ]
    },
-   "duda": "Es el brujo más difícil de matar y el que más tarda en matar."
+   "duda": "Es el brujo más difícil de matar y el que más tarda en matar. Desde el 8 dic los demonios tienen un 25 % más de vida y Health Funnel cura un 25 % más: perder al demonio, que es lo que te mata, cuesta más. A cambio pegan un 20 % menos cuerpo a cuerpo."
   },
   "brujo/destruccion": {
    "mata": [

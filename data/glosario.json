@@ -1362,6 +1362,11 @@
    "verificado": true
   },
   {
+   "en": "Holy Wrath",
+   "es": "Cólera Sagrada",
+   "verificado": false
+  },
+  {
    "en": "Howl of Terror",
    "es": "Aullido de terror",
    "verificado": true
@@ -2482,6 +2487,11 @@
    "verificado": true
   },
   {
+   "en": "Rallying Cry of the Dragonslayer",
+   "es": "Grito de guerra del Cazadragones",
+   "verificado": false
+  },
+  {
    "en": "Ranged Weapon Specialization",
    "es": "Especialización en armas a distancia",
    "verificado": true
@@ -3285,6 +3295,11 @@
    "en": "War Stomp",
    "es": "Pisotón de guerra",
    "verificado": true
+  },
+  {
+   "en": "Warchief's Blessing",
+   "es": "Bendición del Jefe de Guerra",
+   "verificado": false
   },
   {
    "en": "Water Shield",

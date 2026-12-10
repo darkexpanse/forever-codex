@@ -4,7 +4,7 @@
   "color": "#0070dd",
   "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "instructor": "2026-12-09",
@@ -709,9 +709,16 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -874,7 +881,7 @@
               "Lightning Bolt de relleno: dos tercios de tu daño."
             ],
             "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8.",
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],
@@ -1296,14 +1303,14 @@
               "Fire Nova en los huecos."
             ],
             "nota": "Con menos de un 8 % de golpe, Conquest Capped usa 17/32/2.",
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           },
           {
             "id": "mejora-preset",
             "titulo": "Preset del simulador",
             "puesta_por": "motor",
-            "puntos": "17 / 32 / 2",
+            "puntos": "17 / 33 / 1",
             "arbol": {
               "Concussion": 5,
               "Elemental Devastation": 3,
@@ -1312,33 +1319,34 @@
               "Elemental Focus": 1,
               "Trial by Fire": 2,
               "Thundering Strikes": 5,
-              "Ancestral Knowledge": 3,
+              "Ancestral Knowledge": 5,
               "Mental Dexterity": 3,
-              "Elemental Weapons": 3,
+              "Elemental Weapons": 1,
               "Shamanistic Focus": 1,
               "Flurry": 5,
               "Stormstrike": 1,
+              "Improved Ghost Wolf": 2,
               "Spirit Weapons": 1,
               "Mental Quickness": 2,
-              "Improved Stormstrike": 2,
+              "Improved Stormstrike": 1,
               "Maelstrom Weapon": 5,
               "Rage of the Farseer": 1,
-              "Tidal Focus": 2
+              "Tidal Focus": 1
             },
             "prioridad": [
-              "Tótems puestos; Magma Totem se repone cada vez que se acaba.",
+              "Repón cada tótem cuando le queden 2 s.",
               "Flame Shock siempre puesto.",
               "Stormstrike en cuanto vuelva.",
-              "Earth Shock en cuanto vuelva, si Flame Shock sigue puesto.",
-              "Lightning Bolt con cargas de Maelstrom Weapon.",
-              "Fire Nova en cuanto vuelva: el simulador la usa tanto como Earth Shock.",
-              "Rage of the Farseer cuando esté lista."
+              "Lightning Bolt con 5 cargas de Maelstrom Weapon.",
+              "Earth Shock en cuanto vuelva.",
+              "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
+              "Rage of the Farseer con los demás enfriamientos."
             ],
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1007 dps frente a 976 de «Un objetivo»).",
-            "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
-            "fuente": "wowsims (preset del simulador, v1.0.33) · Juego: rotación del simulador, resumida por Codex",
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1054 dps frente a 1038 de «Un objetivo»).",
+            "aviso": "Sale de un simulador, no de partidas: aún no hay registros de banda por especialización.",
+            "fuente": "wowsims (preset del simulador, v1.0.36) · Juego: rotación del simulador, resumida por Codex",
             "apertura": [
-              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+              "Tótems antes de empezar: Windfury Totem, Mana Spring Totem, Strength of Earth Totem y Magma Totem."
             ],
             "juego_revisado": true
           },
@@ -1346,42 +1354,43 @@
             "id": "mejora-ia",
             "titulo": "Variante del motor",
             "origen": "ia-sim",
-            "puntos": "18 / 31 / 2",
+            "puntos": "19 / 31 / 1",
             "arbol": {
               "Concussion": 5,
               "Elemental Devastation": 3,
-              "Reverberation": 4,
+              "Reverberation": 5,
               "Call of Flame": 3,
               "Elemental Focus": 1,
               "Trial by Fire": 2,
               "Thundering Strikes": 5,
-              "Ancestral Knowledge": 3,
+              "Ancestral Knowledge": 5,
               "Mental Dexterity": 3,
-              "Elemental Weapons": 3,
+              "Elemental Weapons": 1,
               "Shamanistic Focus": 1,
               "Flurry": 5,
               "Stormstrike": 1,
+              "Improved Ghost Wolf": 1,
               "Mental Quickness": 2,
-              "Improved Stormstrike": 2,
+              "Improved Stormstrike": 1,
               "Maelstrom Weapon": 5,
               "Rage of the Farseer": 1,
-              "Tidal Focus": 2
+              "Tidal Focus": 1
             },
             "prioridad": [
-              "Tótems puestos; Magma Totem se repone cada vez que se acaba.",
+              "Repón cada tótem cuando le queden 2 s.",
               "Flame Shock siempre puesto.",
               "Stormstrike en cuanto vuelva.",
-              "Earth Shock en cuanto vuelva, si Flame Shock sigue puesto.",
-              "Lightning Bolt con cargas de Maelstrom Weapon.",
-              "Fire Nova en cuanto vuelva.",
-              "Rage of the Farseer cuando esté lista."
+              "Lightning Bolt con 5 cargas de Maelstrom Weapon.",
+              "Earth Shock en cuanto vuelva.",
+              "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
+              "Rage of the Farseer con los demás enfriamientos."
             ],
             "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,58 % más de daño a un objetivo (1007 → 1013 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,09 % más de daño a un objetivo (1054 → 1066 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.33",
+            "fuente": "Codex IA · simulación con wowsims v1.0.36",
             "apertura": [
-              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+              "Tótems antes de empezar: Windfury Totem, Mana Spring Totem, Strength of Earth Totem y Magma Totem."
             ],
             "juego_revisado": true
           }
@@ -1886,7 +1895,7 @@
               "Varios heridos: Chain Heal."
             ],
             "nota": "Trae Ghost Wolf instantáneo y en interiores.",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) · Conquest Capped (Sibop, 1 dic): mismo 0/17/34 para mazmorras · Juego: criterio de Codex"
           }
         ],
         "raid": [
@@ -1920,8 +1929,45 @@
               "Healing Wave al tanque.",
               "Mana Tide Totem hacia la mitad del maná."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
-            "fuente": "Árbol: Timesaver (0/10/41) · Rankedboost, Metammo y Conquest Capped: mismo reparto · Juego: criterio de Codex"
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "fuente": "Árbol: Timesaver (su 0/10/41 de leveo y combates estáticos) · Conquest Capped (Sibop, 1 dic), Rankedboost y Metammo: 0/10/41 para banda · Juego: criterio de Codex"
+          },
+          {
+            "id": "sha13-ts",
+            "titulo": "Sanar en banda con más utilidad",
+            "puntos": "0 / 17 / 34",
+            "arbol": {
+              "Earth's Grasp": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Guardian Totems": 2,
+              "Shamanistic Focus": 1,
+              "Improved Ghost Wolf": 2,
+              "Improved Healing Wave": 5,
+              "Tidal Focus": 3,
+              "Mindfulness": 3,
+              "Ancestral Healing": 3,
+              "Healing Focus": 3,
+              "Water Shield": 1,
+              "Tidal Mastery": 5,
+              "Mana Tide Totem": 1,
+              "Healing Way": 3,
+              "Nature's Swiftness": 1,
+              "Purification": 5,
+              "Riptide": 1
+            },
+            "apertura": [
+              "Water Shield y tótems puestos."
+            ],
+            "prioridad": [
+              "Riptide en cuanto vuelva.",
+              "Chain Heal al grupo dañado.",
+              "Healing Wave al tanque.",
+              "Mana Tide Totem hacia la mitad del maná."
+            ],
+            "nota": "Timesaver (5 dic) usa la misma build para banda y mazmorras: quita Restorative Totems y 2 puntos de Tidal Focus por Improved Ghost Wolf (Ghost Wolf más rápido y en interiores), Earth's Grasp, Guardian Totems (Stoneskin Totem más fuerte y Grounding Totem antes) y Shamanistic Focus. Pierdes el refuerzo a Mana Spring Totem y Healing Stream Totem.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "fuente": "Timesaver (5 dic: banda y mazmorras) · Conquest Capped la usa solo para mazmorras"
           }
         ],
         "bg": [

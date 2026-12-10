@@ -4,7 +4,7 @@
   "color": "#3fc7eb",
   "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "instructor": "2026-12-09",
@@ -766,9 +766,16 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1308,7 +1315,7 @@
               "Scorch si te falta maná."
             ],
             "nota": "Evocation por debajo del 10 % de maná.",
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic), Arcane Fire · Timesaver: mismo árbol"
           }
         ],
@@ -1939,7 +1946,7 @@
               "Arcane Missiles con Missile Barrage.",
               "Fireball de relleno."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],
@@ -2191,7 +2198,7 @@
               "Frostbolt de relleno."
             ],
             "nota": "Cold Snap si a Cone of Cold le quedan 7 s o más.",
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: 18/0/33, casi igual"
           }
         ],

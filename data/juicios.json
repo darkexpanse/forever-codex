@@ -83,12 +83,12 @@
   "brujo/demonologia/raid": {
    "id": "war10",
    "tipo": "simulacion",
-   "motivo": "Empate en el simulador: «Un objetivo (sombras)» 961 dps, «Un objetivo (fuego)» 957 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Empate en el simulador: «Un objetivo (sombras)» 955 dps, «Un objetivo (fuego)» 957 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
    "empate": [
     "war9"
    ],
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-10"
   },
   "brujo/destruccion/bg": {
    "id": "war16",
@@ -115,8 +115,8 @@
    "id": "war14",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1060 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1056 dps.",
+   "fecha": "2026-12-10"
   },
   "brujo/destruccion/mundo": {
    "id": "war17",
@@ -128,9 +128,9 @@
   "brujo/destruccion/raid": {
    "id": "war15",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 906 dps a un objetivo. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 901 dps a un objetivo. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-10"
   },
   "cazador/bestias/bg": {
    "id": "bm-fb",
@@ -157,8 +157,8 @@
    "id": "bm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 835 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 824 dps.",
+   "fecha": "2026-12-10"
   },
   "cazador/bestias/mundo": {
    "id": "bm-mundo",
@@ -170,9 +170,9 @@
   "cazador/bestias/raid": {
    "id": "bm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 959 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 946 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-10"
   },
   "cazador/punteria/bg": {
    "id": "mm-bg",
@@ -199,8 +199,8 @@
    "id": "mm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 903 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 898 dps.",
+   "fecha": "2026-12-10"
   },
   "cazador/punteria/mundo": {
    "id": "mm-mundo",
@@ -212,9 +212,9 @@
   "cazador/punteria/raid": {
    "id": "mm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 975 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 968 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-10"
   },
   "cazador/supervivencia/bg": {
    "id": "sv-bg",
@@ -241,8 +241,8 @@
    "id": "sv-melee",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 730 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 31 % más en esa misma tirada (960). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 724 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 33 % más en esa misma tirada (960). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-10"
   },
   "cazador/supervivencia/mundo": {
    "id": "sv-mundo",
@@ -325,8 +325,8 @@
    "id": "sha7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 935 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1053). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 920 dps. Ojo: «Un objetivo», de Raid, mide un 16 % más en esa misma tirada (1067). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-10"
   },
   "chaman/mejora/mundo": {
    "id": "enh-fb",
@@ -338,9 +338,9 @@
   "chaman/mejora/raid": {
    "id": "mejora-preset",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1007 dps a un objetivo, un 3,2 % más que «Un objetivo» (976). La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1053 dps a un objetivo, un 1,5 % más que «Un objetivo» (1038). La variante del motor gana un 1,1 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-10"
   },
   "chaman/restauracion/bg": {
    "id": "sha14",
@@ -379,10 +379,10 @@
   },
   "chaman/restauracion/raid": {
    "id": "sha13",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "tipo": "consenso",
+   "criterios": 1,
+   "fecha": "2026-12-10",
+   "motivo": "Tres fuentes la dan para banda: Conquest Capped (Sibop, 1 dic), Rankedboost y Metammo. En un combate largo y quieto pesan más Restorative Totems (Mana Spring Totem y Healing Stream Totem rinden más) y Tidal Focus 5/5 (hechizos de sanación más baratos). Timesaver (5 dic) prefiere 0/17/34 también en banda: gana Ghost Wolf rápido, Stoneskin Totem y Grounding Totem, mejor si el combate te obliga a moverte. Sin registros de banda todavía."
   },
   "druida/equilibrio/bg": {
    "id": "eq-bg",
@@ -724,8 +724,8 @@
    "id": "mag12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1343 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1336 dps.",
+   "fecha": "2026-12-10"
   },
   "mago/escarcha/mundo": {
    "id": "mag15",
@@ -1207,7 +1207,7 @@
   },
   "cazador/mm-pura": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "notas": {
     "control": [
      "floja",
@@ -1219,7 +1219,7 @@
     ],
     "remate": [
      "fuerte",
-     "Sniper Shot, Ranged Weapon Specialization 5/5 e Improved Arcane Shot 5/5. Como referencia de PvE, en el simulador Sniper Shot solo vale un 6 % del daño de la build de banda."
+     "Sniper Shot, Ranged Weapon Specialization 5/5 e Improved Arcane Shot 5/5. Desde el 4 dic Arcane Shot hace un 30 % menos, así que la ráfaga baja, pero sigue siendo la build que más daño hace a distancia. Como referencia de PvE, en el simulador Sniper Shot solo vale un 6 % del daño de la build de banda."
     ],
     "equipo": [
      "correcta",
@@ -1241,7 +1241,7 @@
   },
   "picaro/rog14": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "La que recomiendan las fuentes y la más usada.",
    "notas": {
@@ -1255,7 +1255,7 @@
     ],
     "remate": [
      "fuerte",
-     "Cold Blood asegura un crítico y Hemorrhage no pide posición: el daño sale aunque el objetivo se gire."
+     "Cold Blood asegura un crítico y Hemorrhage no pide posición: el daño sale aunque el objetivo se gire. Desde el 7 dic Hemorrhage pega bastante más (145 % del arma, 210 % con daga) y Eviscerate un 11 % más: el remate sale reforzado."
     ],
     "movilidad": [
      "correcta",
@@ -1283,7 +1283,7 @@
   },
   "picaro/rog15": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "Más control a varios y daño que pide espalda.",
    "notas": {
@@ -1297,7 +1297,7 @@
     ],
     "remate": [
      "correcta",
-     "Backstab con Puncturing Wounds 3/3 pega más por golpe, pero solo por la espalda."
+     "Backstab con Puncturing Wounds 3/3 pega más por golpe, pero solo por la espalda. No lleva Hemorrhage, así que de la subida del 7 dic solo le llega la parte general (Eviscerate +11 % y venenos): la 16/7/28 sale más reforzada."
     ],
     "movilidad": [
      "correcta",
@@ -1317,7 +1317,7 @@
   },
   "paladin/pal14": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "La que lleva más de la mitad de los mejores.",
    "notas": {
@@ -1327,7 +1327,7 @@
     ],
     "remate": [
      "fuerte",
-     "Unsealed Wrath guarda hasta 3 cargas del sello y las cobra de golpe al cambiar de sello."
+     "Unsealed Wrath guarda hasta 3 cargas del sello y las cobra de golpe al cambiar de sello. Los cambios del 7 dic (Seal of Fury, Holy Shield) y el arreglo de Revelation del 8 dic no tocan esta build."
     ],
     "equipo": [
      "correcta",
@@ -1347,7 +1347,7 @@
   },
   "paladin/pal15": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "Ráfaga a distancia con Holy Shock a cambio de Unsealed Wrath.",
    "notas": {
@@ -1360,8 +1360,8 @@
      "Holy Shock con Divine Favor: ráfaga instantánea y a distancia."
     ],
     "equipo": [
-     "correcta",
-     "Holy Shock también sirve para una cura instantánea de emergencia."
+     "fuerte",
+     "Holy Shock también sirve para una cura instantánea de emergencia, y desde el 7 dic cura un 20 % más de base. Con el arreglo del 8 dic, Revelation ya no se gasta con el primer Holy Shock, así que puede volver a ser crítico."
     ]
    },
    "talentos": [
@@ -1442,7 +1442,7 @@
   },
   "cazador/bm-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "Es la ruta que más cómodo sube al cazador: la mascota tanquea y casi todos los puntos hasta el 40 son daño.",
    "notas": {
@@ -1452,7 +1452,7 @@
     ],
     "paradas": [
      "fuerte",
-     "La mascota recibe los golpes y Bestial Discipline (31-32) deja regenerar maná mientras disparas."
+     "La mascota recibe los golpes y Bestial Discipline (31-32) deja regenerar maná mientras disparas. Desde el 8 dic la mascota tiene un 25 % más de vida y Mend Pet cura un 25 % más: aguanta más y paras menos, a cambio de un 20 % menos de daño cuerpo a cuerpo de la mascota."
     ],
     "seguridad": [
      "correcta",
@@ -1512,9 +1512,9 @@
   },
   "cazador/bm-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
-   "resumen": "Daño de mascota y de disparos a la vez; lo paga en defensa.",
+   "resumen": "Daño de mascota y de disparos a la vez; lo paga en defensa. Tras el 8 dic la mascota aguanta más y pega algo menos.",
    "notas": {
     "control": [
      "correcta",
@@ -1522,11 +1522,11 @@
     ],
     "supervivencia": [
      "floja",
-     "Sin Deterrence ni talentos de Supervivencia; Endurance Training 3/5 solo protege a la mascota."
+     "Sin Deterrence ni talentos de Supervivencia. Endurance Training 3/5 solo protege a la mascota; desde el 8 dic la mascota tiene además un 25 % más de vida y Mend Pet cura un 25 % más, así que aguanta mejor pegada al sanador, pero tú sigues sin defensa."
     ],
     "remate": [
-     "fuerte",
-     "Bestial Wrath: 18 s con la mascota haciendo un 50 % más y sin que puedan controlarla."
+     "correcta",
+     "Bestial Wrath: 18 s con la mascota haciendo un 50 % más y sin que puedan controlarla. Desde el 8 dic la mascota pega un 20 % menos cuerpo a cuerpo (Blizzard arregla un error que lo inflaba), así que la ventana mata algo menos que cuando se escribió la build."
     ]
    },
    "talentos": [
@@ -1573,7 +1573,7 @@
   },
   "cazador/mm-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "veredicto": "buena",
    "resumen": "La misma de campos de batalla, sin mascota: alcance, Scatter Shot y trampas.",
    "notas": {
@@ -1591,7 +1591,7 @@
     ],
     "solo": [
      "correcta",
-     "Lone Wolf te da un 15 % de daño, pero pierdes la mascota como escudo."
+     "Lone Wolf da un 15 % de daño sin mascota (desde el 4 dic; antes más), pero pierdes la mascota como escudo. Los cambios de mascotas del 8 dic no le afectan."
     ]
    },
    "talentos": [

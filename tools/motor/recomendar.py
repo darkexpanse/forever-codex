@@ -63,7 +63,7 @@ def variantes(ev, ver):
             nuevas[f"{espec}-preset"] = {"id": f"{espec}-preset", "titulo": "Preset del simulador", "puesta_por": "motor", "puntos": pts(arbol), "arbol": arbol, **juego(f"{espec}-preset", arbol, top["uso"]),
                 "nota": f"La añade el motor de Codex: es el reparto que trae wowsims para «{esc['nombre']}» y mide más que las builds que había en la guía"
                         + (f" ({num(d(top))} dps frente a {num(d(guia[0]))} de «{next(x['titulo'] for x in propias if x['id'] in guia[0]['guia'])}»)." if guia else "."),
-                "aviso": "Sale de un simulador, no de partidas: sin datos reales hasta que se jueguen las bandas.",
+                "aviso": "Sale de un simulador, no de partidas: aún no hay registros de banda por especialización.",
                 "fuente": f"wowsims (preset del simulador, {sim['version']}) · Juego: rotación del simulador, resumida por Codex"}
             S["repartos"].setdefault(clase, {}).setdefault(codigo_arbol(A[clase], arbol), {"fuente": f"wowsims (preset del simulador, {sim['version']})", "url": sim["url"], "visto": r["fecha"]})
         # 2) la variante de la búsqueda

@@ -4,7 +4,7 @@
   "color": "#f48cba",
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "instructor": "2026-12-09",
@@ -975,9 +975,16 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1498,7 +1505,7 @@
               "Holy Shock en movimiento.",
               "Bendiciones y Judgement of Wisdom o Light en el jefe."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "Árbol: Timesaver (dic) · Conquest Capped: mismo reparto · Juego: criterio de Codex"
           }
         ],
@@ -2073,7 +2080,7 @@
               "Holy Strike.",
               "Exorcism."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00). Los ajustes del 7 dic dan más amenaza y menos daño.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic). Los ajustes del 7 dic dan más amenaza y menos daño.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
           }
         ],
@@ -2289,7 +2296,8 @@
             "area": [
               "Consecration cuando el tanque los tenga."
             ],
-            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)"
+            "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)",
+            "nota": "Conquest Capped (Kir, 1 dic) propone para mazmorras 16/4/31: cambia Precision por Reverence y Purifying Power (Exorcism y Holy Wrath vuelven un tercio antes). No publica los 51 puntos, así que no sale en la calculadora."
           }
         ],
         "raid": [
@@ -2327,7 +2335,7 @@
               "Alterna Seal of Command y Seal of Righteousness para cobrar Unsealed Wrath.",
               "Consecration en cuanto vuelva, con más del 10 % de maná."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol",
             "nota": "Es la rotación que mide el simulador. Contra este jefe no usa Exorcism. Alternar con Seal of Fury en lugar de Seal of Command es otra rotación que aquí no está medida."
           }

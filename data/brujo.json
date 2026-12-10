@@ -4,7 +4,7 @@
   "color": "#8788ee",
   "resumen": "Aflicción con abisario es el leveo (con el cazador, el que más rápido sube en solitario según Rankedboost). Para Kargoz es «una de las clases de PvP más completas de Forever», sobre todo el híbrido Soul Link / Siphon Life. Novedad: los DoTs pueden ser críticos, y Banes y Curses ahora van separados.",
   "revision": {
-    "guia": "2026-12-09",
+    "guia": "2026-12-10",
     "enfrentamientos": "2026-12-09",
     "macros": "2026-12-09",
     "instructor": "2026-12-09",
@@ -808,9 +808,16 @@
     {
       "titulo": "Presets de talentos, rotación y pesos de stats (simulador)",
       "autor": "wowsims",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://github.com/wowsims/forever",
       "tipo": "comunidad"
+    },
+    {
+      "titulo": "Raid tier list (previa a los registros; reordena desde el 16 dic)",
+      "autor": "Timesaver",
+      "fecha": "2026-12-09",
+      "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1181,7 +1188,7 @@
               "Canaliza Wrack de relleno.",
               "Life Tap solo si te quedas sin maná."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo árbol"
           }
         ],
@@ -1553,7 +1560,7 @@
               "Searing Pain de relleno: mantiene Demonic Brand y es casi todo lo que lanzas.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 3 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
           {
@@ -1590,7 +1597,7 @@
               "Shadow Bolt de relleno: es la mitad de tu daño.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],
@@ -2133,7 +2140,7 @@
               "Incinerate de relleno.",
               "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: sin datos reales hasta que se jueguen las bandas (abren el 10 dic a las 00:00).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           }
         ],

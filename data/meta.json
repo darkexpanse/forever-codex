@@ -1,12 +1,12 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
-    "nivel": "alerta",
-    "titulo": "HAY PARCHE QUE AFECTA A CAZADOR, BRUJO, PÍCARO, PALADÍN, DRUIDA, SACERDOTE Y CHAMÁN",
-    "texto": "Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las anunciadas y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5); el 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Desde el 8 dic, las mascotas de cazador y los demonios de brujo tienen un 25 % más de vida y pegan un 20 % menos cuerpo a cuerpo (arreglo de un error); Mend Pet y Health Funnel curan un 25 % más. Piedras de salud, Whipper Root Tuber y recombobuladores curan un 25 % más, y los talismanes de Arathi absorben un 25 % más. Ninguna build cambia. Del 3 dic siguen pendientes Reprensión y Relentless Strikes. Las bandas abren el 9 dic a las 15:00 PST (en España peninsular, las 00:00 del 10 dic): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40).",
+    "nivel": "info",
+    "titulo": "BANDAS ABIERTAS: HOTFIXES DEL 7 AL 9 DIC YA APLICADOS EN LA GUÍA",
+    "texto": "Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las del hilo oficial de hotfixes y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5); el 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Desde el 8 dic, las mascotas de cazador y los demonios de brujo tienen un 25 % más de vida y pegan un 20 % menos cuerpo a cuerpo (arreglo de un error); Mend Pet y Health Funnel curan un 25 % más. Piedras de salud, Whipper Root Tuber y recombobuladores curan un 25 % más, y los talismanes de Arathi absorben un 25 % más. Ninguna build cambia. Las bandas abrieron el 9 dic a las 15:00 PST (00:00 del 10 dic en España peninsular): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40). Todavía no hay registros publicados por especialización, así que las builds de banda siguen saliendo de simulación y guías. Hotfix del 9 dic: los bufos de mundo (Warchief's Blessing, Might of Stormwind y Rallying Cry of the Dragonslayer) funcionan en las seis capitales y ya no en las zonas de inicio, y los encantamientos Lesser Deflection y Deflection dan los +5 de Defensa prometidos (antes +2).",
     "afecta": [
       "cazador",
       "brujo",
@@ -18,6 +18,13 @@
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-09",
+      "clase": "Todas (bufos de mundo y encantamientos)",
+      "cambio": "Warchief's Blessing, Might of Stormwind y Rallying Cry of the Dragonslayer afectan ahora a los jugadores de las seis capitales (Orgrimmar, Entrañas, Cima del Trueno, Ventormenta, Forjaz y Darnassus); Warchief's Blessing y Might of Stormwind dejan de afectar a Durotar, Los Baldíos, Bosque de Elwynn, Páramos de Poniente y Montañas Crestagrana. Enchant Bracer - Lesser Deflection y Enchant Necklace - Deflection dan los +5 de Defensa que dicen (antes +2). Funcionan las barajas de la Feria de la Luna Negra. Paladines: si pierdes «The Bloody Missive», lo vende Bartender Lillian en la posada de Theramore.",
+      "impacto": "Para coger bufos de mundo antes de banda basta con estar en cualquier capital; al levear ya no te los regalan en las zonas de inicio. Los tanques pueden contar con +5 de Defensa por los dos encantamientos de Deflection. Ninguna build cambia.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040"
+    },
     {
       "fecha": "2026-12-08",
       "clase": "Cazador",

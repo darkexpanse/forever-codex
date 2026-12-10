@@ -21,7 +21,7 @@ SANA = dict(HealingPower=1, MP5=.6, HasteRating=.5, Intellect=.35, CritRating=.3
 # armas: 2h dos manos · 1h una mano · dual segunda arma · esc escudo · mano objeto de mano izquierda · daga solo dagas
 CAST = [["2h"], ["1h", "mano"]]
 ESPEC = {
-    ("druida", "feral"): ([("Gato", "druid/feral_ep.ts", "CatEp"), ("Oso", "druid/feral_ep.ts", "BearEp")], [["2h"], ["1h", "mano"]]),
+    ("druida", "feral"): ([("Gato", "druid/feral_ep.ts", "CatEp"), ("Oso", "druid/feralbear/ep.ts", "BearEp")], [["2h"], ["1h", "mano"]]),
     ("druida", "equilibrio"): ([("Daño", "druid/balance/presets.ts", "DefaultEpWeights")], CAST),
     ("druida", "restauracion"): ([("Sanación", None, SANA)], CAST),
     ("sacerdote", "disciplina"): ([("Sanación", "priest/healer/presets.ts", "DiscSingleTargetEpWeights")], CAST),

@@ -14,7 +14,6 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Ruse Cruize | Druida feral y leveo | Mobalytics |
 | Visp (<Progress>) | Druida oso tanque | Mobalytics |
 | Celz (Honolulu) | Cazador, distancia | Method |
-| Rainy | Sacerdote | Icy Veins |
 | Yumytv | Sacerdote, paladín, leveo | Mobalytics |
 | Toleduck | Sacerdote leveo | Mobalytics |
 | Sanctum | Cazador leveo 1-60 | Mobalytics |
@@ -32,7 +31,7 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Jazggz | Brujo PvP a 60 (Demonología/Aflicción, SL/SL) | YouTube |
 | Nien | Brujo Aflicción, PvP de mundo | YouTube, Twitch |
 | Zanjutsu | Paladín Shockadin, PvP de mundo | YouTube |
-| Kir · Dmitro | Cazador Supervivencia y Puntería, Paladín PvE y Sagrado PvP (Kir); Guerrero, PvP de Sombras, feral y Reprensión, y tiers de BG (Dmitro) | Conquest Capped |
+| Kir · Dmitro | Cazador Supervivencia y Puntería, Paladín PvE y Sagrado PvP, Pícaro Combate PvP de duelo y mundo (Kir); Guerrero, PvP de Sombras, feral y Reprensión, y tiers de BG (Dmitro) | Conquest Capped |
 | Nevermore | Mago leveo | Warcraft Tavern |
 | Hydra (Hydramist) | Sacerdote PvP (Sombras y Disciplina) | Mobalytics |
 | Hozitojones | Sacerdote Sombras PvP a 60 | YouTube |
@@ -42,10 +41,15 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Partywaffles | Paladín Reprensión y Shockadin (talentos sin escribir) | YouTube |
 | Perseis · Finduz · Reholy | Druida oso · Chamán · Pícaro | Method |
 | Docoda · DrWonder · Babyhoof · Surveillant | Cazador · Druida Equilibrio · Guerrero Furia · Paladín | Wowhead |
+| Exander (<Progress>) | Tier list de daño en banda por simulación, al día con los parches | Mobalytics |
+| Vareion | Cazador Supervivencia (guía de Method) y leveo de cazador | Method, Mobalytics |
+| Anshlun | Guías de jefes de banda (Onyxia) y sacerdote Sombras | Icy Veins |
 
 Revisado el 4 dic: quitado BirraGzeeZ (nada nuevo de Forever desde el 29 sep). Entran Avoid (<Progress>), StorisForever, Jazggz, Nien, Zanjutsu, Kir y Dmitro. Sin novedades del 28 nov al 4 dic de Kargoz, Ruse Cruize, Visp, Celz, Rainy, Yumytv, Toleduck, Sanctum, Ludideo, Feor, KallTorak, Tiqqle, Perplexity, Djexde ni DonTheCrown (las páginas de perfil de Mobalytics no se pudieron leer: comprobar a mano). Los vídeos de YouTube de PvP a 60 no traen los talentos en la descripción; hacen falta builds escritas para usarlos como fuente de builds.
 
 Revisado el 7 dic: entran los ocho últimos renglones de la tabla. No se ha quitado a nadie: Mobalytics casi no se dejó leer, así que la falta de novedades de Kargoz, Visp, Avoid, Yumytv, Toleduck, Sanctum, Ludideo, Feor, Perplexity, Djexde, DonTheCrown y KallTorak no está comprobada. Leídos y sin novedades: Ruse Cruize (6 nov) y Tiqqle (25 oct). Sin novedades encontradas: Celz, Jazggz, Nien y Zanjutsu. Por mirar a mano: «level-60-shaman-specs» de Nicktew en Mobalytics. Reddit no dio exóticos nuevos. Los nombres pendientes del glosario no se pudieron comprobar (es.wowhead.com no se pudo abrir).
+
+Revisado el 10 dic: quitado Rainy (su guía de Icy Veins sigue con fecha del 17 sep y solo trae una build de nivel 20). Entran Exander (<Progress>), Vareion y Anshlun. Nada nuevo desde el 7 dic de MMARKERS, Ruse Cruize, Hydra, Celz, Docoda, Jazggz, Nien, Zanjutsu, Partywaffles, Surveillant, Tiqqle, Bajheera, KallTorak, Dmitro, Teloril, Avoid, Nevermore, Venruki, Reholy ni Howie. Mobalytics bloqueó la lectura de los perfiles (403), así que Kargoz, Visp, Yumytv, Toleduck, Sanctum, Ludideo, Feor, Perplexity, Djexde, DonTheCrown (tiene una guía de Combate PvE de 60 sin leer), Nicktew y Staedt quedan sin comprobar. Las bandas abrieron el 9 dic, pero todavía nadie publica builds sacadas de registros: Timesaver reordena su tier de banda desde el 16 dic.
 
 Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top de raid de Forever en cuanto haya gente con personajes de 60 publicando builds probadas.
 
@@ -69,6 +73,7 @@ Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top
 
 ## Datos de juego y simuladores
 - aotc.gg (talentos de los personajes de 60 y del top 100 en BG): https://www.aotc.gg/forever. Prueba que un reparto se juega, no que sea el mejor. Mide casi lo mismo que Timesaver: no contarlas como dos fuentes independientes.
+- WoW Forever Progress (primeras muertes de banda por gremio, con enlaces a Warcraft Logs y reparto de especializaciones de los gremios sacado de la Armería: dice qué se juega, no qué rinde): https://wowforeverprogress.com/en
 - ForeverChanges (cambios del cliente por build; da por activo lo anunciado antes que Blizzard): https://foreverchanges.pro/patch-notes
 - SixtySim y los simuladores que resume Kami Labs: simulación, no prueba en juego. https://sixtysim.com/
 
