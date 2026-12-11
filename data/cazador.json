@@ -5,12 +5,12 @@
   "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería era de lo más fuerte en daño hasta el nerf del 4 dic; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
   "revision": {
     "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-09",
-    "macros": "2026-12-09",
-    "mascotas": "2026-12-09",
-    "instructor": "2026-12-09",
-    "exoticos": "2026-12-09",
-    "razas": "2026-12-09"
+    "enfrentamientos": "2026-12-10",
+    "macros": "2026-12-10",
+    "mascotas": "2026-12-10",
+    "instructor": "2026-12-10",
+    "exoticos": "2026-12-10",
+    "razas": "2026-12-10"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
   "leveo": {
@@ -524,7 +524,7 @@
         "clave": "Lightning Reflexes 5/5, Improved Concussive Shot 5/5, Entrapment 5/5, Deflection 5/5, Hawk Eye 3/3, Improved Wing Clip 3/3, Survivalist's Discipline 2/2, Clever Traps 2/2, Lone Wolf, Scatter Shot",
         "por_que": "Controlas la distancia: trampas y Wing Clip fijan al que te persigue, Scatter Shot te da tiempo. Con todo el paquete, Frost Trap queda en unos 18 s. Skill Capped da el mismo 0/21/30 (Scatter Shot, Careful Aim, Mortal Shots, Trueshot Aura). Es un reparto que ya se juega a 60: lo llevan 16 de los 100 mejores Supervivencia en BG de la clasificación de Timesaver. El más usado allí es 0/20/31 (32 de 100), que suele cambiar control (Scatter Shot, Deterrence, Entrapment) por daño (Lone Wolf, Expose Prey, Lacerating Strikes).",
         "fuente": "Rankedboost · Skill Capped (19 nov) · Kargoz · Timesaver (6 dic)",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot). Desde el 10 dic Explosive Trap también activa Entrapment, y las trampas de varios cazadores se solapan (arreglos de Blizzard).",
         "arbol": {
           "Resourcefulness": 1,
           "Deterrence": 1,
@@ -553,7 +553,7 @@
         "clave": "Bestial Wrath, Entrapment, Clever Traps, Deterrence, Hawk Eye",
         "por_que": "Más daño de la mascota con las trampas de raíz. Leprestore pone al cazador Bestias/híbrido en tier S de premades.",
         "fuente": "Icy Veins · Leprestore",
-        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot).",
+        "aviso": "Desde el 4 dic Blizzard baja la ráfaga de los cazadores en PvP (Arcane Shot −30 %, Hunter's Mark a 90, Volley con 30 s, Strider Kick comparte tiempo con Aimed Shot y Multi-Shot). Desde el 10 dic Explosive Trap también activa Entrapment, y las trampas de varios cazadores se solapan (arreglos de Blizzard).",
         "arbol": {
           "Deadly Aspects": 5,
           "Improved Revive Pet": 2,
@@ -616,7 +616,7 @@
         "clave": "Hawk Eye 3/3, Lethal Attacks 5/5, Careful Aim 5/5, Rapid Killing 2/2, Lone Wolf, Trueshot Aura, Mortal Shots 4/5, Rapid Recuperation 2/2, Barrage 3/3, Scatter Shot · Improved Tracking 5/5, Entrapment 5/5, Survivalist 3/5, Clever Traps 2/2, Surefooted 3/3, Deterrence, Survival Tactics 1/2, Resourcefulness 2/2, Survivalist's Discipline 2/2",
         "por_que": "Alternativa en la línea del híbrido que pedía Kargoz: alcance y ráfaga con trampas que enraízan. La llevan 7 de los 100 mejores Puntería en BG (64 % de victorias de mediana); la variante 0/26/25 con Strider Kick, 10 (54 %). La Puntería pura 5/41/5 la llevan 28 (50 %).",
         "fuente": "Timesaver (5 dic)",
-        "aviso": "Muestra pequeña: las cifras no aíslan lo que aporta la build, y parte de esas partidas son anteriores al nerf del 4 dic.",
+        "aviso": "Muestra pequeña: las cifras no aíslan lo que aporta la build, y parte de esas partidas son anteriores al nerf del 4 dic. Desde el 10 dic Explosive Trap también activa Entrapment, y las trampas de varios cazadores se solapan (arreglos de Blizzard).",
         "arbol": {
           "Hawk Eye": 3,
           "Lethal Attacks": 5,
@@ -768,7 +768,7 @@
       "confianza": "Confirmado",
       "fuente": "https://buyboost.com/news/wow-forever/forever-quest-weapons",
       "estado": "vigente",
-      "revisado": "2026-12-09"
+      "revisado": "2026-12-10"
     },
     {
       "nombre": "Cold Flame Saber (para supervivencia cuerpo a cuerpo)",
@@ -777,7 +777,7 @@
       "confianza": "Especulativo para cazador: el artículo lo apunta como combo con un mago de escarcha",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-09"
+      "revisado": "2026-12-10"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -786,7 +786,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-09",
+      "revisado": "2026-12-10",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     }
   ],

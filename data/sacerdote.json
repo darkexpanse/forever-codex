@@ -5,11 +5,11 @@
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "revision": {
     "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-09",
-    "macros": "2026-12-09",
-    "instructor": "2026-12-09",
-    "exoticos": "2026-12-09",
-    "razas": "2026-12-09"
+    "enfrentamientos": "2026-12-10",
+    "macros": "2026-12-10",
+    "instructor": "2026-12-10",
+    "exoticos": "2026-12-10",
+    "razas": "2026-12-10"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague y Fear Ward (20), Divine Spirit (30) y Shadow Word: Death (32) de base.",
   "leveo": {
@@ -682,7 +682,7 @@
       "confianza": "Teoría de guías, sin consenso",
       "fuente": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-09"
+      "revisado": "2026-12-10"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -691,7 +691,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-09",
+      "revisado": "2026-12-10",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     }
   ],

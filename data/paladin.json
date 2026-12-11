@@ -5,11 +5,11 @@
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
   "revision": {
     "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-09",
-    "macros": "2026-12-09",
-    "instructor": "2026-12-09",
-    "exoticos": "2026-12-09",
-    "razas": "2026-12-09"
+    "enfrentamientos": "2026-12-10",
+    "macros": "2026-12-10",
+    "instructor": "2026-12-10",
+    "exoticos": "2026-12-10",
+    "razas": "2026-12-10"
   },
   "nombres_talentos": "Árboles en orden Sagrado / Protección / Reprensión. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -740,7 +740,7 @@
       "confianza": "Confirmado que se juega a 60; que supere a 12/8/31, sin confirmar",
       "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin",
       "estado": "cambiado",
-      "revisado": "2026-12-09",
+      "revisado": "2026-12-10",
       "parche": "Desde el 7 dic Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. El daño no cambia."
     },
     {
@@ -750,7 +750,7 @@
       "confianza": "Sin verificar: build comprobada contra los datos de talentos, oro por hora según jugadores",
       "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
       "estado": "cambiado",
-      "revisado": "2026-12-09",
+      "revisado": "2026-12-10",
       "parche": "Va a rendir menos de lo que dice la fuente: desde el 7 dic Holy Shield, Seal of Fury y Judgement of Fury pegan un 18 % menos (a cambio, Seal of Fury convierte en absorción todo su daño); desde el 1 dic los enemigos de mazmorras de nivel 50 o más pegan un 10 % más, y desde el 20 nov solo hay 5 reinicios de mazmorra por hora."
     }
   ],

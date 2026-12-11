@@ -5,11 +5,11 @@
   "resumen": "Aflicción con abisario es el leveo (con el cazador, el que más rápido sube en solitario según Rankedboost). Para Kargoz es «una de las clases de PvP más completas de Forever», sobre todo el híbrido Soul Link / Siphon Life. Novedad: los DoTs pueden ser críticos, y Banes y Curses ahora van separados.",
   "revision": {
     "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-09",
-    "macros": "2026-12-09",
-    "instructor": "2026-12-09",
-    "exoticos": "2026-12-09",
-    "razas": "2026-12-09"
+    "enfrentamientos": "2026-12-10",
+    "macros": "2026-12-10",
+    "instructor": "2026-12-10",
+    "exoticos": "2026-12-10",
+    "razas": "2026-12-10"
   },
   "nombres_talentos": "Árboles en orden Aflicción / Demonología / Destrucción. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -633,7 +633,7 @@
       "confianza": "Confirmado",
       "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
       "estado": "vigente",
-      "revisado": "2026-12-09"
+      "revisado": "2026-12-10"
     }
   ],
   "fuentes": [
