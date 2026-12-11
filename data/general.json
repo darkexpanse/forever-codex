@@ -10,7 +10,7 @@
     "legado": "2026-12-10",
     "zonas": "2026-12-10",
     "honor": "2026-12-10",
-    "doble_espec": "2026-12-10"
+    "doble_espec": "2026-12-11"
   },
   "trucos": {
     "fecha": "2026-12-09",
@@ -1750,8 +1750,8 @@
       },
       {
         "clase": "Guerrero",
-        "uno": "Armas (leveo y PvP)",
-        "dos": "Protección (tanque de mazmorras)"
+        "uno": "Protección (leveo en solitario)",
+        "dos": "Armas (PvP, BG y subir en grupo)"
       },
       {
         "clase": "Mago",
