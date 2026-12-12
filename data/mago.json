@@ -4,12 +4,12 @@
   "color": "#3fc7eb",
   "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
   "revision": {
-    "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-10",
-    "macros": "2026-12-10",
-    "instructor": "2026-12-10",
-    "exoticos": "2026-12-10",
-    "razas": "2026-12-10"
+    "guia": "2026-12-12",
+    "enfrentamientos": "2026-12-12",
+    "macros": "2026-12-12",
+    "instructor": "2026-12-12",
+    "exoticos": "2026-12-12",
+    "razas": "2026-12-12"
   },
   "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
   "leveo": {
@@ -610,7 +610,7 @@
       "confianza": "Confirmado",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     },
     {
       "nombre": "Imbue Ice Knife",
@@ -619,7 +619,7 @@
       "confianza": "Sin confirmar",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     }
   ],
   "fuentes": [

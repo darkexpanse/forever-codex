@@ -4,12 +4,12 @@
   "color": "#fff468",
   "resumen": "Blizzard rehízo el pícaro entero el 2 de noviembre, dos días antes del lanzamiento: más daño, venenos que escalan mejor y talentos nuevos en los tres árboles. Combate es el leveo más rápido; Asesinato y Combate, DPS de banda. Sutileza es la reina del PvP: Kargoz dice que tiene el kit de control más completo, y Skill Capped la llama la spec definitiva para objetivos de BG.",
   "revision": {
-    "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-10",
-    "macros": "2026-12-10",
-    "instructor": "2026-12-10",
-    "exoticos": "2026-12-10",
-    "razas": "2026-12-10"
+    "guia": "2026-12-12",
+    "enfrentamientos": "2026-12-12",
+    "macros": "2026-12-12",
+    "instructor": "2026-12-12",
+    "exoticos": "2026-12-12",
+    "razas": "2026-12-12"
   },
   "nombres_talentos": "Árboles en orden Asesinato / Combate / Sutileza. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -733,7 +733,7 @@
       "confianza": "Confirmado",
       "fuente": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
       "estado": "vigente",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     },
     {
       "nombre": "Glimmering Mithril Insignia",
@@ -742,7 +742,7 @@
       "confianza": "Recomendación de guía",
       "fuente": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide",
       "estado": "vigente",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     },
     {
       "nombre": "Ruby-Adorned Blade",
@@ -751,7 +751,7 @@
       "confianza": "Confirmado",
       "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
       "estado": "vigente",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     },
     {
       "nombre": "Imbue Ice Knife (con mago)",
@@ -760,7 +760,7 @@
       "confianza": "Sin confirmar",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-10"
+      "revisado": "2026-12-12"
     }
   ],
   "fuentes": [

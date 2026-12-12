@@ -4,12 +4,12 @@
   "color": "#f48cba",
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
   "revision": {
-    "guia": "2026-12-10",
-    "enfrentamientos": "2026-12-10",
-    "macros": "2026-12-10",
-    "instructor": "2026-12-10",
-    "exoticos": "2026-12-10",
-    "razas": "2026-12-10"
+    "guia": "2026-12-12",
+    "enfrentamientos": "2026-12-12",
+    "macros": "2026-12-12",
+    "instructor": "2026-12-12",
+    "exoticos": "2026-12-12",
+    "razas": "2026-12-12"
   },
   "nombres_talentos": "Árboles en orden Sagrado / Protección / Reprensión. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -370,7 +370,7 @@
       "clave": "Light's Vigil, Illumination, Holy Power, Infusion of Light, Oath of Light, Boundless Light, Purifying Power 1/2, Divine Intellect, Benediction, Conviction, Sanctified Judgement",
       "por_que": "Todo el árbol Sagrado y el resto en maná y en abaratar hechizos. Es el reparto más usado a 60 (31 % de los paladines Sagrados). Muy parecidas: 32/7/12 (Warcraft Tavern) y 31/8/12 (Timesaver). En mazmorra, 34/5/12 añade daño entre grupos.",
       "fuente": "Conquest Capped (5 dic) · Warcraft Tavern · Timesaver (4 dic) · uso: aotc.gg",
-      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
       "arbol": {
         "Spiritual Focus": 5,
         "Healing Light": 3,
@@ -401,7 +401,7 @@
       "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
       "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
       "fuente": "Rankedboost",
-      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+      "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): suben las curas del paladín Sagrado: Holy Shock cura el doble de base, Oath of Light deja de costar maná y mejoran Infusion of Light, Illumination y Light's Vigil.",
       "equivale": "pal3"
     },
     {
@@ -504,7 +504,7 @@
         "clave": "Stoicism 2/2, Holy Shock, Illumination 5/5, Spiritual Focus 5/5, Improved Hammer of Justice 3/3, Divine Precision 2/2",
         "por_que": "Seguir curando bajo presión: silencios y stuns más cortos sobre ti, lanzamientos protegidos, y el stun y Blessing of Protection vuelven antes.",
         "fuente": "Rankedboost",
-        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %).",
         "arbol": {
           "Holy Shock": 1,
           "Divine Precision": 2,
@@ -534,7 +534,7 @@
         "clave": "Voice of Truth, Holy Shock, Divine Shield, Blessing of Protection, Blessing of Freedom, Lay on Hands, Cleanse, Hammer of Justice, Divine Favor",
         "por_que": "Voice of Truth hace que los lanzamientos pasen pese a las interrupciones.",
         "fuente": "Kargoz (Mobalytics, 13 oct)",
-        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): suben las curas del paladín Sagrado: Holy Shock cura el doble de base, Oath of Light deja de costar maná y mejoran Infusion of Light, Illumination y Light's Vigil.",
         "equivale": "pal4"
       },
       {
@@ -543,7 +543,7 @@
         "clave": "Holy Shield, Templar's Bulwark, Shield Specialization, Improved Righteous Fury, Guardian's Favor, Improved Hammer of Justice",
         "por_que": "Sanador con escudo que aguanta el foco; deja fuera Light's Vigil. Para grupos pequeños y mundo, la misma guía usa 30/0/21 con Repentance y Pursuit of Justice. Ojo: los Sagrados del top 100 por muertes en BG llevan sobre todo el reparto de PvE (31/7/13, 28 %; 32/7/12, 22 %).",
         "fuente": "Kir (Conquest Capped, 6 dic) · uso: aotc.gg",
-        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base, Oath of Light rinde un 50 % más e Improved Righteous Fury reduce el daño 4/8/12 %. Anunciado para el 15 dic (aún no activo): suben las curas del paladín Sagrado: Holy Shock cura el doble de base, Oath of Light deja de costar maná y mejoran Infusion of Light, Illumination y Light's Vigil.",
         "equivale": "pal4"
       },
       {
@@ -611,7 +611,7 @@
         "clave": "Holy Shock, Divine Favor, Divine Precision 2/2, Oath of Light, Purifying Power 2/2, Improved Seals 5/5, Seal of Command, Repentance, Vengeance 3/3, Champion of the Light 5/5",
         "por_que": "Ráfaga con Holy Shock a cambio de Unsealed Wrath. La llevan unos 10-11 del top 100 de Reprensión; frente a 12/8/31 matan menos por cada muerte propia (mediana 8,2 contra 9,7) pero ganan más (61 % contra 56 %). Conquest Capped usa 23/0/28.",
         "fuente": "Timesaver (5 dic) · Conquest Capped (1 dic) · uso: aotc.gg",
-        "aviso": "Muestra pequeña: la propia Timesaver avisa de que no demuestra que sea más fuerte.",
+        "aviso": "Muestra pequeña: la propia Timesaver avisa de que no demuestra que sea más fuerte. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná.",
         "arbol": {
           "Divine Strength": 5,
           "Reverence": 2,
@@ -649,7 +649,7 @@
         "clave": "La build Sagrado PvP",
         "por_que": "Mantienes vivo a tu compañero de DPS: juntos ganáis los 2 contra 2.",
         "fuente": "Rankedboost · Leprestore",
-        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más.",
+        "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %).",
         "arbol": {
           "Holy Shock": 1,
           "Divine Precision": 2,
@@ -740,8 +740,8 @@
       "confianza": "Confirmado que se juega a 60; que supere a 12/8/31, sin confirmar",
       "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin",
       "estado": "cambiado",
-      "revisado": "2026-12-10",
-      "parche": "Desde el 7 dic Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. El daño no cambia."
+      "revisado": "2026-12-12",
+      "parche": "Desde el 7 dic Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. El daño no cambia. Anunciado para el 15 dic: Holy Shock pasará a curar el doble de base y Oath of Light dejará de costar maná; tampoco eso cambia el daño."
     },
     {
       "nombre": "Granja de oro en área con Protección (13/33/5)",
@@ -750,7 +750,7 @@
       "confianza": "Sin verificar: build comprobada contra los datos de talentos, oro por hora según jugadores",
       "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
       "estado": "cambiado",
-      "revisado": "2026-12-10",
+      "revisado": "2026-12-12",
       "parche": "Va a rendir menos de lo que dice la fuente: desde el 7 dic Holy Shield, Seal of Fury y Judgement of Fury pegan un 18 % menos (a cambio, Seal of Fury convierte en absorción todo su daño); desde el 1 dic los enemigos de mazmorras de nivel 50 o más pegan un 10 % más, y desde el 20 nov solo hay 5 reinicios de mazmorra por hora."
     }
   ],
@@ -1245,7 +1245,8 @@
               "Flash of Light para lo normal, Holy Light para lo gordo."
             ],
             "nota": "Para subir solo, Reprensión.",
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
           }
         ],
         "leveo_pvp": [
@@ -1433,7 +1434,7 @@
               "Divine Shield solo cuando vayan a matarte."
             ],
             "evidencia": "Mismo reparto final que publica Timesaver (31/7/13). Cambia el orden: los 13 puntos de Reprensión, que la regla fija dejaba para el 44-56, van primero. Dan velocidad (Pursuit of Justice a 20-21), crítico y maná en los niveles en que los talentos de Sagrado solo mejoran curas. A cambio, Holy Shock pasa del 30 al 43.",
-            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
             "arbol_de": "Timesaver (dic)",
             "fuente": "Árbol: Timesaver (dic) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
@@ -1470,7 +1471,8 @@
               "Holy Light para golpes grandes.",
               "Pega algo entre grupos: este reparto suma daño."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
           }
         ],
         "raid": [
@@ -1505,7 +1507,7 @@
               "Holy Shock en movimiento.",
               "Bendiciones y Judgement of Wisdom o Light en el jefe."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic). Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
             "fuente": "Árbol: Timesaver (dic) · Conquest Capped: mismo reparto · Juego: criterio de Codex"
           }
         ],
@@ -1542,7 +1544,8 @@
               "Hammer of Justice al que te corte.",
               "Blessing of Protection contra cuerpo a cuerpo."
             ],
-            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
           },
           {
             "id": "pal4",
@@ -1576,7 +1579,8 @@
               "Blessing of Protection contra cuerpo a cuerpo."
             ],
             "nota": "Es el reparto más usado por los Sagrados del top 100 en BG.",
-            "fuente": "Timesaver (dic) · uso: aotc.gg · Juego: criterio de Codex"
+            "fuente": "Timesaver (dic) · uso: aotc.gg · Juego: criterio de Codex",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
           }
         ],
         "mundo": [
@@ -1610,7 +1614,8 @@
               "Divine Shield solo cuando vayan a matarte."
             ],
             "nota": "Solo matas poco. No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 24/27/0.",
-            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
           }
         ]
       }
@@ -2433,7 +2438,8 @@
               "Ráfaga con Holy Shock y Judgement tras Hammer of Justice."
             ],
             "nota": "Muestra pequeña: no demuestra que sea más fuerte.",
-            "fuente": "Timesaver (dic)"
+            "fuente": "Timesaver (dic)",
+            "aviso": "Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná."
           }
         ],
         "mundo": [
