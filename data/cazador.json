@@ -1592,7 +1592,7 @@
               "Entre medias: Summon Hawk, Summon Hawk, Arcane Shot."
             ],
             "nota": "El simulador usa un felino. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Icy Veins, Rankedboost y Timesaver: mismo reparto"
           }
         ],
@@ -2104,8 +2104,45 @@
               "Sniper Shot solo si no hay otro disparo listo."
             ],
             "nota": "El simulador usa un raptor. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (5 dic) y Timesaver: mismo reparto"
+          },
+          {
+            "id": "punteria-ia",
+            "titulo": "Variante del motor",
+            "origen": "ia-sim",
+            "puntos": "7 / 39 / 5",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Focused Fire": 2,
+              "Lethal Attacks": 5,
+              "Improved Stings": 3,
+              "Efficiency": 3,
+              "Careful Aim": 5,
+              "Rapid Killing": 2,
+              "Improved Arcane Shot": 5,
+              "Trueshot Aura": 1,
+              "Mortal Shots": 5,
+              "Rapid Recuperation": 2,
+              "Barrage": 2,
+              "Ranged Weapon Specialization": 5,
+              "Sniper Shot": 1,
+              "Improved Tracking": 5
+            },
+            "apertura": [
+              "Hunter's Mark, Aspect of the Hawk y Sniper Shot para que impacte justo al empezar. Rapid Fire a partir de los 5 s."
+            ],
+            "prioridad": [
+              "Hunter's Mark y Serpent Sting puestos.",
+              "Arcane Shot.",
+              "Aimed Shot.",
+              "Sniper Shot solo si no hay otro disparo listo."
+            ],
+            "juego_revisado": true,
+            "nota": "Sale de «Un objetivo, con mascota» y el simulador la juega con la misma rotación.",
+            "evidencia": "Sale de «Un objetivo, con mascota» moviendo 1 punto de Efficiency a Barrage; 1 punto de Efficiency a Barrage. En el simulador hace un 0,58 % más de daño a un objetivo (973 → 978 dps, con 50.000 combates por build). Quita puntos de Efficiency, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.45"
           }
         ],
         "bg": [
@@ -2656,11 +2693,11 @@
             "prioridad": [
               "Sale Auto Shot: entra y pega. Has pegado: sal y dispara.",
               "Dentro: Raptor Strike, Mongoose Bite, Immolation Trap y Wing Clip.",
-              "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
+              "Fuera: Serpent Sting, Aimed Shot, Arcane Shot y Multi-Shot.",
               "Rapid Fire a distancia, a partir de los 5 s."
             ],
             "nota": "Pide un arma a dos manos lenta y un arco lento. Los simuladores no se ponen de acuerdo en cuánto rinde tras el nerf. Timesaver (8 dic, revisada tras los hotfixes del 9 dic) publica el mismo 0/20/31 con Improved Arcane Shot 2/5 en lugar de Lone Wolf. Lone Wolf solo rinde sin mascota, que es como la juega el simulador; si sacas mascota, pon ese punto en Improved Arcane Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (1 dic): mismo reparto"
           },
           {
@@ -2692,45 +2729,8 @@
               "Arcane Shot.",
               "Aimed Shot."
             ],
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic)"
-          },
-          {
-            "id": "supervivencia-ia",
-            "titulo": "Variante del motor",
-            "origen": "ia-sim",
-            "puntos": "0 / 19 / 32",
-            "arbol": {
-              "Lethal Attacks": 5,
-              "Improved Stings": 3,
-              "Careful Aim": 5,
-              "Improved Arcane Shot": 1,
-              "Lone Wolf": 1,
-              "Trueshot Aura": 1,
-              "Mortal Shots": 3,
-              "Improved Tracking": 5,
-              "Savage Strikes": 2,
-              "Survivalist": 3,
-              "Clever Traps": 2,
-              "Surefooted": 3,
-              "Predator's Edge": 5,
-              "Resourcefulness": 2,
-              "Expose Prey": 2,
-              "Survivalist's Discipline": 2,
-              "Lightning Reflexes": 5,
-              "Lacerating Strikes": 1
-            },
-            "prioridad": [
-              "Sale Auto Shot: entra y pega. Has pegado: sal y dispara.",
-              "Dentro: Raptor Strike, Mongoose Bite, Immolation Trap y Wing Clip.",
-              "Fuera: Serpent Sting, Arcane Shot y Multi-Shot.",
-              "Rapid Fire a distancia, a partir de los 5 s."
-            ],
-            "juego_revisado": true,
-            "nota": "Sale de «Alternando disparos y golpes, sin mascota» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Alternando disparos y golpes, sin mascota» moviendo 1 punto de Mortal Shots a Survivalist's Discipline. En el simulador hace un 0,67 % más de daño a un objetivo (1064 → 1071 dps, con 50.000 combates por build).",
-            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.36"
           }
         ],
         "bg": [

@@ -69,13 +69,13 @@ def _mago(equipo, apl, talentos, imbue, distancia=20):
     return _manual("ClassMage", "mage", {"classOptions": {"defaultMageArmor": "MageArmorMageArmor"}}, "RaceHuman",
                    _json(f"mage/dps/gear_sets/{equipo}.gear.json"), _json(f"mage/dps/apls/{apl}.apl.json"), talentos, cons,
                    {"prayerOfSpirit": True, "arcaneIntellect": True, "markOfTheWild": True, "powerWordFortitude": True, "moonkinAura": True},
-                   {"greaterBlessingOfKings": True, "greaterBlessingOfWisdom": 1, "innervates": 1}, {"curseOfElements": True, "judgementOfWisdom": True},
+                   {"greaterBlessingOfKings": True, "greaterBlessingOfWisdom": 1}, {"curseOfElements": True, "judgementOfWisdom": True},
                    {"manaSpringTotem": 2, "manaTideTotems": 1, "darkInspiration": 5},
                    {"channelClipDelayMs": 100, "channelClipDelayMaxMs": 250, "distanceFromTarget": distancia, "profession1": "Engineering", "profession2": "Tailoring"})
 
 
 def _picaro(equipo, talentos, punalada=False):
-    cons = {"elixirIds": [C("ElixirOfTheMongoose"), C("ElixirOfGreaterFortitude"), C("ElixirOfGreaterStrength")], "extraIds": [C("JujuMight"), C("GroundScorpokAssay"), C("DragonbreathChili")],
+    cons = {"flaskId": C("FlaskOfNaturalAggression"), "elixirIds": [C("ElixirOfTheMongoose"), C("ElixirOfGreaterFortitude"), C("ElixirOfGreaterStrength")], "extraIds": [C("JujuMight"), C("GroundScorpokAssay"), C("DragonbreathChili")],
             "foodId": C("SwiftstrikeSteak"), "offensivePotId": C("MajorFrenzyPotion"), "conjuredId": C("ThistleTea"), "mhImbueId": C("DenseWeightstone"), "ohImbueId": C("DenseSharpeningStone"),
             "mhWeaponImbueId": C("InstantPoisonVI"), "ohWeaponImbueId": C("DeadlyPoisonIV")}
     apl = _variables(_json("rogue/dps/apls/default.apl.json"), {"Start In Stealth": "false", "Use Backstab": "true" if punalada else "false", "Use Expose Armor": "false"})
@@ -86,7 +86,7 @@ def _picaro(equipo, talentos, punalada=False):
 
 
 def _guerrero(equipo, apl, talentos, dos_manos):
-    cons = {"foodId": C("SmokedDesertDumplings"), "explosiveId": C("SAFTCleverDynamite"), "mhImbueId": C("DenseSharpeningStone" if dos_manos else "DenseWeightstone"),
+    cons = {"flaskId": C("FlaskOfNaturalAggression"), "foodId": C("SmokedDesertDumplings"), "explosiveId": C("SAFTCleverDynamite"), "mhImbueId": C("DenseSharpeningStone" if dos_manos else "DenseWeightstone"),
             "extraIds": [C("GoblinSapperCharge"), C("JujuPower"), C("JujuMight"), C("BoglingRoot"), C("ROIDS"), C("DragonbreathChili")],
             "elixirIds": [C("ElixirOfTheMongoose")], "resourcePotId": C("MightyRagePotion")}
     if not dos_manos: cons["ohImbueId"] = C("DenseSharpeningStone")
@@ -228,7 +228,7 @@ def escenario(clase, eid, talentos=None):
 # huella de esos archivos el día que se transcribieron (wowsims v1.0.33). Si wowsims los cambia, `transcripcion_al_dia`
 # falla: compara el archivo nuevo con las funciones _mago, _picaro, _guerrero y _gato, corrige lo que haya cambiado
 # (talentos del preset, consumibles, bufos, equipo, rotación) y apunta aquí la huella nueva.
-TS_VISTO = {"mago": "0efb3010829e", "picaro": "dd15d923b518", "guerrero": "c2f09b97a7a7", "druida": "4e5aea9036df"}
+TS_VISTO = {"mago": "dc018099d2dd", "picaro": "52e8973408c0", "guerrero": "c17a82443130", "druida": "4e5aea9036df"}
 
 
 def transcripcion_al_dia(clase):

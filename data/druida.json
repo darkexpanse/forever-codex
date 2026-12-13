@@ -2198,7 +2198,7 @@
               "Shifting Power por debajo de unos 53 de energía."
             ],
             "nota": "Si el jefe es inmune a sangrados, el único remate es Ferocious Bite con 5 puntos.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Method y Conquest Capped dan 9/32/10, casi igual"
           },
           {
@@ -2281,7 +2281,7 @@
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,20 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.36"
+            "fuente": "Codex IA · simulación con wowsims v1.0.45"
           }
         ],
         "bg": [
@@ -2921,7 +2921,7 @@
               "Innervate por debajo del 40 % de maná."
             ],
             "nota": "El simulador usa 33/0/18; Conquest Capped y NeverFF, 36/0/15; Wowhead y Timesaver, 35/0/16.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],
@@ -3443,7 +3443,7 @@
               "Wild Growth al grupo más tocado.",
               "Innervate cuando lleves buena parte del maná gastado."
             ],
-            "aviso": "Sin datos reales de banda todavía: abrieron el 9 dic y aún no hay registros publicados por especialización.",
+            "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds.",
             "fuente": "Icy Veins (4 nov) · reparto: Rankedboost, Metammo, Leprestore y Method"
           }
         ],

@@ -11,7 +11,7 @@
    siempre; las manuales (consenso o juicio) se conservan y se exige que existan donde hay varias builds.
 Reglas y umbrales: CURACION.md, «Motor de evidencia». No necesita el simulador: solo lee data/.
 """
-import datetime, json, pathlib, sys
+import datetime, json, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from comprobar import DATA, PASIVAS, codigo_arbol, codigo_sim, leer, norm
@@ -42,6 +42,9 @@ def variantes(ev, ver):
         c = leer(clase)
         e = next(x for x in c["especs"] if x["id"] == espec)
         raid, v, top = e["modos"]["raid"], r.get("variante"), r["builds"][0]
+        # versión con la que se midió esta especialización: si su medida es anterior al simulador actual, se conserva la que ya ponía la guía
+        vieja_v = [m.group(0) for x in raid if x.get("puesta_por") == "motor" or x.get("origen") == "ia-sim" for m in [re.search(r"v\d+\.\d+\.\d+", x.get("fuente", ""))] if m]
+        sv = sim["version"] if r["fecha"] >= sim["fecha"] or not vieja_v else vieja_v[0]
         propias = [b for b in raid if not b.get("puesta_por") and b.get("origen") != "ia-sim"]
         d = lambda b: b["dps"][b["escenario"]][0]
         pts = lambda arbol: " / ".join(str(sum(arbol.get(t["n"], 0) for t in a["talentos"])) for a in A[clase])
@@ -63,9 +66,9 @@ def variantes(ev, ver):
             nuevas[f"{espec}-preset"] = {"id": f"{espec}-preset", "titulo": "Preset del simulador", "puesta_por": "motor", "puntos": pts(arbol), "arbol": arbol, **juego(f"{espec}-preset", arbol, top["uso"]),
                 "nota": f"La añade el motor de Codex: es el reparto que trae wowsims para «{esc['nombre']}» y mide más que las builds que había en la guía"
                         + (f" ({num(d(top))} dps frente a {num(d(guia[0]))} de «{next(x['titulo'] for x in propias if x['id'] in guia[0]['guia'])}»)." if guia else "."),
-                "aviso": "Sale de un simulador, no de partidas: aún no hay registros de banda por especialización.",
-                "fuente": f"wowsims (preset del simulador, {sim['version']}) · Juego: rotación del simulador, resumida por Codex"}
-            S["repartos"].setdefault(clase, {}).setdefault(codigo_arbol(A[clase], arbol), {"fuente": f"wowsims (preset del simulador, {sim['version']})", "url": sim["url"], "visto": r["fecha"]})
+                "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
+                "fuente": f"wowsims (preset del simulador, {sv}) · Juego: rotación del simulador, resumida por Codex"}
+            S["repartos"].setdefault(clase, {}).setdefault(codigo_arbol(A[clase], arbol), {"fuente": f"wowsims (preset del simulador, {sv})", "url": sim["url"], "visto": r["fecha"]})
         # 2) la variante de la búsqueda
         if v and v["estado"] != "descartada":
             arbol = de_sim(r["orden_talentos"], v["codigo"])
@@ -78,8 +81,12 @@ def variantes(ev, ver):
                              f"({num(v['dps_antes'][0])} → {num(v['dps_despues'][0])} dps, con {num(v['iteraciones'])} combates por build)."
                              + (f" Quita puntos de {', '.join(v['no_medidos'])}, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra." if v["no_medidos"] else ""),
                 "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-                "fuente": f"Codex IA · simulación con wowsims {sim['version']}"}
-            S["repartos"].setdefault(clase, {})[codigo_arbol(A[clase], arbol)] = {"fuente": f"Codex IA · simulación (wowsims {sim['version']})", "url": "data/evidencia.json", "visto": r["fecha"], "origen": "ia-sim"}
+                "fuente": f"Codex IA · simulación con wowsims {sv}"}
+            S["repartos"].setdefault(clase, {})[codigo_arbol(A[clase], arbol)] = {"fuente": f"Codex IA · simulación (wowsims {sv})", "url": "data/evidencia.json", "visto": r["fecha"], "origen": "ia-sim"}
+        for i, n in nuevas.items():   # los avisos de parche que se añadieron a mano a una build del motor no se pierden al rehacerla
+            va = next((x.get("aviso", "") for x in raid if x["id"] == i), "")
+            j = va.find(" Anunciado para el ")
+            if j >= 0 and "aviso" in n and va[j:] not in n["aviso"]: n["aviso"] += va[j:]
         viejas = {b["id"]: b for b in raid if b not in propias}
         if nuevas != viejas:
             for i in sorted(set(nuevas) | set(viejas)):
@@ -127,7 +134,7 @@ def recomendaciones(ev, ver):
             for m in MODOS:
                 L, k = e["modos"][m], f"{clase}/{e['id']}/{m}"
                 C = [b for b in L if not b.get("papel")] or L
-                C = [b for b in C if b.get("origen") != "ia-sim" or v["estado"] == "recomendada"] or C
+                C = [b for b in C if b.get("origen") != "ia-sim" or (v or {}).get("estado") == "recomendada"] or C
                 fuente = [b for b in C if b.get("origen") != "ia-juicio"]
                 solo_ia = len(fuente) == 1 and len(C) > 1   # una de fuente y propuestas de la IA por rúbrica: la de fuente sigue delante
                 C = fuente or C

@@ -522,7 +522,7 @@
       "clave": "Death Mark, Boot Knife 5/5, Hemorrhage, Preparation, Dirty Deeds 2/2, Camouflage 3/3 · Improved Slice and Dice 3/3, Ruthlessness 3/3, Blood Splatter · Precision",
       "por_que": "Sangrados (Garrote y Rupture siempre puestos) y Death Mark con 4 o más puntos de combo. Usa Shank y Premeditation en cuanto estén. Alternativas: 28/2/21 «Hemo Seal Fate», que se queda en Hemorrhage y baja por Asesinato (Relentless Strikes, Venom, Seal Fate), y 6/14/31 de <Progress>. Warcraft Tavern tiene además un estilo de críticos con Ambush.",
       "fuente": "Conquest Capped (Sibop, 5 dic) · Timesaver (8 dic) · Method (Reholy, 30 nov: nombra Deathmark y Hemo Seal Fate) · Mobalytics (<Progress> Djexde, 4 nov: 6/14/31)",
-      "aviso": "Ninguna build probada en banda todavía: abrieron el 9 dic y no hay registros por especialización. Desde el 3 dic Preparation reinicia Shank. Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate.",
+      "aviso": "Ninguna build probada en banda todavía: abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds. Desde el 3 dic Preparation reinicia Shank. Desde el 7 dic: subida a los pícaros (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Garrote y Rupture +18 %; Hemorrhage a 145 % o 210 % con daga y +40 % a Rupture y Garrote; Boot Knife abarata remates; Death Mark guarda un 50 % más). Con esos cambios Conquest Capped pone 12/8/31 por delante de Hemo Seal Fate.",
       "arbol": {
         "Malice": 5,
         "Ruthlessness": 3,
@@ -1510,7 +1510,7 @@
               "Cold Blood + Eviscerate.",
               "Mutilate para generar, con veneno puesto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo reparto",
             "nota": "El simulador no usa Rupture con esta build: todos los puntos van a Slice and Dice y Eviscerate."
           }
@@ -1958,7 +1958,7 @@
               "Sinister Strike para generar."
             ],
             "nota": "El simulador no usa Rupture con esta build. Con dagas, usa 13/33/5 y Backstab.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
           {
@@ -2001,7 +2001,7 @@
             ],
             "juego_revisado": true,
             "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1031 dps frente a 1000 de «Un objetivo»).",
-            "aviso": "Sale de un simulador, no de partidas: aún no hay registros de banda por especialización.",
+            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
             "fuente": "wowsims (preset del simulador, v1.0.36) · Juego: rotación del simulador, resumida por Codex"
           }
         ],
@@ -2276,7 +2276,7 @@
               "Shank en cuanto vuelva.",
               "Ghostly Strike y Hemorrhage para generar."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: 12/8/31, casi igual",
             "nota": "El simulador no usa Slice and Dice ni Eviscerate con esta build."
           }

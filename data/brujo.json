@@ -818,6 +818,13 @@
       "fecha": "2026-12-09",
       "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Destruction Warlock PvP Talents and Builds (Soul Link 0/21/30 e Incinerate 0/18/33)",
+      "autor": "Kir (Conquest Capped)",
+      "fecha": "2026-12-09",
+      "url": "https://conquestcapped.com/guides/wow-forever/destruction-warlock-pvp-talents/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1188,7 +1195,7 @@
               "Canaliza Wrack de relleno.",
               "Life Tap solo si te quedas sin maná."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo árbol"
           }
         ],
@@ -1560,7 +1567,7 @@
               "Searing Pain de relleno: mantiene Demonic Brand y es casi todo lo que lanzas.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 3 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
           {
@@ -1597,7 +1604,7 @@
               "Shadow Bolt de relleno: es la mitad de tu daño.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],
@@ -2140,7 +2147,7 @@
               "Incinerate de relleno.",
               "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           }
         ],
@@ -2174,7 +2181,7 @@
               "Daño desde atrás: Immolate, Conflagrate y Shadowburn son rápidos.",
               "Fear y Death Coil para ganar tiempo."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) · mismo 0/21/30 con Soul Link en Conquest Capped (Kir, 9 dic) · Juego: criterio de Codex"
           }
         ],
         "mundo": [
@@ -2211,7 +2218,7 @@
               "Fear si te alcanzan."
             ],
             "nota": "No hay build de mundo publicada: es la de BG.",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) · mismo 0/21/30 con Soul Link en Conquest Capped (Kir, 9 dic) · Juego: criterio de Codex"
           }
         ]
       }

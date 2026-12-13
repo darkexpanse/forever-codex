@@ -1018,6 +1018,10 @@
      "Polymorph → aléjate → Pyroblast lanzado → Arcane Power y Presence of Mind → segundo Pyroblast → Fire Blast."
     ],
     [
+     "Ráfaga de Arcano (Conquest Capped)",
+     "2-4 Arcane Blast antes de que te alcance → Arcane Power y Presence of Mind → Arcane Wrath instantáneo → Fire Blast → Polymorph al sanador o al segundo."
+    ],
+    [
      "Contra quien cura",
      "Bájalo al 60 % → Counterspell → Presence of Mind y Pyroblast."
     ],
@@ -1064,7 +1068,7 @@
      "Se quita Polymorph cambiando de forma. Ráfaga en corto."
     ]
    },
-   "duda": "El 69 % del top 100 lleva Arcane Meditation en vez del silencio. Por eso la suya sigue siendo la recomendada y el silencio queda como opción."
+   "duda": "El 69 % del top 100 lleva Arcane Meditation en vez del silencio. Por eso la suya sigue siendo la recomendada y el silencio queda como opción. Conquest Capped (Kir, 8 dic) confirma que esta ráfaga es la más jugada arriba, pero recomienda 31/0/20 con Ice Block para la mayoría de peleas; sin sus 51 puntos publicados no entra como build."
   },
   "mago/fuego": {
    "mata": [
@@ -1388,7 +1392,7 @@
      "No persigas al oso. Sprint si se va en forma de viaje."
     ]
    },
-   "duda": "El silencio de Kick es ajuste de la IA: Timesaver lleva Weapon Expertise. La «Adrenaline Riposte» de Conquest Capped (Kir, 4 dic) para duelos y mundo también lleva Improved Kick, aunque no publica los 51 puntos."
+   "duda": "El silencio de Kick es ajuste de la IA: Timesaver lleva Weapon Expertise. La «Adrenaline Riposte» de Conquest Capped (Kir, 4 dic) para duelos y mundo también lleva Improved Kick, aunque no publica los 51 puntos. Kir publica también una «Venom Riposte» 21/30/0 sin Adrenaline Rush, con Venom y Vile Poisons; tampoco da los 51 puntos."
   },
   "picaro/sutileza": {
    "mata": [
@@ -1723,7 +1727,7 @@
      "Ráfaga cuando esté fuera de oso."
     ]
    },
-   "duda": "Solo en el mundo es más seguro SL/SL de Aflicción."
+   "duda": "Solo en el mundo es más seguro SL/SL de Aflicción. Conquest Capped (Kir, 9 dic) usa el mismo 0/21/30 con Soul Link para BG y duelos, sin Bane of Havoc ni Incinerate, y deja 0/18/33 con Incinerate y Demonic Sacrifice para quien pelea desde atrás en grupo (sin Soul Link: no te dejes alcanzar)."
   },
   "paladin/sagrado": {
    "mata": [

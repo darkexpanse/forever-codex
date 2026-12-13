@@ -115,8 +115,8 @@
    "id": "war14",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1056 dps.",
-   "fecha": "2026-12-10"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1058 dps.",
+   "fecha": "2026-12-13"
   },
   "brujo/destruccion/mundo": {
    "id": "war17",
@@ -157,8 +157,8 @@
    "id": "bm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 824 dps.",
-   "fecha": "2026-12-10"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 880 dps.",
+   "fecha": "2026-12-13"
   },
   "cazador/bestias/mundo": {
    "id": "bm-mundo",
@@ -170,9 +170,9 @@
   "cazador/bestias/raid": {
    "id": "bm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 946 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 952 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-10"
+   "fecha": "2026-12-13"
   },
   "cazador/punteria/bg": {
    "id": "mm-bg",
@@ -199,8 +199,8 @@
    "id": "mm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 898 dps.",
-   "fecha": "2026-12-10"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 912 dps.",
+   "fecha": "2026-12-13"
   },
   "cazador/punteria/mundo": {
    "id": "mm-mundo",
@@ -212,9 +212,9 @@
   "cazador/punteria/raid": {
    "id": "mm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 968 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 972 dps a un objetivo. La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-10"
+   "fecha": "2026-12-13"
   },
   "cazador/supervivencia/bg": {
    "id": "sv-bg",
@@ -241,8 +241,8 @@
    "id": "sv-melee",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 724 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 33 % más en esa misma tirada (960). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-10"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 728 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 32 % más en esa misma tirada (960). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-13"
   },
   "cazador/supervivencia/mundo": {
    "id": "sv-mundo",
@@ -254,9 +254,9 @@
   "cazador/supervivencia/raid": {
    "id": "sv-weave",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1064 dps a un objetivo, un 30,5 % más que «Solo a distancia, sin mascota» (815). La variante del motor gana un 0,7 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1076 dps a un objetivo, un 31,8 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-13"
   },
   "chaman/elemental/bg": {
    "id": "ele-fb-bg",
@@ -338,9 +338,9 @@
   "chaman/mejora/raid": {
    "id": "mejora-preset",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1053 dps a un objetivo, un 1,5 % más que «Un objetivo» (1038). La variante del motor gana un 1,1 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1054 dps a un objetivo, un 1,5 % más que «Un objetivo» (1038). La variante del motor gana un 1,1 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-10"
+   "fecha": "2026-12-13"
   },
   "chaman/restauracion/bg": {
    "id": "sha14",
@@ -382,7 +382,7 @@
    "tipo": "consenso",
    "criterios": 1,
    "fecha": "2026-12-10",
-   "motivo": "Tres fuentes la dan para banda: Conquest Capped (Sibop, 1 dic), Rankedboost y Metammo. En un combate largo y quieto pesan más Restorative Totems (Mana Spring Totem y Healing Stream Totem rinden más) y Tidal Focus 5/5 (hechizos de sanación más baratos). Timesaver (5 dic) prefiere 0/17/34 también en banda: gana Ghost Wolf rápido, Stoneskin Totem y Grounding Totem, mejor si el combate te obliga a moverte. Sin registros de banda todavía."
+   "motivo": "Tres fuentes la dan para banda: Conquest Capped (Sibop, 1 dic), Rankedboost y Metammo. En un combate largo y quieto pesan más Restorative Totems (Mana Spring Totem y Healing Stream Totem rinden más) y Tidal Focus 5/5 (hechizos de sanación más baratos). Timesaver (5 dic) prefiere 0/17/34 también en banda: gana Ghost Wolf rápido, Stoneskin Totem y Grounding Totem, mejor si el combate te obliga a moverte. Todavía no hay registros de banda por build."
   },
   "druida/equilibrio/bg": {
    "id": "eq-bg",
@@ -1165,11 +1165,11 @@
  "builds": {
   "cazador/mm-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "notas": {
     "control": [
      "fuerte",
-     "Scatter Shot para el que se te echa encima y trampas que enraízan con Entrapment 5/5 y Clever Traps 2/2."
+     "Scatter Shot para el que se te echa encima y trampas que enraízan con Entrapment 5/5 y Clever Traps 2/2. Desde el 10 dic Explosive Trap también activa Entrapment y las trampas de varios cazadores se solapan: en defensa de base, dos cazadores encadenan raíces."
     ],
     "supervivencia": [
      "fuerte",
@@ -1203,7 +1203,7 @@
     }
    ],
    "veredicto": "buena",
-   "resumen": "Control y defensa completos a cambio de algo de daño: lo que pide un campo de batalla."
+   "resumen": "Control y defensa completos a cambio de algo de daño: lo que pide un campo de batalla. Repasada tras el arreglo de trampas del 10 dic: sigue igual, con más control."
   },
   "cazador/mm-pura": {
    "criterios": 1,
@@ -1377,13 +1377,13 @@
   },
   "cazador/mm-mundo-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "veredicto": "buena",
    "resumen": "Orden rehecho por juicio: primero las trampas que enraízan y Deterrence, que valen desde el nivel 16-20.",
    "notas": {
     "control": [
      "fuerte",
-     "Entrapment 5/5 a nivel 19: cualquier trampa enraíza 5 s. Scatter Shot llega al 43."
+     "Entrapment 5/5 a nivel 19: cualquier trampa enraíza 5 s. Scatter Shot llega al 43. Desde el 10 dic también Explosive Trap enraíza con Entrapment: la trampa de daño sirve además para frenar."
     ],
     "huida": [
      "fuerte",
@@ -1416,13 +1416,13 @@
   },
   "cazador/bm-lvp-ia": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "veredicto": "buena",
    "resumen": "La ruta de fuente con el relleno cambiado por daño.",
    "notas": {
     "ritmo": [
      "fuerte",
-     "Igual que la de fuente hasta el 43 y un 5 % de daño más desde el 48."
+     "Igual que la de fuente hasta el 43 y un 5 % de daño más desde el 48. Desde el 8 dic la mascota tiene un 25 % más de vida y pega un 20 % menos cuerpo a cuerpo (Mend Pet cura un 25 % más): aguanta más como escudo y mata algo más despacio. El orden no cambia por eso."
     ],
     "control": [
      "correcta",
@@ -1477,7 +1477,7 @@
   },
   "cazador/bm-lvp": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "veredicto": "mejorable",
    "resumen": "Buen leveo, pero las herramientas de PvP llegan tarde y cinco puntos de relleno están mal gastados.",
    "notas": {
@@ -1495,7 +1495,7 @@
     ],
     "pronto": [
      "correcta",
-     "Antes del 30 no hay nada pensado para PvP, pero la mascota ya hace de escudo."
+     "Antes del 30 no hay nada pensado para PvP, pero la mascota ya hace de escudo. Desde el 8 dic la mascota aguanta un 25 % más, así que hace mejor de escudo mientras no llega Deterrence."
     ]
    },
    "talentos": [
@@ -1542,13 +1542,13 @@
   },
   "cazador/mm-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "veredicto": "buena",
    "resumen": "Sube bien, aunque más despacio que Bestias. El orden prioriza no quedarse sin maná.",
    "notas": {
     "ritmo": [
      "correcta",
-     "Lethal Attacks y Careful Aim antes del 25, pero el grueso del daño de Puntería (Mortal Shots, Ranged Weapon Specialization) no llega hasta 33-45."
+     "Lethal Attacks y Careful Aim antes del 25, pero el grueso del daño de Puntería (Mortal Shots, Ranged Weapon Specialization) no llega hasta 33-45. Desde el 8 dic la mascota pega un 20 % menos cuerpo a cuerpo pero tiene un 25 % más de vida: sube algo más despacio y con menos paradas para curarla. Con Lone Wolf rebajado al 15 % desde el 4 dic, subir con mascota sigue teniendo sentido."
     ],
     "paradas": [
      "fuerte",
@@ -1607,7 +1607,7 @@
   },
   "cazador/sv-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "veredicto": "buena",
    "resumen": "Ruta de cuerpo a cuerpo y trampas, de fuente. Funciona, pero pide más manos que Bestias.",
    "notas": {
@@ -1617,7 +1617,7 @@
     ],
     "paradas": [
      "correcta",
-     "Resourcefulness (60 % menos de maná en trampas y golpes) no llega hasta el 46."
+     "Resourcefulness (60 % menos de maná en trampas y golpes) no llega hasta el 46. Desde el 10 dic Explosive Trap golpea a todos de forma fiable y Clever Traps la refuerza: tirar grupos pequeños con la trampa ya funciona."
     ],
     "seguridad": [
      "fuerte",

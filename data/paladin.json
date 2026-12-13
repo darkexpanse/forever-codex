@@ -395,12 +395,12 @@
       "arbol_de": "Timesaver (dic); mismo reparto, pero cambia Purifying Power"
     },
     {
-      "spec": "Sagrado (alternativa defensiva)",
+      "spec": "Sagrado (alternativa con Protección y Reprensión)",
       "rol": "Sanador",
-      "puntos": "31 / 20 / 0",
-      "clave": "Light's Vigil, Anticipation 5/5, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Reverence 2/2",
-      "por_que": "Curación de grupo y aguante de maná: las curas críticas devuelven maná. Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
-      "fuente": "Rankedboost",
+      "puntos": "31 / 12 / 8",
+      "clave": "Light's Vigil, Holy Shock, Oath of Light, Holy Power 5/5, Illumination 5/5, Spiritual Focus 5/5, Divine Intellect 5/5, Guardian's Favor 2/2, Sacred Duty 2/2, Conviction 3/3",
+      "por_que": "Más maná y más críticos: Divine Intellect 5/5 sube el Intelecto y Conviction 3/3 da crítico, que alimenta Illumination. Guardian's Favor y Sacred Duty acortan Blessing of Protection y Divine Shield. Los otros 5 puntos de Reprensión no se leen bien en su página (Deflection o Benediction): sin verificar. Rankedboost la cambió el 11 dic (antes publicaba 31/20/0). Metammo (21 nov) propone 32/9/10 con Holy Shock y Light's Vigil. Reparto poco visto a 60: no sale entre los ocho más usados de aotc.gg.",
+      "fuente": "Rankedboost (11 dic)",
       "aviso": "Desde el 7 dic: Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. Anunciado para el 15 dic (aún no activo): suben las curas del paladín Sagrado: Holy Shock cura el doble de base, Oath of Light deja de costar maná y mejoran Infusion of Light, Illumination y Light's Vigil.",
       "equivale": "pal3"
     },
@@ -985,6 +985,13 @@
       "fecha": "2026-12-09",
       "url": "https://timesaver.gg/guides/wow-forever/tier-list/raid",
       "tipo": "guia"
+    },
+    {
+      "titulo": "Holy Paladin Healing Build (31/12/8, build 1.60.1.71309)",
+      "autor": "Rankedboost",
+      "fecha": "2026-12-11",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/build/paladin/holy-healing/",
+      "tipo": "guia"
     }
   ],
   "enfrentamientos": {
@@ -1507,7 +1514,7 @@
               "Holy Shock en movimiento.",
               "Bendiciones y Judgement of Wisdom o Light en el jefe."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic). Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
             "fuente": "Árbol: Timesaver (dic) · Conquest Capped: mismo reparto · Juego: criterio de Codex"
           }
         ],
@@ -2082,7 +2089,7 @@
               "Holy Strike.",
               "Exorcism."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic). Los ajustes del 7 dic dan más amenaza y menos daño.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Los ajustes del 7 dic dan más amenaza y menos daño.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
           }
         ],
@@ -2336,7 +2343,7 @@
               "Alterna Seal of Command y Seal of Righteousness para cobrar Unsealed Wrath.",
               "Consecration en cuanto vuelva, con más del 10 % de maná."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y aún no hay registros publicados por especialización (Timesaver reordena con muertes reales desde el 16 dic).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol",
             "nota": "Es la rotación que mide el simulador. Contra este jefe no usa Exorcism. Alternar con Seal of Fury en lugar de Seal of Command es otra rotación que aquí no está medida."
           }
