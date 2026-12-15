@@ -4,12 +4,12 @@
   "color": "#c69b6d",
   "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
   "revision": {
-    "guia": "2026-12-12",
-    "enfrentamientos": "2026-12-12",
-    "macros": "2026-12-12",
-    "instructor": "2026-12-12",
-    "exoticos": "2026-12-12",
-    "razas": "2026-12-12"
+    "guia": "2026-12-15",
+    "enfrentamientos": "2026-12-15",
+    "macros": "2026-12-15",
+    "instructor": "2026-12-15",
+    "exoticos": "2026-12-15",
+    "razas": "2026-12-15"
   },
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -684,7 +684,7 @@
       "confianza": "Confirmado el anillo; la pareja, sin confirmar",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-12"
+      "revisado": "2026-12-15"
     },
     {
       "nombre": "Cold Flame Saber + mago de escarcha",
@@ -693,7 +693,7 @@
       "confianza": "Especulativo para guerrero",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-12"
+      "revisado": "2026-12-15"
     }
   ],
   "fuentes": [

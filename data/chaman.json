@@ -4,12 +4,12 @@
   "color": "#0070dd",
   "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
   "revision": {
-    "guia": "2026-12-12",
-    "enfrentamientos": "2026-12-12",
-    "macros": "2026-12-12",
-    "instructor": "2026-12-12",
-    "exoticos": "2026-12-12",
-    "razas": "2026-12-12"
+    "guia": "2026-12-15",
+    "enfrentamientos": "2026-12-15",
+    "macros": "2026-12-15",
+    "instructor": "2026-12-15",
+    "exoticos": "2026-12-15",
+    "razas": "2026-12-15"
   },
   "nombres_talentos": "Árboles en orden Elemental / Mejora / Restauración. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -577,7 +577,7 @@
       "confianza": "Confirmado",
       "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
       "estado": "vigente",
-      "revisado": "2026-12-12"
+      "revisado": "2026-12-15"
     }
   ],
   "fuentes": [

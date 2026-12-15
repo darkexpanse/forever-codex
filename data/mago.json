@@ -4,12 +4,12 @@
   "color": "#3fc7eb",
   "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
   "revision": {
-    "guia": "2026-12-12",
-    "enfrentamientos": "2026-12-12",
-    "macros": "2026-12-12",
-    "instructor": "2026-12-12",
-    "exoticos": "2026-12-12",
-    "razas": "2026-12-12"
+    "guia": "2026-12-15",
+    "enfrentamientos": "2026-12-15",
+    "macros": "2026-12-15",
+    "instructor": "2026-12-15",
+    "exoticos": "2026-12-15",
+    "razas": "2026-12-15"
   },
   "nombres_talentos": "Árboles en orden Arcano / Fuego / Escarcha. Talentos con su nombre en inglés. Novedades de Forever: Ice Lance, Frostfire Bolt y Hot Streak, que ahora reduce un 75 % el lanzamiento en vez de dar Pyroblast instantáneo.",
   "leveo": {
@@ -465,7 +465,8 @@
       "clave": "Winter's Chill 5/5, Arcane Meditation 3/3, Frost Channeling 3/3, Ice Shards 5/5, Shatter 3/3",
       "por_que": "Frostbolt repetible, poca amenaza y buen gasto de maná. Timesaver (5 dic) y Conquest Capped (1 dic) prefieren 18/0/33 con Winter's Chill 5/5 e Improved Cone of Cold 3/3; Timesaver mete Frost Channeling 2/3 y Conquest Capped prefiere Ice Block.",
       "fuente": "Rankedboost",
-      "equivale": "mag13"
+      "equivale": "mag13",
+      "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
     }
   ],
   "pvp_bg": {
@@ -538,7 +539,8 @@
         "clave": "Ice Lance, Frost Nova, Frostbite, Shatter, Fingers of Frost, Ice Block, Cold Snap, Ice Barrier",
         "por_que": "Control, defensas y la nueva ráfaga instantánea de Ice Lance.",
         "fuente": "Kargoz (Mobalytics, 13 oct)",
-        "equivale": "mag14"
+        "equivale": "mag14",
+        "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
       }
     ],
     "tiers": "Leprestore (beta 30): Escarcha A en duelos, premades y mundo. Avisa de que las builds de escarcha guardadas de antes no son fiables."
@@ -574,7 +576,8 @@
           "Winter's Chill": 3,
           "Ice Barrier": 1
         },
-        "arbol_de": "Skill Capped (29 nov)"
+        "arbol_de": "Skill Capped (29 nov)",
+        "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
       }
     ],
     "consejos": [
@@ -610,7 +613,7 @@
       "confianza": "Confirmado",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-12"
+      "revisado": "2026-12-15"
     },
     {
       "nombre": "Imbue Ice Knife",
@@ -619,7 +622,7 @@
       "confianza": "Sin confirmar",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-12"
+      "revisado": "2026-12-15"
     }
   ],
   "fuentes": [
@@ -2165,7 +2168,8 @@
               "3 o más enemigos: Cone of Cold, Ice Lance con Fingers of Frost y Blizzard.",
               "Cold Snap para repetir Cone of Cold."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
+            "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
           }
         ],
         "raid": [
@@ -2205,7 +2209,7 @@
               "Frostbolt de relleno."
             ],
             "nota": "Cold Snap si a Cone of Cold le quedan 7 s o más.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: 18/0/33, casi igual"
           }
         ],
@@ -2242,7 +2246,8 @@
               "Polymorph a un segundo objetivo.",
               "Frena al portador de la bandera."
             ],
-            "fuente": "Skill Capped (29 nov)"
+            "fuente": "Skill Capped (29 nov)",
+            "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
           }
         ],
         "mundo": [
@@ -2281,7 +2286,8 @@
               "Cold Snap para repetirlo todo.",
               "Usa columnas contra cazadores y magos."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex"
+            "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex",
+            "aviso": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia."
           }
         ]
       }
