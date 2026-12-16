@@ -4,7 +4,7 @@
   "color": "#0070dd",
   "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
   "revision": {
-    "guia": "2026-12-15",
+    "guia": "2026-12-16",
     "enfrentamientos": "2026-12-15",
     "macros": "2026-12-15",
     "instructor": "2026-12-15",
@@ -441,7 +441,7 @@
         "Riptide": 1
       },
       "arbol_de": "Timesaver (0/10/41)",
-      "aviso": "Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+      "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
     }
   ],
   "pvp_bg": {
@@ -484,7 +484,7 @@
         "clave": "Rage of the Farseer, Stormstrike, Maelstrom Weapon, Improved Stormstrike, Reverberation, Elemental Focus, Tidal Focus",
         "por_que": "Rage of the Farseer funciona como un Bloodlust propio y 5 cargas de Maelstrom Weapon dan un Lightning Bolt instantáneo y gratis. Purga buffs pronto y guarda Grounding Totem para el hechizo que importa.",
         "fuente": "Skill Capped (19 nov)",
-        "aviso": "Desde el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación. Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
+        "aviso": "Desde el 7 dic: Maelstrom Weapon da 1-9 % de golpe con hechizos y sube Lightning Bolt un 3-15 % por acumulación. Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
         "arbol": {
           "Concussion": 5,
           "Reverberation": 5,
@@ -581,6 +581,13 @@
     }
   ],
   "fuentes": [
+    {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
     {
       "titulo": "Shaman builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
@@ -846,7 +853,7 @@
               "Magma Totem, Chain Lightning y Fire Nova."
             ],
             "fuente": "Árbol: Timesaver (dic) y wowsims (simulador, 7 dic)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ],
         "raid": [
@@ -883,7 +890,7 @@
               "Lightning Bolt de relleno: dos tercios de tu daño."
             ],
             "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],
@@ -948,7 +955,7 @@
               "Earth Shock para cortar."
             ],
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ],
         "mundo": [
@@ -1014,7 +1021,7 @@
             ],
             "nota": "No hay build de mundo con los 51 puntos publicados: es la de BG. Rankedboost propone 31/20/0.",
             "fuente": "Árbol: Timesaver (dic) · Juego: guía de mundo del Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ]
       }
@@ -1267,7 +1274,7 @@
               "Magma Totem, Chain Lightning y Fire Nova."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ],
         "raid": [
@@ -1308,7 +1315,7 @@
               "Fire Nova en los huecos."
             ],
             "nota": "Con menos de un 8 % de golpe, Conquest Capped usa 17/32/2.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           },
           {
@@ -1353,17 +1360,17 @@
             "juego_revisado": true,
             "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1054 dps frente a 1038 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.45) · Juego: rotación del simulador, resumida por Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.68) · Juego: rotación del simulador, resumida por Codex"
           },
           {
             "id": "mejora-ia",
             "titulo": "Variante del motor",
             "origen": "ia-sim",
-            "puntos": "19 / 31 / 1",
+            "puntos": "18 / 32 / 1",
             "arbol": {
               "Concussion": 5,
               "Elemental Devastation": 3,
-              "Reverberation": 5,
+              "Reverberation": 4,
               "Call of Flame": 3,
               "Elemental Focus": 1,
               "Trial by Fire": 2,
@@ -1374,7 +1381,7 @@
               "Shamanistic Focus": 1,
               "Flurry": 5,
               "Stormstrike": 1,
-              "Improved Ghost Wolf": 1,
+              "Improved Ghost Wolf": 2,
               "Mental Quickness": 2,
               "Improved Stormstrike": 1,
               "Maelstrom Weapon": 5,
@@ -1393,11 +1400,11 @@
               "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
               "Rage of the Farseer con los demás enfriamientos."
             ],
-            "juego_revisado": true,
             "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,09 % más de daño a un objetivo (1054 → 1066 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
-            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda. Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
-            "fuente": "Codex IA · simulación con wowsims v1.0.45"
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,54 % más de daño a un objetivo (1054 → 1060 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
+            "fuente": "Codex IA · simulación con wowsims v1.0.68",
+            "juego_revisado": true
           }
         ],
         "bg": [
@@ -1431,7 +1438,7 @@
               "Grounding Totem para el hechizo que importa."
             ],
             "fuente": "Skill Capped (19 nov) · Timesaver: mismo árbol",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ],
         "mundo": [
@@ -1500,7 +1507,7 @@
               "Cúrate con Earthbind Totem de por medio."
             ],
             "fuente": "Árbol: Timesaver (dic), variante 17/26/8 · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
+            "aviso": "Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %)."
           }
         ]
       }
@@ -1682,7 +1689,7 @@
             ],
             "nota": "Para subir solo, Mejora.",
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
           }
         ],
         "leveo_pvp": [
@@ -1864,7 +1871,7 @@
               "Frost Shock y Purge mientras él pega."
             ],
             "evidencia": "Mismo reparto final que publica Timesaver (0/17/34). Cambia el orden: los 17 puntos de Mejora, que la regla fija dejaba para el 44-60, van primero. Dan crítico, choques un 45 % más baratos e Improved Ghost Wolf a 25-26, en los niveles en que los primeros talentos de Restauración solo mejoran curas. A cambio, Water Shield pasa del 20 al 37 y Nature's Swiftness del 30 al 47.",
-            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
             "arbol_de": "Timesaver (dic)",
             "fuente": "Árbol: Timesaver (dic) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
@@ -1904,7 +1911,7 @@
             ],
             "nota": "Trae Ghost Wolf instantáneo y en interiores.",
             "fuente": "Árbol: Timesaver (dic) · Conquest Capped (Sibop, 1 dic): mismo 0/17/34 para mazmorras · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
           }
         ],
         "raid": [
@@ -1938,7 +1945,7 @@
               "Healing Wave al tanque.",
               "Mana Tide Totem hacia la mitad del maná."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un Restauración 0/10/41 (solo en Council of Thorns), el mismo reparto.",
             "fuente": "Árbol: Timesaver (su 0/10/41 de leveo y combates estáticos) · Conquest Capped (Sibop, 1 dic), Rankedboost y Metammo: 0/10/41 para banda · Juego: criterio de Codex"
           },
           {
@@ -1975,7 +1982,7 @@
               "Mana Tide Totem hacia la mitad del maná."
             ],
             "nota": "Timesaver (5 dic) usa la misma build para banda y mazmorras: quita Restorative Totems y 2 puntos de Tidal Focus por Improved Ghost Wolf (Ghost Wolf más rápido y en interiores), Earth's Grasp, Guardian Totems (Stoneskin Totem más fuerte y Grounding Totem antes) y Shamanistic Focus. Pierdes el refuerzo a Mana Spring Totem y Healing Stream Totem.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
             "fuente": "Timesaver (5 dic: banda y mazmorras) · Conquest Capped la usa solo para mazmorras"
           }
         ],
@@ -2011,7 +2018,7 @@
               "Nature's Swiftness para salvar a alguien."
             ],
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
           }
         ],
         "mundo": [
@@ -2045,7 +2052,7 @@
             ],
             "nota": "No hay build de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
           }
         ]
       }

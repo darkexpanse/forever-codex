@@ -792,6 +792,13 @@
   ],
   "fuentes": [
     {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
+    {
       "titulo": "Hunter builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
       "fecha": "2026-11-21",
@@ -1592,7 +1599,7 @@
               "Entre medias: Summon Hawk, Summon Hawk, Arcane Shot."
             ],
             "nota": "El simulador usa un felino. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Icy Veins, Rankedboost y Timesaver: mismo reparto"
           }
         ],
@@ -2104,7 +2111,7 @@
               "Sniper Shot solo si no hay otro disparo listo."
             ],
             "nota": "El simulador usa un raptor. Con un solo objetivo no usa Multi-Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un solo cazador, Puntería 5/41/5 sin mascota (torreta), no esta con mascota: una persona no es muestra para cambiar la recomendación.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (5 dic) y Timesaver: mismo reparto"
           },
           {
@@ -2117,14 +2124,14 @@
               "Focused Fire": 2,
               "Lethal Attacks": 5,
               "Improved Stings": 3,
-              "Efficiency": 3,
+              "Efficiency": 4,
               "Careful Aim": 5,
               "Rapid Killing": 2,
               "Improved Arcane Shot": 5,
               "Trueshot Aura": 1,
               "Mortal Shots": 5,
               "Rapid Recuperation": 2,
-              "Barrage": 2,
+              "Barrage": 1,
               "Ranged Weapon Specialization": 5,
               "Sniper Shot": 1,
               "Improved Tracking": 5
@@ -2138,11 +2145,11 @@
               "Aimed Shot.",
               "Sniper Shot solo si no hay otro disparo listo."
             ],
-            "juego_revisado": true,
             "nota": "Sale de «Un objetivo, con mascota» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Un objetivo, con mascota» moviendo 1 punto de Efficiency a Barrage; 1 punto de Efficiency a Barrage. En el simulador hace un 0,58 % más de daño a un objetivo (973 → 978 dps, con 50.000 combates por build). Quita puntos de Efficiency, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Un objetivo, con mascota» moviendo 1 punto de Efficiency a Barrage. En el simulador hace un 0,32 % más de daño a un objetivo (972 → 976 dps, con 50.000 combates por build). Quita puntos de Efficiency, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.45"
+            "fuente": "Codex IA · simulación con wowsims v1.0.68",
+            "juego_revisado": true
           }
         ],
         "bg": [
@@ -2697,7 +2704,7 @@
               "Rapid Fire a distancia, a partir de los 5 s."
             ],
             "nota": "Pide un arma a dos manos lenta y un arco lento. Los simuladores no se ponen de acuerdo en cuánto rinde tras el nerf. Timesaver (8 dic, revisada tras los hotfixes del 9 dic) publica el mismo 0/20/31 con Improved Arcane Shot 2/5 en lugar de Lone Wolf. Lone Wolf solo rinde sin mascota, que es como la juega el simulador; si sacas mascota, pon ese punto en Improved Arcane Shot.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (1 dic): mismo reparto"
           },
           {
@@ -2729,7 +2736,7 @@
               "Arcane Shot.",
               "Aimed Shot."
             ],
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],

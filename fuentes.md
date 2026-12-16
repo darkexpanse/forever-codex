@@ -22,7 +22,7 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Djexde (<Progress>) | Pícaro Sutileza PvE | Mobalytics |
 | DonTheCrown | Pícaro leveo | Mobalytics |
 | KallTorak | Guerrero Protección (leveo y 60) | Mobalytics |
-| Sibop | Druida (Equilibrio, feral), Sacerdote, Chamán, Pícaro, Mago Escarcha y Brujo Aflicción a 60; Paladín granja en área | Conquest Capped |
+| Sibop | Druida (Equilibrio, feral), Sacerdote, Chamán, Pícaro, Mago Escarcha y Brujo Aflicción a 60; Paladín granja en área y Shockadin (8 dic) | Conquest Capped |
 | Teloril | Mago (leveo y PvE) | Icy Veins |
 | Avoid (<Progress>) | Mago Escarcha: orden de leveo nivel a nivel | Mobalytics |
 | StorisForever | Sacerdote Disciplina, sanar a 60 (leveado por él) | YouTube, Twitch |
@@ -38,11 +38,15 @@ Lista viva de fuentes que revisa la tarea programada. Se amplía y se poda en ca
 | Howie | Pícaro PvP a 60 | YouTube |
 | Partywaffles | Paladín Reprensión y Shockadin (talentos sin escribir) | YouTube |
 | Perseis · Finduz · Reholy | Druida oso · Chamán · Pícaro | Method |
-| Docoda · DrWonder · Babyhoof · Surveillant | Cazador · Druida Equilibrio · Guerrero Furia · Paladín | Wowhead |
+| Docoda · DrWonder · Babyhoof · Surveillant | Cazador · Druida Equilibrio · Guerrero Furia · Paladín | Wowhead (Babyhoof publica también las guías de Armas, Furia y Protección de Method, 14 dic) |
 | Exander (<Progress>) | Tier list de daño en banda por simulación, al día con los parches | Mobalytics |
 | Vareion | Cazador Supervivencia (guía de Method) y leveo de cazador | Method, Mobalytics |
 | Anshlun | Guías de jefes de banda (Onyxia) y sacerdote Sombras | Icy Veins |
 | Wordup (Echoes) | Chamán Mejora PvE a 60 (banda y en solitario); teórico del top 100 mundial | Icy Veins |
+| BirraGzeeZ | Druida Restauración (vuelve: guía de talentos de Method del 13 dic) | Method |
+| Shantie | Druida Equilibrio («Core Build», 30 nov) | Method |
+| Shive · Amaxagon | Sacerdote Sagrado (16/35/0 de banda e híbrido Penance 21/30/0, 2 dic) · Sacerdote Sombras (4 dic) | Method |
+| Passion | Repartos por árbol del primer gremio del mundo en Hyjal (11 dic), la única muestra de builds reales de banda | Warcraft Tavern |
 
 Revisado el 4 dic: quitado BirraGzeeZ (nada nuevo de Forever desde el 29 sep). Entran Avoid (<Progress>), StorisForever, Jazggz, Nien, Zanjutsu, Kir y Dmitro. Sin novedades del 28 nov al 4 dic de Kargoz, Ruse Cruize, Visp, Celz, Rainy, Yumytv, Toleduck, Sanctum, Ludideo, Feor, KallTorak, Tiqqle, Perplexity, Djexde ni DonTheCrown (las páginas de perfil de Mobalytics no se pudieron leer: comprobar a mano). Los vídeos de YouTube de PvP a 60 no traen los talentos en la descripción; hacen falta builds escritas para usarlos como fuente de builds.
 
@@ -51,6 +55,8 @@ Revisado el 7 dic: entran los ocho últimos renglones de la tabla. No se ha quit
 Revisado el 10 dic: quitado Rainy (su guía de Icy Veins sigue con fecha del 17 sep y solo trae una build de nivel 20). Entran Exander (<Progress>), Vareion y Anshlun. Nada nuevo desde el 7 dic de MMARKERS, Ruse Cruize, Hydra, Celz, Docoda, Jazggz, Nien, Zanjutsu, Partywaffles, Surveillant, Tiqqle, Bajheera, KallTorak, Dmitro, Teloril, Avoid, Nevermore, Venruki, Reholy ni Howie. Mobalytics bloqueó la lectura de los perfiles (403), así que Kargoz, Visp, Yumytv, Toleduck, Sanctum, Ludideo, Feor, Perplexity, Djexde, DonTheCrown (tiene una guía de Combate PvE de 60 sin leer), Nicktew y Staedt quedan sin comprobar. Las bandas abrieron el 9 dic, pero todavía nadie publica builds sacadas de registros: Timesaver reordena su tier de banda desde el 16 dic.
 
 Revisado el 13 dic: entra Wordup (Icy Veins, Mejora, guía del 7 dic) y Celz suma la guía de Escarcha de Method. Salen Ruse Cruize (última guía el 6 nov) y Tiqqle (25 oct): llevan más de cinco semanas sin publicar; sus guías siguen citadas donde se usan. Entra en datos la clasificación de Timesaver por registros de banda (12 dic), la primera con resultados reales. Nada nuevo desde el 10 dic de los demás creadores que se pudieron leer; Mobalytics y Rankedboost siguen sin dejarse leer bien desde aquí (perfiles de Mobalytics con error, Rankedboost solo por resumen). Conquest Capped (Kir) publicó guías de PvP de Arcano (8 dic) y Destrucción (9 dic), usadas en las fichas. Nadie publica todavía builds sacadas de registros de banda.
+
+Revisado el 16 dic: entran BirraGzeeZ (había salido el 4 dic; vuelve con la guía de Restauración de Method del 13 dic), Shantie, Shive y Amaxagon (Method) y Passion (Warcraft Tavern). Babyhoof publica ahora en Method y Sibop suma Shockadin. Nada nuevo desde el 13 dic de Teloril (3 dic), Celz (2 dic), Nevermore, Jazggz, Nien, Zanjutsu, Partywaffles, Wordup (7 dic) ni Kir (1 dic); ninguno lleva todavía las semanas sin publicar que piden quitarlo. Mobalytics sigue sin dejarse leer (perfiles con error), así que Kargoz, Visp, Avoid, Yumytv, Toleduck, Sanctum, Ludideo, Feor, Perplexity, Djexde, DonTheCrown y KallTorak quedan otra vez sin comprobar; YouTube y Twitch tampoco se pudieron abrir. Ninguna guía ha publicado aún qué hacer con los 2 puntos que libera Iron Will (15 dic).
 
 Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top de raid de Forever en cuanto haya gente con personajes de 60 publicando builds probadas.
 
@@ -77,6 +83,10 @@ Pendiente: añadir streamers de Twitch y YouTube de PvP de mundo y de guilds top
 - WoW Forever Progress (primeras muertes de banda por gremio, con enlaces a Warcraft Logs y reparto de especializaciones de los gremios sacado de la Armería: dice qué se juega, no qué rinde): https://wowforeverprogress.com/en
 - ForeverChanges (cambios del cliente por build; da por activo lo anunciado antes que Blizzard): https://foreverchanges.pro/patch-notes
 - Timesaver, clasificación por registros de banda (Barrow Deeps e Hyjal: mediana de daño de cada especialización frente a la de todas, jefe a jefe, con registros públicos; se recalcula cada 3 horas). Primeros resultados reales por especialización, pero no dicen qué talentos llevan: https://timesaver.gg/guides/wow-forever/tier-list/dps/barrow-deeps
+- «ARE U TRASH?!», hilo del foro oficial US (12 dic, actualizado 14 dic): 20 especializaciones de daño ordenadas por la mediana de unos 929 000 registros de Warcraft Logs de las tres bandas. Mismo tipo de dato que Timesaver (especialización, no talentos): https://us.forums.blizzard.com/en/wow/t/are-u-trash-a-data-driven-story-all-20-dps-specs-ranked-by-4-days-of-raid-logs/2448369
+- Icy Veins, noticias de registros de banda (Starym, 15 dic: especializaciones más jugadas y con más daño en la primera semana): https://www.icy-veins.com/wow-forever/news/rogues-dominating-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids/
+- Kami Labs, tier list por registros (14 dic): su tabla principal y la detallada no cuadran entre sí; no usar hasta que lo corrijan: https://kami-labs.fr/en/tier-list-wow-forever/
+- DamageMeters (builds sacadas de los datos del cliente y puntuadas con pesos de stats; ni simulación de combate ni registros: teoría): https://damagemeters.com/forever
 - SixtySim y los simuladores que resume Kami Labs: simulación, no prueba en juego. https://sixtysim.com/
 
 ## Comunidad (para lo exótico; marcar «sin confirmar»)

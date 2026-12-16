@@ -4,7 +4,7 @@
   "color": "#c69b6d",
   "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
   "revision": {
-    "guia": "2026-12-15",
+    "guia": "2026-12-16",
     "enfrentamientos": "2026-12-15",
     "macros": "2026-12-15",
     "instructor": "2026-12-15",
@@ -440,7 +440,7 @@
         "Reckless Swings": 1
       },
       "arbol_de": "Rankedboost (21 nov)",
-      "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
     },
     {
       "spec": "Armas",
@@ -472,7 +472,7 @@
         "Reckless Swings": 1
       },
       "arbol_de": "Rankedboost (21 nov)",
-      "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
     },
     {
       "spec": "Protección",
@@ -481,7 +481,7 @@
       "clave": "Shield Slam, Bastion 5/5, Shield Specialization 5/5, Anticipation 5/5, Defiance 3/3, Improved Shield Wall 2/2 · Cruelty 5/5, Unbridled Wrath 5/5, Enrage 5/5 · Deflection 4/5",
       "por_que": "Bloquear genera ira y Shield Slam la gasta en mucha amenaza; los 15 de Furia suman daño y amenaza. En mazmorras, Timesaver baja Anticipation a 2/5 y mete Improved Thunder Clap 3/3; Conquest Capped va por 2/17/32. Alternativas: 17/2/32 con Impale (Conquest Capped), 5/15/31 (Warcraft Tavern, sin fecha; visto el 13 dic), 8/5/38 (Rankedboost, antes 13/0/38) y 0/9/42 (Metammo).",
       "fuente": "Conquest Capped (Dmitro, 1 dic) · Timesaver (dic) · Rankedboost (8/5/38)",
-      "aviso": "No probada en banda todavía (abrieron el 9 dic). El reparto 4/15/32 sí se juega ya a 60 en BG. Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
+      "aviso": "No probada en banda todavía (abrieron el 9 dic). El reparto 4/15/32 sí se juega ya a 60 en BG. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
       "arbol": {
         "Deflection": 4,
         "Cruelty": 5,
@@ -510,9 +510,9 @@
         "nombre": "Armas PvP (Skill Capped)",
         "puntos": "35 / 16 / 0",
         "clave": "Mortal Strike, Sweeping Strikes, Bloodthrill, Spearing Strike, Weaponmaster, Deep Wounds, Impale, Improved Overpower, Improved Hamstring, Piercing Howl, Enrage",
-        "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho. Metammo (21 nov) va por 35/11/5 con Iron Will. A 60 no hay consenso: entre los 38 mejores Armas en BG de la clasificación de Timesaver, 32/19/0 lo llevan el 26 % y 35/16/0 el 21 %.",
+        "por_que": "Mortal Strike sobre el objetivo y Spearing Strike para desmontar sanadores y portadores. Skill Capped sugiere pasar los 5 de Enrage a Iron Will si mueres mucho; desde el 15 dic Iron Will es de 3 puntos, así que bastan 3. Metammo (21 nov) va por 35/11/5 con Iron Will. A 60 no hay consenso: entre los 38 mejores Armas en BG de la clasificación de Timesaver, 32/19/0 lo llevan el 26 % y 35/16/0 el 21 %.",
         "fuente": "Skill Capped (25 nov) · Timesaver (5 dic) · Metammo (35/11/5)",
-        "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro). Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
+        "aviso": "Desde el 23 nov Mortal Strike exige el punto de talento (antes se podía usar desde el libro). Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
         "arbol": {
           "Deflection": 2,
           "Improved Rend": 3,
@@ -578,7 +578,7 @@
           "Bastion": 5,
           "Shield Slam": 1
         },
-        "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+        "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
       },
       {
         "nombre": "Furia PvP (Timesaver)",
@@ -607,7 +607,7 @@
           "Flurry": 3,
           "Bloodthirst": 1
         },
-        "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+        "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
       }
     ],
     "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento. A 60, las fuentes no coinciden con el orden de Kargoz: Conquest Capped (5 dic, BG en solitario) pone Protección B, Furia C y Armas D, aunque Armas es muy peligrosa con uno o dos sanadores detrás; Timesaver (5 dic) da Armas B y Furia C."
@@ -644,7 +644,7 @@
           "Enrage": 5
         },
         "arbol_de": "Skill Capped (25 nov)",
-        "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+        "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
       }
     ],
     "consejos": [
@@ -697,6 +697,13 @@
     }
   ],
   "fuentes": [
+    {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
     {
       "titulo": "Warrior builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
@@ -1007,7 +1014,7 @@
               "Cleave con 40 o más de ira."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "raid": [
@@ -1048,8 +1055,9 @@
               "Execute cuando el jefe esté bajo.",
               "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %).",
-            "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto"
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %).",
+            "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto",
+            "nota": "wowsims (v1.0.68, 16 dic) ha cambiado su preset de Armas tras el hotfix del 15 dic: lleva Enrage y Reckless Swings en vez de Booming Voice y los 2 puntos de Improved Bloodrage. El motor de Codex lo medirá en la próxima revisión; esta build sigue siendo la de las guías."
           }
         ],
         "bg": [
@@ -1085,9 +1093,9 @@
               "Spearing Strike para desmontar a sanadores y portadores.",
               "Intimidating Shout para separar al sanador."
             ],
-            "nota": "Si mueres mucho, pasa los 5 puntos de Enrage a Iron Will.",
+            "nota": "Si mueres mucho, pasa 3 puntos de Enrage a Iron Will: desde el 15 dic es un talento de 3 puntos y con 3 ya da el 15 % entero (los otros 2 pueden quedarse en Enrage, que también cambió ese día).",
             "fuente": "Skill Capped (25 nov) · Timesaver: mismo árbol",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "mundo": [
@@ -1127,7 +1135,7 @@
             ],
             "nota": "Solo sufres contra magos, cazadores y druidas. En pareja con un sanador cambia mucho.",
             "fuente": "Árbol: Skill Capped (vale para BG y duelos) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Spearing Strike genera 15 de ira en vez de costarla y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ]
       }
@@ -1328,7 +1336,7 @@
               "Bloodthirst y Whirlwind cuando los tengas."
             ],
             "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "leveo_pvp": [
@@ -1505,7 +1513,7 @@
             ],
             "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
             "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex · Orden: regla de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "mazmorras": [
@@ -1540,7 +1548,7 @@
               "Bloodthirst."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "raid": [
@@ -1580,8 +1588,8 @@
               "Pasa a Battle Stance para Overpower y Rend, y vuelve a Berserker Stance: el simulador cambia unas 6 veces por minuto.",
               "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
-            "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Contra gigantes y dragones mueve un punto de Enrage a Spearing Strike.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
+            "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Desde el 15 dic Spearing Strike da ira, y wowsims (v1.0.68, 16 dic) ya pasa un punto de Enrage a Spearing Strike en su Furia por defecto, contra cualquier objetivo (antes solo contra gigantes y dragones). El motor de Codex lo medirá en la próxima revisión; hasta entonces, si quieres seguir al simulador, haz ese cambio.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Furia 17/34/0 con Impale, el mismo reparto.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],
@@ -1589,7 +1597,7 @@
           {
             "id": "fury-fb",
             "titulo": "Furia que llega y no se asusta",
-            "puntos": "0 / 40 / 11",
+            "origen": "ia-juicio",
             "arbol": {
               "Cruelty": 5,
               "Unbridled Wrath": 5,
@@ -1605,17 +1613,21 @@
               "Flurry": 3,
               "Improved Whirlwind": 2,
               "Bloodthirst": 1,
-              "Iron Will": 5,
+              "Iron Will": 3,
+              "Improved Bloodrage": 2,
               "Anticipation": 5,
               "Last Stand": 1
             },
+            "puntos": "0 / 40 / 11",
             "prioridad": [
               "Pégate a tu sanador y entra cuando el otro equipo esté ocupado.",
               "Whirlwind y Bloodthirst sobre el grupo.",
               "Execute a los heridos."
             ],
-            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s); Iron Will pasa a ser de 3 puntos (5/10/15 % menos de duración de miedos y aturdimientos); esta build lleva 5, así que sobrarán 2 puntos cuando entre."
+            "evidencia": "El reparto de Forever Battlegrounds llevaba Iron Will 5/5; desde el 15 dic Iron Will es de 3 puntos y con 3 da el mismo 15 %. Pero Last Stand pide 10 puntos en Protección y sin esos 2 se quedaba en 9, así que los 2 puntos van a Improved Bloodrage 2/2 (más ira con Bloodrage, que sirve para entrar en combate con ira). Mismo reparto 0/40/11 y nada se pierde.",
+            "aviso": "Ajuste de la IA de Codex por el hotfix del 15 dic: la build original llevaba Iron Will 5/5, que ya no se puede poner. Nadie ha publicado todavía dónde van los 2 puntos.",
+            "arbol_de": "Forever Battlegrounds (dic), con Iron Will 3/3 e Improved Bloodrage 2/2 por el hotfix del 15 dic",
+            "fuente": "Árbol: Forever Battlegrounds (dic), ajustado por Codex IA al hotfix del 15 dic (juicio, rúbrica v1) · Juego: criterio de Codex"
           },
           {
             "id": "war9",
@@ -1649,7 +1661,7 @@
             ],
             "nota": "La lleva el 52 % de los 100 mejores Furia en BG.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "mundo": [
@@ -1682,7 +1694,7 @@
               "Piercing Howl y Hamstring para no soltar al objetivo."
             ],
             "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ]
       }
@@ -1909,12 +1921,12 @@
                     "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Bloqueo, Revenge fuerte y los dos primeros puntos de Iron Will.",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Master of Defense 1→2 · Last Stand 1 · Iron Will 3→4 · Vanguard 1 · Improved Shield Bash 1→2 · Iron Will 5 · Improved Bloodrage 1",
+                "talentos": "Master of Defense 1→2 · Last Stand 1 · Iron Will 3 · Improved Bloodrage 1 · Vanguard 1 · Improved Shield Bash 1→2 · Improved Bloodrage 2 · Anticipation 1",
                 "detalle": [
                   {
                     "niveles": "20-21",
@@ -1929,9 +1941,15 @@
                     "codex": true
                   },
                   {
-                    "niveles": "23-24",
+                    "niveles": "23",
                     "talento": "Iron Will",
-                    "rango": "3→4",
+                    "rango": "3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Improved Bloodrage",
+                    "rango": "1",
                     "codex": true
                   },
                   {
@@ -1948,23 +1966,23 @@
                   },
                   {
                     "niveles": "28",
-                    "talento": "Iron Will",
-                    "rango": "5",
+                    "talento": "Improved Bloodrage",
+                    "rango": "2",
                     "codex": true
                   },
                   {
                     "niveles": "29",
-                    "talento": "Improved Bloodrage",
+                    "talento": "Anticipation",
                     "rango": "1",
                     "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Iron Will completo (3/3 = 15 %), Last Stand, Vanguard y el silencio de Shield Bash antes del 30.",
                 "nota": ""
               },
               {
                 "niveles": "30-39",
-                "talentos": "Concussion Blow 1 · Focused Rage 1→3 · Improved Bloodrage 2 · Bastion 1→5",
+                "talentos": "Concussion Blow 1 · Focused Rage 1→3 · Anticipation 2 · Bastion 1→5",
                 "detalle": [
                   {
                     "niveles": "30",
@@ -1980,7 +1998,7 @@
                   },
                   {
                     "niveles": "34",
-                    "talento": "Improved Bloodrage",
+                    "talento": "Anticipation",
                     "rango": "2",
                     "codex": true
                   },
@@ -1991,12 +2009,12 @@
                     "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Concussion Blow, Focused Rage y Bastion: más daño para subir.",
                 "nota": ""
               },
               {
                 "niveles": "40-49",
-                "talentos": "Shield Slam 1 · Improved Thunder Clap 1→3 · Improved Disarm 1→3 · Improved Shield Wall 1→2 · Deflection 1→5",
+                "talentos": "Shield Slam 1 · Improved Thunder Clap 1→3 · Improved Disarm 1→3 · Improved Shield Wall 1→2 · Deflection 1",
                 "detalle": [
                   {
                     "niveles": "40",
@@ -2023,19 +2041,25 @@
                     "codex": true
                   },
                   {
-                    "niveles": "49-53",
+                    "niveles": "49",
                     "talento": "Deflection",
-                    "rango": "1→5",
+                    "rango": "1",
                     "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Shield Slam, Thunder Clap barato, Disarm y Shield Wall.",
                 "nota": ""
               },
               {
                 "niveles": "50-60",
-                "talentos": "Improved Charge 1→2 · Anticipation 1→5",
+                "talentos": "Deflection 2→5 · Improved Charge 1→2 · Anticipation 3→5 · Cruelty 1→2",
                 "detalle": [
+                  {
+                    "niveles": "50-53",
+                    "talento": "Deflection",
+                    "rango": "2→5",
+                    "codex": true
+                  },
                   {
                     "niveles": "54-55",
                     "talento": "Improved Charge",
@@ -2043,26 +2067,32 @@
                     "codex": true
                   },
                   {
-                    "niveles": "56-60",
+                    "niveles": "56-58",
                     "talento": "Anticipation",
-                    "rango": "1→5",
+                    "rango": "3→5",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Cruelty",
+                    "rango": "1→2",
                     "codex": true
                   }
                 ],
-                "por_que": "",
+                "por_que": "Defensa y los 2 puntos de crítico que sobran desde el 15 dic.",
                 "nota": ""
               }
             ],
-            "puntos": "7 / 0 / 44",
+            "puntos": "7 / 2 / 42",
             "prioridad": [
               "Para subir: Shield Block → Revenge siempre que salga → Sunder Armor; Thunder Clap con varios.",
               "Si te atacan: Concussion Blow (30) o Shield Bash, que silencia, para cortar la cura o el hechizo; Last Stand si vas mal.",
               "Alarga la pelea: contra cuerpo a cuerpo ganas por desgaste."
             ],
-            "evidencia": "Hasta el 40, primero lo que hace subir rápido: Improved Revenge, Master of Defense, Focused Rage y Bastion completo, como en las guías de leveo (Method, Conquest Capped). En los huecos obligatorios van Iron Will (aturdimientos y miedos más cortos), Last Stand y el silencio de Shield Bash, en vez de Anticipation, que solo da Defensa. Después del 40, Improved Thunder Clap, Disarm, Shield Wall y Defensa. A 60 queda la build de Forever Battlegrounds.",
-            "aviso": "Orden puesto por la IA de Codex a partir de las guías de leveo de Protección y de la ficha PvP: ninguna fuente publica este orden exacto. Revisado el 9 dic. Anunciado para el 15 dic (aún no activo): Iron Will pasa a ser de 3 puntos (5/10/15 % menos de duración de miedos y aturdimientos); esta build lleva 5, así que sobrarán 2 puntos cuando entre.",
-            "arbol_de": "Forever Battlegrounds",
-            "fuente": "Árbol: Forever Battlegrounds (dic) · Orden y juego: Codex IA (juicio, ficha PvP)"
+            "evidencia": "Misma ruta que antes, rehecha por el hotfix del 15 dic: Iron Will es ahora de 3 puntos y con 3/3 (nivel 23) ya da el 15 %. Los dos puntos que liberaba entre el 24 y el 28 adelantan Improved Bloodrage, y Anticipation entra antes para llegar a los 20 y 25 puntos que piden Concussion Blow y Bastion; al final sobran 2 puntos, que van a Cruelty. Reparto final 7/2/42, el mismo que la build de BG.",
+            "aviso": "Orden puesto por la IA de Codex a partir de las guías de leveo de Protección y de la ficha PvP: ninguna fuente publica este orden exacto. Rehecho el 16 dic por el hotfix del 15 dic (Iron Will pasa a 3 puntos).",
+            "arbol_de": "Forever Battlegrounds (dic), ajustado al hotfix del 15 dic",
+            "fuente": "Árbol: Forever Battlegrounds (dic), ajustado al hotfix del 15 dic · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
         ],
         "mazmorras": [
@@ -2094,7 +2124,7 @@
               "Revenge y Shield Slam alternando objetivos."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "raid": [
@@ -2132,7 +2162,7 @@
               "Heroic Strike con 20 o más de ira."
             ],
             "nota": "Last Stand hacia el 40 % de vida y Shield Wall hacia el 35 %, nunca juntos.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s).",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) tanqueó con 4/15/32 o 3/16/32, el mismo reparto.",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           }
         ],
@@ -2140,13 +2170,13 @@
           {
             "id": "prot-fb-bg",
             "titulo": "Silencio y desarme",
-            "puntos": "7 / 0 / 44",
+            "origen": "ia-juicio",
             "arbol": {
               "Deflection": 5,
               "Improved Charge": 2,
               "Improved Bloodrage": 2,
               "Shield Specialization": 5,
-              "Iron Will": 5,
+              "Iron Will": 3,
               "Anticipation": 5,
               "Improved Revenge": 3,
               "Improved Thunder Clap": 3,
@@ -2159,14 +2189,18 @@
               "Concussion Blow": 1,
               "Focused Rage": 3,
               "Bastion": 5,
-              "Shield Slam": 1
+              "Shield Slam": 1,
+              "Cruelty": 2
             },
+            "puntos": "7 / 2 / 42",
             "prioridad": [
               "Aguanta la bandera y molesta: Concussion Blow, Shield Bash e Intimidating Shout.",
               "Shield Slam al que intente capturar."
             ],
-            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Iron Will pasa a ser de 3 puntos (5/10/15 % menos de duración de miedos y aturdimientos); esta build lleva 5, así que sobrarán 2 puntos cuando entre."
+            "evidencia": "El reparto de Forever Battlegrounds llevaba Iron Will 5/5 y desde el hotfix del 15 dic Iron Will es de 3 puntos (5/10/15 %): con 3 da el mismo 15 % que antes daban 5, así que no se pierde nada. Los 2 puntos que sobran van a Cruelty 2/5 (+2 % de crítico cuerpo a cuerpo), el único sitio útil al alcance: lo que queda en Protección es amenaza (Defiance) o abaratar Sunder Armor, y en Armas no hay más fila sin subir a 10 puntos. Alternativa razonable: Improved Tactical Mastery 2/3 si cambias mucho de actitud (no hemos podido confirmar cuánta ira guarda).",
+            "aviso": "Ajuste de la IA de Codex por el hotfix del 15 dic: la build original de Forever Battlegrounds llevaba Iron Will 5/5, que ya no se puede poner. Nadie ha publicado todavía dónde van los 2 puntos.",
+            "arbol_de": "Forever Battlegrounds (dic), con Iron Will 3/3 y Cruelty 2/5 por el hotfix del 15 dic",
+            "fuente": "Árbol: Forever Battlegrounds (dic), ajustado por Codex IA al hotfix del 15 dic (juicio, rúbrica v1) · Juego: criterio de Codex"
           },
           {
             "id": "war14",
@@ -2196,20 +2230,20 @@
             ],
             "nota": "El más usado por los 70 mejores Protección en BG.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ],
         "mundo": [
           {
             "id": "prot-fb-mundo",
             "titulo": "Silencio y desarme",
-            "puntos": "7 / 0 / 44",
+            "origen": "ia-juicio",
             "arbol": {
               "Deflection": 5,
               "Improved Charge": 2,
               "Improved Bloodrage": 2,
               "Shield Specialization": 5,
-              "Iron Will": 5,
+              "Iron Will": 3,
               "Anticipation": 5,
               "Improved Revenge": 3,
               "Improved Thunder Clap": 3,
@@ -2222,14 +2256,18 @@
               "Concussion Blow": 1,
               "Focused Rage": 3,
               "Bastion": 5,
-              "Shield Slam": 1
+              "Shield Slam": 1,
+              "Cruelty": 2
             },
+            "puntos": "7 / 2 / 42",
             "prioridad": [
               "Alarga la pelea: ganas por desgaste contra cuerpo a cuerpo.",
               "Concussion Blow para rematar o irte."
             ],
-            "fuente": "Árbol: Forever Battlegrounds (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Iron Will pasa a ser de 3 puntos (5/10/15 % menos de duración de miedos y aturdimientos); esta build lleva 5, así que sobrarán 2 puntos cuando entre."
+            "evidencia": "El reparto de Forever Battlegrounds llevaba Iron Will 5/5 y desde el hotfix del 15 dic Iron Will es de 3 puntos (5/10/15 %): con 3 da el mismo 15 % que antes daban 5, así que no se pierde nada. Los 2 puntos que sobran van a Cruelty 2/5 (+2 % de crítico cuerpo a cuerpo), el único sitio útil al alcance: lo que queda en Protección es amenaza (Defiance) o abaratar Sunder Armor, y en Armas no hay más fila sin subir a 10 puntos. Alternativa razonable: Improved Tactical Mastery 2/3 si cambias mucho de actitud (no hemos podido confirmar cuánta ira guarda).",
+            "aviso": "Ajuste de la IA de Codex por el hotfix del 15 dic: la build original de Forever Battlegrounds llevaba Iron Will 5/5, que ya no se puede poner. Nadie ha publicado todavía dónde van los 2 puntos.",
+            "arbol_de": "Forever Battlegrounds (dic), con Iron Will 3/3 y Cruelty 2/5 por el hotfix del 15 dic",
+            "fuente": "Árbol: Forever Battlegrounds (dic), ajustado por Codex IA al hotfix del 15 dic (juicio, rúbrica v1) · Juego: criterio de Codex"
           },
           {
             "id": "war15",
@@ -2259,7 +2297,7 @@
             ],
             "nota": "Matas despacio. No hay una build específica de mundo publicada: es la de BG.",
             "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s)."
           }
         ]
       }

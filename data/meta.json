@@ -1,21 +1,56 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
     "nivel": "alerta",
-    "titulo": "HOTFIX DEL 14 DIC (MAGO) Y CAMBIOS ANUNCIADOS PARA EL 15 DIC (16 EN EUROPA) QUE AFECTAN A PALADÍN, SACERDOTE, CHAMÁN Y GUERRERO",
-    "texto": "Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt, 50 % con uno de 1,5 s sin él), así que los rangos bajos ya no lo acumulan más rápido; ningún reparto cambia. El mismo día mejora moderadamente la mayoría del botín de las tres bandas, los Underdusk Frenzies de Hyjal Summit pegan mucho menos y Power Overwhelming ya no sale de las bandas. Anunciado por Blizzard el 12 dic para el mantenimiento del 15 dic en América y del 16 dic en Europa (aún no activo): suben mucho los sanadores que se habían quedado atrás en grupo. Paladín Sagrado: Holy Shock cura el doble de base, Oath of Light deja de costar maná y rinde más, Infusion of Light pierde las cargas, Illumination devuelve el 70 % del maná y Light's Vigil cuesta un 20 % menos. Sacerdote Disciplina: Soul Warding abarata el escudo un 60 %, Penance cura el doble de base y Power Infusion también se aplica al sacerdote y a su escudo. Chamán Restauración: Riptide cada 8 s y más fuerte, Purification acorta Healing Wave y Chain Heal, Tidal Focus ahorra el doble y Mana Tide Totem da un 25 % más. Guerrero, pensando en PvP: Spearing Strike genera ira en vez de gastarla, Mortal Strike pasa al 150 % de daño de arma, Enrage (Furia) se rehace e Iron Will pasa de 5 a 3 puntos: las builds con Iron Will 5/5 tendrán 2 puntos libres cuando entre. Las tarjetas afectadas llevan su aviso; los repartos no cambian hasta que esté activo y las guías los revisen. Hotfix del 11 dic (activo): suben los rangos bajos de Ice Barrier, Mana Shield, Fire Ward, Frost Ward, Power Word: Shield y Drain Life (solo leveo), los elixires de estadísticas de 30 min duran 1 h, muchos consumibles de Alquimia salen más baratos y Anara Chillwind (Hyjal Summit) pega menos. Hotfix del 10 dic (Blizzard): en Barrow Deeps y Hyjal Summit los enemigos pegan un 25 % menos cuerpo a cuerpo y varios jefes tienen menos vida o daño; capturar la bandera en Garganta Grito de Guerra da 180 de honor (antes 80); Explosive Trap ya golpea bien, activa Entrapment y se solapa entre varios cazadores, igual que Frost Trap. Son arreglos y ajustes de dificultad: ninguna build cambia. Activos desde el 7 dic (notas oficiales de Blizzard): suben los pícaros (venenos, Eviscerate, Garrote, Rupture, Mutilate, Aggression, Hemorrhage), los sacerdotes de Sombras y los chamanes Elemental y Mejora. El paladín Protección genera más amenaza y aguanta más, pero Seal of Fury, Judgement of Fury y Holy Shield pegan menos; el Sagrado cura más con Holy Shock. El oso es más duro, pero genera menos amenaza. Las cifras son las del hilo oficial de hotfixes y ninguna build cambia por ahora. Además, se han cerrado unos talentos ocultos de cazador y sacerdote que se aprendían con macro: si gastaste puntos ahí, te los han devuelto. Sigue en pie el nerf a los cazadores del 4 dic (Arcane Shot −30 %, Hunter's Mark y Trueshot Aura a 90, Lone Wolf al 15 %, Summon Hawk −25 %, Volley con 30 s de reutilización), por el que Puntería PvE pasó a jugar con mascota (7/39/5); el 8 dic Blizzard corrigió el recorte de Summon Hawk, que se aplicaba de más (sin cifra nueva). Desde el 8 dic, las mascotas de cazador y los demonios de brujo tienen un 25 % más de vida y pegan un 20 % menos cuerpo a cuerpo (arreglo de un error); Mend Pet y Health Funnel curan un 25 % más. Piedras de salud, Whipper Root Tuber y recombobuladores curan un 25 % más, y los talismanes de Arathi absorben un 25 % más. Ninguna build cambia. Las bandas abrieron el 9 dic a las 15:00 PST (00:00 del 10 dic en España peninsular): Barrow Deeps (10), Hyjal Summit (20) y Guarida de Onyxia (40). Primeros registros reales (Timesaver, 12 dic: 8834 registros de 1485 muertes en 5 de los 8 jefes de Barrow Deeps): por especialización van delante Sutileza, Asesinato y Combate, y luego Aflicción y Sombras; Escarcha, Feral y Arcano quedan los últimos y Armas aún no tiene muestra. Comparan especializaciones, no builds: nadie publica todavía qué talentos llevan esos registros, así que las builds de banda siguen saliendo de simulación y guías. Hotfix del 9 dic: los bufos de mundo (Warchief's Blessing, Might of Stormwind y Rallying Cry of the Dragonslayer) funcionan en las seis capitales y ya no en las zonas de inicio, y los encantamientos Lesser Deflection y Deflection dan los +5 de Defensa prometidos (antes +2).",
+    "titulo": "HOTFIX DEL 15 DIC ACTIVO: SUBEN PALADÍN SAGRADO, DISCIPLINA Y CHAMÁN RESTAURACIÓN; GUERRERO CAMBIA IRON WILL, MORTAL STRIKE Y SPEARING STRIKE",
+    "texto": "Hotfix del 15 dic (activo, lo que Blizzard anunció el 12 dic más algún detalle): el paladín Sagrado cura mucho más (Holy Shock al doble de base, Oath of Light sin coste y más fuerte, Infusion of Light sin cargas, Illumination devuelve el 70 % y Light's Vigil cuesta un 20 % menos); Disciplina abarata el escudo un 60 % con Soul Warding, Penance cura el doble y Power Infusion también se aplica al sacerdote y a su escudo; el chamán Restauración tiene Riptide cada 8 s y más fuerte, Purification acorta Healing Wave y Chain Heal, Tidal Focus ahorra el doble y Mana Tide Totem da un 25 % más. Guerrero: Spearing Strike genera 15 de ira con 15 s de reutilización, Mortal Strike pasa al 150 % de daño de arma, Enrage (Furia) se rehace e Iron Will pasa de 5 a 3 puntos (5/10/15 %). Las cuatro builds de guerrero con Iron Will 5/5 se han rehecho (Iron Will 3/3 da el mismo 15 %; la IA de Codex pone los 2 puntos libres, porque ninguna guía lo ha publicado aún). En bandas, los enemigos normales de Barrow Deeps e Hyjal tienen un 15 % menos de vida, bajan varias habilidades de jefe y vuelven a funcionar los bonus de Spirit of Eskhandar, Matron's Call y Rock Sentinel Slicer. Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt, 50 % con uno de 1,5 s sin él); mejora el botín de las tres bandas y Power Overwhelming ya no sale de ellas. Registros de banda (Timesaver, 15 dic; foro oficial, 14 dic): las tres especializaciones de pícaro siguen delante y Escarcha, Feral y Arcano detrás; comparan especializaciones, no builds. La hermandad Vexillum, primera del mundo en Hyjal, jugó con 4 chamanes Mejora 17/33/1, un cazador Puntería 5/41/5 y Equilibrio 35-36/0/15-16 (Warcraft Tavern, 11 dic): solo el reparto por árbol, no los talentos.",
     "afecta": [
+      "guerrero",
       "paladin",
       "sacerdote",
       "chaman",
-      "guerrero",
       "mago"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-15",
+      "clase": "Guerrero",
+      "cambio": "Activo (anunciado el 12 dic): Spearing Strike genera 15 de ira (antes costaba 15), baja a 15 s de reutilización (antes 20) y hace su daño extra también contra escudos que absorben daño físico (Ice Barrier, Mana Shield, Power Word: Shield, Templar's Bulwark). Mortal Strike pasa al 150 % de daño de arma (antes 100 %). Enrage (Furia): al recibir un golpe, 30 % de opción de hacer un 2/4/6/8/10 % más de daño físico; tras recibir un crítico, siempre un 5/10/15/20/25 % más; dura 12 s. Iron Will pasa de 5 a 3 puntos y reduce un 5/10/15 % la duración de miedos y aturdimientos.",
+      "impacto": "Armas pega mucho más y Spearing Strike da ira. Las cuatro builds que llevaban Iron Will 5/5 ya no se podían poner: la IA de Codex las ha rehecho con Iron Will 3/3 (mismo 15 %) y los 2 puntos libres a crítico o a Improved Bloodrage, porque ninguna guía lo ha publicado aún. El simulador (v1.0.68) ya pone Spearing Strike en Furia y Armas.",
+      "fuente": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-15-2026-world-of-warcraft-blizzard-news-24315281"
+    },
+    {
+      "fecha": "2026-12-15",
+      "clase": "Paladín",
+      "cambio": "Activo (anunciado el 12 dic): Holy Shock cura el doble de base. Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) a nivel máximo, y deja de costar maná. Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s. Illumination devuelve el 70 % del maná base (antes 50 %). Light's Vigil cuesta un 20 % menos de maná.",
+      "impacto": "Gran subida al paladín Sagrado en grupo, en curación y en maná. Ninguna guía ha movido puntos todavía (16 dic); Timesaver sube a Sagrado de C a B en su tier de banda.",
+      "fuente": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-15-2026-world-of-warcraft-blizzard-news-24315281"
+    },
+    {
+      "fecha": "2026-12-15",
+      "clase": "Sacerdote",
+      "cambio": "Activo (anunciado el 12 dic): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %). Penance cura el doble de base. Power Infusion se aplica siempre también al sacerdote, y Power Word: Shield se beneficia de Power Infusion.",
+      "impacto": "Disciplina cura mucho más y gasta menos en escudos; Timesaver la sube de B a A en su tier de banda (16 dic). Ninguna guía ha cambiado el reparto todavía.",
+      "fuente": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-15-2026-world-of-warcraft-blizzard-news-24315281"
+    },
+    {
+      "fecha": "2026-12-15",
+      "clase": "Chamán",
+      "cambio": "Activo (anunciado el 12 dic): Riptide baja a 8 s de reutilización (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %). Purification acorta Healing Wave y Chain Heal 0,1/0,2/0,3/0,4/0,5 s. Tidal Focus ahorra 2/4/6/8/10 % de maná en curas (antes 1/2/3/4/5 %). Mana Tide Totem da un 25 % más de maná.",
+      "impacto": "Restauración cura más rápido y aguanta más maná. Elemental y Mejora solo notan Tidal Focus. Ninguna guía ha cambiado el reparto todavía.",
+      "fuente": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-15-2026-world-of-warcraft-blizzard-news-24315281"
+    },
+    {
+      "fecha": "2026-12-15",
+      "clase": "Todas (bandas y objetos)",
+      "cambio": "Barrow Deeps y Hyjal Summit: los enemigos que no son jefes tienen un 15 % menos de vida y bajan varias habilidades de jefe (Chillhowl, Khalith, Elder Tangleclaw, Well of Sorrow, Bandalar, Kathris, Ancient of Decay, Gharalis, Anara Chillwind y The Wild King); se arreglan reinicios y un jefe que no terminaba. En Shaper's Terrace, cuatro jefes sueltan Tarnished Undermine Reals. Se arreglan los bonus de conjunto de Rock Sentinel Slicer, Matron's Call y Spirit of Eskhandar (4 piezas), que no se activaban. La misión «The Wild King Must Die» da ya su recompensa.",
+      "impacto": "Bandas algo más fáciles. Ninguna build cambia; el bonus de 4 piezas de Spirit of Eskhandar vuelve a funcionar, pero nadie ha publicado todavía si compensa.",
+      "fuente": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-15-2026-world-of-warcraft-blizzard-news-24315281"
+    },
     {
       "fecha": "2026-12-14",
       "clase": "Mago",
@@ -29,34 +64,6 @@
       "cambio": "Mejora moderada de la mayoría del botín de jefes de Barrow Deeps, Hyjal Summit y Guarida de Onyxia (sin cifras). Hyjal Summit: los Underdusk Frenzies pegan mucho menos cuerpo a cuerpo. Barrow Deeps (Well of Sorrow): ya se puede lanzar hechizos con Power Overwhelming y Clearcasting activos a la vez. Power Overwhelming ya no se puede sacar de las bandas.",
       "impacto": "Bandas algo más fáciles y mejor botín. Ninguna build cambia; el equipo calculado recogerá las cifras nuevas cuando las publique el simulador.",
       "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040"
-    },
-    {
-      "fecha": "2026-12-12",
-      "clase": "Paladín",
-      "cambio": "Anunciado para el 15 dic: Holy Shock cura el doble de base. Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) a nivel máximo, y deja de costar maná. Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s. Illumination devuelve el 70 % del maná base (antes 50 %). Light's Vigil cuesta un 20 % menos de maná.",
-      "impacto": "Gran subida al paladín Sagrado en grupo, en curación y en maná. Las builds no cambian de reparto; cuando entre habrá que ver si las guías mueven puntos.",
-      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984"
-    },
-    {
-      "fecha": "2026-12-12",
-      "clase": "Sacerdote",
-      "cambio": "Anunciado para el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %). Penance cura el doble de base. Power Infusion se aplica siempre también al sacerdote, y Power Word: Shield se beneficia de Power Infusion.",
-      "impacto": "Disciplina cura mucho más y gasta menos en escudos. Ningún reparto cambia por ahora.",
-      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984"
-    },
-    {
-      "fecha": "2026-12-12",
-      "clase": "Chamán",
-      "cambio": "Anunciado para el 15 dic: Riptide baja a 8 s de reutilización (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %). Purification acorta Healing Wave y Chain Heal 0,1/0,2/0,3/0,4/0,5 s. Tidal Focus ahorra 2/4/6/8/10 % de maná en curas (antes 1/2/3/4/5 %). Mana Tide Totem da un 25 % más de maná.",
-      "impacto": "Restauración cura más rápido y aguanta más maná. Elemental y Mejora solo notan Tidal Focus. Ningún reparto cambia por ahora.",
-      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984"
-    },
-    {
-      "fecha": "2026-12-12",
-      "clase": "Guerrero",
-      "cambio": "Anunciado para el 15 dic, para mejorar al guerrero en PvP: Spearing Strike genera 15 de ira (antes costaba 15) y hace su daño extra también contra escudos que absorben daño físico (Ice Barrier, Mana Shield, Power Word: Shield, Templar's Bulwark). Mortal Strike pasa al 150 % de daño de arma (antes 100 %). Enrage (Furia): al recibir un golpe, 30 % de opción de hacer un 2/4/6/8/10 % más de daño físico; tras recibir un crítico, siempre un 5/10/15/20/25 % más; dura 12 s. Iron Will pasa de 5 a 3 puntos y reduce un 5/10/15 % la duración de miedos y aturdimientos.",
-      "impacto": "Armas pega mucho más y Spearing Strike deja de gastar ira. Las builds con Iron Will 5/5 (Protección de BG y mundo, Furia que no se asusta y el leveo PvP de Protección) tendrán 2 puntos libres cuando entre: hay que rehacerlas entonces.",
-      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984"
     },
     {
       "fecha": "2026-12-11",

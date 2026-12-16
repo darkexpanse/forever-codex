@@ -751,7 +751,7 @@
     ],
     [
      "Que no lo curen",
-     "Mortal Strike: mitad de curación."
+     "Mortal Strike: mitad de curación, y desde el 15 dic pega un 150 % del arma."
     ],
     [
      "Llegar con ira",
@@ -762,8 +762,8 @@
      "Improved Overpower."
     ],
     [
-     "Bajar a los montados",
-     "Spearing Strike."
+     "Bajar a los montados y romper escudos",
+     "Spearing Strike: desde el 15 dic da 15 de ira, vuelve cada 15 s y hace su daño extra también contra Power Word: Shield, Ice Barrier, Mana Shield y Templar's Bulwark."
     ]
    ],
    "fuera": "Improved Heroic Strike: la ira hace falta para Mortal Strike y Hamstring.",
@@ -919,7 +919,7 @@
     ],
     [
      "Acortar aturdimientos y miedos",
-     "Iron Will."
+     "Iron Will (desde el 15 dic, 3/3 ya da el 15 %)."
     ],
     [
      "Aguantar",

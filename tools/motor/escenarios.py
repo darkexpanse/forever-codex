@@ -196,9 +196,9 @@ ESCENARIOS = {
         dict(id="hemo", nombre="Sutileza, Hemorrhage", para=["sutileza"], preset="rogue/dps (Subtlety Death Mark)", f=lambda: _picaro("hemo", "00530301-320003-025210231321101151")),
     ],
     "guerrero": [
-        dict(id="furia", nombre="Furia, dos armas", para=["furia"], preset="warrior/dps (Fury)", f=lambda: _guerrero("prebis_fury", "fury", "30303213002-050530045122100231", False)),
+        dict(id="furia", nombre="Furia, dos armas", para=["furia"], preset="warrior/dps (Fury)", f=lambda: _guerrero("prebis_fury", "fury", "30303213102-050530035122100231", False)),
         dict(id="furia_2m", nombre="Furia, arma de dos manos", para=["furia"], preset="warrior/dps (Fury 2H)", f=lambda: _guerrero("prebis_fury_2h", "fury_2h", "30303213032-050500350122110231", True)),
-        dict(id="armas", nombre="Armas", para=["armas"], preset="warrior/dps (Arms)", f=lambda: _guerrero("prebis_arms", "arms", "30303213132215201-55050000002-2", True)),
+        dict(id="armas", nombre="Armas", para=["armas"], preset="warrior/dps (Arms)", f=lambda: _guerrero("prebis_arms", "arms", "30303213132215201-05050005012-1", True)),
     ],
 }
 
@@ -206,7 +206,6 @@ ESCENARIOS = {
 PRESETS_EXTRA = {
     "mago": {"fuego": ["0502052011001-54500001230133031-003", "0502052001002-54500001230133031-003"], "escarcha": ["2032250100003--053500001121331251"]},
     "picaro": {"combate": ["00530320241001-320013220201232115"], "sutileza": ["0053031121135102-02-0052030313210001"]},
-    "guerrero": {"furia": ["30303213102-050530035122100231"]},
     "chaman": {"elemental": ["5500331013001351-04-053150001001"]},
 }
 
@@ -228,7 +227,10 @@ def escenario(clase, eid, talentos=None):
 # huella de esos archivos el día que se transcribieron (wowsims v1.0.33). Si wowsims los cambia, `transcripcion_al_dia`
 # falla: compara el archivo nuevo con las funciones _mago, _picaro, _guerrero y _gato, corrige lo que haya cambiado
 # (talentos del preset, consumibles, bufos, equipo, rotación) y apunta aquí la huella nueva.
-TS_VISTO = {"mago": "dc018099d2dd", "picaro": "52e8973408c0", "guerrero": "c17a82443130", "druida": "4e5aea9036df"}
+# v1.0.68 (16 dic): guerrero cambia los talentos de Furia (el punto de Enrage va a Spearing Strike; desaparece el preset
+# «Fury Dragonkin/Giant») y de Armas (Enrage y Reckless Swings), transcritos arriba. Mago solo cambia el equipo por defecto
+# de sus builds al de banda; aquí se sigue midiendo con el previo a banda, como el resto de clases (método del motor).
+TS_VISTO = {"mago": "ee02c45d6d14", "picaro": "52e8973408c0", "guerrero": "1ef728831d13", "druida": "4e5aea9036df"}
 
 
 def transcripcion_al_dia(clase):

@@ -114,11 +114,11 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
-   "502-0053352501522051-5": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.45)",
+   "502-0053452501521051-5": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-13"
+    "visto": "2026-12-16"
    },
    "502-0053552501520051-5": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -192,11 +192,11 @@
     "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-10"
    },
-   "053503102-055030110051102151-01": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.45)",
+   "053403102-055030110051202151-01": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-13"
+    "visto": "2026-12-16"
    },
    "1500331303121341-2552000103002-": {
     "fuente": "Rankedboost (21 nov)",
@@ -304,10 +304,10 @@
     "visto": "2026-12-07"
    },
    "050022-53200032023012125001-055": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.45)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-13"
+    "visto": "2026-12-16"
    },
    "050022-55000032023012125001-055": {
     "fuente": "Rankedboost (21 nov)",
@@ -377,6 +377,12 @@
     "url": "https://foreverbattlegrounds.com/classes/warrior/fury/",
     "visto": "2026-12-08"
    },
+   "-050531355002122231-2035001": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-16"
+   },
    "02313213132215231-05500105-": {
     "fuente": "Skill Capped (25 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
@@ -407,6 +413,12 @@
     "fuente": "Forever Battlegrounds (dic)",
     "url": "https://foreverbattlegrounds.com/classes/warrior/protection/",
     "visto": "2026-12-08"
+   },
+   "0502-02-253533123001221351": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-16"
    },
    "30303213002-050530045122100231-": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -896,6 +908,12 @@
     "fuente": "Timesaver (dic) (orden: regla de Codex)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
+   },
+   "201x5 212x3 202x2 221x2 220x1 202x1 200x1 231x1 232x2 200x1 210x1 241x1 242x3 210x1 252x5 261x1 213x3 222x3 240x2 001x1 001x4 010x2 210x3 102x2": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-16"
    },
    "201x5 212x3 202x2 221x2 220x1 202x2 231x1 232x2 202x1 200x1 241x1 242x3 200x1 252x5 261x1 213x3 222x3 240x2 001x5 010x2 210x5": {
     "fuente": "Codex IA · juicio (leveo Protección PvP, revisado el 9 dic con Method y Conquest Capped)",

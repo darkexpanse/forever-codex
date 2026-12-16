@@ -638,6 +638,13 @@
   ],
   "fuentes": [
     {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
+    {
       "titulo": "Warlock builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
       "fecha": "2026-11-21",
@@ -1195,7 +1202,7 @@
               "Canaliza Wrack de relleno.",
               "Life Tap solo si te quedas sin maná."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó dos Aflicción 40/11/0 (Grim Reach y Fel Concentration, sin Destrucción); con dos brujos que no lanzan Shadow Bolt, Improved Shadow Bolt no rinde.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped y Timesaver: mismo árbol"
           }
         ],
@@ -1567,7 +1574,7 @@
               "Searing Pain de relleno: mantiene Demonic Brand y es casi todo lo que lanzas.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 3 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
           {
@@ -1604,7 +1611,7 @@
               "Shadow Bolt de relleno: es la mitad de tu daño.",
               "Life Tap cuando baje el maná: el simulador lo usa unas 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) sacó un Demonología 2/31/18 para tanquear un añadido en Council of Thorns, el mismo reparto.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],
@@ -2147,7 +2154,7 @@
               "Incinerate de relleno.",
               "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) solo sacó un Destrucción 7/11/33 para un jefe de área (Kathris).",
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           }
         ],

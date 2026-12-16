@@ -627,6 +627,13 @@
   ],
   "fuentes": [
     {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
+    {
       "titulo": "Mage builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
       "fecha": "2026-11-21",
@@ -1325,7 +1332,7 @@
               "Scorch si te falta maná."
             ],
             "nota": "Evocation por debajo del 10 % de maná.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
             "fuente": "wowsims (simulador, 7 dic), Arcane Fire · Timesaver: mismo árbol"
           }
         ],
@@ -1956,7 +1963,7 @@
               "Arcane Missiles con Missile Barrage.",
               "Fireball de relleno."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un Fuego 17/31/3 basado en Scorch en vez de Fireball, un punto distinto.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],
@@ -2209,7 +2216,7 @@
               "Frostbolt de relleno."
             ],
             "nota": "Cold Snap si a Cone of Cold le quedan 7 s o más.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende ahora de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt; 50 % con uno de 1,5 s sin él), para que llegar a 5 acumulaciones cueste de media lo mismo que 5 Frostbolts de rango máximo. Los Frostbolts de rango bajo ya no lo acumulan más rápido. El reparto no cambia.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: 18/0/33, casi igual"
           }
         ],

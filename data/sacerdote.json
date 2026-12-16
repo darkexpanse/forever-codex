@@ -4,7 +4,7 @@
   "color": "#e8e8e8",
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "revision": {
-    "guia": "2026-12-15",
+    "guia": "2026-12-16",
     "enfrentamientos": "2026-12-15",
     "macros": "2026-12-15",
     "instructor": "2026-12-15",
@@ -421,7 +421,7 @@
         "Holy Specialization": 5
       },
       "arbol_de": "Rankedboost (21 nov)",
-      "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+      "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
     },
     {
       "spec": "Sagrado",
@@ -506,7 +506,7 @@
           "Holy Binding": 1
         },
         "arbol_de": "Skill Capped (19 nov)",
-        "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+        "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
       },
       {
         "nombre": "Sombras PvP (Skill Capped)",
@@ -547,7 +547,7 @@
         "clave": "Power Infusion, Improved Psychic Scream 2/2, Martyrdom 2/2, Silent Resolve 3/3, Blackout 5/5, Improved Mind Blast 5/5, Shadow Reach 2/2",
         "por_que": "No te cortan los lanzamientos, el control dura menos sobre ti y Blackout presiona.",
         "fuente": "Rankedboost (alternativa: más presión, menos curación)",
-        "aviso": "Desde el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %). Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
+        "aviso": "Desde el 7 dic: Shadow Weaving da un 3 % por acumulación (antes 2 %) e Improved Mind Flay 18/25 % por tick (antes 10/20 %). Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
         "arbol": {
           "Mind Flay": 1,
           "Improved Psychic Scream": 2,
@@ -633,7 +633,7 @@
           "Shadow Focus": 1
         },
         "arbol_de": "Rankedboost (21 nov)",
-        "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+        "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
       }
     ],
     "consejos": [
@@ -699,6 +699,13 @@
     }
   ],
   "fuentes": [
+    {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
     {
       "titulo": "Priest builds (5 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
@@ -1173,7 +1180,7 @@
               }
             ],
             "nota": "Pensada para sanar y pegar en grupo. Para subir solo, Sombras mata más rápido.",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
           }
         ],
         "leveo_pvp": [
@@ -1383,7 +1390,7 @@
               "Renueva el escudo en cuanto puedas."
             ],
             "evidencia": "Mismo reparto final que publica Skill Capped (25/3/23). Cambia el orden: la mitad de Sombras va primero. Así Blackout está a 14, Mind Flay a 20 y Silence a 31 (antes 44, 46 y 55), y matas con Mind Flay en lugar de con Smite. A cambio, Penance pasa del 30 al 57 y el escudo mejorado del 24-26 al 46-48.",
-            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Anunciado para el 15 dic (aún no activo): Penance cura el doble de base.",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Activo desde el 15 dic: Penance cura el doble de base.",
             "arbol_de": "Skill Capped (19 nov)",
             "fuente": "Árbol: Skill Capped (19 nov) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
@@ -1428,7 +1435,7 @@
               "Varios muy heridos: Prayer of Healing."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (7 dic) e Icy Veins (3 nov)",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
           }
         ],
         "raid": [
@@ -1461,7 +1468,7 @@
               "Heal sobre objetivos escudados.",
               "Power Infusion al mejor lanzador, cuando vaya a soltar su daño."
             ],
-            "aviso": "Simulador en pruebas y sin datos reales de banda todavía (abrieron el 9 dic). Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
+            "aviso": "Simulador en pruebas y sin datos reales de banda todavía (abrieron el 9 dic). Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic): 31/20/0"
           }
         ],
@@ -1502,7 +1509,7 @@
               "Improved Healing": 3,
               "Holy Binding": 1
             },
-            "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
           }
         ],
         "mundo": [
@@ -1545,7 +1552,7 @@
               "Silence": 1,
               "Devouring Contagion": 1
             },
-            "aviso": "Anunciado para el 15 dic (aún no activo): Penance cura el doble de base."
+            "aviso": "Activo desde el 15 dic: Penance cura el doble de base."
           }
         ]
       }
@@ -1929,7 +1936,7 @@
               "Psychic Scream para cortar la presión."
             ],
             "evidencia": "Mismo reparto final que publica Timesaver (19/32/0). Cambia el orden: los 19 puntos de Disciplina van primero, porque llevan el escudo mejorado y Soul Warding, que es lo que te salva en una emboscada; con la regla fija llegaban a 54-58. La parte de Sagrado, que es toda de curas, va después.",
-            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %).",
+            "aviso": "Orden puesto por la IA de Codex con su rúbrica: ninguna fuente lo publica así. Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %).",
             "arbol_de": "Timesaver (Holy PvP)",
             "fuente": "Árbol: Timesaver (Holy PvP) · Orden y juego: Codex IA (juicio, rúbrica v1)"
           }
@@ -1971,7 +1978,7 @@
             ],
             "nota": "Lleva Penance. Aquí puedes usar rangos máximos: bebes entre grupos.",
             "fuente": "Árbol: Timesaver (dic) · Juego: Conquest Capped (Sibop, 1 dic), mismo reparto",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Penance cura el doble de base."
+            "aviso": "Activo desde el 15 dic: Penance cura el doble de base."
           }
         ],
         "raid": [
@@ -2010,7 +2017,7 @@
               "Inner Focus con Prayer of Healing, en cuanto esté."
             ],
             "nota": "Fade antes de una Prayer of Healing grande al principio del combate.",
-            "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds.",
+            "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó dos Sagrado 17/34/0, un punto distinto, y ningún Disciplina (antes del 15 dic).",
             "fuente": "Conquest Capped (Sibop, 1 dic), mismo reparto · árbol: wowsims (simulador, 7 dic)"
           }
         ],
@@ -2049,7 +2056,7 @@
               "Spirit of Redemption": 1,
               "Spiritual Guidance": 4
             },
-            "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base."
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base."
           }
         ],
         "mundo": [
@@ -2082,7 +2089,7 @@
             ],
             "nota": "Ninguna fuente la recomienda para ir solo: usa Sombras, o Disciplina.",
             "fuente": "Árbol: Timesaver (Holy PvP) · Juego: criterio de Codex",
-            "aviso": "Anunciado para el 15 dic (aún no activo): Soul Warding abarata Power Word: Shield un 60 % (antes 15 %)."
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %)."
           }
         ]
       }
@@ -2401,7 +2408,7 @@
               "Dark Sacrifice por debajo de 2000 de maná."
             ],
             "nota": "Conquest Capped (5 dic) da 15/3/33 y Metammo, 14/3/34.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó dos Sombras 14/3/34, el mismo reparto.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],

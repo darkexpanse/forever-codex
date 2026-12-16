@@ -1079,6 +1079,13 @@
   ],
   "fuentes": [
     {
+      "titulo": "What Specs Were Used for World First Raids (reparto por árbol de cada especialización del primer gremio del mundo en Hyjal)",
+      "autor": "Warcraft Tavern (Passion)",
+      "fecha": "2026-12-11",
+      "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+      "tipo": "guia"
+    },
+    {
       "titulo": "Druid builds (7 builds, build 1.60.1.71139)",
       "autor": "Rankedboost",
       "fecha": "2026-11-21",
@@ -2198,7 +2205,7 @@
               "Shifting Power por debajo de unos 53 de energía."
             ],
             "nota": "Si el jefe es inmune a sangrados, el único remate es Ferocious Bite con 5 puntos.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) no llevó ningún feral de daño, solo un oso 0/41/10.",
             "fuente": "wowsims (simulador, 7 dic) · Method y Conquest Capped dan 9/32/10, casi igual"
           },
           {
@@ -2236,7 +2243,7 @@
               "Barkskin hacia el 60 % de vida y Frenzied Regeneration por debajo del 28 %."
             ],
             "nota": "Contra inmunes a sangrados, Swipe en lugar de Lacerate. Deja Equilibrio entero por Natural Reaction (esquiva), Shredding Attacks y Blood Frenzy: es para tanquear todo el combate. Si tanqueas a ratos y pasas la mayor parte en gato, juega la 9/32/10 híbrida (Method, 1 dic; la de Mazmorras). El MCP (Manual Crowd Pummeler) solo al empezar y luego vuelta al arma, como hace la rotación de wowsims.",
-            "aviso": "Teoría de guía y del simulador: las bandas abrieron el 9 dic y aún no hay registros publicados de tanques por especialización.",
+            "aviso": "Teoría de guía y del simulador: las bandas abrieron el 9 dic y aún no hay registros publicados de tanques por especialización. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un oso 0/41/10 que pasaba a felino cuando no hacía falta segundo tanque, el mismo reparto.",
             "fuente": "Timesaver (tanque feral, 5 dic, revisada tras el hotfix del 8 dic) · wowsims (preset «Bear» del 9 dic: mismo 0/41/10, con Predatory Discipline y Shifting Power en vez de Blood Frenzy 2/2) · Method (1 dic) sigue con 9/32/10 híbrida",
             "papel": "tanque"
           },
@@ -2279,9 +2286,9 @@
             ],
             "juego_revisado": true,
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,20 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1009 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.45"
+            "fuente": "Codex IA · simulación con wowsims v1.0.68"
           }
         ],
         "bg": [
@@ -2921,7 +2928,7 @@
               "Innervate por debajo del 40 % de maná."
             ],
             "nota": "El simulador usa 33/0/18; Conquest Capped y NeverFF, 36/0/15; Wowhead y Timesaver, 35/0/16.",
-            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías.",
+            "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Equilibrio 36/0/15 y 35/0/16 (Dreamstate y Heart of the Wild), 2-3 puntos más en Equilibrio que esta.",
             "fuente": "wowsims (simulador, 7 dic)"
           }
         ],
@@ -3443,7 +3450,7 @@
               "Wild Growth al grupo más tocado.",
               "Innervate cuando lleves buena parte del maná gastado."
             ],
-            "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los primeros registros (Timesaver, 12 dic) comparan especializaciones, no builds.",
+            "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Restauración 18/0/33 (con Heart of the Wild, Improved Wrath e Insect Swarm) y 13/0/38 (Healing Focus, más de curar), con más puntos en Equilibrio que esta.",
             "fuente": "Icy Veins (4 nov) · reparto: Rankedboost, Metammo, Leprestore y Method"
           }
         ],
