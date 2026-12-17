@@ -1,21 +1,31 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
-    "nivel": "alerta",
-    "titulo": "HOTFIX DEL 15 DIC ACTIVO: SUBEN PALADÍN SAGRADO, DISCIPLINA Y CHAMÁN RESTAURACIÓN; GUERRERO CAMBIA IRON WILL, MORTAL STRIKE Y SPEARING STRIKE",
-    "texto": "Hotfix del 15 dic (activo, lo que Blizzard anunció el 12 dic más algún detalle): el paladín Sagrado cura mucho más (Holy Shock al doble de base, Oath of Light sin coste y más fuerte, Infusion of Light sin cargas, Illumination devuelve el 70 % y Light's Vigil cuesta un 20 % menos); Disciplina abarata el escudo un 60 % con Soul Warding, Penance cura el doble y Power Infusion también se aplica al sacerdote y a su escudo; el chamán Restauración tiene Riptide cada 8 s y más fuerte, Purification acorta Healing Wave y Chain Heal, Tidal Focus ahorra el doble y Mana Tide Totem da un 25 % más. Guerrero: Spearing Strike genera 15 de ira con 15 s de reutilización, Mortal Strike pasa al 150 % de daño de arma, Enrage (Furia) se rehace e Iron Will pasa de 5 a 3 puntos (5/10/15 %). Las cuatro builds de guerrero con Iron Will 5/5 se han rehecho (Iron Will 3/3 da el mismo 15 %; la IA de Codex pone los 2 puntos libres, porque ninguna guía lo ha publicado aún). En bandas, los enemigos normales de Barrow Deeps e Hyjal tienen un 15 % menos de vida, bajan varias habilidades de jefe y vuelven a funcionar los bonus de Spirit of Eskhandar, Matron's Call y Rock Sentinel Slicer. Hotfix del 14 dic (activo): la opción de que Frostbolt aplique Winter's Chill depende de su tiempo de lanzamiento (40 % con un Frostbolt de 1 s e Improved Frostbolt, 50 % con uno de 1,5 s sin él); mejora el botín de las tres bandas y Power Overwhelming ya no sale de ellas. Registros de banda (Timesaver, 15 dic; foro oficial, 14 dic): las tres especializaciones de pícaro siguen delante y Escarcha, Feral y Arcano detrás; comparan especializaciones, no builds. La hermandad Vexillum, primera del mundo en Hyjal, jugó con 4 chamanes Mejora 17/33/1, un cazador Puntería 5/41/5 y Equilibrio 35-36/0/15-16 (Warcraft Tavern, 11 dic): solo el reparto por árbol, no los talentos.",
+    "nivel": "info",
+    "titulo": "HOTFIX DEL 16 DIC: ARREGLO DE ENRAGE (GUERRERO FURIA) Y BANDAS MÁS FÁCILES",
+    "texto": "Hotfix del 16 dic (publicado por Blizzard el 17 dic): se arregla que Enrage (Furia) no diera el aumento de daño correcto tras recibir un crítico; Barrow Deeps e Hyjal Summit bajan mucho la vida y el daño de casi todos los jefes y un 10 % el daño cuerpo a cuerpo de los enemigos normales; las bolas de nieve ya no activan otros efectos. Ninguna build cambia. Sigue vigente el hotfix del 15 dic: suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike (da ira), Mortal Strike (150 % de daño de arma), Enrage e Iron Will (3 puntos). Hotfix del 14 dic: Winter's Chill del mago según el tiempo de lanzamiento de Frostbolt.",
     "afecta": [
-      "guerrero",
-      "paladin",
-      "sacerdote",
-      "chaman",
-      "mago"
+      "guerrero"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-16",
+      "clase": "Guerrero",
+      "cambio": "Arreglo: el talento Enrage (Furia) no daba el aumento de daño correcto cuando el guerrero recibía un golpe crítico.",
+      "impacto": "Solo un arreglo: Enrage ya hace lo que dice desde el 15 dic. Ninguna build cambia.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27"
+    },
+    {
+      "fecha": "2026-12-16",
+      "clase": "Todas (bandas y objetos)",
+      "cambio": "Barrow Deeps y Hyjal Summit: los enemigos que no son jefes pierden además un 10 % de daño cuerpo a cuerpo (y siguen con un 15 % menos de vida), y bajan mucho la vida y el daño de casi todos los jefes (por ejemplo, Ravus y Darlissa un 40 %, The Wild King un 60 % y Onyxia un 33 % de vida). Las bolas de nieve ya solo dan el efecto festivo y no activan otros efectos. Las Hyjal Berries caen también de osos de Hyjal y de los furbolgs Deadwood de la zona. Arreglos en la misión «In Dreams» (Tierras de la Peste).",
+      "impacto": "Bandas bastante más fáciles. Ninguna build ni truco de la guía cambia.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27"
+    },
     {
       "fecha": "2026-12-15",
       "clase": "Guerrero",
