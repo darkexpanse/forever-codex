@@ -1038,6 +1038,11 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "001x2 202x5 201x3 201x2 222x1 223x2 213x2 231x1 232x3 230x2 242x2 230x1 240x1 252x5 261x1 002x5 012x3 021x1 023x3 020x3 230x2 200x1": {
+    "fuente": "Wowhead (7 dic), Kargoz y wow-forever.gg (varita primero) · Maxroll vía Timesaver · Icy Veins y Epiccarry (Blackout)",
+    "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/dps-leveling-tips",
+    "visto": "2026-12-17"
+   },
    "002x5 010x3 011x1 013x1 021x1 020x3 022x3 023x3 041x1 030x2 031x2 200x4 201x1 201x4 212x1 222x1 212x1 213x2 221x1 231x1 221x1 230x1 232x2 240x1 232x1 242x1 100x3": {
     "fuente": "Skill Capped (19 nov) (orden: regla de Codex)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
@@ -1063,11 +1068,6 @@
     "fuente": "Codex IA · juicio (rúbrica v1)",
     "origen": "ia-juicio",
     "url": "data/juicios.json",
-    "visto": "2026-12-07"
-   },
-   "201x5 202x5 222x1 223x2 213x2 231x1 232x3 230x1 230x1 242x2 230x1 240x1 252x5 261x1 001x2 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {
-    "fuente": "Maxroll (orden) vía Timesaver · Icy Veins (Blackout para PvP) · Epiccarry (Shadow PvP: Blackout primero) · Conquest Capped",
-    "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
    "202x5 001x2 200x3 212x2 222x1 223x2 213x2 231x1 232x2 232x1 230x2 242x2 230x1 240x1 252x3 252x2 261x1 002x5 012x2 012x1 021x1 023x3 020x3 230x2 200x1": {

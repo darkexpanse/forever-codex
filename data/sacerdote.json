@@ -4,7 +4,7 @@
   "color": "#e8e8e8",
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "revision": {
-    "guia": "2026-12-16",
+    "guia": "2026-12-17",
     "enfrentamientos": "2026-12-15",
     "macros": "2026-12-15",
     "instructor": "2026-12-15",
@@ -206,70 +206,67 @@
       ]
     },
     "pvp": {
-      "titulo": "Sombras de mundo abierto — Blackout desde el 10",
+      "titulo": "Sombras de mundo abierto — varita y Blackout",
       "puntos_final": "17 / 0 / 34",
-      "idea": "Sombras es la mejor spec de PvP de mundo del sacerdote (Conquest Capped). Mismo orden de Maxroll, pero empiezas con Blackout 5/5 (tus hechizos de Sombras aturden 3 s al azar) en lugar de Shadow Focus e Improved Shadow Word: Pain, como recomiendan Icy Veins para PvP y la build Shadow PvP de Epiccarry. Silence a 34 y Shadowform a 40.",
-      "fuente": "Maxroll (orden) vía Timesaver · Icy Veins (Blackout para PvP) · Epiccarry (Shadow PvP: Blackout primero) · Conquest Capped",
+      "idea": "Sombras es la mejor spec de PvP de mundo del sacerdote (Conquest Capped). Varita mejorada a 10-11, como casi todas las guías de leveo (Wowhead, Kargoz, wow-forever.gg, topbuilds), porque hasta Shadowform la varita remata casi todo. Después Spirit Tap para no parar a beber y Blackout 5/5 en lugar de Shadow Focus, como recomiendan Icy Veins y Epiccarry para PvP: tus hechizos de Sombras pueden aturdir 3 s. Mind Flay a 22, Silence a 36 y Shadowform a 42.",
+      "fuente": "Wowhead (7 dic), Kargoz y wow-forever.gg (varita primero) · Maxroll vía Timesaver (resto del orden) · Icy Veins y Epiccarry (Blackout para PvP) · Conquest Capped",
       "tramos": [
         {
           "niveles": "10-19",
-          "talentos": "Blackout 1→5 · Spirit Tap 1→5",
+          "talentos": "Wand Specialization 1→2 · Spirit Tap 1→5 · Blackout 1→3",
           "detalle": [
             {
-              "niveles": "10-14",
-              "talento": "Blackout",
-              "rango": "1→5",
-              "codex": false
+              "niveles": "10-11",
+              "talento": "Wand Specialization",
+              "rango": "1→2"
             },
             {
-              "niveles": "15-19",
+              "niveles": "12-16",
               "talento": "Spirit Tap",
-              "rango": "1→5",
-              "codex": false
+              "rango": "1→5"
+            },
+            {
+              "niveles": "17-19",
+              "talento": "Blackout",
+              "rango": "1→3"
             }
           ],
           "por_que": "",
-          "nota": "Cambio respecto al PvE: Blackout en vez de Shadow Focus (10-12) e Improved Shadow Word: Pain (18-19)."
+          "nota": ""
         },
         {
           "niveles": "20-29",
-          "talentos": "Mind Flay 1 · Improved Mind Flay 1→2 · Shadow Reach 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→3 · Dark Inspiration 1",
+          "talentos": "Blackout 4→5 · Mind Flay 1 · Improved Mind Flay 1→2 · Shadow Reach 1→2 · Vampiric Embrace 1 · Shadow Weaving 1→3",
           "detalle": [
             {
-              "niveles": "20",
-              "talento": "Mind Flay",
-              "rango": "1",
-              "codex": false
+              "niveles": "20-21",
+              "talento": "Blackout",
+              "rango": "4→5"
             },
             {
-              "niveles": "21-22",
-              "talento": "Improved Mind Flay",
-              "rango": "1→2",
-              "codex": false
+              "niveles": "22",
+              "talento": "Mind Flay",
+              "rango": "1"
             },
             {
               "niveles": "23-24",
+              "talento": "Improved Mind Flay",
+              "rango": "1→2"
+            },
+            {
+              "niveles": "25-26",
               "talento": "Shadow Reach",
-              "rango": "1→2",
-              "codex": false
+              "rango": "1→2"
             },
             {
-              "niveles": "25",
+              "niveles": "27",
               "talento": "Vampiric Embrace",
-              "rango": "1",
-              "codex": false
+              "rango": "1"
             },
             {
-              "niveles": "26-28",
+              "niveles": "28-30",
               "talento": "Shadow Weaving",
-              "rango": "1→3",
-              "codex": false
-            },
-            {
-              "niveles": "29",
-              "talento": "Dark Inspiration",
-              "rango": "1",
-              "codex": false
+              "rango": "1→3"
             }
           ],
           "por_que": "",
@@ -277,37 +274,32 @@
         },
         {
           "niveles": "30-39",
-          "talentos": "Dark Inspiration 2 · Devouring Contagion 1→2 · Dark Inspiration 3 · Silence 1 · Darkness 1→5",
+          "talentos": "Dark Inspiration 1→2 · Devouring Contagion 1→2 · Dark Inspiration 3 · Silence 1 · Darkness 1→5",
           "detalle": [
             {
-              "niveles": "30",
-              "talento": "Dark Inspiration",
-              "rango": "2",
-              "codex": false
-            },
-            {
               "niveles": "31-32",
-              "talento": "Devouring Contagion",
-              "rango": "1→2",
-              "codex": false
-            },
-            {
-              "niveles": "33",
               "talento": "Dark Inspiration",
-              "rango": "3",
-              "codex": false
+              "rango": "1→2"
             },
             {
-              "niveles": "34",
+              "niveles": "33-34",
+              "talento": "Devouring Contagion",
+              "rango": "1→2"
+            },
+            {
+              "niveles": "35",
+              "talento": "Dark Inspiration",
+              "rango": "3"
+            },
+            {
+              "niveles": "36",
               "talento": "Silence",
-              "rango": "1",
-              "codex": false
+              "rango": "1"
             },
             {
-              "niveles": "35-39",
+              "niveles": "37-41",
               "talento": "Darkness",
-              "rango": "1→5",
-              "codex": false
+              "rango": "1→5"
             }
           ],
           "por_que": "",
@@ -315,75 +307,55 @@
         },
         {
           "niveles": "40-49",
-          "talentos": "Shadowform 1 · Wand Specialization 1→2 · Twin Disciplines 1→5 · Mental Strength 1→2",
+          "talentos": "Shadowform 1 · Twin Disciplines 1→5 · Mental Strength 1→3",
           "detalle": [
             {
-              "niveles": "40",
+              "niveles": "42",
               "talento": "Shadowform",
-              "rango": "1",
-              "codex": false
-            },
-            {
-              "niveles": "41-42",
-              "talento": "Wand Specialization",
-              "rango": "1→2",
-              "codex": false
+              "rango": "1"
             },
             {
               "niveles": "43-47",
               "talento": "Twin Disciplines",
-              "rango": "1→5",
-              "codex": false
+              "rango": "1→5"
             },
             {
-              "niveles": "48-49",
+              "niveles": "48-50",
               "talento": "Mental Strength",
-              "rango": "1→2",
-              "codex": false
+              "rango": "1→3"
             }
           ],
           "por_que": "",
-          "nota": "Sin verificar en juego (40+)."
+          "nota": ""
         },
         {
           "niveles": "50-60",
-          "talentos": "Mental Strength 3 · Inner Focus 1 · Meditation 1→3 · Mental Agility 1→3 · Dark Inspiration 4→5 · Shadow Focus 1",
+          "talentos": "Inner Focus 1 · Meditation 1→3 · Mental Agility 1→3 · Dark Inspiration 4→5 · Shadow Focus 1",
           "detalle": [
-            {
-              "niveles": "50",
-              "talento": "Mental Strength",
-              "rango": "3",
-              "codex": false
-            },
             {
               "niveles": "51",
               "talento": "Inner Focus",
-              "rango": "1",
-              "codex": false
+              "rango": "1"
             },
             {
               "niveles": "52-54",
               "talento": "Meditation",
-              "rango": "1→3",
-              "codex": false
+              "rango": "1→3"
             },
             {
               "niveles": "55-57",
               "talento": "Mental Agility",
-              "rango": "1→3",
-              "codex": false
+              "rango": "1→3"
             },
             {
               "niveles": "58-59",
               "talento": "Dark Inspiration",
-              "rango": "4→5",
-              "codex": false
+              "rango": "4→5"
             },
             {
               "niveles": "60",
               "talento": "Shadow Focus",
-              "rango": "1",
-              "codex": false
+              "rango": "1"
             }
           ],
           "por_que": "",
