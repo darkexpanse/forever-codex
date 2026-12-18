@@ -1,17 +1,39 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "version_juego": "1.60.1 (build 71309)",
   "aviso": {
     "nivel": "info",
-    "titulo": "HOTFIX DEL 16 DIC: ARREGLO DE ENRAGE (GUERRERO FURIA) Y BANDAS MÁS FÁCILES",
-    "texto": "Hotfix del 16 dic (publicado por Blizzard el 17 dic): se arregla que Enrage (Furia) no diera el aumento de daño correcto tras recibir un crítico; Barrow Deeps e Hyjal Summit bajan mucho la vida y el daño de casi todos los jefes y un 10 % el daño cuerpo a cuerpo de los enemigos normales; las bolas de nieve ya no activan otros efectos. Ninguna build cambia. Sigue vigente el hotfix del 15 dic: suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike (da ira), Mortal Strike (150 % de daño de arma), Enrage e Iron Will (3 puntos). Hotfix del 14 dic: Winter's Chill del mago según el tiempo de lanzamiento de Frostbolt.",
+    "titulo": "HOTFIX DEL 17 DIC: ARREGLOS PARA MAGO ARCANO Y BRUJO, Y MÁS HIERBAS",
+    "texto": "Hotfix del 17 dic (publicado por Blizzard el 18 dic): Arcane Wrath ya se beneficia de Arcane Subtlety y del racial gnomo Eureka!, y Counterspell de Arcane Subtlety; la canalización de Rain of Fire (brujo) deja de acelerarse con la celeridad; Leader of the Pack y Moonkin Aura ya no se suman al bufo de la silla de acampada. Blizzard corrige una errata: The Wild King pierde un 40 % de vida, no un 60 %. Se recoge el doble de hierbas. Ninguna build cambia. Sigue vigente el hotfix del 16 dic (arreglo de Enrage y bandas más fáciles) y el del 15 dic: suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike, Mortal Strike, Enrage e Iron Will (3 puntos).",
     "afecta": [
-      "guerrero"
+      "mago",
+      "brujo"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-17",
+      "clase": "Mago",
+      "cambio": "Arreglo (Arcano): Arcane Wrath se beneficia ahora del talento Arcane Subtlety y del racial gnomo Eureka!, y Counterspell también de Arcane Subtlety.",
+      "impacto": "Pequeña mejora para las builds de Arcano, que ya llevan Arcane Subtlety 2/2, y para el mago gnomo. Ningún reparto cambia.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28"
+    },
+    {
+      "fecha": "2026-12-17",
+      "clase": "Brujo",
+      "cambio": "Arreglo: la canalización de Rain of Fire ya no se acelera con la celeridad.",
+      "impacto": "Rain of Fire hace algo menos de daño por segundo con equipo de celeridad. Ninguna build cambia; Hellfire sigue como opción de área.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28"
+    },
+    {
+      "fecha": "2026-12-17",
+      "clase": "Todas (bandas, objetos y profesiones)",
+      "cambio": "Leader of the Pack y Moonkin Aura del druida ya no se suman al bufo de la silla de acampada. Hyjal Summit: Blizzard aclara que The Wild King pierde un 40 % de vida (el 60 % del día anterior era una errata), se deshace el cambio de daño de Crushing Brambles y se arreglan reinicios de Council of Thorns y Anara Chillwind. Barrow Deeps: un fantasma junto a la entrada de Winterspring lleva a los muertos a la entrada de Hyjal. Darkmoon Card: Heroism pierde su opción extra de activarse en ciudades. Se recoge el doble de hierbas, con alguna Black Lotus de premio, y caen más pociones de maná y menos comida. Venomhide Ravasaur ya no pide Monta de raptor.",
+      "impacto": "Pequeños arreglos. Ninguna build ni truco de la guía cambia.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28"
+    },
     {
       "fecha": "2026-12-16",
       "clase": "Guerrero",
@@ -22,7 +44,7 @@
     {
       "fecha": "2026-12-16",
       "clase": "Todas (bandas y objetos)",
-      "cambio": "Barrow Deeps y Hyjal Summit: los enemigos que no son jefes pierden además un 10 % de daño cuerpo a cuerpo (y siguen con un 15 % menos de vida), y bajan mucho la vida y el daño de casi todos los jefes (por ejemplo, Ravus y Darlissa un 40 %, The Wild King un 60 % y Onyxia un 33 % de vida). Las bolas de nieve ya solo dan el efecto festivo y no activan otros efectos. Las Hyjal Berries caen también de osos de Hyjal y de los furbolgs Deadwood de la zona. Arreglos en la misión «In Dreams» (Tierras de la Peste).",
+      "cambio": "Barrow Deeps y Hyjal Summit: los enemigos que no son jefes pierden además un 10 % de daño cuerpo a cuerpo (y siguen con un 15 % menos de vida), y bajan mucho la vida y el daño de casi todos los jefes (por ejemplo, Ravus y Darlissa un 40 %, The Wild King un 40 %, corregido el 17 dic porque Blizzard había puesto 60 % por error, y Onyxia un 33 % de vida). Las bolas de nieve ya solo dan el efecto festivo y no activan otros efectos. Las Hyjal Berries caen también de osos de Hyjal y de los furbolgs Deadwood de la zona. Arreglos en la misión «In Dreams» (Tierras de la Peste).",
       "impacto": "Bandas bastante más fáciles. Ninguna build ni truco de la guía cambia.",
       "fuente": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27"
     },
