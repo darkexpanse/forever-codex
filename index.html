@@ -65,8 +65,8 @@ td .note{color:var(--warn);margin-top:3px;font-size:.85rem}
 .conf{font-size:.75rem;padding:2px 7px;border-radius:999px;display:inline-block;margin-top:6px}
 .conf.ok{background:#1f3320;color:#a9dc94}
 .conf.mid{background:#33290f;color:#f2c879}
-ul.tips{font-family:system-ui,sans-serif;font-size:.95rem;padding-left:20px}
-ul.tips li{margin:4px 0}
+ul.tips,ol.tips{font-family:system-ui,sans-serif;font-size:.95rem;padding-left:20px}
+ul.tips li,ol.tips li{margin:4px 0}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-family:system-ui,sans-serif;font-size:.93rem;margin:10px 0}
 .box b{color:var(--gold2)}
 .src-list li{margin:6px 0;font-family:system-ui,sans-serif;font-size:.92rem}
@@ -278,8 +278,15 @@ function pintarGeneral(c,s){
     h+=`<h3>Talentos de legado</h3><p>${esc(L.intro)}</p><div class="grid">${L.builds.map(b=>`<article class="card"><h4>${esc(b.objetivo)}</h4><div class="rol">Árbol: ${esc(b.arbol)} · 16 puntos</div><div class="k"><b>Reparto</b>${tx(b.reparto)}</div>${b.nota?`<div class="y"><b>Por qué</b>${esc(b.nota)}</div>`:""}</article>`).join("")}</div><p class="small">Fuente: ${esc(L.fuente)}</p>`;}
   else if(s==="zonas"){const Z=c.zonas;
     h+=`<h3>Zonas calientes de PvP de mundo</h3><p>${esc(Z.intro)}</p>`+tabla(["Nivel","Zona","Quién caza a quién"],Z.lista.map(z=>`<tr><td class="lv">${esc(z.niveles)}</td><td><div class="t">${esc(z.zona)}</div>${z.nota?`<div class="why">${esc(z.nota)}</div>`:""}</td><td>${esc(z.quien)}</td></tr>`))+`<p class="small">Fuente: ${esc(Z.fuente)}</p>`;}
-  else if(s==="honor"){const H=c.honor;
-    h+=`<h3>Honor, rangos y campos de batalla</h3><ul class="tips">${H.puntos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="small">Fuente: ${esc(H.fuente)}</p>`;}
+  else if(s==="honor"){const H=c.honor,A=H.antes60,li=a=>`<ul class="tips">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    h+=`<h3>Honor, rangos y campos de batalla</h3><p>${esc(H.intro)}</p>${li(H.puntos)}`
+     +`<h3>Las tres monedas</h3>`+tabla(["Moneda","Para qué","Límites"],H.monedas.map(m=>`<tr><td class="lv">${esc(m[0])}</td><td>${esc(m[1])}</td><td>${esc(m[2])}</td></tr>`))
+     +`<h3>¿Merece la pena farmear antes del 60?</h3><p><b>${esc(A.veredicto)}</b></p><h4>Plan por niveles</h4><ol class="tips">${A.plan.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`
+     +`<h4>A favor de prepararlo antes</h4>${li(A.pros)}<h4>Matices</h4>${li(A.contras)}`
+     +`<h3>Equipo azul «Premier» y sellos épicos</h3>`+tabla(["Pieza","Honor","Marcas","Sello (honor)","Rango del sello"],H.piezas.map(r=>`<tr><td class="lv">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`))+`<p class="small">${esc(H.piezas_nota)}</p>`
+     +`<h3>Recompensas de rango</h3>`+tabla(["Rango","Qué","Coste"],H.rangos.map(r=>`<tr><td class="lv">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`))
+     +`<h3>Reputaciones de campo (Alianza)</h3>`+tabla(["Campo","Facción","Qué da"],H.reputaciones.map(r=>`<tr><td class="lv">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`))+`<p class="small">${esc(H.reputaciones_nota)}</p>`
+     +`<p class="small">Fuente: ${esc(H.fuente)}</p>`;}
   else if(s==="doble_espec"){const D=c.doble_espec;
     h+=`<h3>Doble especialización</h3><p>${esc(D.intro)}</p>`+tabla(["Clase","Espec 1","Espec 2"],D.lista.map(d=>`<tr><td class="lv">${esc(d.clase)}</td><td>${esc(d.uno)}</td><td>${esc(d.dos)}</td></tr>`))+`<p class="small">Fuente: ${esc(D.fuente)}</p>`;}
   else if(s==="fuentes"){h+=listaFuentes(c.fuentes);}
