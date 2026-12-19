@@ -848,11 +848,21 @@
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
    },
+   "001x5 010x3 011x2 012x2 022x1 013x2 030x1 031x4 031x1 042x3 041x1 002x5 061x1 201x5 211x3 210x1 210x4 020x3 040x2 032x2": {
+    "fuente": "Wowhead (DrWonder, 26 nov); 54-60: opción de la fuente en orden de Codex",
+    "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
+    "visto": "2026-12-19"
+   },
    "001x5 201x5 002x5 010x3 011x2 030x1 012x2 022x1 013x2 041x1 031x3 031x2 040x1 051x2 061x1 051x3 210x1 210x4 223x1 211x3 212x2 233x1": {
     "fuente": "Codex IA · juicio (rúbrica v1)",
     "origen": "ia-juicio",
     "url": "data/juicios.json",
     "visto": "2026-12-07"
+   },
+   "101x3 102x5 110x2 123x2 121x2 122x1 132x1 133x2 130x2 141x1 143x2 130x1 101x1 150x5 162x1 002x5 012x2 013x2 202x5 210x5 212x1": {
+    "fuente": "yumytv (Mobalytics, 17 dic)",
+    "url": "https://mobalytics.gg/wow-forever/classes/druid-leveling-guide",
+    "visto": "2026-12-19"
    },
    "102x5 110x2 111x3 122x1 121x2 123x2 120x2 132x1 130x2 130x1 133x1 141x1 143x2 133x1 120x1 150x3 150x2 162x1 202x5 210x2 210x3 002x5 012x2 101x1": {
     "fuente": "Codex IA · juicio (rúbrica v1)",

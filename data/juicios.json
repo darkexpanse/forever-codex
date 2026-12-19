@@ -444,7 +444,7 @@
    "id": "feral-lv",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Es la que publica la fuente. La otra es una propuesta de la IA de Codex hecha con la rúbrica: queda como alternativa hasta que una fuente o resultados reales la respalden. Lo que cambia y por qué está en su pestaña «Por qué».",
+   "motivo": "La de Maxroll sigue recomendada: saca Naturalist (+10 % a todo el daño) en los 40 en vez de a 55-59. La de yumytv mete antes el daño de gato (Ferocity, Savage Fury a 22) y es la más seguida en Mobalytics: buena alternativa si los primeros niveles se te hacen lentos. La de la IA queda como propuesta.",
    "fecha": "2026-12-07"
   },
   "druida/feral/leveo_pvp": {
@@ -5580,6 +5580,49 @@
     }
    ],
    "orden": "A 20: Missile Barrage, Arcane Concentration 3/5 y Arcane Blast. A 30: Arcane Wrath y Arcane Meditation. A 40: Arcane Mind y Arcane Instability; Arcane Power a 43."
+  },
+  "druida/feral-lv-yumy": {
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "veredicto": "buena",
+   "resumen": "Daño de gato antes (Ferocity, Savage Fury a 22) a cambio de dejar Heart of the Wild y Naturalist para el final.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Savage Fury a 22 y Rend and Tear a 35-39; Naturalist (+10 % a todo el daño) no llega hasta el 55."
+    ],
+    "paradas": [
+     "correcta",
+     "Ferocity abarata Claw y Rake; Natural Shapeshifter solo al 60."
+    ],
+    "pronto": [
+     "fuerte",
+     "Ferocity, Furor, Feral Swiftness y Savage Fury antes del 24."
+    ],
+    "seguridad": [
+     "correcta",
+     "Feral Swiftness a 18-19 para huir; sin talentos de oso más allá de Furor."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Ferocity",
+     "por": "5 menos de energía o ira para Maul, Primal Bite, Swipe, Claw y Rake."
+    },
+    {
+     "n": "Savage Fury",
+     "por": "+10 % de daño a Claw, Rake, Shred, Maul y Swipe."
+    },
+    {
+     "n": "Predatory Discipline",
+     "por": "Ferocious Bite deja de convertir la energía sobrante, pero sigue pegando más con ella."
+    },
+    {
+     "n": "Naturalist",
+     "por": "+10 % a todo tu daño: aquí llega tarde (55-59)."
+    }
+   ],
+   "orden": "A 20: Ferocity, Furor y Feral Swiftness. A 30: Savage Fury, Predatory Discipline y Blood Frenzy. A 40: Rend and Tear y Shifting Power."
   }
  },
  "historial": [
@@ -5638,6 +5681,14 @@
    "despues": "mag1-ronit",
    "tipo": "juicio",
    "motivo": "Entra la ruta punto a punto de MrRonit (Mobalytics, 17 dic): Missile Barrage a 15 y Arcano completo a 43."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "druida/equilibrio/leveo",
+   "antes": "eq-lv",
+   "despues": "eq-lv",
+   "tipo": "consenso",
+   "motivo": "Mismo reparto; el orden pasa a ser el de Wowhead (DrWonder, 26 nov) en vez de la regla de Codex."
   }
  ]
 }

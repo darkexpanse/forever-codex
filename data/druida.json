@@ -1686,6 +1686,21 @@
         "nombre": "Bash al foco",
         "texto": "#showtooltip Bash\n/cast [@focus,exists] Bash; Bash",
         "para": "Aturdir al sanador mientras pegas a otro."
+      },
+      {
+        "nombre": "Forma de viaje según dónde estés",
+        "texto": "#showtooltip\n/cast [swimming] Aquatic Form; [outdoors] Travel Form; Cat Form",
+        "para": "Una tecla para moverte: acuática en el agua, de viaje al aire libre y gato en interiores. Antes del 30, quita la parte de Travel Form (Rankedboost)."
+      },
+      {
+        "nombre": "Feral Charge al foco",
+        "texto": "#showtooltip Feral Charge\n/cast [@focus] Feral Charge",
+        "para": "Cargar contra tu foco sin cambiar de objetivo (Skill Capped)."
+      },
+      {
+        "nombre": "Healing Touch instantáneo",
+        "texto": "#showtooltip Nature's Swiftness\n/cast Nature's Swiftness\n/cast Healing Touch",
+        "para": "Restauración, o quien lleve Nature's Swiftness: una cura grande al instante (Skill Capped)."
       }
     ]
   },
@@ -1708,11 +1723,203 @@
             "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
-              "Cuando tengas Ravage o Pounce, abre con ellos desde sigilo.",
-              "Rake, y Shred si estás detrás (Claw si no).",
-              "Remata con Ferocious Bite; Rip solo compensa en enemigos que duren más de 8 s."
+              "Siempre: Mark of the Wild y Thorns puestos.",
+              "Hasta el 19: Wrath desde lejos y Moonfire; remata cuerpo a cuerpo para empezar a recuperar maná. Desde el 10 puedes ir de oso (misión de clase): Enrage y golpes para la ira, Maul contra 1-2 y Swipe contra 3 o más; Demoralizing Roar a los que pegan fuerte.",
+              "Desde el 20, en gato: Prowl y entra por la espalda; abre con Shred (desde el 32, Ravage). Faerie Fire y Rake.",
+              "Shred si estás detrás (Claw si no) hasta 5 puntos de combo; con 5, espera a tener la energía llena y Ferocious Bite (desde el 25, con Predatory Discipline). Si con menos puntos ya muere, remata antes.",
+              "Desde el 40: Shifting Power una vez por enemigo, cuando te quedes sin energía; gastar maná para 5 s su regeneración, así que no lo repitas al final del combate.",
+              "Rip solo compensa en enemigos que duren más de 8 s."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: adaptada por Codex de wowsims (7 dic)"
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: yumytv (Mobalytics, 17 dic), con Shred de wowsims (7 dic)",
+            "area": [
+              "Mejor de uno en uno: el druida gana poco juntando enemigos. Si se te juntan, oso y Swipe; con Furor entras con 10 de ira."
+            ],
+            "nota": "Stats al subir: DPS del arma (en forma, la velocidad del arma se normaliza), luego Fuerza, Agilidad y poder de ataque (al subir, 1 de Fuerza ≈ 1 de Agilidad ≈ 2 de poder de ataque) y después Aguante y Espíritu, que es lo que más reduce las paradas. Comida (+5 % de experiencia por muerte). Travel Form a 30: puedes retrasar la montura del 40. Dire Bear Form se aprende en el instructor a 40. Juego: yumytv (Mobalytics, 17 dic)."
+          },
+          {
+            "id": "feral-lv-yumy",
+            "titulo": "Leveo (yumytv)",
+            "puntos": "9 / 31 / 11",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Ferocity 1→3 · Furor 1→5 · Feral Swiftness 1→2",
+                "detalle": [
+                  {
+                    "niveles": "10-12",
+                    "talento": "Ferocity",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "13-17",
+                    "talento": "Furor",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "18-19",
+                    "talento": "Feral Swiftness",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Ferocity primero: Claw y Rake cuestan menos; Savage Fury (+10 % a Claw, Rake y Shred) ya a 22.",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Sharpened Claws 1→2 · Savage Fury 1→2 · Feral Charge 1 · Predatory Discipline 1 · Blood Frenzy 1→2 · Predatory Strikes 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Sharpened Claws",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-23",
+                    "talento": "Savage Fury",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Feral Charge",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Predatory Discipline",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-27",
+                    "talento": "Blood Frenzy",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Predatory Strikes",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Predatory Discipline a 25 hace que Ferocious Bite compense.",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Leader of the Pack 1 · Natural Instinct 1→2 · Predatory Strikes 3 · Ferocity 4 · Rend and Tear 1→5",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Leader of the Pack",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Natural Instinct",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33",
+                    "talento": "Predatory Strikes",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34",
+                    "talento": "Ferocity",
+                    "rango": "4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Rend and Tear",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Shifting Power 1 · Genesis 1→5 · Nature's Majesty 1→2 · Nature's Reach 1→2",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Shifting Power",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-45",
+                    "talento": "Genesis",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46-47",
+                    "talento": "Nature's Majesty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "48-49",
+                    "talento": "Nature's Reach",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Shifting Power a 40; Genesis y Nature's Majesty antes que Heart of the Wild y Naturalist.",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Heart of the Wild 1→5 · Naturalist 1→5 · Natural Shapeshifter 1",
+                "detalle": [
+                  {
+                    "niveles": "50-54",
+                    "talento": "Heart of the Wild",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-59",
+                    "talento": "Naturalist",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "60",
+                    "talento": "Natural Shapeshifter",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Siempre: Mark of the Wild y Thorns puestos.",
+              "Hasta el 19: Wrath desde lejos y Moonfire; remata cuerpo a cuerpo para empezar a recuperar maná. Desde el 10 puedes ir de oso (misión de clase): Enrage y golpes para la ira, Maul contra 1-2 y Swipe contra 3 o más; Demoralizing Roar a los que pegan fuerte.",
+              "Desde el 20, en gato: Prowl y entra por la espalda; abre con Shred (desde el 32, Ravage). Faerie Fire y Rake.",
+              "Claw hasta 5 puntos de combo; con 5, espera a tener la energía llena y Ferocious Bite (desde el 25). Si con menos puntos ya muere, remata antes.",
+              "Desde el 40: Shifting Power una vez por enemigo, cuando te quedes sin energía; gastar maná para 5 s su regeneración, así que no lo repitas al final del combate."
+            ],
+            "area": [
+              "Mejor de uno en uno: el druida gana poco juntando enemigos. Si se te juntan, oso y Swipe; con Furor entras con 10 de ira."
+            ],
+            "nota": "Ruta y juego de yumytv (Mobalytics, 17 dic), la guía de druida más seguida de Mobalytics (verificada). Stats al subir: DPS del arma (en forma, la velocidad del arma se normaliza), luego Fuerza, Agilidad y poder de ataque (al subir, 1 de Fuerza ≈ 1 de Agilidad ≈ 2 de poder de ataque) y después Aguante y Espíritu, que es lo que más reduce las paradas. Comida (+5 % de experiencia por muerte). Travel Form a 30: puedes retrasar la montura del 40. Dire Bear Form se aprende en el instructor a 40.",
+            "fuente": "yumytv (Mobalytics, 17 dic)"
           },
           {
             "id": "feral-lv-ia",
@@ -2498,7 +2705,7 @@
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Starlight Wrath 1→5 · Genesis 1→5",
+                "talentos": "Starlight Wrath 1→5 · Moonglow 1→3 · Moon and Stars 1→2",
                 "detalle": [
                   {
                     "niveles": "10-14",
@@ -2507,28 +2714,40 @@
                     "codex": false
                   },
                   {
-                    "niveles": "15-19",
-                    "talento": "Genesis",
-                    "rango": "1→5",
-                    "codex": false
-                  }
-                ],
-                "por_que": "",
-                "nota": ""
-              },
-              {
-                "niveles": "20-29",
-                "talentos": "Moonglow 1→3 · Moon and Stars 1→2 · Insect Swarm 1 · Nature's Majesty 1→2 · Nature's Splendor 1 · Nature's Reach 1",
-                "detalle": [
-                  {
-                    "niveles": "20-22",
+                    "niveles": "15-17",
                     "talento": "Moonglow",
                     "rango": "1→3",
                     "codex": false
                   },
                   {
-                    "niveles": "23-24",
+                    "niveles": "18-19",
                     "talento": "Moon and Stars",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Starlight Wrath primero: Wrath a 1,5 s y a mitad de maná.",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Nature's Majesty 1→2 · Nature's Splendor 1 · Nature's Reach 1→2 · Insect Swarm 1 · Vengeance 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20-21",
+                    "talento": "Nature's Majesty",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22",
+                    "talento": "Nature's Splendor",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Nature's Reach",
                     "rango": "1→2",
                     "codex": false
                   },
@@ -2539,21 +2758,9 @@
                     "codex": false
                   },
                   {
-                    "niveles": "26-27",
-                    "talento": "Nature's Majesty",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "28",
-                    "talento": "Nature's Splendor",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "29",
-                    "talento": "Nature's Reach",
-                    "rango": "1",
+                    "niveles": "26-29",
+                    "talento": "Vengeance",
+                    "rango": "1→4",
                     "codex": false
                   }
                 ],
@@ -2562,39 +2769,39 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Nature's Grace 1 · Nature's Reach 2 · Improved Entangling Roots 1→3 · Vengeance 1→5",
+                "talentos": "Vengeance 5 · Eclipse 1→3 · Nature's Grace 1 · Genesis 1→5",
                 "detalle": [
                   {
                     "niveles": "30",
+                    "talento": "Vengeance",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-33",
+                    "talento": "Eclipse",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34",
                     "talento": "Nature's Grace",
                     "rango": "1",
                     "codex": false
                   },
                   {
-                    "niveles": "31",
-                    "talento": "Nature's Reach",
-                    "rango": "2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "32-34",
-                    "talento": "Improved Entangling Roots",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
                     "niveles": "35-39",
-                    "talento": "Vengeance",
+                    "talento": "Genesis",
                     "rango": "1→5",
                     "codex": false
                   }
                 ],
-                "por_que": "",
+                "por_que": "Vengeance y Eclipse ponen en marcha Wrath + 2 Starfire a principios de los 30.",
                 "nota": ""
               },
               {
                 "niveles": "40-49",
-                "talentos": "Moonkin Form 1 · Improved Starfire 1→2 · Overgrowth 1→2 · Eclipse 1→3 · Nature's Focus 1→2",
+                "talentos": "Moonkin Form 1 · Nature's Focus 1→5 · Reflection 1→3 · Naturalist 1",
                 "detalle": [
                   {
                     "niveles": "40",
@@ -2603,66 +2810,72 @@
                     "codex": false
                   },
                   {
-                    "niveles": "41-42",
-                    "talento": "Improved Starfire",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "43-44",
-                    "talento": "Overgrowth",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "45-47",
-                    "talento": "Eclipse",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "48-49",
+                    "niveles": "41-45",
                     "talento": "Nature's Focus",
-                    "rango": "1→2",
-                    "codex": false
-                  }
-                ],
-                "por_que": "",
-                "nota": ""
-              },
-              {
-                "niveles": "50-60",
-                "talentos": "Nature's Focus 3→5 · Naturalist 1→5 · Reflection 1→3",
-                "detalle": [
-                  {
-                    "niveles": "50-52",
-                    "talento": "Nature's Focus",
-                    "rango": "3→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "53-57",
-                    "talento": "Naturalist",
                     "rango": "1→5",
                     "codex": false
                   },
                   {
-                    "niveles": "58-60",
+                    "niveles": "46-48",
                     "talento": "Reflection",
                     "rango": "1→3",
                     "codex": false
+                  },
+                  {
+                    "niveles": "49",
+                    "talento": "Naturalist",
+                    "rango": "1",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Moonkin Form a 40; desde el 41, Restauración (Nature's Focus, Reflection, Naturalist).",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Naturalist 2→5 · Improved Entangling Roots 1→3 · Overgrowth 1→2 · Improved Starfire 1→2",
+                "detalle": [
+                  {
+                    "niveles": "50-53",
+                    "talento": "Naturalist",
+                    "rango": "2→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "54-56",
+                    "talento": "Improved Entangling Roots",
+                    "rango": "1→3",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "57-58",
+                    "talento": "Overgrowth",
+                    "rango": "1→2",
+                    "codex": true
+                  },
+                  {
+                    "niveles": "59-60",
+                    "talento": "Improved Starfire",
+                    "rango": "1→2",
+                    "codex": true
                   }
                 ],
                 "por_que": "",
-                "nota": ""
+                "nota": "Los 44 puntos del núcleo acaban a 53 y son de la fuente. Los 7 últimos los deja libres; esta ruta usa los de seguridad que propone (Improved Entangling Roots, Overgrowth, Improved Starfire), en orden de Codex."
               }
             ],
-            "fuente": "Árbol: Timesaver (dic) · Orden y prioridad: criterio de Codex",
+            "fuente": "Árbol: Timesaver (dic) · Orden: Wowhead (DrWonder, 26 nov) · Juego: Icy Veins",
             "prioridad": [
-              "Raíces enredadoras si hace falta, Moonfire y Wrath.",
-              "Starfire con Eclipse."
+              "Moonfire (abre con él si hay más gente por la zona) y, desde el 25, Insect Swarm puestos en el objetivo.",
+              "Wrath de relleno. Hacia el 10, Moonfire y golpes cuerpo a cuerpo pueden rendir más que Wrath.",
+              "Con Eclipse 3/3: un Wrath y dos Starfire; quita Starfire si vas justo de maná.",
+              "Entangling Roots o Nature's Grasp para separar enemigos; con Improved Entangling Roots y Overgrowth, hasta tres atrapados.",
+              "Bebe cada pocos enemigos: Equilibrio gasta mucho maná hasta el final del leveo."
             ],
-            "nota": "El orden lo pone Codex, porque la fuente no lo publica. Feral sube más cómodo."
+            "nota": "Stats al subir: poder con hechizos, luego Intelecto, crítico y Espíritu. Juego: Icy Veins (oct). El orden ya es de fuente (Wowhead); Feral sigue subiendo más cómodo.",
+            "area": [
+              "Moonfire e Insect Swarm a cada enemigo. Desde el 40, Hurricane contra 3 o más, con Barkskin y, si puedes, con Omen of Clarity. Antes del 40, Wrath a uno hasta que muera."
+            ]
           }
         ],
         "leveo_pvp": [
