@@ -934,6 +934,31 @@
         "nombre": "Pummel cambiando de actitud",
         "texto": "#showtooltip Pummel\n/cast [stance:3] Pummel; Berserker Stance",
         "para": "Interrumpir aunque estés en otra actitud (con Tactical Mastery no pierdes ira)."
+      },
+      {
+        "nombre": "Gastar ira: Heroic Strike / Cleave",
+        "texto": "#showtooltip\n/startattack\n/cast [mod:shift] Cleave; Heroic Strike",
+        "para": "Heroic Strike, o Cleave con Shift, sin parar el ataque automático. Sustituyen tu siguiente golpe y ese golpe no da ira: solo con ira de sobra (LudiDeo)."
+      },
+      {
+        "nombre": "Overpower cambiando a Battle Stance",
+        "texto": "#showtooltip Overpower\n/startattack\n/cast [stance:1] Overpower; Battle Stance",
+        "para": "Armas: en Battle Stance lanza Overpower; en otra actitud, primero te cambia (LudiDeo)."
+      },
+      {
+        "nombre": "Whirlwind cambiando a Berserker Stance",
+        "texto": "#showtooltip Whirlwind\n/startattack\n/cast [stance:3] Whirlwind; Berserker Stance",
+        "para": "Armas y Furia: Whirlwind en rabiosa; en otra actitud, primero te cambia (LudiDeo)."
+      },
+      {
+        "nombre": "Victory Rush con Bloodrage",
+        "texto": "#showtooltip Victory Rush\n/targetenemy [noexists][dead]\n/cast Bloodrage\n/cast Victory Rush",
+        "para": "Busca enemigo si no tienes, usa Bloodrage y Victory Rush (Cliptis)."
+      },
+      {
+        "nombre": "Revenge con Shield Block",
+        "texto": "#showtooltip Revenge\n/cast [nostance:2] Defensive Stance\n/cast Shield Block\n/cast Revenge\n/startattack",
+        "para": "Protección: pasa a defensiva, Shield Block y Revenge en una tecla; púlsala varias veces (Cliptis)."
       }
     ]
   },
@@ -956,13 +981,19 @@
             "titulo": "Leveo en grupo",
             "ruta": "pve",
             "prioridad": [
-              "Charge para abrir y Rend.",
-              "Overpower cuando salte.",
-              "Mortal Strike desde el 40.",
-              "Victory Rush tras cada muerte."
+              "Siempre: Battle Shout puesto. Hasta el 11: Charge, Rend y golpes automáticos; Heroic Strike solo con ira de sobra.",
+              "12-29: Bloodrage → Charge → Overpower en cuanto se encienda → Rend → Sunder Armor a los duros. Desde el 20, Slam y Execute por debajo del 20 %.",
+              "30-39: Overpower en cada proc, con Rend puesto para provocarlo (Bloodthrill) → Slam → Execute; Heroic Strike con la ira que sobre.",
+              "Desde el 40: Mortal Strike en cuanto vuelva y 5 Sunder Armor a élites. Spearing Strike de relleno (genera ira y pega el doble a gigantes y dragonantes). Recklessness (50) para la ráfaga.",
+              "Victory Rush tras cada muerte para recuperar vida."
             ],
-            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
-            "aviso": "Para subir con sanador o en mazmorras. Si vas solo, mejor Protección desde el 16: está en Protección → Leveo."
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: LudiDeo (Mobalytics, 17 dic)",
+            "aviso": "Para subir con sanador o en mazmorras. Si vas solo, mejor Protección desde el 16: está en Protección → Leveo.",
+            "area": [
+              "2+: Demoralizing Shout y Thunder Clap, Overpower y Cleave para gastar ira. Retaliation (20) en grupos grandes.",
+              "Desde el 30: Sweeping Strikes primero; desde el 36, cambia a Berserker Stance y Whirlwind cada vez que vuelva."
+            ],
+            "nota": "Stats al subir: daño del arma por encima de todo, luego golpe y crítico (el crítico da el doble de ira). Arma a dos manos lenta; con Weaponmaster, hachas y armas de asta dan +5 % de crítico. Antes del 30 puedes ir con una mano y escudo. Repara el arma siempre. Comida cocinada (+5 % de experiencia por muerte) y vendas entre combates. Juego: LudiDeo (Mobalytics, 17 dic)."
           }
         ],
         "leveo_pvp": [
@@ -1332,11 +1363,18 @@
               }
             ],
             "prioridad": [
-              "Charge, Rend y Overpower cuando salte.",
-              "Bloodthirst y Whirlwind cuando los tengas."
+              "Hasta el 29 juega como Armas: Bloodrage → Charge → Overpower en cuanto se encienda → Rend → Execute por debajo del 20 %; Heroic Strike con ira de sobra y Hamstring de relleno. Dos armas desde el 20.",
+              "30-39: abre en Battle Stance con Charge y Rend y pasa a Berserker Stance; Whirlwind (36) también contra un solo enemigo; Execute; Heroic Strike con la ira que sobre.",
+              "Desde el 40: Whirlwind y Bloodthirst cada vez que vuelvan; 5 Sunder Armor a élites; Execute por debajo del 20 %.",
+              "Death Wish (+20 % de daño 30 s) a élites y grupos grandes; desde el 50, júntalo con Recklessness.",
+              "Victory Rush tras cada muerte."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: LudiDeo (Mobalytics, 17 dic)",
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto.",
+            "area": [
+              "Demoralizing Shout y Thunder Clap al entrar; Berserker Stance, Whirlwind cada vez que vuelva, Bloodthirst al principal y Cleave para gastar ira. Recklessness y Death Wish en grupos grandes."
+            ],
+            "nota": "Stats al subir: daño del arma, golpe y crítico (doble ira y activa Flurry). Furia flojea hasta el 36 aprox. (Timesaver): si te cuesta, sube como Armas o Protección. Juego: LudiDeo (Mobalytics, 17 dic)."
           }
         ],
         "leveo_pvp": [
@@ -1884,12 +1922,18 @@
               }
             ],
             "prioridad": [
-              "Shield Block, Revenge y Sunder Armor.",
-              "Thunder Clap con varios."
+              "Siempre: Battle Shout puesto. Abre con Charge (desde el 25, con Vanguard, también desde Defensive Stance) y Bloodrage para tener ira.",
+              "Hasta el 15: Battle Stance; Rend, Thunder Clap, Demoralizing Shout, Sunder Armor y Heroic Strike; Hamstring al que huye.",
+              "Desde el 16: Defensive Stance; Shield Block y Revenge cada vez que vuelvan; Shield Bash al que lance hechizos; Rend, Thunder Clap y Sunder Armor.",
+              "Desde el 40: Shield Slam cada vez que vuelva, por delante de Shield Block y Revenge.",
+              "Victory Rush tras cada muerte que cueste; Heroic Strike solo con ira de sobra."
             ],
-            "nota": "Para ir de mazmorra en mazmorra.",
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Es la especialización que Method (14 nov) y Conquest Capped (26 nov) recomiendan para subir solo desde el nivel 16: escudo, Shield Block y Revenge. Con sanador o en mazmorras, la de Armas mata más rápido."
+            "nota": "Stats al subir: daño del arma (lo que más sube tu daño), Fuerza, luego Aguante si te hace falta. Pinchos de escudo de herrería (hierro, mithril, torio) dan daño y amenaza en cada bloqueo; kits de armadura «Forceful» por debajo del 50. Para ir de mazmorra en mazmorra. Juego: Cliptis (Mobalytics, 17 dic).",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Cliptis (Mobalytics, 17 dic)",
+            "aviso": "Es la especialización que Method (14 nov) y Conquest Capped (26 nov) recomiendan para subir solo desde el nivel 16: escudo, Shield Block y Revenge. Con sanador o en mazmorras, la de Armas mata más rápido.",
+            "area": [
+              "Thunder Clap y repítelo cuando caiga el efecto; Demoralizing Shout con varios o con uno fuerte; Cleave con ira de sobra."
+            ]
           }
         ],
         "leveo_pvp": [
