@@ -3431,8 +3431,19 @@
                 "nota": ""
               }
             ],
-            "nota": "No es para subir solo: es una ruta para ir de mazmorra en mazmorra.",
-            "fuente": "Maxroll vía Timesaver (4 dic)"
+            "nota": "Si te toca ir solo: Moonfire a lo que vayas a atacar, Entangling Roots, Wrath (Starfire si te sobra maná y están atrapados) y Rejuvenation o Regrowth sobre ti cuando te alcancen. Stats al subir: poder con hechizos, poder de curación, Intelecto y crítico (Icy Veins). Bebe entre grupos y deja de lanzar de vez en cuando para que vuelva la regeneración. Juego: Wowhead (Frankensteak, 13 dic) e Icy Veins (oct).",
+            "fuente": "Maxroll vía Timesaver (4 dic) · Juego: Wowhead (Frankensteak, 13 dic)",
+            "prioridad": [
+              "Antes de cada grupo: Mark of the Wild a todos y Thorns al tanque.",
+              "Rejuvenation y Regrowth puestos en el tanque; más Regrowth en los picos y Healing Touch solo si va muy bajo. No renueves los HoTs antes de que acaben.",
+              "Desde Swiftmend (20-29 en esta ruta), para emergencias; si está en reutilización, Nature's Swiftness (30-39) y Healing Touch al instante.",
+              "Desde el 40: Wild Growth cuando pegan a varios; Innervate cuando vayas justo de maná.",
+              "Con maná de sobra y nada que curar: Wrath de relleno sin perder de vista las barras de vida del grupo."
+            ],
+            "area": [
+              "Varios heridos: Rejuvenation repartido; si bajan mucho, Regrowth o Swiftmend; si pega a todos, Wild Growth y Tranquility. Si no llegas a todo, que no caiga el tanque.",
+              "Para pegar en grupo: con Omen of Clarity, Hurricane (40) contra grupos grandes."
+            ]
           }
         ],
         "leveo_pvp": [

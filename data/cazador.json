@@ -1765,7 +1765,7 @@
             "tramos": [
               {
                 "niveles": "10-19",
-                "talentos": "Lethal Attacks 1→5 · Efficiency 1→5",
+                "talentos": "Lethal Attacks 1→5 · Careful Aim 1→5",
                 "detalle": [
                   {
                     "niveles": "10-14",
@@ -1775,22 +1775,28 @@
                   },
                   {
                     "niveles": "15-19",
-                    "talento": "Efficiency",
+                    "talento": "Careful Aim",
                     "rango": "1→5",
                     "codex": false
                   }
                 ],
-                "por_que": "",
+                "por_que": "Careful Aim pronto: con él, el Intelecto se convierte en poder de ataque.",
                 "nota": ""
               },
               {
                 "niveles": "20-29",
-                "talentos": "Careful Aim 1→5 · Trueshot Aura 1 · Rapid Killing 1→2 · Improved Arcane Shot 1→2",
+                "talentos": "Rapid Killing 1→2 · Efficiency 1→3 · Trueshot Aura 1 · Mortal Shots 1→4",
                 "detalle": [
                   {
-                    "niveles": "20-24",
-                    "talento": "Careful Aim",
-                    "rango": "1→5",
+                    "niveles": "20-21",
+                    "talento": "Rapid Killing",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "22-24",
+                    "talento": "Efficiency",
+                    "rango": "1→3",
                     "codex": false
                   },
                   {
@@ -1800,15 +1806,9 @@
                     "codex": false
                   },
                   {
-                    "niveles": "26-27",
-                    "talento": "Rapid Killing",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "28-29",
-                    "talento": "Improved Arcane Shot",
-                    "rango": "1→2",
+                    "niveles": "26-29",
+                    "talento": "Mortal Shots",
+                    "rango": "1→4",
                     "codex": false
                   }
                 ],
@@ -1817,30 +1817,30 @@
               },
               {
                 "niveles": "30-39",
-                "talentos": "Scatter Shot 1 · Improved Arcane Shot 3→5 · Mortal Shots 1→5 · Rapid Recuperation 1",
+                "talentos": "Rapid Recuperation 1→2 · Mortal Shots 5 · Efficiency 4→5 · Ranged Weapon Specialization 1→5",
                 "detalle": [
                   {
-                    "niveles": "30",
-                    "talento": "Scatter Shot",
-                    "rango": "1",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "31-33",
-                    "talento": "Improved Arcane Shot",
-                    "rango": "3→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "34-38",
-                    "talento": "Mortal Shots",
-                    "rango": "1→5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "39",
+                    "niveles": "30-31",
                     "talento": "Rapid Recuperation",
-                    "rango": "1",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32",
+                    "talento": "Mortal Shots",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-34",
+                    "talento": "Efficiency",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "35-39",
+                    "talento": "Ranged Weapon Specialization",
+                    "rango": "1→5",
                     "codex": false
                   }
                 ],
@@ -1849,24 +1849,24 @@
               },
               {
                 "niveles": "40-49",
-                "talentos": "Rapid Recuperation 2 · Ranged Weapon Specialization 1→5 · Deadly Aspects 1→4",
+                "talentos": "Deadly Aspects 1→5 · Focused Fire 1→2 · Endurance Training 1→3",
                 "detalle": [
                   {
-                    "niveles": "40",
-                    "talento": "Rapid Recuperation",
-                    "rango": "2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "41-45",
-                    "talento": "Ranged Weapon Specialization",
+                    "niveles": "40-44",
+                    "talento": "Deadly Aspects",
                     "rango": "1→5",
                     "codex": false
                   },
                   {
-                    "niveles": "46-49",
-                    "talento": "Deadly Aspects",
-                    "rango": "1→4",
+                    "niveles": "45-46",
+                    "talento": "Focused Fire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Endurance Training",
+                    "rango": "1→3",
                     "codex": false
                   }
                 ],
@@ -1875,44 +1875,38 @@
               },
               {
                 "niveles": "50-60",
-                "talentos": "Deadly Aspects 5 · Endurance Training 1→3 · Focused Fire 1→2 · Bestial Swiftness 1 · Unleashed Fury 1→4",
+                "talentos": "Bestial Swiftness 1 · Scatter Shot 1 · Unleashed Fury 1→4 · Improved Arcane Shot 1→5",
                 "detalle": [
                   {
                     "niveles": "50",
-                    "talento": "Deadly Aspects",
-                    "rango": "5",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "51-53",
-                    "talento": "Endurance Training",
-                    "rango": "1→3",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "54-55",
-                    "talento": "Focused Fire",
-                    "rango": "1→2",
-                    "codex": false
-                  },
-                  {
-                    "niveles": "56",
                     "talento": "Bestial Swiftness",
                     "rango": "1",
                     "codex": false
                   },
                   {
-                    "niveles": "57-60",
+                    "niveles": "51",
+                    "talento": "Scatter Shot",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-55",
                     "talento": "Unleashed Fury",
                     "rango": "1→4",
                     "codex": false
+                  },
+                  {
+                    "niveles": "56-60",
+                    "talento": "Improved Arcane Shot",
+                    "rango": "1→5",
+                    "codex": false
                   }
                 ],
-                "por_que": "",
+                "por_que": "Sniper Shot gasta mucho maná y tarda en lanzarse: mejor dejarlo para el 60 (Wowhead).",
                 "nota": ""
               }
             ],
-            "fuente": "Árbol: Timesaver (dic) · Orden: criterio de Codex · Prioridad: Icy Veins (oct)",
+            "fuente": "Árbol: Timesaver (dic) · Orden: Wowhead (Docoda, 17 dic) · Prioridad: Icy Veins (oct)",
             "prioridad": [
               "1-9: Auto Shot mientras retrocedes; cuerpo a cuerpo, golpes y Raptor Strike.",
               "Desde el 10: Hunter's Mark antes de empezar y la mascota delante para que coja amenaza.",
@@ -2496,12 +2490,207 @@
                 "nota": ""
               }
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Wowhead (Docoda, 17 dic)",
             "prioridad": [
-              "Serpent Sting y Arcane Shot mientras se acerca.",
-              "Raptor Strike, Mongoose Bite y Strider Kick cuerpo a cuerpo."
+              "Hasta el 32 aprox. juega como cazador a distancia: Supervivencia no aguanta bien el cuerpo a cuerpo hasta tener sus talentos.",
+              "A distancia y alternando: Hunter's Mark, Serpent Sting, Arcane Shot y Multi-Shot; luego entra, deja Raptor Strike preparado, Mongoose Bite si está e Immolation Trap, y vuelve a salir.",
+              "Todo cuerpo a cuerpo en peleas largas: Hunter's Mark, Raptor Strike siempre preparado, Mongoose Bite, Strider Kick (30-39 en esta ruta) e Immolation Trap.",
+              "La mascota delante para que coja amenaza; gato o raptor pegan más."
             ],
-            "nota": "Bestias sube más cómodo."
+            "nota": "Bestias sube más cómodo. Mascota: gato o raptor (más daño) o carroñero (Demoralizing Screech debilita al enemigo); cada 10 niveles busca una con mejores rangos de Claw y Bite. Juego: Wowhead (Docoda, 17 dic).",
+            "area": [
+              "Antes del 40: Multi-Shot a distancia y entra a poner Explosive Trap. Desde el 40: Hunter's Mark a los prioritarios, Multi-Shot, Explosive Trap si te llega el maná y Volley entero."
+            ]
+          },
+          {
+            "id": "sv-lv-wowhead",
+            "titulo": "Leveo (Wowhead)",
+            "puntos": "16 / 9 / 26",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Tracking 1→5 · Savage Strikes 1→2 · Survivalist 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Tracking",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Savage Strikes",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Survivalist",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Deterrence 1 · Surefooted 1→3 · Clever Traps 1 · Counterattack 1 · Predator's Edge 1→4",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Deterrence",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-23",
+                    "talento": "Surefooted",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "24",
+                    "talento": "Clever Traps",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25",
+                    "talento": "Counterattack",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "26-29",
+                    "talento": "Predator's Edge",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Deterrence a 20 y Counterattack a 25 para aguantar cuerpo a cuerpo.",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Strider Kick 1 · Resourcefulness 1→2 · Predator's Edge 5 · Expose Prey 1→2 · Deadly Aspects 1→4",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Strider Kick",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31-32",
+                    "talento": "Resourcefulness",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33",
+                    "talento": "Predator's Edge",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "34-35",
+                    "talento": "Expose Prey",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "36-39",
+                    "talento": "Deadly Aspects",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Strider Kick a 30; a partir del 36 baja a Bestias para Summon Hawk (51).",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Deadly Aspects 5 · Focused Fire 1→2 · Endurance Training 1→3 · Bestial Swiftness 1 · Unleashed Fury 1→3",
+                "detalle": [
+                  {
+                    "niveles": "40",
+                    "talento": "Deadly Aspects",
+                    "rango": "5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "41-42",
+                    "talento": "Focused Fire",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "43-45",
+                    "talento": "Endurance Training",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "46",
+                    "talento": "Bestial Swiftness",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "47-49",
+                    "talento": "Unleashed Fury",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Unleashed Fury 4 · Summon Hawk 1 · Lethal Attacks 1→5 · Careful Aim 1→4",
+                "detalle": [
+                  {
+                    "niveles": "50",
+                    "talento": "Unleashed Fury",
+                    "rango": "4",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "51",
+                    "talento": "Summon Hawk",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "52-56",
+                    "talento": "Lethal Attacks",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "57-60",
+                    "talento": "Careful Aim",
+                    "rango": "1→4",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              }
+            ],
+            "prioridad": [
+              "Hasta el 32 aprox. juega como cazador a distancia: Supervivencia no aguanta bien el cuerpo a cuerpo hasta tener sus talentos.",
+              "A distancia y alternando: Hunter's Mark, Serpent Sting, Arcane Shot y Multi-Shot; luego entra, deja Raptor Strike preparado, Mongoose Bite si está e Immolation Trap, y vuelve a salir.",
+              "Todo cuerpo a cuerpo en peleas largas: Hunter's Mark, Raptor Strike siempre preparado, Mongoose Bite, Strider Kick e Immolation Trap.",
+              "Desde Summon Hawk (51): en la rotación alternando, Arcane Shot solo una de cada tres veces."
+            ],
+            "area": [
+              "Antes del 40: Multi-Shot a distancia y entra a poner Explosive Trap. Desde el 40: Hunter's Mark a los prioritarios, Multi-Shot, Explosive Trap si te llega el maná y Volley entero."
+            ],
+            "nota": "Bestias sube más cómodo. Mascota: gato o raptor (más daño) o carroñero (Demoralizing Screech debilita al enemigo); cada 10 niveles busca una con mejores rangos de Claw y Bite. Juego: Wowhead (Docoda, 17 dic).",
+            "fuente": "Wowhead (Docoda, 17 dic)"
           }
         ],
         "leveo_pvp": [

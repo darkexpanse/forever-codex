@@ -5623,6 +5623,37 @@
     }
    ],
    "orden": "A 20: Ferocity, Furor y Feral Swiftness. A 30: Savage Fury, Predatory Discipline y Blood Frenzy. A 40: Rend and Tear y Shifting Power."
+  },
+  "cazador/sv-lv-wowhead": {
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "veredicto": "mejorable",
+   "resumen": "Orden publicado y más defensivo pronto (Deterrence, Counterattack), pero Summon Hawk llega al 51.",
+   "notas": {
+    "ritmo": [
+     "correcta",
+     "Predator's Edge 5/5 a 33 y Strider Kick a 30; el daño de Bestias llega en los 40."
+    ],
+    "pronto": [
+     "correcta",
+     "Improved Tracking y Savage Strikes antes del 20; el cuerpo a cuerpo no rinde hasta el 32, según la propia guía."
+    ],
+    "seguridad": [
+     "fuerte",
+     "Deterrence (20) y Counterattack (25) antes que ninguna otra ruta de Supervivencia."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Deterrence",
+     "por": "defensa para pelear cuerpo a cuerpo."
+    },
+    {
+     "n": "Summon Hawk",
+     "por": "llega al 51: aquí pesa poco en el leveo."
+    }
+   ],
+   "orden": "A 20: Improved Tracking, Savage Strikes y Survivalist. A 30: Deterrence, Surefooted, Counterattack y Predator's Edge. A 40: Strider Kick, Resourcefulness, Expose Prey y Deadly Aspects."
   }
  },
  "historial": [
@@ -5689,6 +5720,14 @@
    "despues": "eq-lv",
    "tipo": "consenso",
    "motivo": "Mismo reparto; el orden pasa a ser el de Wowhead (DrWonder, 26 nov) en vez de la regla de Codex."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "cazador/punteria/leveo",
+   "antes": "mm-lv",
+   "despues": "mm-lv",
+   "tipo": "consenso",
+   "motivo": "Mismo reparto 15/36/0; el orden pasa a ser el de Wowhead (Docoda, 17 dic) en vez de la regla de Codex."
   }
  ]
 }

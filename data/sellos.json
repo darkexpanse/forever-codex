@@ -781,6 +781,11 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
+   "102x5 112x5 120x2 111x3 131x1 132x4 140x2 132x1 111x2 152x5 001x5 010x2 002x3 021x1 143x1 022x4 121x5": {
+    "fuente": "Wowhead (Docoda, 17 dic)",
+    "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/dps-leveling-tips",
+    "visto": "2026-12-19"
+   },
    "102x5 201x5 211x2 212x3 221x3 220x2 231x5 243x1 241x2 242x2 252x5 261x1 240x1 230x2 112x1 112x4 123x1 110x3 111x1 132x2": {
     "fuente": "Timesaver (dic)",
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
@@ -796,6 +801,11 @@
     "origen": "ia-juicio",
     "url": "data/juicios.json",
     "visto": "2026-12-07"
+   },
+   "201x5 211x2 212x3 222x1 221x3 220x1 232x1 231x4 243x1 240x2 231x1 241x2 001x4 001x1 010x2 002x3 021x1 022x3 022x1 033x1 102x5 112x4": {
+    "fuente": "Wowhead (Docoda, 17 dic)",
+    "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
+    "visto": "2026-12-19"
    }
   },
   "chaman": {
