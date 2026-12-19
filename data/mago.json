@@ -851,9 +851,34 @@
         "para": "Cortar su cura aunque estés lanzando."
       },
       {
+        "nombre": "Contrahechizo al foco",
+        "texto": "#showtooltip Counterspell\n/stopcasting\n/cast [@focus,harm,nodead][] Counterspell",
+        "para": "Cortar al sanador que tienes de foco sin cambiar de objetivo (Conquest Capped)."
+      },
+      {
+        "nombre": "Blink cortando el lanzamiento",
+        "texto": "#showtooltip Blink\n/stopcasting\n/cast Blink",
+        "para": "Que Blink salga aunque estés lanzando (Conquest Capped)."
+      },
+      {
+        "nombre": "Ráfaga arcana en un botón",
+        "texto": "#showtooltip Arcane Wrath\n/cast Arcane Power\n/use 13\n/use 14\n/cast Presence of Mind\n/cast Arcane Wrath",
+        "para": "Arcano: Arcane Power, los dos abalorios, Presence of Mind y Arcane Wrath instantáneo de una vez (Conquest Capped)."
+      },
+      {
+        "nombre": "Arcane Missiles con Missile Barrage",
+        "texto": "#showtooltip Arcane Missiles\n/stopcasting [nochanneling:Arcane Missiles]\n/cast [nochanneling:Arcane Missiles] Arcane Missiles",
+        "para": "Arcano: corta lo que lances y suelta los Missiles cuando salta el proc. Se pulsa dos veces (MrRonit)."
+      },
+      {
+        "nombre": "Remove Lesser Curse al ratón",
+        "texto": "#showtooltip Remove Lesser Curse\n/cast [@mouseover,help,nodead][] Remove Lesser Curse",
+        "para": "Quitar una maldición al aliado bajo el ratón, o a ti si no hay ninguno (Conquest Capped)."
+      },
+      {
         "nombre": "Ice Block / quitarlo",
-        "texto": "#showtooltip Ice Block\n/cancelaura Ice Block\n/cast Ice Block",
-        "para": "Pulsar una vez para entrar y otra para salir."
+        "texto": "#showtooltip Ice Block\n/stopcasting\n/cancelaura Ice Block\n/cast Ice Block",
+        "para": "Escarcha: pulsar una vez para entrar (aunque estés lanzando) y otra para salir."
       }
     ]
   },
@@ -870,6 +895,201 @@
       ],
       "modos": {
         "leveo": [
+          {
+            "id": "mag1-ronit",
+            "titulo": "Leveo (MrRonit)",
+            "puntos": "32 / 0 / 19",
+            "tramos": [
+              {
+                "niveles": "10-19",
+                "talentos": "Improved Channeling 1→5 · Missile Barrage 1→2 · Arcane Concentration 1→3",
+                "detalle": [
+                  {
+                    "niveles": "10-14",
+                    "talento": "Improved Channeling",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "15-16",
+                    "talento": "Missile Barrage",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "17-19",
+                    "talento": "Arcane Concentration",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Missile Barrage a 15: desde ahí cada Frostbolt puede regalarte unos Arcane Missiles rápidos y gratis.",
+                "nota": ""
+              },
+              {
+                "niveles": "20-29",
+                "talentos": "Arcane Blast · Arcane Concentration 4→5 · Precision 1→2 · Arcane Impact 1→2 · Arcane Wrath · Arcane Meditation 1→2",
+                "detalle": [
+                  {
+                    "niveles": "20",
+                    "talento": "Arcane Blast",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "21-22",
+                    "talento": "Arcane Concentration",
+                    "rango": "4→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "23-24",
+                    "talento": "Precision",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "25-26",
+                    "talento": "Arcane Impact",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "27",
+                    "talento": "Arcane Wrath",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "28-29",
+                    "talento": "Arcane Meditation",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Precision pronto porque al subir fallas contra enemigos de más nivel.",
+                "nota": ""
+              },
+              {
+                "niveles": "30-39",
+                "talentos": "Arcane Meditation 3 · Arcane Impact 3 · Presence of Mind · Arcane Mind 1→5 · Arcane Subtlety 1→2",
+                "detalle": [
+                  {
+                    "niveles": "30",
+                    "talento": "Arcane Meditation",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "31",
+                    "talento": "Arcane Impact",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "32",
+                    "talento": "Presence of Mind",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "33-37",
+                    "talento": "Arcane Mind",
+                    "rango": "1→5",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "38-39",
+                    "talento": "Arcane Subtlety",
+                    "rango": "1→2",
+                    "codex": false
+                  }
+                ],
+                "por_que": "",
+                "nota": ""
+              },
+              {
+                "niveles": "40-49",
+                "talentos": "Arcane Instability 1→3 · Arcane Power · Precision 3 · Improved Frostbolt 1→5",
+                "detalle": [
+                  {
+                    "niveles": "40-42",
+                    "talento": "Arcane Instability",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "43",
+                    "talento": "Arcane Power",
+                    "rango": "1",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "44",
+                    "talento": "Precision",
+                    "rango": "3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "45-49",
+                    "talento": "Improved Frostbolt",
+                    "rango": "1→5",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Al 43 el Arcano ya está completo (los mismos 32 puntos de la build de 60).",
+                "nota": ""
+              },
+              {
+                "niveles": "50-60",
+                "talentos": "Frostbite 1→3 · Improved Frost Nova 1→2 · Permafrost 1→3 · Shatter 1→3",
+                "detalle": [
+                  {
+                    "niveles": "50-52",
+                    "talento": "Frostbite",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "53-54",
+                    "talento": "Improved Frost Nova",
+                    "rango": "1→2",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "55-57",
+                    "talento": "Permafrost",
+                    "rango": "1→3",
+                    "codex": false
+                  },
+                  {
+                    "niveles": "58-60",
+                    "talento": "Shatter",
+                    "rango": "1→3",
+                    "codex": false
+                  }
+                ],
+                "por_que": "Congelar con Frostbite o Frost Nova y meter Arcane Wrath con Shatter.",
+                "nota": ""
+              }
+            ],
+            "apertura": [
+              "Arcane Wrath desde el 27 (antes, Frostbolt de rango máximo): el primer lanzamiento nadie te lo corta."
+            ],
+            "prioridad": [
+              "Frostbolt de rango 1 a los enemigos cuerpo a cuerpo, para frenarlos.",
+              "Arcane Blast 2 veces y no más: con más cargas el maná se dispara.",
+              "Arcane Missiles en cuanto salte Missile Barrage o Clearcasting, aunque aún no tengas las 2 cargas.",
+              "Sin proc: Frostbolt de rango 1 (el más rápido) hasta que salte o hasta que caigan las cargas.",
+              "Presence of Mind con Arcane Wrath si necesitas más daño.",
+              "Antes del 20: Frostbolt de rango 1 para buscar Missile Barrage y Arcane Missiles gratis; varita para rematar."
+            ],
+            "area": [
+              "Con tanque: Flamestrike (cada tic puede dar Clearcasting) y Blizzard gratis cuando salte."
+            ],
+            "nota": "Stats al subir: Intelecto > Aguante > poder con hechizos. El encantamiento Revelation en el arma hace que los Arcane Missiles críticos salgan todos críticos. Evocation entre combates. El propio autor avisa: para PvP de mundo, Escarcha va mejor.",
+            "fuente": "MrRonit (Mobalytics, 17 dic): orden punto a punto y juego"
+          },
           {
             "id": "mag1",
             "titulo": "Leveo",

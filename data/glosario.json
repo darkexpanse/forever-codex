@@ -2572,6 +2572,11 @@
    "verificado": true
   },
   {
+   "en": "Remove Lesser Curse",
+   "es": "Eliminar maldición menor",
+   "verificado": false
+  },
+  {
    "en": "Rend",
    "es": "Desgarrar",
    "verificado": true

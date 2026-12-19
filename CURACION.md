@@ -81,7 +81,7 @@ Las reglas están en `data/arnes.json` y la web las enseña en General → Revis
 - Los árboles y prioridades de PvE salen de los presets de wowsims (`ui/specs/<clase>/`). Las bandas abren el 10 dic: a partir de ahí, contrasta `raid` con registros y guías de gente que las haya jugado y quita los avisos de simulación.
 - **De dónde sacar los 51 puntos:** los enlaces «Open in calculator» de Timesaver (`timesaver.gg/tools/wow-forever/talent-calculator/<clase>`, parámetro `b=`) y los de Wowhead en las guías de Skill Capped llevan un dígito por talento, árbol a árbol, en el orden de `arboles.json` (fila y columna). Rankedboost los trae en los datos de su página. Hay que leerlos con navegador.
 - Las tarjetas de PvE y PvP llevan `arbol` con `arbol_de` (de qué fuente salen los 51 puntos y qué cambia) o, si nadie los publica, `equivale` con el `id` de la build parecida. Si cambias el reparto de una tarjeta, cambia también su `arbol`.
-- Prioridad ahora: sustituir los «criterio de Codex» de PvP por lo que publiquen jugadores de 60, y el orden de leveo de Equilibrio, Puntería, Arcano y Fuego (el reparto es de fuente; el orden, de Codex).
+- Prioridad ahora: sustituir los «criterio de Codex» de PvP por lo que publiquen jugadores de 60, y el orden de leveo de Equilibrio, Puntería y Fuego (el reparto es de fuente; el orden, de Codex). Arcano ya tiene ruta de fuente desde el 19 dic: la de MrRonit (Mobalytics), punto a punto; la de Maxroll con orden de Codex queda como alternativa.
 - Escribe los talentos y habilidades con su nombre en inglés: la web los enseña en castellano con `glosario.json`, sacado de Wowhead en español. Si aparece uno nuevo, añádelo ahí.
 
 ## Guía, sellos y equipo calculado

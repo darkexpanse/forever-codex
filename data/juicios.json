@@ -665,11 +665,11 @@
    "fecha": "2026-12-07"
   },
   "mago/arcano/leveo": {
-   "id": "mag1",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "mag1-ronit",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "motivo": "Publica su orden punto a punto (la otra lleva el orden de Codex) y saca Missile Barrage a 15 en vez de a 24-26, que es lo que más acelera el leveo arcano. Al 43 ya tiene el Arcano de la build de 60. La de Maxroll queda como alternativa."
   },
   "mago/arcano/leveo_pvp": {
    "id": "mag5-lv",
@@ -5533,6 +5533,53 @@
    "sin_determinar": [
     "Improved Tracking contra un druida transformado (si sigue contando como humanoide)"
    ]
+  },
+  "mago/mag1-ronit": {
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "veredicto": "buena",
+   "resumen": "Missile Barrage a 15 y el Arcano completo a 43: rinde antes que la de Maxroll y termina con congelaciones para Shatter.",
+   "notas": {
+    "ritmo": [
+     "fuerte",
+     "Missile Barrage a 15 y Arcane Wrath a 27; desde el 43 lleva los 32 puntos de Arcano de la build de 60."
+    ],
+    "paradas": [
+     "fuerte",
+     "Missile Barrage y Clearcasting dan Arcane Missiles gratis; Arcane Concentration completa a 22 y Arcane Meditation a 30."
+    ],
+    "pronto": [
+     "fuerte",
+     "Missile Barrage (15) y Arcane Blast (20) antes del 30."
+    ],
+    "seguridad": [
+     "correcta",
+     "Sin Ice Block ni Ice Barrier, pero desde el 50 Frostbite, Improved Frost Nova y Permafrost congelan y frenan."
+    ],
+    "grupo": [
+     "correcta",
+     "El autor usa Flamestrike y Blizzard gratis con Clearcasting en mazmorras."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Missile Barrage",
+     "por": "Arcane Blast (40 %) y Frostbolt, Arcane Wrath, Fireball o Frostfire Bolt (20 %) hacen tus siguientes Arcane Missiles la mitad de largos y gratis."
+    },
+    {
+     "n": "Improved Channeling",
+     "por": "Arcane Missiles, Arcane Blast y Arcane Wrath pierden menos tiempo de lanzamiento al recibir golpes."
+    },
+    {
+     "n": "Precision",
+     "por": "+6 % de golpe a 3/3; al subir peleas contra enemigos de más nivel."
+    },
+    {
+     "n": "Shatter",
+     "por": "+50 % de crítico contra objetivos congelados: Frostbite o Frost Nova y luego Arcane Wrath."
+    }
+   ],
+   "orden": "A 20: Missile Barrage, Arcane Concentration 3/5 y Arcane Blast. A 30: Arcane Wrath y Arcane Meditation. A 40: Arcane Mind y Arcane Instability; Arcane Power a 43."
   }
  },
  "historial": [
@@ -5583,6 +5630,14 @@
    "despues": "resto-raid",
    "tipo": "consenso",
    "motivo": "Se mantiene; entra como alternativa la 18/0/33 de Timesaver (5 dic) con su código completo."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "mago/arcano/leveo",
+   "antes": "mag1",
+   "despues": "mag1-ronit",
+   "tipo": "juicio",
+   "motivo": "Entra la ruta punto a punto de MrRonit (Mobalytics, 17 dic): Missile Barrage a 15 y Arcano completo a 43."
   }
  ]
 }
