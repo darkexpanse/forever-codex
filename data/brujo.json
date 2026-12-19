@@ -888,6 +888,26 @@
         "nombre": "Atacar con el demonio",
         "texto": "#showtooltip\n/petattack\n/cast Corruption",
         "para": "Que el demonio entre con tu primer DoT."
+      },
+      {
+        "nombre": "Demonio al foco",
+        "texto": "/petattack [target=focus]",
+        "para": "Que el demonio ataque a tu foco mientras tú sigues con tu objetivo (Kargoz)."
+      },
+      {
+        "nombre": "Corruption al foco",
+        "texto": "/cast [target=focus] Corruption",
+        "para": "DoTs al segundo enemigo sin cambiar de objetivo; vale igual con Siphon Life o Immolate (Kargoz)."
+      },
+      {
+        "nombre": "Banish al ratón",
+        "texto": "/cast [target=mouseover] Banish",
+        "para": "Desterrar el demonio o el elemental que tengas bajo el ratón sin perder tu objetivo (Kargoz)."
+      },
+      {
+        "nombre": "Manáfago al instante y Spell Lock",
+        "texto": "#show Spell Lock\n/castsequence reset=3 Fel Domination, Summon Felhunter, Spell Lock",
+        "para": "Con Fel Domination: invoca al manáfago casi al instante y corta con Spell Lock; pulsa varias veces (Kargoz)."
       }
     ]
   },
@@ -909,11 +929,17 @@
             "titulo": "Leveo",
             "ruta": "pve",
             "prioridad": [
-              "Manda al abisario, Corruption y Bane of Agony.",
-              "Drena o usa la varita para rematar.",
-              "Life Tap entre enemigos."
+              "1-4: Shadow Bolt, lanza Immolate mientras el primero aún viaja, otro Shadow Bolt y remata cuerpo a cuerpo.",
+              "4-10: Corruption, Immolate y varita. Desde el 8, a enemigos normales basta con Bane of Agony y varita; guarda el resto para los duros.",
+              "10-29: pelea con dos a la vez: el abisario tanquea uno y tú el otro. Bane of Agony, Corruption (instantánea desde el 14 con Improved Corruption), Immolate y varita; Drain Life si te falta vida.",
+              "Desde el 30, con Improved Drains y Fel Concentration: deja que el demonio pegue y, cuando el enemigo llegue a ti, Drain Life para curarte. Si no te hace falta vida y la varita pega más, sigue con la varita.",
+              "Desde el 40: añade Siphon Life a los que vayan a durar. Life Tap con la vida que te sobre, en vez de beber."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: Kargoz (Mobalytics, 17 dic)",
+            "area": [
+              "Lo normal son dos enemigos: DoTs a los dos, el demonio en uno y tú en el otro. En pulls seguros, un tercero con Fear. Busca que mueran a la vez sin desperdiciar DoTs."
+            ],
+            "nota": "Stats al subir: poder con hechizos o de sombras > Espíritu y Aguante > Intelecto. En Forever, Life Tap escala con Espíritu. La varita es clave: Lesser Magic Wand cuanto antes, Greater Magic Wand a 13 y Gravestone Scepter (Blackfathom Deeps). Súcubo o íncubo para pegar más en los 20; abisario en peleas peligrosas. Juego: Kargoz (Mobalytics, 17 dic)."
           }
         ],
         "leveo_pvp": [
@@ -1488,9 +1514,17 @@
               }
             ],
             "prioridad": [
-              "Corruption, Shadow Bolt y que pegue la súcubo."
+              "Manda primero al demonio para que coja amenaza.",
+              "Desde el 20: Curse of the Elements a los duros (o Curse of Weakness a los que pegan fuerte cuerpo a cuerpo). Desde que tengas Demonic Brand (20-29), Searing Pain al objetivo del demonio y renuévalo cuando se acaben las cargas.",
+              "Corruption pronto a los que vayan a durar; Bane of Agony solo si el enemigo aguanta casi toda su duración; Immolate de relleno.",
+              "Varita a los débiles para ahorrar maná; Drain Life para curarte y Drain Soul para fragmentos de alma.",
+              "Demonio: abisario desde el 10; súcubo o íncubo desde el 20 para casi todo; abisario para élites; manáfago desde el 30 para disipar."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Icy Veins (oct)",
+            "area": [
+              "Rain of Fire contra grupos desde el 20; Hellfire desde el 30 en pulls de mazmorra organizados (también te daña). DoTs solo a los que vayan a durar."
+            ],
+            "nota": "Stats al subir: poder con hechizos > crítico > golpe (Suppression lo da desde el 41) > Intelecto y Aguante. Life Tap con la vida que sobre; Health Funnel solo si el demonio se cae antes de lo que lo curas con Demonic Energies. Juego: Icy Veins (oct)."
           }
         ],
         "leveo_pvp": [
@@ -1889,10 +1923,17 @@
               }
             ],
             "prioridad": [
-              "Demonio delante, Immolate, Conflagrate y Shadow Bolt.",
-              "Shadowburn para rematar."
+              "1-19: Immolate antes de que te vean y Shadow Bolt desde lejos (su viaje te regala casi un lanzamiento). Demon Skin puesto, varita para rematar; Corruption y Bane of Agony a los duros.",
+              "Desde el 20: Shadowburn para rematar a lo que vaya a morir en menos de 8 s; Demon Armor.",
+              "Desde el 25: Conflagrate cuando a Immolate le quede poco, porque lo consume.",
+              "Desde que tengas Shadow and Flame (50-54 en esta ruta): Conflagrate y Shadowburn cada vez que vuelvan. Con Incinerate (55), pasa a ser tu hechizo principal con Immolate puesto.",
+              "Drain Life si necesitas vida; Life Tap y varita para no gastar maná de más."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Icy Veins (oct)",
+            "area": [
+              "Rain of Fire contra grupos desde el 20."
+            ],
+            "nota": "Destrucción es la que peor sube al principio (Icy Veins). Stats al subir: poder con hechizos general > golpe (hasta que Suppression lo cubre) > crítico > Intelecto y Aguante > Espíritu. Demonio: abisario para tanquear al principio; súcubo o íncubo para pegar. Juego: Icy Veins (oct)."
           }
         ],
         "leveo_pvp": [
