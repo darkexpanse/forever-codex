@@ -1103,6 +1103,16 @@
         "nombre": "Scatter Shot al foco",
         "texto": "#showtooltip Scatter Shot\n/cast [@focus,exists] Scatter Shot; Scatter Shot",
         "para": "Desorientar al que llega sin perder tu objetivo."
+      },
+      {
+        "nombre": "Auto Shot al último objetivo",
+        "texto": "#showtooltip Auto Shot\n/targetlasttarget\n/cast !Auto Shot",
+        "para": "Volver a disparar al enemigo anterior para repartir a dos (Kargoz describe este macro; texto de Codex)."
+      },
+      {
+        "nombre": "Raptor Strike con Immolation Trap",
+        "texto": "#showtooltip Raptor Strike\n/cast Raptor Strike\n/cast Immolation Trap",
+        "para": "Bestias: cuando te acerques, golpe y trampa en la misma tecla (Kargoz describe este macro; texto de Codex)."
       }
     ]
   },
@@ -1316,10 +1326,17 @@
             "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
-              "Manda la mascota, Hunter's Mark y Serpent Sting.",
-              "Deja que coja amenaza y luego Arcane Shot y Auto Shot."
+              "1-9: Auto Shot y recolócate mientras se acerca; cuerpo a cuerpo, Raptor Strike y golpes, alternando con Auto Shot (los dos temporizadores van por separado). Desde el 6, Arcane Shot por delante de Serpent Sting; desde el 8, Concussive Shot para frenar.",
+              "10-24: mascota en cuanto puedas (10). Mándala, Hunter's Mark si compensa, Auto Shot y Arcane Shot si hace falta. Desde el 16, cuando te acerques para Raptor Strike, suelta también Immolation Trap.",
+              "Desde Summon Hawk (20-29 en esta ruta): dos halcones (comparten reutilización con Arcane Shot), Immolation Trap y Serpent Sting solo si el enemigo va a durar.",
+              "Desde el 30: Intimidation para controlar o devolver la amenaza a la mascota; Feign Death para emergencias.",
+              "Desde el 40: Bestial Wrath y Rapid Fire contra élites y peleas difíciles. A enemigos normales les basta con mascota, halcones y Auto Shot."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: Kargoz (Mobalytics, 17 dic)",
+            "area": [
+              "Multi-Shot y trampas contra varios, con la mascota bien colocada. Aimed Shot (20) solo cuando puedas quedarte quieto."
+            ],
+            "nota": "Stats al subir: Agilidad y crítico (la mascota hereda el 100 % de tu crítico), poder de ataque, Intelecto y luego Aguante y armadura, que también protegen a la mascota. Gasto de maná: Immolation Trap es lo que más daño da por maná, luego Summon Hawk y Serpent Sting; no pongas efectos a lo que va a morir ya. Juego: Kargoz (Mobalytics, 17 dic)."
           }
         ],
         "leveo_pvp": [
@@ -1895,11 +1912,18 @@
                 "nota": ""
               }
             ],
-            "fuente": "Árbol: Timesaver (dic) · Orden y prioridad: criterio de Codex",
+            "fuente": "Árbol: Timesaver (dic) · Orden: criterio de Codex · Prioridad: Icy Veins (oct)",
             "prioridad": [
-              "Mascota delante, Serpent Sting, Aimed Shot y Arcane Shot."
+              "1-9: Auto Shot mientras retrocedes; cuerpo a cuerpo, golpes y Raptor Strike.",
+              "Desde el 10: Hunter's Mark antes de empezar y la mascota delante para que coja amenaza.",
+              "Serpent Sting cuando la mascota esté pegando, Aimed Shot cada vez que vuelva y Auto Shot.",
+              "Disengage si le quitas la amenaza a la mascota. Arcane Shot solo si te sobra maná.",
+              "Rapid Fire para élites o enemigos grandes."
             ],
-            "nota": "El orden lo pone Codex, porque la fuente no lo publica. Bestias sube más cómodo."
+            "nota": "Stats al subir: daño del arma (mejor lenta y que pegue fuerte), golpe, Agilidad, crítico e Intelecto (con Careful Aim, justo detrás de Agilidad). Maná: Rapid Killing y Rapid Recuperation; Auto Shot y la mascota matan sin gastar. Un oso es buena mascota para subir por el daño de Swipe. Bestias sube más cómodo. Juego: Icy Veins (oct).",
+            "area": [
+              "Multi-Shot en vez de Aimed Shot, Explosive Trap cada vez que esté lista y Volley contra grupos grandes. La mascota coge poca amenaza en área: mejor de uno en uno."
+            ]
           }
         ],
         "leveo_pvp": [
