@@ -115,10 +115,10 @@
     "visto": "2026-12-07"
    },
    "502-0053452501521051-5": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-16"
+    "visto": "2026-12-19"
    },
    "502-0053552501520051-5": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -134,6 +134,12 @@
     "fuente": "la ruta de leveo pvp",
     "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-07"
+   },
+   "5120221505101231-3-5050002212": {
+    "fuente": "Codex IA · juicio (rúbrica v1)",
+    "origen": "ia-juicio",
+    "url": "data/juicios.json",
+    "visto": "2026-12-19"
    },
    "53200005001-005005-5002302300500221": {
     "fuente": "wowsims (simulador, 7 dic)",
@@ -193,10 +199,10 @@
     "visto": "2026-12-10"
    },
    "053403102-055030110051202151-01": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-16"
+    "visto": "2026-12-19"
    },
    "1500331303121341-2552000103002-": {
     "fuente": "Rankedboost (21 nov)",
@@ -304,10 +310,10 @@
     "visto": "2026-12-07"
    },
    "050022-53200032023012125001-055": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.68)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-16"
+    "visto": "2026-12-19"
    },
    "050022-55000032023012125001-055": {
     "fuente": "Rankedboost (21 nov)",
@@ -338,6 +344,11 @@
     "fuente": "Skill Capped (29 nov)",
     "url": "https://www.skill-capped.com/wowarticles/forever/guides/",
     "visto": "2026-12-07"
+   },
+   "552022011--0553005103113051": {
+    "fuente": "Timesaver (5 dic)",
+    "url": "https://timesaver.gg/guides/wow-forever/druid/restoration/talents",
+    "visto": "2026-12-19"
    },
    "5532220115001321--5553": {
     "fuente": "wowsims (simulador, 7 dic)",

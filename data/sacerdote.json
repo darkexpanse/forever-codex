@@ -4,12 +4,12 @@
   "color": "#e8e8e8",
   "resumen": "Sombras es el leveo más eficiente (en solitario y en grupo) y explota a 40 con Forma de las Sombras, muy mejorada en Forever. Disciplina es la reina de los duelos y del PvP de grupo; Sagrado, el sanador clásico de banda.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedad de Forever: todos los sacerdotes tienen Devouring Plague y Fear Ward (20), Divine Spirit (30) y Shadow Word: Death (32) de base.",
   "leveo": {
@@ -657,7 +657,7 @@
       "confianza": "Teoría de guías, sin consenso",
       "fuente": "https://mobalytics.gg/wow-forever/classes/discipline-priest-guide-progress",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -666,7 +666,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-17",
+      "revisado": "2026-12-19",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     }
   ],
@@ -1441,7 +1441,7 @@
               "Power Infusion al mejor lanzador, cuando vaya a soltar su daño."
             ],
             "aviso": "Simulador en pruebas y sin datos reales de banda todavía (abrieron el 9 dic). Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
-            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic): 31/20/0"
+            "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic; repasada el 16 dic con el hotfix del 15 dic): 31/20/0"
           }
         ],
         "bg": [

@@ -4,12 +4,12 @@
   "color": "#c69b6d",
   "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -684,7 +684,7 @@
       "confianza": "Confirmado el anillo; la pareja, sin confirmar",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     },
     {
       "nombre": "Cold Flame Saber + mago de escarcha",
@@ -693,7 +693,7 @@
       "confianza": "Especulativo para guerrero",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     }
   ],
   "fuentes": [
@@ -1093,7 +1093,7 @@
               "Spearing Strike para desmontar a sanadores y portadores.",
               "Intimidating Shout para separar al sanador."
             ],
-            "nota": "Si mueres mucho, pasa 3 puntos de Enrage a Iron Will: desde el 15 dic es un talento de 3 puntos y con 3 ya da el 15 % entero (los otros 2 pueden quedarse en Enrage, que también cambió ese día).",
+            "nota": "Si mueres mucho, pasa 3 puntos de Enrage a Iron Will: desde el 15 dic es un talento de 3 puntos y con 3 ya da el 15 % entero (los otros 2 pueden quedarse en Enrage, que también cambió ese día). Desde el hotfix del 18 dic Iron Will funciona de verdad: hasta entonces no acortaba ni miedos ni aturdimientos por un error.",
             "fuente": "Skill Capped (25 nov) · Timesaver: mismo árbol",
             "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
           }
@@ -1977,7 +1977,7 @@
                     "codex": true
                   }
                 ],
-                "por_que": "Iron Will completo (3/3 = 15 %), Last Stand, Vanguard y el silencio de Shield Bash antes del 30.",
+                "por_que": "Iron Will completo (3/3 = 15 % menos de aturdimientos y miedos; funciona desde el arreglo del 18 dic), Last Stand, Vanguard y el silencio de Shield Bash antes del 30.",
                 "nota": ""
               },
               {

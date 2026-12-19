@@ -4,12 +4,12 @@
   "color": "#8788ee",
   "resumen": "Aflicción con abisario es el leveo (con el cazador, el que más rápido sube en solitario según Rankedboost). Para Kargoz es «una de las clases de PvP más completas de Forever», sobre todo el híbrido Soul Link / Siphon Life. Novedad: los DoTs pueden ser críticos, y Banes y Curses ahora van separados.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Árboles en orden Aflicción / Demonología / Destrucción. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -613,7 +613,7 @@
     },
     {
       "nivel": "40",
-      "que": "Misión de montura: Felsteed."
+      "que": "Misión de montura: Felsteed. Si la hiciste sin Apprentice Riding, desde el hotfix del 18 dic te la enseñan gratis Zevrost (Cleft of Shadow, Orgrimmar) o Ursula Deline (Slaughtered Lamb, Ventormenta)."
     },
     {
       "nivel": "60",
@@ -633,7 +633,7 @@
       "confianza": "Confirmado",
       "fuente": "https://conquestcapped.com/guides/wow-forever/wow-forever-class-quests/",
       "estado": "vigente",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     }
   ],
   "fuentes": [

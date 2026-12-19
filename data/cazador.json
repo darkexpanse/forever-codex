@@ -4,13 +4,13 @@
   "color": "#aad372",
   "resumen": "Uno de los leveos más fáciles y eficientes: la mascota tanquea y apenas paras. Bestias es el leveo recomendado; Puntería era de lo más fuerte en daño hasta el nerf del 4 dic; Supervivencia puede ir cuerpo a cuerpo. Kargoz lo ve como candidato a definir el meta de PvP.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "mascotas": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "mascotas": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Novedades de Forever: Summon Hawk (halcones que te acompañan), Lone Wolf (jugar sin mascota), Sniper Shot y trampas en combate.",
   "leveo": {
@@ -768,7 +768,7 @@
       "confianza": "Confirmado",
       "fuente": "https://buyboost.com/news/wow-forever/forever-quest-weapons",
       "estado": "vigente",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     },
     {
       "nombre": "Cold Flame Saber (para supervivencia cuerpo a cuerpo)",
@@ -777,7 +777,7 @@
       "confianza": "Especulativo para cazador: el artículo lo apunta como combo con un mago de escarcha",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "sin_confirmar",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -786,7 +786,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-17",
+      "revisado": "2026-12-19",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     }
   ],
@@ -1682,6 +1682,48 @@
             ],
             "fuente": "Build: Icy Veins · Juego: criterio de Codex",
             "ruta": "pvp"
+          },
+          {
+            "id": "bm-mundo-ia",
+            "titulo": "Mundo, con Improved Tracking (IA)",
+            "origen": "ia-juicio",
+            "arbol": {
+              "Deadly Aspects": 5,
+              "Improved Revive Pet": 2,
+              "Focused Fire": 2,
+              "Endurance Training": 1,
+              "Bestial Swiftness": 1,
+              "Pathfinding": 2,
+              "Unleashed Fury": 5,
+              "Summon Hawk": 1,
+              "Ferocity": 5,
+              "Intimidation": 1,
+              "Bestial Discipline": 2,
+              "Frenzy": 3,
+              "Bestial Wrath": 1,
+              "Hawk Eye": 3,
+              "Improved Tracking": 5,
+              "Entrapment": 5,
+              "Clever Traps": 2,
+              "Deterrence": 1,
+              "Surefooted": 2,
+              "Survival Tactics": 2
+            },
+            "puntos": "31 / 3 / 17",
+            "apertura": [
+              "Track Humanoids puesto antes de buscar pelea: Improved Tracking solo suma contra el tipo que rastreas.",
+              "Hunter's Mark y mascota de lejos, Serpent Sting y Arcane Shot."
+            ],
+            "prioridad": [
+              "Cuando llegue: Intimidation, trampa y aléjate.",
+              "Deterrence si te pegan cuerpo a cuerpo.",
+              "Feign Death para cortar la pelea.",
+              "Cambia de rastreo solo fuera de combate: sin Track Humanoids pierdes el 5 % contra jugadores."
+            ],
+            "evidencia": "Igual que «Mundo» (Bestias + trampas de Icy Veins, 31 oct) salvo los 5 puntos de la primera fila de Supervivencia: en vez de Deflection 5/5 (+5 % de parada, un relleno que puso Codex, no Icy Veins), Improved Tracking 5/5, que según los datos del juego aumenta un 5 % todo el daño que haces al tipo de criatura que rastreas. En el mundo rastreas humanoides para ver a los jugadores, así que es un 5 % más de daño tuyo en cada pelea. Pierdes la parada, que solo sirve si te pegan de frente cuerpo a cuerpo, justo lo que el cazador intenta evitar. No suma al daño de la mascota.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada. Contra pícaros y guerreros que no te sueltas, Deflection puede salvar algún golpe más; la de «Mundo» sigue siendo válida.",
+            "arbol_de": "Icy Veins (BM PvP / World / Leveling, 31 oct) con Improved Tracking 5/5 en lugar del relleno de Codex",
+            "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]
       }
@@ -2145,11 +2187,11 @@
               "Aimed Shot.",
               "Sniper Shot solo si no hay otro disparo listo."
             ],
+            "juego_revisado": true,
             "nota": "Sale de «Un objetivo, con mascota» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Un objetivo, con mascota» moviendo 1 punto de Efficiency a Barrage. En el simulador hace un 0,32 % más de daño a un objetivo (972 → 976 dps, con 50.000 combates por build). Quita puntos de Efficiency, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.68",
-            "juego_revisado": true
+            "fuente": "Codex IA · simulación con wowsims v1.0.95"
           }
         ],
         "bg": [

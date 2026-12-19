@@ -117,7 +117,8 @@ def main(repo):
         if x.get("randomSuffixOptions") and o.get("randPropPoints"):
             y["R"] = [o["randPropPoints"], x["randomSuffixOptions"]]
             for i in x["randomSuffixOptions"]:
-                suf[i] = [sufs[i]["name"], {str(k): v for k, v in enumerate(sufs[i]["stats"]) if v}]
+                st = sufs[i].get("stats") or sufs[i].get("unitStats", {}).get("stats", [])   # desde v1.0.95, bajo unitStats
+                suf[i] = [sufs[i]["name"], {str(k): v for k, v in enumerate(st) if v}]
         obj.append(y)
     obj.sort(key=lambda y: y["i"])
     sal = {"fuente": "https://github.com/wowsims/forever", "commit": commit, "fecha": fecha, "clases": clases, "especs": especs, "sufijos": suf}

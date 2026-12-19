@@ -74,22 +74,35 @@ def _mago(equipo, apl, talentos, imbue, distancia=20):
                    {"channelClipDelayMs": 100, "channelClipDelayMaxMs": 250, "distanceFromTarget": distancia, "profession1": "Engineering", "profession2": "Tailoring"})
 
 
-def _picaro(equipo, talentos, punalada=False):
-    cons = {"flaskId": C("FlaskOfNaturalAggression"), "elixirIds": [C("ElixirOfTheMongoose"), C("ElixirOfGreaterFortitude"), C("ElixirOfGreaterStrength")], "extraIds": [C("JujuMight"), C("GroundScorpokAssay"), C("DragonbreathChili")],
-            "foodId": C("SwiftstrikeSteak"), "offensivePotId": C("MajorFrenzyPotion"), "conjuredId": C("ThistleTea"), "mhImbueId": C("DenseWeightstone"), "ohImbueId": C("DenseSharpeningStone"),
-            "mhWeaponImbueId": C("InstantPoisonVI"), "ohWeaponImbueId": C("DeadlyPoisonIV")}
+def _picaro(equipo, talentos, punalada=False, veneno_mh="instant"):
+    # v1.0.95: frasco de precisión, Elixir of Minor Force, Juju Power y piedras elementales; Combate y Sutileza Death Mark
+    # llevan Deadly Poison en la mano principal («Deadly MH»), Mutilate e Instant MH como antes.
+    mh, oh = ("InstantPoisonVI", "DeadlyPoisonIV") if veneno_mh == "instant" else ("DeadlyPoisonIV", "InstantPoisonVI")
+    cons = {"flaskId": C("FlaskOfNaturalPrecision"), "elixirIds": [C("ElixirOfTheMongoose"), C("ElixirOfGreaterFortitude"), C("ElixirOfMinorForce")],
+            "extraIds": [C("JujuMight"), C("JujuPower"), C("GroundScorpokAssay"), C("DragonbreathChili")],
+            "foodId": C("SwiftstrikeSteak"), "offensivePotId": C("MajorFrenzyPotion"), "conjuredId": C("ThistleTea"), "mhImbueId": C("ElementalSharpeningStone"), "ohImbueId": C("ElementalSharpeningStone"),
+            "mhWeaponImbueId": C(mh), "ohWeaponImbueId": C(oh)}
     apl = _variables(_json("rogue/dps/apls/default.apl.json"), {"Start In Stealth": "false", "Use Backstab": "true" if punalada else "false", "Use Expose Armor": "false"})
-    return _manual("ClassRogue", "rogue", {"classOptions": {}}, "RaceHuman", _json(f"rogue/dps/gear_sets/{equipo}.gear.json"), apl, talentos, cons,
+    return _manual("ClassRogue", "rogue", {"classOptions": {}}, "RaceHuman", _json(f"rogue/dps/gear_sets/{equipo}/{equipo}_preraid.gear.json"), apl, talentos, cons,
                    {"markOfTheWild": True, "strengthOfEarthTotem": 1, "windfuryTotem": True, "battleShout": 1, "leaderOfThePack": True, "graceOfAirTotem": 1, "powerWordFortitude": True},
                    {"greaterBlessingOfKings": True, "greaterBlessingOfMight": 1}, {"curseOfRecklessness": True, "giftOfArthas": True, "sunderArmor": True, "curseOfElements": True},
                    otros={"distanceFromTarget": 5})
 
 
+def _picaro_snd(s, talentos):
+    """Como la web de wowsims (v1.0.95, derivedSettings de spec.ts): Slice and Dice solo con Improved Slice and Dice 3/3
+    (sexto dígito del árbol de Asesinato)."""
+    a = talentos.split("-")[0]
+    con = len(a) > 5 and a[5] == "3"
+    s["player"]["rotation"] = _variables(s["player"]["rotation"], {"Use Slice and Dice": "true" if con else "false"})
+    return s
+
+
 def _guerrero(equipo, apl, talentos, dos_manos):
-    cons = {"flaskId": C("FlaskOfNaturalAggression"), "foodId": C("SmokedDesertDumplings"), "explosiveId": C("SAFTCleverDynamite"), "mhImbueId": C("DenseSharpeningStone" if dos_manos else "DenseWeightstone"),
+    cons = {"flaskId": C("FlaskOfNaturalAggression"), "foodId": C("SmokedDesertDumplings"), "explosiveId": C("SAFTCleverDynamite"), "mhImbueId": C("ElementalSharpeningStone"),
             "extraIds": [C("GoblinSapperCharge"), C("JujuPower"), C("JujuMight"), C("BoglingRoot"), C("ROIDS"), C("DragonbreathChili")],
             "elixirIds": [C("ElixirOfTheMongoose")], "resourcePotId": C("MightyRagePotion")}
-    if not dos_manos: cons["ohImbueId"] = C("DenseSharpeningStone")
+    if not dos_manos: cons["ohImbueId"] = C("ElementalSharpeningStone")   # v1.0.95: piedra elemental en las dos manos
     # rotación «simple» por defecto: ayuda con Sunder Armor, sin Recklessness, con cambio de actitud, Overpower, Rend y Hamstring
     rot = _ocultar(_json(f"warrior/dps/apls/{apl}.apl.json"), {"Recklessness ON/OFF": True, "Stance Dance ON/OFF": False, "Sunder Armor": False, "Sunder Armor: Refresh": True,
                                                                "Overpower Weaving": False, "Rend Weave ON/OFF": False, "Hamstring Weave ON/OFF": False})
@@ -190,10 +203,10 @@ ESCENARIOS = {
         dict(id="escarcha", nombre="Escarcha", para=["escarcha"], preset="mage/dps (Frost Incin)", f=lambda: _mago("preraidFrost", "frost", "203205-5-053500011121331251", "ScrollOfImbueGreaterFrost")),
     ],
     "picaro": [
-        dict(id="mutilar", nombre="Asesinato, Mutilate", para=["asesinato"], preset="rogue/dps (Asn Muti)", f=lambda: _picaro("muti", "00530311231251031-32030302020103-001")),
-        dict(id="combate_ss", nombre="Combate, Sinister Strike", para=["combate"], preset="rogue/dps (Combat SS)", f=lambda: _picaro("sinister", "00530320201-3200132202012321551")),
-        dict(id="combate_bs", nombre="Combate, Backstab", para=["combate"], preset="rogue/dps (Combat BS)", f=lambda: _picaro("backstab", "005303002-3203030202012321351-005", True)),
-        dict(id="hemo", nombre="Sutileza, Hemorrhage", para=["sutileza"], preset="rogue/dps (Subtlety Death Mark)", f=lambda: _picaro("hemo", "00530301-320003-025210231321101151")),
+        dict(id="mutilar", nombre="Asesinato, Mutilate", para=["asesinato"], preset="rogue/dps (Mutilate, Pre-raid)", f=lambda: _picaro("muti", "00530311231251031-32030302020103-001"), ajuste=_picaro_snd),
+        dict(id="combate_ss", nombre="Combate, Sinister Strike", para=["combate"], preset="rogue/dps (Combat Sinister Strike, Pre-raid)", f=lambda: _picaro("sinister", "00530320201-3200132202012321551", veneno_mh="deadly"), ajuste=_picaro_snd),
+        dict(id="combate_bs", nombre="Combate, Backstab", para=["combate"], preset="rogue/dps (Combat Backstab, Pre-raid)", f=lambda: _picaro("backstab", "005303002-3203030202012321351-005", True, veneno_mh="deadly"), ajuste=_picaro_snd),
+        dict(id="hemo", nombre="Sutileza, Hemorrhage", para=["sutileza"], preset="rogue/dps (Subtlety Death Mark, Pre-raid)", f=lambda: _picaro("hemo", "005320012-320002-025210231321101151", veneno_mh="deadly"), ajuste=_picaro_snd),
     ],
     "guerrero": [
         dict(id="furia", nombre="Furia, dos armas", para=["furia"], preset="warrior/dps (Fury)", f=lambda: _guerrero("prebis_fury", "fury", "30303213102-050530035122100231", False)),
@@ -230,7 +243,12 @@ def escenario(clase, eid, talentos=None):
 # v1.0.68 (16 dic): guerrero cambia los talentos de Furia (el punto de Enrage va a Spearing Strike; desaparece el preset
 # «Fury Dragonkin/Giant») y de Armas (Enrage y Reckless Swings), transcritos arriba. Mago solo cambia el equipo por defecto
 # de sus builds al de banda; aquí se sigue midiendo con el previo a banda, como el resto de clases (método del motor).
-TS_VISTO = {"mago": "ee02c45d6d14", "picaro": "52e8973408c0", "guerrero": "1ef728831d13", "druida": "4e5aea9036df"}
+# v1.0.95 (19 dic): pícaro pasa sus equipos a carpetas (el previo a banda es <equipo>/<equipo>_preraid, el mismo archivo),
+# cambia consumibles (frasco de precisión, Minor Force, Juju Power, piedras elementales), pone Deadly Poison en la mano
+# principal de Combate y Sutileza, cambia el preset de Sutileza Death Mark («No Slice») y decide Slice and Dice por
+# Improved Slice and Dice 3/3 (`_picaro_snd`). Guerrero solo cambia las piedras a Elemental Sharpening Stone.
+# Los equipos «BiS» nuevos de pícaro y guerrero no se usan: se sigue midiendo con el previo a banda.
+TS_VISTO = {"mago": "ee02c45d6d14", "picaro": "77020fdc505a", "guerrero": "6da9c9c2fa41", "druida": "4e5aea9036df"}
 
 
 def transcripcion_al_dia(clase):

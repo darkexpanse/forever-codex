@@ -161,11 +161,11 @@
    "fecha": "2026-12-13"
   },
   "cazador/bestias/mundo": {
-   "id": "bm-mundo",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "id": "bm-mundo-ia",
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "motivo": "Mismo reparto de Icy Veins, pero los 5 puntos de relleno que puso Codex (Deflection, +5 % de parada) pasan a Improved Tracking: +5 % de todo tu daño contra lo que rastreas, y en el mundo rastreas humanoides. La de «Mundo» con Deflection es mejor solo si te van a pegar cuerpo a cuerpo de frente toda la pelea (pícaro o guerrero que no te suelta)."
   },
   "cazador/bestias/raid": {
    "id": "bm-raid",
@@ -283,8 +283,8 @@
    "id": "sha2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1515 dps.",
-   "fecha": "2026-12-16"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1537 dps.",
+   "fecha": "2026-12-19"
   },
   "chaman/elemental/mundo": {
    "id": "ele-fb-mundo",
@@ -296,9 +296,9 @@
   "chaman/elemental/raid": {
    "id": "sha3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1012 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1030 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-19"
   },
   "chaman/mejora/bg": {
    "id": "sha9",
@@ -526,10 +526,10 @@
   },
   "druida/restauracion/raid": {
    "id": "resto-raid",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "tipo": "consenso",
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "motivo": "La 11/0/40 la publican Icy Veins, Rankedboost, Metammo y Leprestore; la 18/0/33, solo Timesaver (5 dic), con un registro real del primer gremio del mundo que dice el reparto por árbol pero no los talentos. Method (13 dic) nombra el mismo núcleo de las dos sin dar los puntos. Con una sola banda de muestra no basta para cambiar: si te toca pegar entre curas, la 18/0/33."
   },
   "guerrero/armas/bg": {
    "id": "war4",
@@ -556,8 +556,8 @@
    "id": "war2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 632 dps.",
-   "fecha": "2026-12-16"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 642 dps.",
+   "fecha": "2026-12-19"
   },
   "guerrero/armas/mundo": {
    "id": "war5",
@@ -598,8 +598,8 @@
    "id": "war7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 714 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 735 dps.",
+   "fecha": "2026-12-19"
   },
   "guerrero/furia/mundo": {
    "id": "war10",
@@ -787,8 +787,8 @@
    "id": "pal9-ia",
    "tipo": "juicio",
    "criterios": 1,
-   "fecha": "2026-12-08",
-   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom. El resto es idéntico a la publicada."
+   "fecha": "2026-12-19",
+   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom; el resto es idéntico a la publicada (Timesaver y Conquest Capped). Conquest Capped (10 dic) también mete Guardian's Favor e Improved Hammer of Justice en sus builds de PvP de bandera y nodos. La publicada es mejor si te toca aguantar a un jefe o a varios cuerpo a cuerpo a la vez y necesitas no recibir críticos."
   },
   "paladin/proteccion/leveo": {
    "id": "pal6",
@@ -815,8 +815,8 @@
    "id": "pal10-ia",
    "tipo": "juicio",
    "criterios": 1,
-   "fecha": "2026-12-08",
-   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom. El resto es idéntico a la publicada."
+   "fecha": "2026-12-19",
+   "motivo": "Cambia defensa, que es para jefes, por más aturdimiento y más Freedom; el resto es idéntico a la publicada (Timesaver y Conquest Capped). Conquest Capped (10 dic) también mete Guardian's Favor e Improved Hammer of Justice en sus builds de PvP de bandera y nodos. La publicada es mejor si te toca aguantar a un jefe o a varios cuerpo a cuerpo a la vez y necesitas no recibir críticos."
   },
   "paladin/proteccion/raid": {
    "id": "pal8",
@@ -976,8 +976,8 @@
    "id": "rog7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 809 dps.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 812 dps.",
+   "fecha": "2026-12-19"
   },
   "picaro/combate/mundo": {
    "id": "rog10-ia",
@@ -1737,9 +1737,9 @@
   },
   "cazador/bm-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "veredicto": "mejorable",
-   "resumen": "La misma ruta del leveo PvP: buena, con cinco puntos de relleno mejorables.",
+   "resumen": "La misma ruta del leveo PvP: buena, con cinco puntos de relleno mejorables; la alternativa de la IA los cambia por Improved Tracking.",
    "notas": {
     "apertura": [
      "fuerte",
@@ -2784,7 +2784,7 @@
   },
   "guerrero/war4": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "veredicto": "buena",
    "resumen": "La de Armas que usan casi todos: recorte de curas y control justo.",
    "notas": {
@@ -2794,7 +2794,7 @@
     ],
     "supervivencia": [
      "floja",
-     "Nada defensivo; la propia fuente sugiere pasar Enrage a Iron Will si mueres mucho."
+     "Nada defensivo. La propia fuente sugiere pasar Enrage a Iron Will si mueres mucho, y desde el arreglo del 18 dic esa opción vale más: hasta entonces Iron Will no acortaba nada."
     ],
     "remate": [
      "fuerte",
@@ -3014,9 +3014,9 @@
   },
   "guerrero/war15-lv": {
    "criterios": 1,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-19",
    "veredicto": "buena",
-   "resumen": "Iron Will completo, Last Stand y el silencio de Shield Bash llegan antes del 30, que es cuando más te cazan; desde el 15 dic Iron Will cuesta 2 puntos menos.",
+   "resumen": "Iron Will completo, Last Stand y el silencio de Shield Bash llegan antes del 30, que es cuando más te cazan; desde el 18 dic Iron Will funciona de verdad contra miedos y aturdimientos.",
    "notas": {
     "huida": [
      "correcta",
@@ -3034,7 +3034,7 @@
    "talentos": [
     {
      "n": "Iron Will",
-     "por": "3/3 a nivel 23: 15 % menos de aturdimientos y miedos."
+     "por": "3/3 a nivel 23: 15 % menos de aturdimientos y miedos (funciona desde el arreglo del 18 dic; antes no hacía nada)."
     },
     {
      "n": "Cruelty",
@@ -5169,7 +5169,7 @@
   },
   "guerrero/prot-fb-bg": {
    "criterios": 1,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-19",
    "veredicto": "buena",
    "resumen": "La de Forever Battlegrounds ajustada al hotfix del 15 dic: Iron Will 3/3 da el mismo 15 % y los 2 puntos libres van a crítico.",
    "notas": {
@@ -5189,7 +5189,7 @@
    "talentos": [
     {
      "n": "Iron Will",
-     "por": "3/3 ya da el 15 % entero tras el hotfix del 15 dic."
+     "por": "3/3 da el 15 % entero tras el hotfix del 15 dic, y desde el arreglo del 18 dic por fin se aplica."
     },
     {
      "n": "Cruelty",
@@ -5210,7 +5210,7 @@
   },
   "guerrero/prot-fb-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-19",
    "veredicto": "buena",
    "resumen": "La de Forever Battlegrounds ajustada al hotfix del 15 dic: Iron Will 3/3 da el mismo 15 % y los 2 puntos libres van a crítico.",
    "notas": {
@@ -5230,7 +5230,7 @@
    "talentos": [
     {
      "n": "Iron Will",
-     "por": "3/3 ya da el 15 % entero tras el hotfix del 15 dic."
+     "por": "3/3 da el 15 % entero tras el hotfix del 15 dic, y desde el arreglo del 18 dic por fin se aplica."
     },
     {
      "n": "Cruelty",
@@ -5251,7 +5251,7 @@
   },
   "guerrero/fury-fb": {
    "criterios": 1,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-19",
    "veredicto": "buena",
    "resumen": "La de Forever Battlegrounds ajustada al 15 dic: Iron Will 3/3 y los 2 puntos a Improved Bloodrage para no perder Last Stand.",
    "notas": {
@@ -5271,7 +5271,7 @@
    "talentos": [
     {
      "n": "Iron Will",
-     "por": "3/3 ya da el 15 % entero tras el hotfix."
+     "por": "3/3 ya da el 15 % entero tras el hotfix del 15 dic, y desde el arreglo del 18 dic por fin se aplica."
     },
     {
      "n": "Improved Bloodrage",
@@ -5496,6 +5496,43 @@
      "por": "Stoneskin y Grounding Totem."
     }
    ]
+  },
+  "cazador/bm-mundo-ia": {
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "veredicto": "buena",
+   "resumen": "La de Icy Veins con el relleno de Codex cambiado por 5 % de daño contra jugadores.",
+   "notas": {
+    "apertura": [
+     "fuerte",
+     "Bestial Wrath y un 5 % más de tu daño mientras rastreas humanoides."
+    ],
+    "huida": [
+     "correcta",
+     "Deterrence y trampas con Entrapment 5/5, como la de fuente."
+    ],
+    "control": [
+     "fuerte",
+     "Intimidation y raíces de trampa a todos los que pille."
+    ],
+    "solo": [
+     "fuerte",
+     "La mascota aguanta y tú pegas un 5 % más."
+    ]
+   },
+   "talentos": [
+    {
+     "n": "Improved Tracking",
+     "por": "5 % más de daño contra el tipo rastreado; en el mundo, humanoides: los jugadores."
+    },
+    {
+     "n": "Entrapment",
+     "por": "cada trampa enraíza 5 s a todos los que pilla."
+    }
+   ],
+   "sin_determinar": [
+    "Improved Tracking contra un druida transformado (si sigue contando como humanoide)"
+   ]
   }
  },
  "historial": [
@@ -5530,6 +5567,22 @@
    "despues": "sha13",
    "tipo": "consenso",
    "motivo": "Se mantiene: se suma el reparto del primer gremio del mundo en Hyjal y el hotfix del 15 dic, que dobla Tidal Focus."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "cazador/bestias/mundo",
+   "antes": "bm-mundo",
+   "despues": "bm-mundo-ia",
+   "tipo": "juicio",
+   "motivo": "Mismo reparto de Icy Veins, pero los 5 puntos de relleno que puso Codex (Deflection, +5 % de parada) pasan a Improved Tracking: +5 % de todo tu daño contra lo que rastreas, y en el mundo rastreas humanoides. La de «Mundo» con Deflection es mejor solo si te van a pegar cuerpo a cuerpo de frente toda la pelea (pícaro o guerrero que no te suelta)."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "druida/restauracion/raid",
+   "antes": "resto-raid",
+   "despues": "resto-raid",
+   "tipo": "consenso",
+   "motivo": "Se mantiene; entra como alternativa la 18/0/33 de Timesaver (5 dic) con su código completo."
   }
  ]
 }

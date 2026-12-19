@@ -67,6 +67,11 @@
    "verificado": true
   },
   {
+   "en": "Apprentice Riding",
+   "es": "Equitación de aprendiz",
+   "verificado": false
+  },
+  {
    "en": "Arcane Blast",
    "es": "Explosión Arcana",
    "verificado": true
@@ -3160,6 +3165,11 @@
    "en": "Toughness",
    "es": "Dureza",
    "verificado": true
+  },
+  {
+   "en": "Track Humanoids",
+   "es": "Rastrear humanoides",
+   "verificado": false
   },
   {
    "en": "Tranquil Spirit",

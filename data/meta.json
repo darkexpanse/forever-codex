@@ -1,18 +1,31 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-18",
-  "version_juego": "1.60.1 (build 71309)",
+  "actualizado": "2026-12-19",
+  "version_juego": "1.60.1 (build 71542)",
   "aviso": {
     "nivel": "info",
-    "titulo": "HOTFIX DEL 17 DIC: ARREGLOS PARA MAGO ARCANO Y BRUJO, Y MÁS HIERBAS",
-    "texto": "Hotfix del 17 dic (publicado por Blizzard el 18 dic): Arcane Wrath ya se beneficia de Arcane Subtlety y del racial gnomo Eureka!, y Counterspell de Arcane Subtlety; la canalización de Rain of Fire (brujo) deja de acelerarse con la celeridad; Leader of the Pack y Moonkin Aura ya no se suman al bufo de la silla de acampada. Blizzard corrige una errata: The Wild King pierde un 40 % de vida, no un 60 %. Se recoge el doble de hierbas. Ninguna build cambia. Sigue vigente el hotfix del 16 dic (arreglo de Enrage y bandas más fáciles) y el del 15 dic: suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike, Mortal Strike, Enrage e Iron Will (3 puntos).",
+    "titulo": "HOTFIX DEL 18 DIC: IRON WILL YA FUNCIONA",
+    "texto": "Hotfix del 18 dic: Iron Will (guerrero) no estaba reduciendo la duración de miedos y aturdimientos; ahora sí, un 15 % a 3/3. Los bufos de acampada ya no se pierden al recibir otro parecido, algunos conjuntos con poder de ataque contra criaturas suman ya a distancia y paladines y brujos sin Apprentice Riding pueden aprenderla gratis. Ninguna build cambia. Siguen vigentes el hotfix del 17 dic (Arcane Wrath del mago Arcano, Rain of Fire del brujo y el doble de hierbas), el del 16 dic (Enrage y bandas más fáciles) y el del 15 dic (suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike, Mortal Strike, Enrage e Iron Will, que pasa a 3 puntos).",
     "afecta": [
-      "mago",
-      "brujo"
+      "guerrero"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-18",
+      "clase": "Guerrero",
+      "cambio": "Arreglo: Iron Will no estaba reduciendo la duración de los miedos y aturdimientos; ahora sí (15 % a 3/3, según los datos del juego).",
+      "impacto": "Las builds de PvP que llevan Iron Will 3/3 ganan por fin lo que prometía el talento: hasta el 18 dic esos 3 puntos no hacían nada contra miedos ni aturdimientos. Ningún reparto cambia.",
+      "fuente": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-18-2026/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "clase": "Todas (acampada, mazmorras, bandas, objetos y monturas)",
+      "cambio": "Los bufos de acampada ya no se pierden al recibir uno parecido: se quedan a 0 mientras dura el otro y vuelven después (por ejemplo, Blessing of Wisdom frente al pozo de maná). Algunos bonus de conjunto de poder de ataque contra un tipo de criatura ya suman también al poder de ataque a distancia. Paladines y brujos que hicieron la misión de clase de nivel 40 sin Apprentice Riding pueden aprenderla gratis con cuatro instructores. Arreglos en Blackmaw Hold, Gadgetzan, Maraudon (Shadowshard Fragments para todo el grupo) y Barrow Deeps (Sonya Darkhallow: el cofre ya se puede saquear).",
+      "impacto": "Pequeños arreglos. El de los conjuntos contra criaturas favorece al cazador que los lleve. Ninguna build ni truco de la guía cambia.",
+      "fuente": "https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-december-18-2026/"
+    },
     {
       "fecha": "2026-12-17",
       "clase": "Mago",

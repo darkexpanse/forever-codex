@@ -4,12 +4,12 @@
   "color": "#f48cba",
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Árboles en orden Sagrado / Protección / Reprensión. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -720,7 +720,7 @@
     },
     {
       "nivel": "40",
-      "que": "Misión de montura: Summon Warhorse."
+      "que": "Misión de montura: Summon Warhorse. Si la hiciste sin Apprentice Riding, desde el hotfix del 18 dic te la enseñan gratis Danitha Morr (Bandarion Keep) o Lord Grayson Shadowbreaker (catedral de Ventormenta)."
     },
     {
       "nivel": "60",
@@ -740,7 +740,7 @@
       "confianza": "Confirmado que se juega a 60; que supere a 12/8/31, sin confirmar",
       "fuente": "https://timesaver.gg/guides/wow-forever/paladin/builds/shockadin",
       "estado": "cambiado",
-      "revisado": "2026-12-17",
+      "revisado": "2026-12-19",
       "parche": "Desde el 7 dic Holy Shock cura un 20 % más de base y Oath of Light rinde un 50 % más. El daño no cambia. Desde el 15 dic Holy Shock cura el doble de base y Oath of Light no cuesta maná; tampoco eso cambia el daño."
     },
     {
@@ -750,7 +750,7 @@
       "confianza": "Sin verificar: build comprobada contra los datos de talentos, oro por hora según jugadores",
       "fuente": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
       "estado": "cambiado",
-      "revisado": "2026-12-17",
+      "revisado": "2026-12-19",
       "parche": "Va a rendir menos de lo que dice la fuente: desde el 7 dic Holy Shield, Seal of Fury y Judgement of Fury pegan un 18 % menos (a cambio, Seal of Fury convierte en absorción todo su daño); desde el 1 dic los enemigos de mazmorras de nivel 50 o más pegan un 10 % más, y desde el 20 nov solo hay 5 reinicios de mazmorra por hora."
     }
   ],
@@ -2097,7 +2097,7 @@
               "Exorcism."
             ],
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Los ajustes del 7 dic dan más amenaza y menos daño. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) tanqueó con 0/35/16, el mismo reparto.",
-            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
+            "fuente": "Árbol: Timesaver (dic) · coincide con el núcleo de Method (Jurdi, 1 dic: Iron Creed, Sacred Arbiter, Shieldsworn, Anticipation 5/5 y Pursuit of Justice) · Prioridad: wowsims (simulador, 7 dic) · uso: 58 % de los Protección a 60 (aotc.gg)"
           }
         ],
         "bg": [
@@ -2131,7 +2131,8 @@
               "Hammer of Justice al que capture.",
               "Bendiciones a los tuyos."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) y Conquest Capped (Sibop, 10 dic: «Battleground Tank», el mismo 0/35/16 con Reckoning 5/5 y Anticipation completa) · Juego: criterio de Codex",
+            "nota": "Conquest Capped (10 dic) propone además una de portador de bandera (0/39/12) y otra de defensor de nodos que se cura (8/43/0), las dos con Guardian's Favor e Improved Hammer of Justice; no publica sus 51 puntos, así que no están aquí."
           },
           {
             "id": "pal9-ia",
@@ -2167,7 +2168,7 @@
               "Bendiciones a los tuyos."
             ],
             "evidencia": "Es el reparto de Timesaver (0/35/16) con un cambio: los 5 puntos de Anticipation van a Improved Hammer of Justice (3) y Guardian's Favor (2). Anticipation sube la defensa, que sirve para que un jefe no te haga críticos. Improved Hammer of Justice acorta la reutilización del aturdimiento, y Guardian's Favor hace que Blessing of Protection vuelva un minuto antes y que Blessing of Freedom dure 3 s más: control y ayuda al compañero, que es lo que le falta a la build.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada. Conquest Capped (Sibop, 10 dic) va en la misma dirección en sus builds de portador de bandera y defensor de nodos (Guardian's Favor e Improved Hammer of Justice), aunque con otro reparto.",
             "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ],
@@ -2202,7 +2203,7 @@
               "Cúrate tras Hammer of Justice."
             ],
             "nota": "Matas despacio. No hay build de mundo publicada: es la de BG.",
-            "fuente": "Árbol: Timesaver (dic) · Juego: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) y Conquest Capped (Sibop, 10 dic: «Battleground Tank», el mismo 0/35/16 con Reckoning 5/5 y Anticipation completa), que la da para BG · Juego: criterio de Codex"
           },
           {
             "id": "pal10-ia",
@@ -2237,7 +2238,7 @@
               "Cúrate tras Hammer of Justice."
             ],
             "evidencia": "Es el reparto de Timesaver (0/35/16) con un cambio: los 5 puntos de Anticipation van a Improved Hammer of Justice (3) y Guardian's Favor (2). Anticipation sube la defensa, que sirve para que un jefe no te haga críticos. Improved Hammer of Justice acorta la reutilización del aturdimiento, y Guardian's Favor hace que Blessing of Protection vuelva un minuto antes y que Blessing of Freedom dure 3 s más: control y ayuda al compañero, que es lo que le falta a la build.",
-            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada.",
+            "aviso": "Propuesta de la IA de Codex con su rúbrica: ninguna fuente la publica y no está probada. Conquest Capped (Sibop, 10 dic) va en la misma dirección en sus builds de portador de bandera y defensor de nodos (Guardian's Favor e Improved Hammer of Justice), aunque con otro reparto.",
             "fuente": "Codex IA · juicio (rúbrica v1)"
           }
         ]

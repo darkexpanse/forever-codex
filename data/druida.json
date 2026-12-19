@@ -4,13 +4,13 @@
   "color": "#ff7c0a",
   "resumen": "La clase más cambiada de Forever. Feral es el leveo más cómodo (velocidad en gato, sin bajones de maná); resto es la estrella del PvP de grupo y el mejor portador de bandera; en mundo abierto el druida es casi imposible de atrapar.",
   "revision": {
-    "guia": "2026-12-17",
-    "guia_pvp": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "guia_pvp": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
   "leveo": {
@@ -1054,7 +1054,7 @@
       "confianza": "Confirmado por Blizzard (Zirene)",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -1063,7 +1063,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-17",
+      "revisado": "2026-12-19",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     },
     {
@@ -1074,7 +1074,7 @@
       "fuente": "https://eu.forums.blizzard.com/en/wow/t/thorns-nerfscalling/638519",
       "estado": "desfasado",
       "parche": "Antes del lanzamiento (30 oct) quitaron Improved Thorns y Espinas pasó a subir solo un 6 % de tu poder con hechizos. Lo comprobamos el 9 dic con los datos del juego y con el simulador.",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     }
   ],
   "fuentes": [
@@ -2288,7 +2288,7 @@
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1009 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.68"
+            "fuente": "Codex IA · simulación con wowsims v1.0.95"
           }
         ],
         "bg": [
@@ -3452,6 +3452,41 @@
             ],
             "aviso": "Pocos datos reales de banda: abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Restauración 18/0/33 (con Heart of the Wild, Improved Wrath e Insect Swarm) y 13/0/38 (Healing Focus, más de curar), con más puntos en Equilibrio que esta.",
             "fuente": "Icy Veins (4 nov) · reparto: Rankedboost, Metammo, Leprestore y Method"
+          },
+          {
+            "id": "resto-raid-eq",
+            "titulo": "Sanar en banda, con más Equilibrio",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Starlight Wrath": 5,
+              "Genesis": 5,
+              "Moonglow": 2,
+              "Nature's Majesty": 2,
+              "Nature's Reach": 2,
+              "Nature's Splendor": 1,
+              "Insect Swarm": 1,
+              "Heart of the Wild": 5,
+              "Naturalist": 5,
+              "Reflection": 3,
+              "Gift of Nature": 5,
+              "Bloom": 1,
+              "Improved Rejuvenation": 3,
+              "Swiftmend": 1,
+              "Nature's Swiftness": 1,
+              "Living Spirit": 3,
+              "Improved Regrowth": 5,
+              "Wild Growth": 1
+            },
+            "prioridad": [
+              "Rejuvenation y Regrowth en los tanques activos.",
+              "Rejuvenation por delante a quien vaya a recibir daño.",
+              "Wild Growth al grupo más tocado.",
+              "Innervate cuando lleves buena parte del maná gastado."
+            ],
+            "nota": "Frente a la de 11/0/40 deja Tranquil Spirit (Healing Touch y Tranquility más baratas) e Improved Tranquility (Tranquility con menos amenaza y menos reutilización) y se lleva Starlight Wrath, Nature's Reach e Insect Swarm, que además baja un 2 % la probabilidad de acertar del enemigo: sirve si te toca pegar entre curas o poner Insect Swarm al jefe.",
+            "aviso": "Pocos datos reales de banda: el único registro es el reparto por árbol, sin talentos, del primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic), que llevó un druida a 18/0/33 como este y otro a 13/0/38. No se puede simular.",
+            "arbol_de": "Timesaver (5 dic), código de su calculadora",
+            "fuente": "Timesaver (5 dic) · reparto real: primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo por árbol)"
           }
         ],
         "bg": [

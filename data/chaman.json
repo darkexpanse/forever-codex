@@ -4,12 +4,12 @@
   "color": "#0070dd",
   "resumen": "Mejora es el leveo (Stormstrike te da maná y se reinicia al esquivar o detener). Elemental es DPS de rayos a distancia, Restauración el sanador de banda con Riptide. En BG premade, elemental o resto son tier A por curación, Purge y tótems.",
   "revision": {
-    "guia": "2026-12-17",
-    "enfrentamientos": "2026-12-17",
-    "macros": "2026-12-17",
-    "instructor": "2026-12-17",
-    "exoticos": "2026-12-17",
-    "razas": "2026-12-17"
+    "guia": "2026-12-19",
+    "enfrentamientos": "2026-12-19",
+    "macros": "2026-12-19",
+    "instructor": "2026-12-19",
+    "exoticos": "2026-12-19",
+    "razas": "2026-12-19"
   },
   "nombres_talentos": "Árboles en orden Elemental / Mejora / Restauración. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -577,7 +577,7 @@
       "confianza": "Confirmado",
       "fuente": "https://patchbot.io/games/world-of-warcraft-forever/articles/2239-hotfixes-november-13-2026",
       "estado": "vigente",
-      "revisado": "2026-12-17"
+      "revisado": "2026-12-19"
     }
   ],
   "fuentes": [
@@ -1360,7 +1360,7 @@
             "juego_revisado": true,
             "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1054 dps frente a 1038 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.68) · Juego: rotación del simulador, resumida por Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.95) · Juego: rotación del simulador, resumida por Codex"
           },
           {
             "id": "mejora-ia",
@@ -1400,11 +1400,11 @@
               "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
               "Rage of the Farseer con los demás enfriamientos."
             ],
+            "juego_revisado": true,
             "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,54 % más de daño a un objetivo (1054 → 1060 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.68",
-            "juego_revisado": true
+            "fuente": "Codex IA · simulación con wowsims v1.0.95"
           }
         ],
         "bg": [
