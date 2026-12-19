@@ -225,10 +225,10 @@
   },
   "cazador/supervivencia/leveo": {
    "id": "sv-lv",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "",
-   "fecha": "2026-12-07"
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-19",
+   "motivo": "Se mantiene la de Timesaver: va entera a Supervivencia y suma antes daño cuerpo a cuerpo (Predator's Edge 5/5 a 34, Lightning Reflexes en los 40). La de Wowhead publica su orden y coge antes Deterrence (20) y Counterattack (25), pero no tiene Summon Hawk hasta el 51: mejor si te cuesta aguantar cuerpo a cuerpo."
   },
   "cazador/supervivencia/leveo_pvp": {
    "id": "sv-mundo-lv",
@@ -5728,6 +5728,14 @@
    "despues": "mm-lv",
    "tipo": "consenso",
    "motivo": "Mismo reparto 15/36/0; el orden pasa a ser el de Wowhead (Docoda, 17 dic) en vez de la regla de Codex."
+  },
+  {
+   "fecha": "2026-12-19",
+   "donde": "cazador/supervivencia/leveo",
+   "antes": "sv-lv",
+   "despues": "sv-lv",
+   "tipo": "juicio",
+   "motivo": "Entra como alternativa la ruta de Wowhead (Docoda, 17 dic); se mantiene la recomendada."
   }
  ]
 }
