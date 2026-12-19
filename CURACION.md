@@ -65,6 +65,21 @@ Las reglas están en `data/arnes.json` y la web las enseña en General → Revis
 - `retirados`: talentos y hechizos que ya no existen. Ningún texto los nombra salvo para decir que ya no están. Si un parche quita otro, añádelo.
 - La web pone en cada sección «Revisado el …» y `revisar_web.py` falla si falta o si está atrasada.
 
+## Mínimos de calidad (desde el 19 dic, a partir de la guía de mago)
+
+La guía de Arcano se rehízo el 19 dic y sirve de vara de medir. Estos mínimos valen para las 9 clases. `comprobar.py` los enseña como `aviso:` (no bloquean el push); en cada revisión completa, quita al menos tres avisos, empezando por las clases con más.
+
+1. **Orden de leveo de fuente antes que regla de Codex.** Antes de dejar una ruta con «Orden: regla de Codex», busca un orden publicado punto a punto: guías de creadores en Mobalytics (`mobalytics.gg/wow-forever/classes/...`), Wowhead, vídeos con el orden en la descripción. WebFetch no abre las guías de creadores de Mobalytics: ábrelas con navegador (`get_page_text`). Si aparece, añádela con su fuente, séllala con `sellar.py --ruta`, júzgala con la rúbrica y recomiéndala con motivo si rinde antes (en Arcano, Missile Barrage a 15 en vez de a 24-26 decidió el cambio). La de reparto de fuente con orden de Codex queda como alternativa.
+2. **«Cómo se juega» del leveo recomendado**, como mínimo:
+   - `prioridad` con 4 líneas o más y **por tramos de nivel** cuando la rotación cambia al abrir un talento («antes del 20…», «desde el 27…»);
+   - `area` (cómo se farmea en grupo o con tanque);
+   - en `nota`: stats para subir (no son las de 60) y, si la fuente lo da, un objeto o encantamiento barato que marque la diferencia.
+3. **Macros:** al menos 5 por clase, sacadas de guías (de clase, de PvP o de leveo) y con la fuente entre paréntesis en `para`: foco (oveja, corte, cura), parar lo que lanzas, ráfaga en un botón con `/use 13` y `/use 14`, al ratón y los procs propios de la clase. Las de una sola especialización empiezan `para` con su nombre («Arcano: …»).
+4. **Efectos contra los datos del juego.** Cualquier cifra o efecto de un talento que escribas en `prioridad`, `nota`, `por_que`, `errores` o tarjetas se comprueba en `assets/database/tooltips.json` del clon de wowsims (`spells → <id>`, con `x` por rango; el id está en `arboles.json`). Las guías a veces mezclan textos: en Arcano, una decía que Improved Channeling da golpe y en realidad evita perder tiempo de lanzamiento al recibir daño. Si el dato de la guía no cuadra con el juego, manda el juego.
+5. **Requisitos entre talentos.** Si un talento pide otro (`pre` en `arboles.json`), dilo en el `por_que` del tramo donde se coge, en las rutas que lo saltan o lo retrasan.
+6. **Qué cambia al 60.** La web lo calcula sola en las rutas de leveo (Guía → leveo → «Al llegar al 60»): compara la ruta con la build recomendada de Raid (leveo PvE) o de BG (leveo PvP). Si sale «Mueves 20 o más puntos» y hay una ruta de fuente que acaba más cerca, menciónalo en el juicio.
+7. **Doble especialización en pareja.** En `general.json → doble_espec`, cada clase da su combinación por defecto y, si una fuente o el uso lo respalda, una segunda pareja con para qué sirve cada mitad (solo por el mundo, en grupo, mazmorra, BG).
+
 ## Calculadora y comprobador (obligatorio antes de cada push)
 
 - **Antes de cada commit que toque `data/`**, ejecuta `python3 tools/comprobar.py`. Si no sale «Todo correcto», arréglalo o deja la build como estaba: no se publica una ruta que el juego no permite.

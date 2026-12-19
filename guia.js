@@ -38,6 +38,16 @@ function ordenBuild(T,arbol){ // reparto final -> orden con regla fija: talentos
   for(;;){const i=[...unos,...(ult===undefined?[]:[ult]),...prio].find(i=>falta[i]&&!pega(T,r,i)); if(i===undefined) return o; o.push(i);r[i]++;falta[i]--;ult=i}
 }
 const MODOS={leveo:"Leveo PvE",leveo_pvp:"Leveo PvP",mazmorras:"Mazmorras",raid:"Raid",bg:"Campos de batalla",mundo:"PvP de mundo",otras:"Otras builds"};
+function alSesenta(c,x){ // qué cambia al terminar una ruta de leveo y pasar a la build recomendada de 60 (raid o, para el leveo PvP, BG)
+  if(!x.L||!x.m.startsWith("leveo")) return "";
+  const dest=x.m==="leveo"?"raid":"bg", e=c.especs.find(y=>y.id===x.e), L=e?.modos?.[dest]||[], r=recDe(c.id,x.e,dest);
+  const b=L.find(y=>y.id===r?.id)||L[0]; if(!b?.arbol) return "";
+  const T=talentosDe(c.id), de=contar(T,ordenLeveo(T,x.L)), a=contar(T,ordenBuild(T,b.arbol));
+  const quita=[],pone=[]; T.forEach((t,i)=>{if(de[i]>a[i])quita.push(`${t.n} ${de[i]-a[i]}`);if(a[i]>de[i])pone.push(`${t.n} ${a[i]-de[i]}`)});
+  const mov=quita.reduce((s,q)=>s+ +q.split(" ").pop(),0), cab=`<h4>Al llegar al 60</h4><p class="small">Build recomendada de ${MODOS[dest]}: «${esc(b.titulo)}».</p>`;
+  if(!quita.length&&!pone.length) return `<div class="eb">${cab}<p>Es la misma build: no tienes que cambiar nada.</p></div>`;
+  return `<div class="eb">${cab}<p>Mueves ${mov} de 51 puntos.</p><ul><li><b>Quitas:</b> ${tx(quita.join(", "))}</li><li><b>Pones:</b> ${tx(pone.join(", "))}</li></ul></div>`;
+}
 function rutasDe(cid){ // todas las builds de la clase, cada una en su especialización (e) y su modo (m)
   const c=state.clases[cid]; if(c.rutas) return c.rutas;
   const R=[], T=talentosDe(cid), tramosDe=id=>c.leveo[id]||c.especs.flatMap(e=>Object.values(e.modos).flat()).find(b=>b.id===id);
@@ -104,7 +114,7 @@ function pintarJuego(c,x){
   return `<section class="espec"><p>${esIA(b)?etq("ia"):/Codex/.test(b.fuente||"")?etq("op","en parte"):etq("fuente")} <span class="small">${esc(b.fuente)}</span></p>
     ${b.aviso?`<div class="note2">${esc(b.aviso)}</div>`:""}
     ${otra?`<div class="box"><b>Talentos clave:</b> ${tx(b.clave)}</div><p>${tx(b.por_que)}</p>`:`<div class="ebs">${pvp&&state.pvp?"":li("Apertura",b.apertura)}${li("Prioridad",b.prioridad,true)}${li("Contra varios",b.area)}</div>`}
-    ${x.m.startsWith("leveo")&&c.leveo_trucos?`<div class="eb"><h4>Trucos para subir</h4><ul>${c.leveo_trucos.lista.map(z=>`<li>${tx(z)}</li>`).join("")}</ul><p class="small">${esc(c.leveo_trucos.fuente)}</p></div>`:""}${b.juego_auto?`<p class="small">${etq("calc")} ${esc(b.juego_auto)}</p>`:""}${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>${pvp?pintarFicha(c,x):""}${pintarUso(c.id,x)}
+    ${alSesenta(c,x)}${x.m.startsWith("leveo")&&c.leveo_trucos?`<div class="eb"><h4>Trucos para subir</h4><ul>${c.leveo_trucos.lista.map(z=>`<li>${tx(z)}</li>`).join("")}</ul><p class="small">${esc(c.leveo_trucos.fuente)}</p></div>`:""}${b.juego_auto?`<p class="small">${etq("calc")} ${esc(b.juego_auto)}</p>`:""}${b.nota?`<p class="small">${tx(b.nota)}</p>`:""}</section>${pvp?pintarFicha(c,x):""}${pintarUso(c.id,x)}
   <section class="espec"><h3>Errores típicos</h3><ul class="tips">${e.errores.map(z=>`<li>${tx(z)}</li>`).join("")}</ul></section>
   ${pvp?`<section class="espec"><h3>${x.m==="bg"?"El "+esc(c.nombre.toLowerCase())+" en campos de batalla":"Cómo ganar fuera"}</h3><p>${tx(P.resumen)}</p>${P.consejos?`<ul class="tips">${P.consejos.map(z=>`<li>${tx(z)}</li>`).join("")}</ul>`:`<div class="box"><b>Tier y debilidades:</b> ${tx(P.tiers)}</div>`}
     ${c.guia_pvp?`<p><a href="#${c.id}/guia_pvp" onclick="ir(null,'guia_pvp');return false">${esc(c.guia_pvp.titulo)}</a>: formas, control, curas, errores y campos de batalla.</p>`:""}

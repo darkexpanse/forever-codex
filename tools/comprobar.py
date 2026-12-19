@@ -259,6 +259,25 @@ def juego(cid, c, avisos):
     return casos
 
 
+MIN_MACROS, MIN_PRIO_LEVEO = 5, 4
+
+
+def calidad(cid, c, avisos):
+    """Avisos (no bloquean): lo que le falta a una clase para llegar al nivel de la guía de mago (CURACION.md, «Mínimos de calidad»)."""
+    J = leer("juicios")["recomendaciones"]
+    if len(c.get("macros", {}).get("lista", [])) < MIN_MACROS:
+        avisos.append(f"{cid}: {len(c.get('macros', {}).get('lista', []))} macros; el mínimo son {MIN_MACROS}, sacadas de guías")
+    for e in c["especs"]:
+        for m in ("leveo", "leveo_pvp"):
+            for b in e["modos"].get(m, []):
+                if "tramos" in b and re.search(r"(regla|criterio) de Codex", b.get("fuente", "")) and "Orden" in b.get("fuente", "") + b.get("nota", ""):
+                    avisos.append(f"{cid} {b['id']}: el orden de leveo es de Codex; busca uno publicado punto a punto (Mobalytics, Wowhead, vídeos)")
+        rec = J.get(f"{cid}/{e['id']}/leveo", {}).get("id")
+        b = next((x for x in e["modos"].get("leveo", []) if x["id"] == rec), None)
+        if b and (len(b.get("prioridad", [])) < MIN_PRIO_LEVEO or not b.get("area")):
+            avisos.append(f"{cid} {b['id']}: «Cómo se juega» del leveo recomendado se queda corto (prioridad por tramos de nivel, área, stats de leveo)")
+
+
 def main():
     A, mal, n, avisos = leer("arboles")["clases"], 0, 0, []
     for cid in leer("meta")["clases"]:
@@ -268,6 +287,7 @@ def main():
             casos += [(f"{sec} «{x.get('spec') or x['nombre']}»", completa(A[cid], x)) for x in bs if "arbol" in x]
         casos += especs(A[cid], c) + sellos(cid, A[cid], c) + motor(cid, A[cid], c)
         if (DATA / "evidencia.json").exists(): casos += juego(cid, c, avisos)
+        calidad(cid, c, avisos)
         faltan = [f"{e['id']}/{m}" for e in c["especs"] for m in ("leveo", "leveo_pvp", "mazmorras", "raid", "bg", "mundo") if not e["modos"].get(m)]
         if faltan: casos.append(("modos", [f"sin ninguna build: {', '.join(faltan)}"]))
         casos.append(("arnés de parche", arnes.revisar(cid, c, leer("meta"), leer("arnes"))))
