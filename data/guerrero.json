@@ -1088,7 +1088,7 @@
             ],
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %).",
             "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto",
-            "nota": "wowsims (v1.0.68, 16 dic) ha cambiado su preset de Armas tras el hotfix del 15 dic: lleva Enrage y Reckless Swings en vez de Booming Voice y los 2 puntos de Improved Bloodrage. El motor de Codex lo medirá en la próxima revisión; esta build sigue siendo la de las guías."
+            "nota": "wowsims (desde v1.0.68, 16 dic) ha cambiado su preset de Armas tras el hotfix del 15 dic: lleva Enrage y Reckless Swings en vez de Booming Voice y los 2 puntos de Improved Bloodrage. La medida de banda de esta build es aún del 7 dic: el motor no ha llegado a medirla con las versiones nuevas del simulador por falta de tiempo y queda para la siguiente pasada. En la tirada de mazmorra del 22 dic (v1.0.118), el preset nuevo mide un 2,5 % más que esta build (660 frente a 643 dps). Esta build sigue siendo la de las guías."
           }
         ],
         "bg": [

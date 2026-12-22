@@ -4,9 +4,9 @@
   "color": "#f48cba",
   "resumen": "Reprensión es el leveo (hechizos instantáneos baratos y maná devuelto con Judgement). Sagrado es el sanador de grupo y, para Kargoz, la spec dominante de PvP del paladín (Voice of Truth evita que te corten los lanzamientos). Protección tanquea con escudo.",
   "revision": {
-    "guia": "2026-12-19",
+    "guia": "2026-12-22",
     "enfrentamientos": "2026-12-19",
-    "macros": "2026-12-19",
+    "macros": "2026-12-22",
     "instructor": "2026-12-19",
     "exoticos": "2026-12-19",
     "razas": "2026-12-19"
@@ -1055,6 +1055,31 @@
         "nombre": "Hammer of Justice al foco",
         "texto": "#showtooltip Hammer of Justice\n/cast [@focus,exists,harm] Hammer of Justice; Hammer of Justice",
         "para": "Aturdir al sanador enemigo."
+      },
+      {
+        "nombre": "Repentance al foco",
+        "texto": "#showtooltip Repentance\n/cast [@focus] Repentance",
+        "para": "Reprensión: incapacitar al foco (el sanador, por ejemplo) sin cambiar de objetivo (Skill Capped, guía PvP de Reprensión, 19 nov)."
+      },
+      {
+        "nombre": "Divine Shield cortando lo que lanzas",
+        "texto": "#showtooltip Divine Shield\n/stopcasting\n/cast Divine Shield",
+        "para": "Meter la burbuja al instante aunque estés lanzando una cura (Skill Capped, 19 nov)."
+      },
+      {
+        "nombre": "Divine Shield / quitarlo",
+        "texto": "#showtooltip Divine Shield\n/cast Divine Shield\n/cancelaura Divine Shield",
+        "para": "Pulsar una vez para entrar y otra para quitarte la burbuja cuando ya no la necesitas (Skill Capped, 19 nov)."
+      },
+      {
+        "nombre": "Cleanse al ratón",
+        "texto": "#showtooltip Cleanse\n/cast [@mouseover,help][] Cleanse",
+        "para": "Limpiar al aliado bajo el ratón, o a tu objetivo si no hay ninguno (Method, guía de Reprensión, 9 nov)."
+      },
+      {
+        "nombre": "Blessing of Protection al ratón",
+        "texto": "#showtooltip Blessing of Protection\n/cast [@mouseover,help][] Blessing of Protection",
+        "para": "Salvar a un compañero de daño físico sin cambiar de objetivo (Method, 9 nov; Skill Capped, 19 nov)."
       }
     ]
   },
@@ -2261,11 +2286,18 @@
             "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
-              "Sello, Judgement y vuelve a poner sello.",
-              "Holy Strike.",
-              "Hammer of Wrath (44) para rematar."
+              "Siempre: Blessing of Might o Blessing of Kings y un sello puestos. Abre con Seal of the Crusader y juzgalo para dejar su debuff; luego pon tu sello de daño.",
+              "Antes del 20: Seal of Righteousness, y Judgement y Holy Strike cada vez que estén listos.",
+              "Desde el 20 (Seal of Command): con arma lenta a dos manos, Seal of Command, que salta unas 7 veces por minuto; con arma rápida, Righteousness. Exorcism contra no-muertos y demonios.",
+              "Desde el 40 (Unsealed Wrath): tus golpes guardan copias del sello puesto, hasta 3; al llegar a 3, cambia de sello (Righteousness ↔ Command) y el primer golpe con el nuevo hace saltar las copias guardadas.",
+              "Desde el 44: Hammer of Wrath para rematar por debajo del 20 % de vida.",
+              "Maná: no renueves el sello hasta que esté a punto de acabarse, salta Judgement o Holy Strike si el siguiente golpe ya mata y gasta el maná que te sobre al acabar en Holy Light en vez de pararte a beber."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Maxroll vía Timesaver · Cómo se juega: Icy Veins (Meyra, 15 nov)",
+            "area": [
+              "Casi igual que a un objetivo. Consecration solo si te sobra maná y los enemigos van a vivir más de 8 s (hace su daño a lo largo de 8 s y cuesta casi el doble que Judgement y Holy Strike juntos). Retribution Aura al juntar varios y Repentance (33) para apartar a uno mientras pegas a los demás."
+            ],
+            "nota": "Stats para subir (no son las de 60): DPS del arma, y que sea lenta > golpe y pericia > poder con hechizos > Intelecto (pesa más desde Champion of the Light, 35-39) > crítico > Fuerza. Armas de inicio: Ironforge Greathammer (Alianza) o Axe of Orgrimmar (Horda). Las mazmorras dan poca experiencia por enemigo: ve por sus misiones o por equipo."
           }
         ],
         "leveo_pvp": [

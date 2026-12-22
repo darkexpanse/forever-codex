@@ -1,17 +1,24 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-22",
   "version_juego": "1.60.1 (build 71542)",
   "aviso": {
-    "nivel": "info",
-    "titulo": "HOTFIX DEL 18 DIC: IRON WILL YA FUNCIONA",
-    "texto": "Hotfix del 18 dic: Iron Will (guerrero) no estaba reduciendo la duración de miedos y aturdimientos; ahora sí, un 15 % a 3/3. Los bufos de acampada ya no se pierden al recibir otro parecido, algunos conjuntos con poder de ataque contra criaturas suman ya a distancia y paladines y brujos sin Apprentice Riding pueden aprenderla gratis. Ninguna build cambia. Siguen vigentes el hotfix del 17 dic (Arcane Wrath del mago Arcano, Rain of Fire del brujo y el doble de hierbas), el del 16 dic (Enrage y bandas más fáciles) y el del 15 dic (suben paladín Sagrado, Disciplina y chamán Restauración; el guerrero cambia Spearing Strike, Mortal Strike, Enrage e Iron Will, que pasa a 3 puntos).",
+    "nivel": "alerta",
+    "titulo": "ANUNCIADO PARA EL 22-23 DIC: SUBEN MAGO ARCANO Y FUEGO",
+    "texto": "Blizzard anunció el 21 dic que con el mantenimiento semanal (22 dic en América, 23 dic en Europa) suben Arcane Blast (+14 %), Arcane Missiles (+13 %), Arcane Wrath (+19 %), Fireball (+13 % al golpe directo), Pyroblast (+11 % al golpe directo), Scorch (+12 %) y Fire Blast (+9 %). Ninguna build cambia todavía: el simulador aún no lo recoge y las cifras de mago son de antes. Siguen vigentes los hotfixes del 15 al 18 dic (Iron Will ya funciona, Arcane Wrath con Arcane Subtlety, Rain of Fire sin celeridad y bandas más fáciles).",
     "afecta": [
-      "guerrero"
+      "mago"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-22",
+      "clase": "Mago",
+      "cambio": "Anunciado el 21 dic (Kaivax) para el mantenimiento semanal de cada región (22 dic en América, 23 dic en Europa): suben Pyroblast (golpe directo) un 11 %, Fire Blast un 9 %, Fireball (golpe directo) un 13 %, Scorch un 12 %, Arcane Missiles un 13 %, Arcane Blast un 14 % y Arcane Wrath un 19 %. Blizzard dice que habrá más cambios de clase en enero.",
+      "impacto": "Suben Arcano y Fuego en banda y al subir de nivel. Ningún reparto cambia por ahora; el simulador (v1.0.118) todavía no lo recoge, así que las cifras de la evidencia de mago son de antes del cambio.",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893"
+    },
     {
       "fecha": "2026-12-18",
       "clase": "Guerrero",

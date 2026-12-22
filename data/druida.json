@@ -8,8 +8,8 @@
     "guia_pvp": "2026-12-19",
     "enfrentamientos": "2026-12-19",
     "macros": "2026-12-19",
-    "instructor": "2026-12-19",
-    "exoticos": "2026-12-19",
+    "instructor": "2026-12-22",
+    "exoticos": "2026-12-22",
     "razas": "2026-12-19"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
@@ -1029,12 +1029,96 @@
       "que": "Forma de gato (misión): tu forma principal. Prioridad máxima."
     },
     {
+      "nivel": "22-60",
+      "que": "Feral (oso y gato), cómo leer las filas de abajo: «compra» es lo que usas en forma de oso o de gato; «utilidad», lo que compensa fuera de forma; «opcional», curas y hechizos que solo valen si sobra oro; «salta», lo que esta build no usa (sobre todo Equilibrio). Comprando solo compra y utilidad gastas unos 107 o 29 p del 22 al 60 (unos 151 o 55 p sumando lo opcional). Niveles, rangos y precios base: lista de hechizos de druida de Method (leída el 22 dic); el reparto en columnas es criterio de Codex. Los rangos de Lacerate y Primal Bite solo salen si llevas el talento; los niveles impares no traen nada nuevo."
+    },
+    {
+      "nivel": "22",
+      "que": "Feral (oso y gato): nada que comprar; opcional: Rejuvenation R4; salta Wrath R4, Moonfire R4 y Soothe Animal. Cada rango cuesta 33 p."
+    },
+    {
+      "nivel": "24",
+      "que": "Feral (oso y gato): compra Rake, Swipe R2 y Ferocious Bite; utilidad: Remove Curse y Regrowth R3; opcional: Thorns R3; salta Revive R2. Cada rango cuesta 43 p: 2 o 15 p con compra y utilidad."
+    },
+    {
+      "nivel": "26",
+      "que": "Feral (oso y gato): compra Maul R3; utilidad: Dash; opcional: Abolish Poison y Healing Touch R5; salta Starfire R2. Cada rango cuesta 44 p: 88 p con compra y utilidad."
+    },
+    {
+      "nivel": "28",
+      "que": "Feral (oso y gato): compra Claw R2, Rip R2 y Challenging Roar; utilidad: Nature's Grasp R3; opcional: Entangling Roots R3 y Rejuvenation R5; salta Cower y Moonfire R5. Cada rango cuesta 45 p: 1 o 80 p con compra y utilidad."
+    },
+    {
       "nivel": "30",
       "que": "Forma de viaje: +40 % de velocidad en exteriores."
     },
     {
+      "nivel": "30",
+      "que": "Feral (oso y gato): compra Travel Form, Faerie Fire R2, Bash R2 y Shred R2; utilidad: Mark of the Wild R4 y Regrowth R4; opcional: Tranquility y Rebirth R2; salta Wrath R5. Cada rango cuesta 46 p: 2 o 76 p con compra y utilidad."
+    },
+    {
+      "nivel": "32",
+      "que": "Feral (oso y gato): compra Ravage, Ferocious Bite R2, Demoralizing Roar R3 y Poised; utilidad: Track Humanoids; opcional: Healing Touch R6. Cada rango cuesta 60 p: 3 o con compra y utilidad."
+    },
+    {
+      "nivel": "34",
+      "que": "Feral (oso y gato): compra Swipe R3, Rake R2, Lacerate R2 y Maul R4; opcional: Thorns R4 y Rejuvenation R6; salta Starfire R3 y Moonfire R6. Cada rango cuesta 70 p: 2 o 80 p con compra y utilidad."
+    },
+    {
+      "nivel": "36",
+      "que": "Feral (oso y gato): compra Rip R3, Pounce y Frenzied Regeneration; utilidad: Regrowth R5; salta Revive R3. Cada rango cuesta 80 p: 3 o 20 p con compra y utilidad."
+    },
+    {
+      "nivel": "38",
+      "que": "Feral (oso y gato): compra Claw R3 y Shred R3; utilidad: Nature's Grasp R4; opcional: Entangling Roots R4, Healing Touch R7 y Hibernate R2; salta Wrath R6 y Soothe Animal R2. Cada rango cuesta 90 p: 2 o 70 p con compra y utilidad."
+    },
+    {
       "nivel": "40",
       "que": "Montura y Forma de oso temible."
+    },
+    {
+      "nivel": "40",
+      "que": "Feral (oso y gato): compra Dire Bear Form, Prowl R2 y Ferocious Bite R3; utilidad: Mark of the Wild R5 y Innervate; opcional: Feline Grace, Rejuvenation R7, Rebirth R3 y Tranquility R2; salta Cower R2, Moonfire R7 y Hurricane. Cada rango cuesta 1 o: 5 o con compra y utilidad. Shifting Power y Primal Bite son de talento y no cuestan."
+    },
+    {
+      "nivel": "42",
+      "que": "Feral (oso y gato): compra Faerie Fire R3, Maul R5, Demoralizing Roar R4, Ravage R2 y Lacerate R3; utilidad: Regrowth R6; salta Starfire R4. Cada rango cuesta 1 o 10 p: 6 o 60 p con compra y utilidad."
+    },
+    {
+      "nivel": "44",
+      "que": "Feral (oso y gato): compra Barkskin, Swipe R4, Rake R3 y Rip R4; opcional: Thorns R5 y Healing Touch R8. Cada rango cuesta 1 o 40 p: 5 o 60 p con compra y utilidad."
+    },
+    {
+      "nivel": "46",
+      "que": "Feral (oso y gato): compra Bash R3, Shred R4 y Pounce R2; utilidad: Dash R2; opcional: Rejuvenation R8; salta Wrath R7 y Moonfire R8. Cada rango cuesta 1 o 60 p: 6 o 40 p con compra y utilidad."
+    },
+    {
+      "nivel": "48",
+      "que": "Feral (oso y gato): compra Claw R4 y Ferocious Bite R4; utilidad: Nature's Grasp R5 y Regrowth R7; opcional: Entangling Roots R5; salta Revive R4. Cada rango cuesta 1 o 70 p: 6 o 80 p con compra y utilidad."
+    },
+    {
+      "nivel": "50",
+      "que": "Feral (oso y gato): compra Primal Bite R2, Lacerate R4, Maul R6 y Ravage R3; utilidad: Mark of the Wild R6; opcional: Healing Touch R9, Rebirth R4 y Tranquility R3; salta Starfire R5 y Hurricane R2. Cada rango cuesta 1 o 80 p: 9 o con compra y utilidad."
+    },
+    {
+      "nivel": "52",
+      "que": "Feral (oso y gato): compra Rip R5 y Demoralizing Roar R5; opcional: Rejuvenation R9; salta Cower R3 y Moonfire R9. Cada rango cuesta 2 o 30 p: 4 o 60 p con compra y utilidad."
+    },
+    {
+      "nivel": "54",
+      "que": "Feral (oso y gato): compra Swipe R5, Rake R4, Faerie Fire R4 y Shred R5; utilidad: Regrowth R8; opcional: Thorns R6; salta Wrath R8 y Soothe Animal R3. Cada rango cuesta 2 o 40 p: 12 o con compra y utilidad."
+    },
+    {
+      "nivel": "56",
+      "que": "Feral (oso y gato): compra Pounce R3 y Ferocious Bite R5; opcional: Healing Touch R10. Cada rango cuesta 2 o 50 p: 5 o con compra y utilidad."
+    },
+    {
+      "nivel": "58",
+      "que": "Feral (oso y gato): compra Claw R5, Ravage R4, Maul R7 y Lacerate R5; utilidad: Nature's Grasp R6; opcional: Entangling Roots R6, Rejuvenation R10 y Hibernate R3; salta Starfire R6 y Moonfire R10. Cada rango cuesta 2 o 60 p: 13 o con compra y utilidad."
+    },
+    {
+      "nivel": "60",
+      "que": "Feral (oso y gato): compra Rip R6, Prowl R3 y Primal Bite R3; utilidad: Mark of the Wild R7 y Regrowth R9; opcional: Rebirth R5 y Tranquility R4; salta Hurricane R3 y Revive R5. Cada rango cuesta 2 o 80 p: 14 o con compra y utilidad. Ferocious Bite R6, Rejuvenation R11, Healing Touch R11 y Starfire R7 no tienen precio de instructor en Method."
     },
     {
       "nivel": "Siempre",
@@ -1043,7 +1127,7 @@
   ],
   "equipo": {
     "stats": "Gato: Golpe al tope (9 % jefes) > Pericia > Crítico > Agilidad > Fuerza. Oso: Defensa 440 > Esquiva > Armadura > Aguante. Resto: Poder de sanación > maná/5 > Intelecto.",
-    "profesiones": "Peletería + Desuello (equipo de cuero exclusivo, oro fácil) · Herboristería + Alquimia (la forma de viaje hace la herboristería muy rápida) · Ingeniería para PvP.",
+    "profesiones": "Peletería + Desuello (equipo de cuero exclusivo, oro fácil) · Herboristería + Alquimia (la forma de viaje hace la herboristería muy rápida) · Ingeniería para PvP. Recolección al subir (herboristería y desuello), mínimos para no atascarte al cambiar de zona: unos 50 puntos por cada 10 niveles, 100 a nivel 20, 150 a 30, 205 a 40, 250 a 50 y 285-300 a 60. Hierbas de cada tramo: 20, Hierba cardenal (100), Acérita salvaje (115) y Sangrerregia (125); 30, Vidarraíz (150), Pálida (160) y Espina de oro (170); 40, Mostacho de Khadgar (185), Flor de Fuego (205), Loto morado (210) y Solea (230); 50, Gromsanguina (250), Sansam dorado (260) y Hojasueño (270); 60, Salviargenta de montaña (280), Flor de peste (285), Setelo (290) y Loto negro (300) (wow.gg, herboristería de Forever). Desuello: pide 5 veces el nivel de la bestia (150 para una de nivel 30); entre los niveles 11 y 19, 10 puntos por nivel por encima del 10 (wow-professions.com). Sube de rango en el instructor antes de los topes de 75, 150 y 225.",
     "notas": "El equipo de nivel 60 aún está oculto en el juego (se revela cuando alguien del reino lo consigue), así que no hay listas de mejor equipo fiables todavía."
   },
   "exoticos": [
@@ -1075,6 +1159,43 @@
       "estado": "desfasado",
       "parche": "Antes del lanzamiento (30 oct) quitaron Improved Thorns y Espinas pasó a subir solo un 6 % de tu poder con hechizos. Lo comprobamos el 9 dic con los datos del juego y con el simulador.",
       "revisado": "2026-12-19"
+    },
+    {
+      "nombre": "Cleansed Vilebranch Medallion",
+      "que": "Abalorio exclusivo de Forever: +7 al índice de golpe y +14 de poder de ataque, que se triplica en zonas de bosque y pradera. Útil para subir y para el PvP de mundo en esas zonas. Que el triple funcione en forma de gato u oso está sin verificar.",
+      "como": "Recompensa de la misión «Saving Sharpbeak» (nivel 53) en Tierras del Interior; nivel de objeto 51.",
+      "confianza": "Confirmado (datos del objeto)",
+      "fuente": "https://outof.games/realms/forever/item/270275-cleansed-vilebranch-medallion/",
+      "estado": "vigente",
+      "revisado": "2026-12-22"
+    },
+    {
+      "nombre": "Defias Enforcer's Garb (conjunto de cuero de Alcaz Prison)",
+      "que": "Conjunto exclusivo de Forever de 5 piezas: 2 piezas, +10 de resistencia al fuego; 3 piezas, +15 de Aguante; 5 piezas, los golpes cuerpo a cuerpo pueden dar +2 % de crítico durante 20 s, el doble en pantanos. Que el bonus de 5 piezas salte en forma está sin verificar.",
+      "como": "Alcaz Prison (Marjal Revolcafango), niveles 48-50: hombreras de The Questioner y pantalones de Blazeroar (se ligan al recogerlos); máscara, pecho y botas caen de enemigos comunes y se pueden comprar en la subasta.",
+      "confianza": "Confirmado (wiki de Warcraft)",
+      "fuente": "https://warcraft.wiki.gg/wiki/Defias_Enforcer%27s_Garb",
+      "estado": "vigente",
+      "revisado": "2026-12-22"
+    },
+    {
+      "nombre": "Feralheart (bonus de 4 piezas)",
+      "que": "El bonus de 4 piezas da 4 de energía cada segundo durante 5 s. Solo sirve en gato.",
+      "como": "Conjunto de druida de nivel 60 de mazmorras; piezas y dónde caen, sin verificar en Forever.",
+      "confianza": "Confirmado (hotfix del 23 nov)",
+      "fuente": "https://us.forums.blizzard.com/en/wow/t/2403040/15",
+      "estado": "cambiado",
+      "parche": "Hasta el hotfix del 23 nov no daba la energía que dice; desde entonces, sí.",
+      "revisado": "2026-12-22"
+    },
+    {
+      "nombre": "Consumibles sin salir de forma",
+      "que": "En Forever la druida puede usar pociones, vendas, comida y bebida sin salir de forma. En gato, eso deja beber Thistle Tea (energía al instante) tras abrir desde Acechar sin perder la forma; la cantidad de energía en Forever está sin verificar.",
+      "como": "Thistle Tea: subasta o un pícaro con cocina. Sin requisitos de clase.",
+      "confianza": "Confirmado que los consumibles se usan en forma; Thistle Tea en concreto, sin verificar",
+      "fuente": "https://www.warcrafttavern.com/forever/guides/druid-forms/",
+      "estado": "vigente",
+      "revisado": "2026-12-22"
     }
   ],
   "fuentes": [
@@ -2493,9 +2614,9 @@
             ],
             "juego_revisado": true,
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1009 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.95"
+            "fuente": "Codex IA · simulación con wowsims v1.0.118"
           }
         ],
         "bg": [

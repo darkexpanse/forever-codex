@@ -427,6 +427,11 @@
    "verificado": true
   },
   {
+   "en": "Challenging Roar",
+   "es": "Clamor desafiante",
+   "verificado": false
+  },
+  {
    "en": "Challenging Shout",
    "es": "Grito desafiante",
    "verificado": true
@@ -550,6 +555,11 @@
    "en": "Coup de Grace",
    "es": "Golpe de gracia",
    "verificado": true
+  },
+  {
+   "en": "Cower",
+   "es": "Pavor",
+   "verificado": false
   },
   {
    "en": "Critical Mass",
@@ -705,6 +715,11 @@
    "en": "Devouring Plague",
    "es": "Peste devoradora",
    "verificado": true
+  },
+  {
+   "en": "Dire Bear Form",
+   "es": "Forma de oso nefasto",
+   "verificado": false
   },
   {
    "en": "Dirty Deeds",
@@ -980,6 +995,11 @@
    "en": "Fel Vitality",
    "es": "Vitalidad vil",
    "verificado": true
+  },
+  {
+   "en": "Feline Grace",
+   "es": "Gracia felina",
+   "verificado": false
   },
   {
    "en": "Feral Charge",
@@ -2332,6 +2352,11 @@
    "verificado": true
   },
   {
+   "en": "Poised",
+   "es": "Disposición",
+   "verificado": false
+  },
+  {
    "en": "Polymorph",
    "es": "Polimorfia",
    "verificado": true
@@ -2527,6 +2552,11 @@
    "verificado": true
   },
   {
+   "en": "Rebirth",
+   "es": "Renacer",
+   "verificado": false
+  },
+  {
    "en": "Reckless Swings",
    "es": "Golpes temerarios",
    "verificado": true
@@ -2570,6 +2600,11 @@
    "en": "Remorseless Attacks",
    "es": "Ataques implacables",
    "verificado": true
+  },
+  {
+   "en": "Remove Curse",
+   "es": "Deshacer maldición",
+   "verificado": false
   },
   {
    "en": "Remove Lesser Curse",
@@ -2630,6 +2665,11 @@
    "en": "Reverence",
    "es": "Reverencia",
    "verificado": true
+  },
+  {
+   "en": "Revive",
+   "es": "Revivir",
+   "verificado": false
   },
   {
    "en": "Revive Pet",
@@ -2940,6 +2980,11 @@
    "en": "Sniper Shot",
    "es": "Disparo de francotirador",
    "verificado": true
+  },
+  {
+   "en": "Soothe Animal",
+   "es": "Calmar animal",
+   "verificado": false
   },
   {
    "en": "Soul Fire",

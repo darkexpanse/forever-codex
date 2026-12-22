@@ -114,12 +114,6 @@
     "url": "https://timesaver.gg/tools/wow-forever/talent-calculator/",
     "visto": "2026-12-07"
    },
-   "502-0053452501521051-5": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
-    "origen": "ia-sim",
-    "url": "data/evidencia.json",
-    "visto": "2026-12-19"
-   },
    "502-0053552501520051-5": {
     "fuente": "wowsims (simulador, 7 dic)",
     "url": "https://github.com/wowsims/forever",
@@ -198,11 +192,11 @@
     "url": "https://github.com/wowsims/forever",
     "visto": "2026-12-10"
    },
-   "053403102-055030110051202151-01": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
+   "053403102-053030310051202251-": {
+    "fuente": "Codex IA · simulación (wowsims v1.0.118)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-19"
+    "visto": "2026-12-22"
    },
    "1500331303121341-2552000103002-": {
     "fuente": "Rankedboost (21 nov)",
@@ -310,10 +304,10 @@
     "visto": "2026-12-07"
    },
    "050022-53200032023012125001-055": {
-    "fuente": "Codex IA · simulación (wowsims v1.0.95)",
+    "fuente": "Codex IA · simulación (wowsims v1.0.118)",
     "origen": "ia-sim",
     "url": "data/evidencia.json",
-    "visto": "2026-12-19"
+    "visto": "2026-12-22"
    },
    "050022-55000032023012125001-055": {
     "fuente": "Rankedboost (21 nov)",

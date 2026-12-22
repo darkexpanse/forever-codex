@@ -6,7 +6,7 @@
   "revision": {
     "guia": "2026-12-19",
     "enfrentamientos": "2026-12-19",
-    "macros": "2026-12-19",
+    "macros": "2026-12-22",
     "instructor": "2026-12-19",
     "exoticos": "2026-12-19",
     "razas": "2026-12-19"
@@ -783,6 +783,31 @@
         "nombre": "Cortar lanzamiento con Earth Shock",
         "texto": "#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock",
         "para": "Interrumpir aunque estés lanzando."
+      },
+      {
+        "nombre": "Frost Shock al foco",
+        "texto": "#showtooltip Frost Shock\n/cast [@focus] Frost Shock",
+        "para": "Frenar al foco (quien persigue a tu sanador, por ejemplo) sin cambiar de objetivo (Skill Capped, guía PvP de Mejora, 19 nov)."
+      },
+      {
+        "nombre": "Grounding Totem cortando lo que lanzas",
+        "texto": "#showtooltip Grounding Totem\n/stopcasting\n/cast Grounding Totem",
+        "para": "Poner el tótem al instante para comerte un hechizo aunque estés lanzando (Skill Capped, 19 nov)."
+      },
+      {
+        "nombre": "Cure Poison al ratón",
+        "texto": "#showtooltip Cure Poison\n/cast [@mouseover,help][] Cure Poison",
+        "para": "Quitar un veneno al aliado bajo el ratón sin cambiar de objetivo (Skill Capped, 19 nov)."
+      },
+      {
+        "nombre": "Mejora: Stormstrike con ataque automático",
+        "texto": "#showtooltip\n/petattack\n/startattack\n/cast Stormstrike",
+        "para": "Mejora: un botón que no te deja parado y lanza Stormstrike; para subir, la versión sin Stormstrike (Method, guía de Mejora de Finduz, 3 dic)."
+      },
+      {
+        "nombre": "Restauración: Nature's Swiftness + Healing Wave",
+        "texto": "#showtooltip\n/cast Nature's Swiftness\n/cast [@mouseover,help][] Healing Wave",
+        "para": "Restauración: cura gorda instantánea al aliado bajo el ratón en un botón (Method, guía de Restauración de Finduz, 3 dic)."
       }
     ]
   },
@@ -1319,54 +1344,10 @@
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           },
           {
-            "id": "mejora-preset",
-            "titulo": "Preset del simulador",
-            "puesta_por": "motor",
-            "puntos": "17 / 33 / 1",
-            "arbol": {
-              "Concussion": 5,
-              "Elemental Devastation": 3,
-              "Reverberation": 3,
-              "Call of Flame": 3,
-              "Elemental Focus": 1,
-              "Trial by Fire": 2,
-              "Thundering Strikes": 5,
-              "Ancestral Knowledge": 5,
-              "Mental Dexterity": 3,
-              "Elemental Weapons": 1,
-              "Shamanistic Focus": 1,
-              "Flurry": 5,
-              "Stormstrike": 1,
-              "Improved Ghost Wolf": 2,
-              "Spirit Weapons": 1,
-              "Mental Quickness": 2,
-              "Improved Stormstrike": 1,
-              "Maelstrom Weapon": 5,
-              "Rage of the Farseer": 1,
-              "Tidal Focus": 1
-            },
-            "apertura": [
-              "Tótems antes de empezar: Windfury Totem, Mana Spring Totem, Strength of Earth Totem y Magma Totem."
-            ],
-            "prioridad": [
-              "Repón cada tótem cuando le queden 2 s.",
-              "Flame Shock siempre puesto.",
-              "Stormstrike en cuanto vuelva.",
-              "Lightning Bolt con 5 cargas de Maelstrom Weapon.",
-              "Earth Shock en cuanto vuelva.",
-              "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
-              "Rage of the Farseer con los demás enfriamientos."
-            ],
-            "juego_revisado": true,
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1054 dps frente a 1038 de «Un objetivo»).",
-            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.95) · Juego: rotación del simulador, resumida por Codex"
-          },
-          {
             "id": "mejora-ia",
             "titulo": "Variante del motor",
             "origen": "ia-sim",
-            "puntos": "18 / 32 / 1",
+            "puntos": "18 / 33 / 0",
             "arbol": {
               "Concussion": 5,
               "Elemental Devastation": 3,
@@ -1375,36 +1356,35 @@
               "Elemental Focus": 1,
               "Trial by Fire": 2,
               "Thundering Strikes": 5,
-              "Ancestral Knowledge": 5,
+              "Ancestral Knowledge": 3,
               "Mental Dexterity": 3,
-              "Elemental Weapons": 1,
+              "Elemental Weapons": 3,
               "Shamanistic Focus": 1,
               "Flurry": 5,
               "Stormstrike": 1,
               "Improved Ghost Wolf": 2,
               "Mental Quickness": 2,
-              "Improved Stormstrike": 1,
+              "Improved Stormstrike": 2,
               "Maelstrom Weapon": 5,
-              "Rage of the Farseer": 1,
-              "Tidal Focus": 1
+              "Rage of the Farseer": 1
             },
             "apertura": [
-              "Tótems antes de empezar: Windfury Totem, Mana Spring Totem, Strength of Earth Totem y Magma Totem."
+              "Pon los tótems antes del jefe: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
             ],
             "prioridad": [
-              "Repón cada tótem cuando le queden 2 s.",
-              "Flame Shock siempre puesto.",
-              "Stormstrike en cuanto vuelva.",
-              "Lightning Bolt con 5 cargas de Maelstrom Weapon.",
-              "Earth Shock en cuanto vuelva.",
-              "Fire Nova para rellenar: el simulador la usa más que Earth Shock.",
-              "Rage of the Farseer con los demás enfriamientos."
+              "Tótems siempre puestos; renueva Magma Totem cuando se acabe.",
+              "Rage of the Farseer (+30 % de velocidad de ataque 25 s) en cuanto esté lista.",
+              "Flame Shock cuando se caiga.",
+              "Stormstrike en cuanto vuelva: mantiene Improved Stormstrike casi todo el combate.",
+              "Earth Shock en cuanto vuelva: con Reverberation 4/5 los choques vuelven 0,8 s antes y es lo que más pulsas (unas 8 veces por minuto en el simulador).",
+              "Lightning Bolt con las cargas de Maelstrom Weapon.",
+              "Fire Nova en los huecos."
             ],
             "juego_revisado": true,
-            "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,54 % más de daño a un objetivo (1054 → 1060 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "nota": "Sale de «Un objetivo» y el simulador la juega con la misma rotación. Pierdes Spirit Weapons: la parada y el 30 % menos de amenaza sin Rockbiter Weapon (datos del juego).",
+            "evidencia": "Sale de «Un objetivo» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,62 % más de daño a un objetivo (1158 → 1165 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.95"
+            "fuente": "Codex IA · simulación con wowsims v1.0.118"
           }
         ],
         "bg": [

@@ -65,7 +65,9 @@ FUENTES_TS = {
 
 def _mago(equipo, apl, talentos, imbue, distancia=20):
     cons = {"flaskId": C("FlaskOfSupremePower"), "foodId": C("LobsterStew"), "mhImbueId": C("WizardOil"), "mhWeaponImbueId": C(imbue), "resourcePotId": C("MajorManaPotion"),
-            "elixirIds": [C("GreaterArcaneElixir"), C("ElixirOfTheWhale"), C("GreaterMagebloodElixir"), C("ElixirOfThePhalanx")]}
+            "elixirIds": [C("GreaterArcaneElixir"), C("ElixirOfTheWhale"), C("GreaterMagebloodElixir"), C("ElixirOfThePhalanx")],
+            # v1.0.118: el preset suma el pergamino explosivo de escarcha y el familiar gato
+            "explosiveId": C("ScrollOfGreaterCryoblast"), "extraIds": [C("ScrollOfCatFamiliar")]}
     return _manual("ClassMage", "mage", {"classOptions": {"defaultMageArmor": "MageArmorMageArmor"}}, "RaceHuman",
                    _json(f"mage/dps/gear_sets/{equipo}.gear.json"), _json(f"mage/dps/apls/{apl}.apl.json"), talentos, cons,
                    {"prayerOfSpirit": True, "arcaneIntellect": True, "markOfTheWild": True, "powerWordFortitude": True, "moonkinAura": True},
@@ -200,7 +202,7 @@ ESCENARIOS = {
         dict(id="arcano_fuego", nombre="Arcano con relleno de fuego", para=["arcano"], preset="mage/dps (Arcane Fire)", f=lambda: _mago("preraid", "arcaneFireFill", "050205203100311531-525000012001-003", "ScrollOfImbuePrecision")),
         dict(id="fuego", nombre="Fuego", para=["fuego"], preset="mage/dps (Fire)", f=lambda: _mago("preraidFire", "deepFire", "0502052001001-55500001230133031-003", "ScrollOfImbueGreaterFlame")),
         dict(id="ffb", nombre="Fuego y Escarcha (FFB)", para=["fuego", "escarcha"], preset="mage/dps (FFB)", f=lambda: _mago("preraidFire", "ffb", "-5550000123011303-2035010311013002", "ScrollOfImbueGreaterFlame")),
-        dict(id="escarcha", nombre="Escarcha", para=["escarcha"], preset="mage/dps (Frost Incin)", f=lambda: _mago("preraidFrost", "frost", "203205-5-053500011121331251", "ScrollOfImbueGreaterFrost")),
+        dict(id="escarcha", nombre="Escarcha", para=["escarcha"], preset="mage/dps (Frost Incin)", f=lambda: _mago("preraidFrost", "frost", "203205-3-053500031121331251", "ScrollOfImbueGreaterFrost")),
     ],
     "picaro": [
         dict(id="mutilar", nombre="Asesinato, Mutilate", para=["asesinato"], preset="rogue/dps (Mutilate, Pre-raid)", f=lambda: _picaro("muti", "00530311231251031-32030302020103-001"), ajuste=_picaro_snd),
@@ -248,7 +250,7 @@ def escenario(clase, eid, talentos=None):
 # principal de Combate y Sutileza, cambia el preset de Sutileza Death Mark («No Slice») y decide Slice and Dice por
 # Improved Slice and Dice 3/3 (`_picaro_snd`). Guerrero solo cambia las piedras a Elemental Sharpening Stone.
 # Los equipos «BiS» nuevos de pícaro y guerrero no se usan: se sigue midiendo con el previo a banda.
-TS_VISTO = {"mago": "ee02c45d6d14", "picaro": "77020fdc505a", "guerrero": "6da9c9c2fa41", "druida": "4e5aea9036df"}
+TS_VISTO = {"mago": "f059a1c51969", "picaro": "77020fdc505a", "guerrero": "6da9c9c2fa41", "druida": "4e5aea9036df"}
 
 
 def transcripcion_al_dia(clase):

@@ -46,7 +46,7 @@ ESPEC = {
     ("paladin", "proteccion"): ([("Tanque", None, dict(Stamina=1.15, Strength=.6, Agility=.5, ExpertiseRating=1.5, HitRating=.4, DefenseRating=.45, BlockValue=.6, SpellDamage=.5, HolyDamage=.5, Intellect=.2, Armor=.07, BonusArmor=.07, MainHandDps=1))], [["1h", "esc"]]),
     ("paladin", "reprension"): ([("Daño", "paladin/retribution/presets.ts", "UnsealedWrathEpWeights")], [["2h"]]),
     ("chaman", "elemental"): ([("Daño", "shaman/elemental/presets.ts", "DefaultEpWeights")], [["1h", "esc"], ["1h", "mano"], ["2h"]]),
-    ("chaman", "mejora"): ([("Daño", "shaman/enhancement/presets.ts", "PreBiSEpWeights")], [["2h"]]),
+    ("chaman", "mejora"): ([("Daño", "shaman/enhancement/presets.ts", "PreRaidEpWeights")], [["2h"]]),
     ("chaman", "restauracion"): ([("Sanación", None, {**SANA, "Spirit": .05})], [["1h", "esc"], ["1h", "mano"], ["2h"]]),
 }
 

@@ -2173,43 +2173,6 @@
             "nota": "El simulador usa un raptor. Con un solo objetivo no usa Multi-Shot.",
             "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un solo cazador, Puntería 5/41/5 sin mascota (torreta), no esta con mascota: una persona no es muestra para cambiar la recomendación.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (5 dic) y Timesaver: mismo reparto"
-          },
-          {
-            "id": "punteria-ia",
-            "titulo": "Variante del motor",
-            "origen": "ia-sim",
-            "puntos": "7 / 39 / 5",
-            "arbol": {
-              "Deadly Aspects": 5,
-              "Focused Fire": 2,
-              "Lethal Attacks": 5,
-              "Improved Stings": 3,
-              "Efficiency": 4,
-              "Careful Aim": 5,
-              "Rapid Killing": 2,
-              "Improved Arcane Shot": 5,
-              "Trueshot Aura": 1,
-              "Mortal Shots": 5,
-              "Rapid Recuperation": 2,
-              "Barrage": 1,
-              "Ranged Weapon Specialization": 5,
-              "Sniper Shot": 1,
-              "Improved Tracking": 5
-            },
-            "apertura": [
-              "Hunter's Mark, Aspect of the Hawk y Sniper Shot para que impacte justo al empezar. Rapid Fire a partir de los 5 s."
-            ],
-            "prioridad": [
-              "Hunter's Mark y Serpent Sting puestos.",
-              "Arcane Shot.",
-              "Aimed Shot.",
-              "Sniper Shot solo si no hay otro disparo listo."
-            ],
-            "juego_revisado": true,
-            "nota": "Sale de «Un objetivo, con mascota» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Un objetivo, con mascota» moviendo 1 punto de Efficiency a Barrage. En el simulador hace un 0,32 % más de daño a un objetivo (972 → 976 dps, con 50.000 combates por build). Quita puntos de Efficiency, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
-            "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.95"
           }
         ],
         "bg": [
