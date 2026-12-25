@@ -3420,6 +3420,21 @@
    "en": "Wrath",
    "es": "Cólera",
    "verificado": true
+  },
+  {
+   "en": "Garrote",
+   "es": "Garrote",
+   "verificado": false
+  },
+  {
+   "en": "Frost Oil",
+   "es": "Aceite de escarcha",
+   "verificado": false
+  },
+  {
+   "en": "Shadow Oil",
+   "es": "Aceite de las Sombras",
+   "verificado": false
   }
  ]
 }

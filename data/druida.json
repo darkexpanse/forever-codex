@@ -9,7 +9,7 @@
     "enfrentamientos": "2026-12-19",
     "macros": "2026-12-19",
     "instructor": "2026-12-22",
-    "exoticos": "2026-12-22",
+    "exoticos": "2026-12-25",
     "razas": "2026-12-19"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
@@ -1196,6 +1196,15 @@
       "fuente": "https://www.warcrafttavern.com/forever/guides/druid-forms/",
       "estado": "vigente",
       "revisado": "2026-12-22"
+    },
+    {
+      "nombre": "Efectos al golpear, encantamientos de arma y aceites en forma",
+      "que": "En Forever la druida feral aprovecha en gato y en oso el daño de su arma, sus efectos al golpear, sus encantamientos (por ejemplo, Cruzado) y las piedras de afilar o de pesas. Los aceites con hechizo (Frost Oil, Shadow Oil) también saltan en gato, que golpea cada segundo; desde el 22 dic hacen daño fijo, sin sumar poder con hechizos. La frecuencia de cada efecto en Forever está sin verificar.",
+      "como": "Ponle a tu arma el encantamiento o la piedra que puedas pagar; un arma con efecto al golpear rinde más de lo que dicen sus estadísticas.",
+      "confianza": "Confirmado (Blizzard, según Icy Veins; recopilado por Kami Labs, 23 dic). Frecuencias, sin verificar",
+      "fuente": "https://kami-labs.fr/en/wow-forever/armes-druide-farouche-wow-forever/",
+      "estado": "vigente",
+      "revisado": "2026-12-25"
     }
   ],
   "fuentes": [
@@ -2534,7 +2543,7 @@
             ],
             "nota": "Si el jefe es inmune a sangrados, el único remate es Ferocious Bite con 5 puntos.",
             "aviso": "Simulación contra un jefe de banda: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) no llevó ningún feral de daño, solo un oso 0/41/10.",
-            "fuente": "wowsims (simulador, 7 dic) · Method y Conquest Capped dan 9/32/10, casi igual"
+            "fuente": "wowsims (simulador, 7 dic) · Method y Conquest Capped (Sibop, 23 dic: Nature's Reach 2/2, Shredding Attacks 3/3, Heart of the Wild y Naturalist 5/5) dan 9/32/10, casi igual"
           },
           {
             "id": "feral-oso",
@@ -2614,9 +2623,9 @@
             ],
             "juego_revisado": true,
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1010 → 1022 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1007 → 1020 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.118"
+            "fuente": "Codex IA · simulación con wowsims v1.0.139"
           }
         ],
         "bg": [

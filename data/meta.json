@@ -1,12 +1,12 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-25",
   "version_juego": "1.60.1 (build 71542)",
   "aviso": {
-    "nivel": "alerta",
-    "titulo": "ANUNCIADO PARA EL 22-23 DIC: SUBEN MAGO ARCANO Y FUEGO",
-    "texto": "Blizzard anunció el 21 dic que con el mantenimiento semanal (22 dic en América, 23 dic en Europa) suben Arcane Blast (+14 %), Arcane Missiles (+13 %), Arcane Wrath (+19 %), Fireball (+13 % al golpe directo), Pyroblast (+11 % al golpe directo), Scorch (+12 %) y Fire Blast (+9 %). Ninguna build cambia todavía: el simulador aún no lo recoge y las cifras de mago son de antes. Siguen vigentes los hotfixes del 15 al 18 dic (Iron Will ya funciona, Arcane Wrath con Arcane Subtlety, Rain of Fire sin celeridad y bandas más fáciles).",
+    "nivel": "info",
+    "titulo": "ACTIVO DESDE EL 22-23 DIC: SUBEN MAGO ARCANO Y FUEGO",
+    "texto": "Las subidas de mago anunciadas el 21 dic ya están en los datos del cliente (build 71542) y el simulador las recoge desde la v1.0.125. Medido con la v1.0.139, la build de banda de Arcano pasa de 934 a 979 dps y la de Fuego de 958 a 1001; ningún reparto cambia. Siguen vigentes los hotfixes del 15 al 18 dic (Iron Will ya funciona, Arcane Wrath con Arcane Subtlety, Rain of Fire sin celeridad y bandas más fáciles).",
     "afecta": [
       "mago"
     ]
@@ -15,8 +15,8 @@
     {
       "fecha": "2026-12-22",
       "clase": "Mago",
-      "cambio": "Anunciado el 21 dic (Kaivax) para el mantenimiento semanal de cada región (22 dic en América, 23 dic en Europa): suben Pyroblast (golpe directo) un 11 %, Fire Blast un 9 %, Fireball (golpe directo) un 13 %, Scorch un 12 %, Arcane Missiles un 13 %, Arcane Blast un 14 % y Arcane Wrath un 19 %. Blizzard dice que habrá más cambios de clase en enero.",
-      "impacto": "Suben Arcano y Fuego en banda y al subir de nivel. Ningún reparto cambia por ahora; el simulador (v1.0.118) todavía no lo recoge, así que las cifras de la evidencia de mago son de antes del cambio.",
+      "cambio": "Activo desde el mantenimiento semanal de cada región (22 dic en América, 23 dic en Europa; anunciado el 21 dic por Kaivax; los valores nuevos están en los datos del cliente, build 71542): suben Pyroblast (golpe directo) un 11 %, Fire Blast un 9 %, Fireball (golpe directo) un 13 %, Scorch un 12 %, Arcane Missiles un 13 %, Arcane Blast un 14 % y Arcane Wrath un 19 %. Blizzard dice que habrá más cambios de clase en enero.",
+      "impacto": "Suben Arcano y Fuego en banda y al subir de nivel. Con el simulador v1.0.139, que ya lo recoge, la build de banda de Arcano mide 979 dps (934 con la v1.0.118) y la de Fuego 1001 (958); en las cifras nuevas entran también otros cambios del simulador. Ningún reparto cambia.",
       "fuente": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893"
     },
     {

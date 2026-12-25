@@ -1025,6 +1025,16 @@
         "nombre": "Golpear sin sacarte del sigilo",
         "texto": "#showtooltip Backstab\n/startattack [nostealth]\n/cast Backstab",
         "para": "Solo activa el ataque automático si ya no estás en sigilo, para no romperlo al acercarte (idea de Perplexity; cambia Backstab por Hemorrhage o Mutilate según tu build)."
+      },
+      {
+        "nombre": "Sutileza: Premeditation + Cheap Shot",
+        "texto": "#showtooltip Premeditation\n/cast Premeditation\n/cast Cheap Shot",
+        "para": "Sutileza: los 2 puntos de combo de Premeditation y la apertura en una sola pulsación (Skill Capped, guía PvP de Sutileza, 19 nov; cambia Cheap Shot por Ambush o Garrote)."
+      },
+      {
+        "nombre": "Vanish parando el ataque",
+        "texto": "#showtooltip Vanish\n/stopattack\n/cast Vanish",
+        "para": "Desaparecer y cortar el ataque automático para no romper el sigilo nada más entrar (Skill Capped, guía PvP de Sutileza, 19 nov)."
       }
     ]
   },

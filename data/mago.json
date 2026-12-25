@@ -4,7 +4,7 @@
   "color": "#3fc7eb",
   "resumen": "Escarcha es el leveo (congelar grupos y no parar a beber) y el PvP (candidato a tier S según Kargoz, con el nuevo Ice Lance instantáneo). Fuego y Arcano son DPS de banda. Ojo: Improved Blizzard fue nerfeado y frena menos en área.",
   "revision": {
-    "guia": "2026-12-22",
+    "guia": "2026-12-25",
     "enfrentamientos": "2026-12-22",
     "macros": "2026-12-22",
     "instructor": "2026-12-22",
@@ -1552,7 +1552,7 @@
               "Scorch si te falta maná."
             ],
             "nota": "Evocation por debajo del 10 % de maná.",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Anunciado el 21 dic para el 22-23 dic: Arcane Blast +14 %, Arcane Missiles +13 % y Arcane Wrath +19 % (Blizzard). El simulador todavía no lo recoge; no cambia el reparto.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 22-23 dic: Arcane Blast +14 %, Arcane Missiles +13 % y Arcane Wrath +19 % (Blizzard). Medido ya con el simulador que lo recoge (v1.0.139): no cambia el reparto.",
             "fuente": "wowsims (simulador, 7 dic), Arcane Fire · Timesaver: mismo árbol"
           }
         ],
@@ -2183,7 +2183,7 @@
               "Arcane Missiles con Missile Barrage.",
               "Fireball de relleno."
             ],
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un Fuego 17/31/3 basado en Scorch en vez de Fireball, un punto distinto. Anunciado el 21 dic para el 22-23 dic: Fireball +13 % y Pyroblast +11 % al golpe directo, Scorch +12 % y Fire Blast +9 % (Blizzard). El simulador todavía no lo recoge; no cambia el reparto.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó un Fuego 17/31/3 basado en Scorch en vez de Fireball, un punto distinto. Activo desde el 22-23 dic: Fireball +13 % y Pyroblast +11 % al golpe directo, Scorch +12 % y Fire Blast +9 % (Blizzard). Medido ya con el simulador que lo recoge (v1.0.139): no cambia el reparto.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
         ],

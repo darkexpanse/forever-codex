@@ -192,7 +192,6 @@ ESCENARIOS = {
     ],
     "brujo": [
         dict(id="aff_wrack", nombre="Aflicción, Wrack", para=["afliccion"], preset="warlock/dps/builds/aff_wrack.build.json", f=lambda: _build_json("warlock/dps/builds/aff_wrack.build.json")),
-        dict(id="sm_ruin", nombre="SM/Ruin", para=["afliccion", "destruccion"], preset="warlock/dps/builds/sm_ruin.build.json", f=lambda: _build_json("warlock/dps/builds/sm_ruin.build.json")),
         dict(id="demo_sombra", nombre="Demonología, marca de sombra", para=["demonologia"], preset="warlock/dps/builds/demo_shadow_brand.build.json", f=lambda: _build_json("warlock/dps/builds/demo_shadow_brand.build.json")),
         dict(id="demo_fuego", nombre="Demonología, marca de fuego", para=["demonologia"], preset="warlock/dps/builds/demo_fire_brand.build.json", f=lambda: _build_json("warlock/dps/builds/demo_fire_brand.build.json")),
         dict(id="destro", nombre="Destrucción", para=["destruccion"], preset="warlock/dps/builds/destro.build.json", f=lambda: _build_json("warlock/dps/builds/destro.build.json")),
@@ -250,7 +249,7 @@ def escenario(clase, eid, talentos=None):
 # principal de Combate y Sutileza, cambia el preset de Sutileza Death Mark («No Slice») y decide Slice and Dice por
 # Improved Slice and Dice 3/3 (`_picaro_snd`). Guerrero solo cambia las piedras a Elemental Sharpening Stone.
 # Los equipos «BiS» nuevos de pícaro y guerrero no se usan: se sigue midiendo con el previo a banda.
-TS_VISTO = {"mago": "f059a1c51969", "picaro": "77020fdc505a", "guerrero": "6da9c9c2fa41", "druida": "4e5aea9036df"}
+TS_VISTO = {"mago": "cf55030c2d45", "picaro": "64d327a74ddf", "guerrero": "c807664a092f", "druida": "b3e84fa2d07b"}
 
 
 def transcripcion_al_dia(clase):

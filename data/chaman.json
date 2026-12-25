@@ -914,7 +914,7 @@
               "Flame Shock siempre puesto.",
               "Lightning Bolt de relleno: dos tercios de tu daño."
             ],
-            "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8.",
+            "nota": "Por debajo del 20 % de maná, Lightning Bolt de rango 8. Otra opción con fuente: Conquest Capped (Sibop, 5 dic) juega la banda con 31/9/11 (Thundering Strikes 5/5, Ancestral Knowledge 4/5 y, en Restauración, Tidal Focus 5/5, Mindfulness, Totemic Focus y Water Shield) y deja este 32/11/8 para mazmorras. No da todos los rangos, así que no se ha podido medir.",
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %).",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           }
@@ -1344,47 +1344,92 @@
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
           },
           {
-            "id": "mejora-ia",
-            "titulo": "Variante del motor",
-            "origen": "ia-sim",
-            "puntos": "18 / 33 / 0",
+            "id": "mejora-preset",
+            "titulo": "Preset del simulador",
+            "puesta_por": "motor",
+            "puntos": "17 / 33 / 1",
             "arbol": {
               "Concussion": 5,
               "Elemental Devastation": 3,
-              "Reverberation": 4,
+              "Reverberation": 3,
               "Call of Flame": 3,
               "Elemental Focus": 1,
               "Trial by Fire": 2,
               "Thundering Strikes": 5,
-              "Ancestral Knowledge": 3,
+              "Ancestral Knowledge": 5,
               "Mental Dexterity": 3,
-              "Elemental Weapons": 3,
+              "Elemental Weapons": 1,
               "Shamanistic Focus": 1,
               "Flurry": 5,
               "Stormstrike": 1,
               "Improved Ghost Wolf": 2,
+              "Spirit Weapons": 1,
               "Mental Quickness": 2,
-              "Improved Stormstrike": 2,
+              "Improved Stormstrike": 1,
               "Maelstrom Weapon": 5,
-              "Rage of the Farseer": 1
+              "Rage of the Farseer": 1,
+              "Tidal Focus": 1
             },
             "apertura": [
-              "Pon los tótems antes del jefe: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
             ],
             "prioridad": [
-              "Tótems siempre puestos; renueva Magma Totem cuando se acabe.",
-              "Rage of the Farseer (+30 % de velocidad de ataque 25 s) en cuanto esté lista.",
-              "Flame Shock cuando se caiga.",
-              "Stormstrike en cuanto vuelva: mantiene Improved Stormstrike casi todo el combate.",
-              "Earth Shock en cuanto vuelva: con Reverberation 4/5 los choques vuelven 0,8 s antes y es lo que más pulsas (unas 8 veces por minuto en el simulador).",
-              "Lightning Bolt con las cargas de Maelstrom Weapon.",
+              "Tótems puestos; Magma Totem se repone cuando se acaba (unas 2 veces por minuto).",
+              "Rage of the Farseer (+30 % de velocidad de ataque 25 s, cada 3 min) en cuanto esté lista.",
+              "Flame Shock si no está puesto en el objetivo.",
+              "Stormstrike cada vez que esté disponible.",
+              "Earth Shock en cuanto vuelva (el golpe de choque que más usa: unas 8 veces por minuto).",
+              "Lightning Bolt cuando Maelstrom Weapon tenga las cargas llenas.",
               "Fire Nova en los huecos."
             ],
             "juego_revisado": true,
-            "nota": "Sale de «Un objetivo» y el simulador la juega con la misma rotación. Pierdes Spirit Weapons: la parada y el 30 % menos de amenaza sin Rockbiter Weapon (datos del juego).",
-            "evidencia": "Sale de «Un objetivo» moviendo 1 punto de Spirit Weapons a Reverberation. En el simulador hace un 0,62 % más de daño a un objetivo (1158 → 1165 dps, con 50.000 combates por build). Quita puntos de Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1140 dps frente a 1126 de «Un objetivo»).",
+            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
+            "fuente": "wowsims (preset del simulador, v1.0.139) · Juego: rotación del simulador, resumida por Codex"
+          },
+          {
+            "id": "mejora-ia",
+            "titulo": "Variante del motor",
+            "origen": "ia-sim",
+            "puntos": "19 / 31 / 1",
+            "arbol": {
+              "Concussion": 5,
+              "Elemental Devastation": 3,
+              "Reverberation": 5,
+              "Call of Flame": 3,
+              "Elemental Focus": 1,
+              "Trial by Fire": 2,
+              "Thundering Strikes": 5,
+              "Ancestral Knowledge": 5,
+              "Mental Dexterity": 3,
+              "Elemental Weapons": 1,
+              "Shamanistic Focus": 1,
+              "Flurry": 5,
+              "Stormstrike": 1,
+              "Improved Ghost Wolf": 1,
+              "Mental Quickness": 2,
+              "Improved Stormstrike": 1,
+              "Maelstrom Weapon": 5,
+              "Rage of the Farseer": 1,
+              "Tidal Focus": 1
+            },
+            "apertura": [
+              "Lightning Shield y tótems: Windfury Totem, Strength of Earth Totem, Mana Spring Totem y Magma Totem."
+            ],
+            "prioridad": [
+              "Tótems puestos; Magma Totem se repone cuando se acaba (unas 2 veces por minuto).",
+              "Rage of the Farseer (+30 % de velocidad de ataque 25 s, cada 3 min) en cuanto esté lista.",
+              "Flame Shock si no está puesto en el objetivo.",
+              "Stormstrike cada vez que esté disponible.",
+              "Earth Shock en cuanto vuelva (el golpe de choque que más usa: unas 8 veces por minuto).",
+              "Lightning Bolt cuando Maelstrom Weapon tenga las cargas llenas.",
+              "Fire Nova en los huecos."
+            ],
+            "juego_revisado": true,
+            "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,12 % más de daño a un objetivo (1141 → 1154 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.118"
+            "fuente": "Codex IA · simulación con wowsims v1.0.139"
           }
         ],
         "bg": [

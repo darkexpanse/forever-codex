@@ -41,9 +41,9 @@
   "brujo/afliccion/raid": {
    "id": "war3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 978 dps a un objetivo. El motor probó 44 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1127 dps a un objetivo. El motor probó 44 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-25"
   },
   "brujo/demonologia/bg": {
    "id": "war11",
@@ -70,8 +70,8 @@
    "id": "war8",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1244 dps.",
-   "fecha": "2026-12-16"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1339 dps.",
+   "fecha": "2026-12-25"
   },
   "brujo/demonologia/mundo": {
    "id": "war12",
@@ -83,12 +83,12 @@
   "brujo/demonologia/raid": {
    "id": "war10",
    "tipo": "simulacion",
-   "motivo": "Empate en el simulador: «Un objetivo (sombras)» 957 dps, «Un objetivo (fuego)» 957 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Empate en el simulador: «Un objetivo (sombras)» 1125 dps, «Un objetivo (fuego)» 1101 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
    "empate": [
     "war9"
    ],
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-25"
   },
   "brujo/destruccion/bg": {
    "id": "war16",
@@ -115,8 +115,8 @@
    "id": "war14",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1057 dps.",
-   "fecha": "2026-12-16"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1137 dps.",
+   "fecha": "2026-12-25"
   },
   "brujo/destruccion/mundo": {
    "id": "war17",
@@ -128,9 +128,9 @@
   "brujo/destruccion/raid": {
    "id": "war15",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 902 dps a un objetivo. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1043 dps a un objetivo. El motor probó 43 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-25"
   },
   "cazador/bestias/bg": {
    "id": "bm-fb",
@@ -241,8 +241,8 @@
    "id": "sv-melee",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 736 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 29 % más en esa misma tirada (946). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 737 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 28 % más en esa misma tirada (946). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-25"
   },
   "cazador/supervivencia/mundo": {
    "id": "sv-mundo",
@@ -254,9 +254,9 @@
   "cazador/supervivencia/raid": {
    "id": "sv-weave",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1057 dps a un objetivo, un 29,5 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Es la que más daño hace en el simulador: 1056 dps a un objetivo, un 29,4 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-25"
   },
   "chaman/elemental/bg": {
    "id": "ele-fb-bg",
@@ -283,8 +283,8 @@
    "id": "sha2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1536 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1538 dps.",
+   "fecha": "2026-12-25"
   },
   "chaman/elemental/mundo": {
    "id": "ele-fb-mundo",
@@ -296,9 +296,9 @@
   "chaman/elemental/raid": {
    "id": "sha3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1029 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1032 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   },
   "chaman/mejora/bg": {
    "id": "sha9",
@@ -325,8 +325,8 @@
    "id": "sha7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1028 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1166). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1030 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1167). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-25"
   },
   "chaman/mejora/mundo": {
    "id": "enh-fb",
@@ -338,9 +338,12 @@
   "chaman/mejora/raid": {
    "id": "sha8",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1159 dps a un objetivo. La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Empate en el simulador: «Un objetivo» 1126 dps, «Preset del simulador» 1140 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. La variante del motor gana un 1,1 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "empate": [
+    "mejora-preset"
+   ],
+   "fecha": "2026-12-25"
   },
   "chaman/restauracion/bg": {
    "id": "sha14",
@@ -409,8 +412,8 @@
    "id": "eq-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 944 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 948 dps.",
+   "fecha": "2026-12-25"
   },
   "druida/equilibrio/mundo": {
    "id": "eq-mundo-ia",
@@ -422,9 +425,9 @@
   "druida/equilibrio/raid": {
    "id": "eq-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1030 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1033 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   },
   "druida/feral/bg": {
    "id": "feral-bg-ia",
@@ -471,7 +474,7 @@
   "druida/feral/raid": {
    "id": "feral-cat",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1010 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Medida en el simulador: 1008 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
    "papeles": [
     {
@@ -480,7 +483,7 @@
      "id": "feral-oso"
     }
    ],
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   },
   "druida/restauracion/bg": {
    "id": "resto-bg",
@@ -598,8 +601,8 @@
    "id": "war7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 736 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 732 dps.",
+   "fecha": "2026-12-25"
   },
   "guerrero/furia/mundo": {
    "id": "war10",
@@ -695,9 +698,9 @@
   "mago/arcano/raid": {
    "id": "mag3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 934 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 979 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   },
   "mago/escarcha/bg": {
    "id": "mag14",
@@ -724,8 +727,8 @@
    "id": "mag12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1336 dps.",
-   "fecha": "2026-12-10"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1338 dps.",
+   "fecha": "2026-12-25"
   },
   "mago/escarcha/mundo": {
    "id": "mag15",
@@ -737,9 +740,9 @@
   "mago/escarcha/raid": {
    "id": "mag13",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 876 dps a un objetivo. El motor probó 41 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 932 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-25"
   },
   "mago/fuego/bg": {
    "id": "fire-fb-bg",
@@ -779,9 +782,9 @@
   "mago/fuego/raid": {
    "id": "mag8",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 958 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1001 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   },
   "paladin/proteccion/bg": {
    "id": "pal9-ia",
@@ -850,8 +853,8 @@
    "id": "pal12",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 620 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 667 dps.",
+   "fecha": "2026-12-25"
   },
   "paladin/reprension/mundo": {
    "id": "pal16",
@@ -863,9 +866,9 @@
   "paladin/reprension/raid": {
    "id": "pal13",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 969 dps a un objetivo. El motor probó 30 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1103 dps a un objetivo. El motor probó 30 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-25"
   },
   "paladin/sagrado/bg": {
    "id": "holy-fb",
@@ -1144,8 +1147,8 @@
    "id": "som-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Sin medida de mazmorra: con varios enemigos, la rotación del preset de wowsims no usa habilidades de área, así que la cifra no valdría.",
-   "fecha": "2026-12-07"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 900 dps.",
+   "fecha": "2026-12-25"
   },
   "sacerdote/sombras/mundo": {
    "id": "som-mundo",
@@ -1157,9 +1160,9 @@
   "sacerdote/sombras/raid": {
    "id": "som-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1029 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1030 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-25"
   }
  },
  "builds": {
@@ -1875,7 +1878,7 @@
   },
   "druida/eq-mundo-ia": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "buena",
    "resumen": "La de Skill Capped sin los 5 puntos que solo valen en pareja.",
    "notas": {
@@ -1895,17 +1898,17 @@
    "talentos": [
     {
      "n": "Improved Starfire",
-     "por": "un aturdimiento de 3 s que sale solo mientras haces daño."
+     "por": "un 15 % de las veces Starfire aturde 3 s: control que sale solo mientras haces daño."
     },
     {
      "n": "Eclipse",
-     "por": "más crítico en Wrath y Starfire más rápido."
+     "por": "a 3/3, +20 % de crítico en Wrath, y cada Wrath acorta medio segundo los 2 Starfire siguientes."
     }
    ]
   },
   "druida/feral-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "mejorable",
    "resumen": "Muy buena ruta, con un talento de daño colocado demasiado tarde.",
    "notas": {
@@ -1929,7 +1932,7 @@
    "talentos": [
     {
      "n": "Savage Fury",
-     "por": "sube el daño de tus tres golpes principales y solo pide 10 puntos en Feral: puede estar a nivel 21."
+     "por": "+20 % de daño a Claw, Rake, Shred, Maul y Swipe y solo pide 10 puntos en Feral: puede estar a nivel 21."
     },
     {
      "n": "Feral Instinct",
@@ -1944,7 +1947,7 @@
   },
   "druida/feral-lvp": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "mejorable",
    "resumen": "La misma ruta del leveo PvE con el final cambiado: las herramientas de PvP que añade llegan pasados los 50.",
    "notas": {
@@ -1968,7 +1971,7 @@
    "talentos": [
     {
      "n": "Brutal Impact",
-     "por": "más duración de Bash y Pounce y Bash más a menudo: es de la segunda fila y puede estar a nivel 17."
+     "por": "a 2/2, medio segundo más de aturdimiento de Bash y Pounce y Bash 30 s antes: es de la segunda fila y puede estar a nivel 17."
     },
     {
      "n": "Feral Charge",
@@ -1979,7 +1982,7 @@
   },
   "druida/feral-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "buena",
    "resumen": "Feral de pelea con todo el daño y lo justo de utilidad.",
    "notas": {
@@ -1989,7 +1992,7 @@
     ],
     "supervivencia": [
      "correcta",
-     "Cambios de forma baratos (Natural Shapeshifter), sin Swiftmend ni Nature's Swiftness."
+     "Cambios de forma un 30 % más baratos (Natural Shapeshifter 3/3), sin Swiftmend ni Nature's Swiftness."
     ],
     "remate": [
      "fuerte",
@@ -2003,7 +2006,7 @@
    "talentos": [
     {
      "n": "Rend and Tear",
-     "por": "más daño a todo lo que sangra: lo que te distingue del portador de bandera."
+     "por": "+20 % de daño cuerpo a cuerpo a lo que sangra: lo que te distingue del portador de bandera."
     },
     {
      "n": "Nature's Reach",
@@ -2013,13 +2016,13 @@
   },
   "druida/feral-fc": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "buena",
    "resumen": "Para llevar la bandera: aguanta y se cura, no mata.",
    "notas": {
     "supervivencia": [
      "fuerte",
-     "Thick Hide 3/3, Natural Reaction 5/5, Swiftmend y Nature's Swiftness."
+     "Thick Hide 3/3, Natural Reaction 5/5 (+10 % de esquivar y 5 de ira al esquivar), Swiftmend y Nature's Swiftness."
     ],
     "movilidad": [
      "fuerte",
@@ -2037,13 +2040,13 @@
     },
     {
      "n": "Thick Hide",
-     "por": "más armadura en oso: lo que te mantiene vivo con la bandera."
+     "por": "más armadura base en oso y también en gato (datos del juego): lo que te mantiene vivo con la bandera."
     }
    ]
   },
   "druida/feral-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-25",
    "veredicto": "buena",
    "resumen": "Build de duelo: daño feral completo y una cura instantánea para remontar.",
    "notas": {
@@ -2061,7 +2064,7 @@
     ],
     "solo": [
      "fuerte",
-     "Te curas tú: Swiftmend y Nature's Focus para que no te corten las curas."
+     "Te curas tú: Swiftmend (sobre tu Rejuvenation o Regrowth) y Nature's Focus para que casi nunca te corten las curas."
     ]
    },
    "talentos": [
@@ -2071,7 +2074,7 @@
     },
     {
      "n": "Nature's Focus",
-     "por": "que los golpes no te retrasen las curas ni Entangling Roots."
+     "por": "70 % de probabilidad a 5/5 de que los golpes no te retrasen las curas ni Entangling Roots: es una probabilidad, no una garantía."
     }
    ]
   },

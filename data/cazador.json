@@ -1580,7 +1580,8 @@
               "5 o más: Volley (30 s de reutilización desde el 4 dic)."
             ],
             "aviso": "Mismo árbol que en banda. Sale de un simulador, no de partidas.",
-            "fuente": "wowsims (simulador, 7 dic)"
+            "fuente": "wowsims (simulador, 7 dic)",
+            "nota": "Otra opción con fuente: Conquest Capped (Kir, 1 dic) propone para mazmorras un 35/16/0, con Frenzy 5/5, Efficiency 5/5 e Improved Mend Pet 2/2 y sin Rapid Killing ni Mortal Shots: más daño y aguante de la mascota y menos crítico tuyo. No da todos los rangos, así que no sale en la calculadora."
           }
         ],
         "raid": [

@@ -1191,7 +1191,8 @@
             "area": [
               "Con el grupo sujeto: Rain of Fire o Hellfire."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · Grupos: criterio de Codex"
+            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic) · Grupos: criterio de Codex",
+            "nota": "wowsims retiró su preset SM/Ruin el 21 dic: desde la v1.0.139 el simulador juega esta build con la rotación de Aflicción (Wrack). La prioridad de arriba es la del preset antiguo."
           }
         ],
         "raid": [

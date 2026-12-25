@@ -955,6 +955,16 @@
         "nombre": "Parar lanzamiento y Psychic Scream",
         "texto": "#showtooltip\n/stopcasting\n/cast Psychic Scream",
         "para": "Cortar lo que estés lanzando y meter el miedo a tiempo."
+      },
+      {
+        "nombre": "Sombras: Silence al foco cortando lo que lanzas",
+        "texto": "#showtooltip Silence\n/stopcasting\n/cast [@focus] Silence",
+        "para": "Sombras: silenciar al sanador o al lanzador del foco aunque estés a mitad de un hechizo, sin cambiar de objetivo (Skill Capped, guía PvP de Sombras, 1 dic)."
+      },
+      {
+        "nombre": "Shadow Word: Pain al ratón",
+        "texto": "#showtooltip Shadow Word: Pain\n/cast [@mouseover] Shadow Word: Pain",
+        "para": "Repartir Shadow Word: Pain entre varios enemigos pasando el ratón por encima, sin cambiar de objetivo; si no hay nadie bajo el ratón, va a tu objetivo (Skill Capped, guía PvP de Sombras, 1 dic)."
       }
     ]
   },
@@ -2084,10 +2094,19 @@
             "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
-              "Escudo, Mind Blast, Shadow Word: Pain y Mind Flay.",
-              "Remata con la varita para no beber tanto."
+              "1-19: Power Word: Fortitude e Inner Fire puestos. Abre con Power Word: Shield si el enemigo te va a pegar, luego Mind Blast, Shadow Word: Pain y Smite, y remata con la varita.",
+              "Desde el 20, con Mind Flay: deja Smite. Mind Blast, Shadow Word: Pain y Mind Flay, y varita para rematar: el golpe final activa Spirit Tap y el maná vuelve antes.",
+              "Desde el 25: Vampiric Embrace en los enemigos duros y en grupo. Te cura con tu daño de sombra y, si el enemigo muere con él puesto, también salta Spirit Tap.",
+              "Desde el 31, con Devouring Contagion 2/2: Devouring Plague cuesta la mitad y, si el enemigo muere con ella, salta a 2 enemigos cercanos. Antes del 30 casi nunca compensa su maná.",
+              "Desde el 40, en Shadowform: tus hechizos de sombra cuestan la mitad de maná y pegan un 10 % más; usas mucho menos la varita.",
+              "Si te quedas sin maná, quita Devouring Plague y Mind Flay y tira de varita. En apuros, Power Word: Shield y Flash Heal; Psychic Scream solo en último caso, porque puede traer más enemigos."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: Icy Veins (Anshlun, 17 nov)",
+            "area": [
+              "No hay área de verdad: pon Shadow Word: Pain a varios y mátalos de uno en uno, solo en zonas que conozcas (gastas antes Inner Fire y te interrumpen más). Desde el 31, Devouring Plague con Devouring Contagion salta a los de al lado cuando muere el objetivo.",
+              "En mazmorras: Vampiric Embrace para curar al grupo, Fade si le quitas la amenaza al tanque y Shadow Word: Pain a los que vayan a durar."
+            ],
+            "nota": "Stats al subir (no son las de 60): poder con hechizos > crítico > golpe (poco, más para mazmorras o misiones de élite de nivel alto) > Intelecto > Espíritu > Aguante. Varita cuanto antes: Lesser Magic Wand y Greater Magic Wand (encantamiento, materiales de vendedor) y luego Gnomish Zapper (misión de Tierras Altas de Arathi). Juego: Icy Veins (Anshlun, 17 nov); efectos comprobados en los datos del juego."
           },
           {
             "id": "som-lv-ia",
