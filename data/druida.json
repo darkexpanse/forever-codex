@@ -4,13 +4,13 @@
   "color": "#ff7c0a",
   "resumen": "La clase más cambiada de Forever. Feral es el leveo más cómodo (velocidad en gato, sin bajones de maná); resto es la estrella del PvP de grupo y el mejor portador de bandera; en mundo abierto el druida es casi imposible de atrapar.",
   "revision": {
-    "guia": "2026-12-19",
-    "guia_pvp": "2026-12-19",
-    "enfrentamientos": "2026-12-19",
-    "macros": "2026-12-19",
-    "instructor": "2026-12-22",
+    "guia": "2026-12-26",
+    "guia_pvp": "2026-12-26",
+    "enfrentamientos": "2026-12-26",
+    "macros": "2026-12-26",
+    "instructor": "2026-12-26",
     "exoticos": "2026-12-25",
-    "razas": "2026-12-19"
+    "razas": "2026-12-26"
   },
   "nombres_talentos": "Los talentos van con su nombre en inglés, que es como los publican las guías. Si juegas en castellano, el icono es el mismo.",
   "leveo": {
@@ -1138,7 +1138,7 @@
       "confianza": "Confirmado por Blizzard (Zirene)",
       "fuente": "https://mobalytics.gg/wow-forever/guides/biggest-secrets-wow-forever-players-have-discovered",
       "estado": "vigente",
-      "revisado": "2026-12-19"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Saco de dormir acogedor (Cozy Sleeping Bag)",
@@ -1147,7 +1147,7 @@
       "confianza": "Confirmado",
       "fuente": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-chasing-a-secret-nobody-has-solved-yet/",
       "estado": "cambiado",
-      "revisado": "2026-12-19",
+      "revisado": "2026-12-26",
       "parche": "Desde el 17 nov no se puede usar montado, solo se coloca en ciertos sitios y lleva un aura que marca dónde descansas."
     },
     {
@@ -1158,7 +1158,7 @@
       "fuente": "https://eu.forums.blizzard.com/en/wow/t/thorns-nerfscalling/638519",
       "estado": "desfasado",
       "parche": "Antes del lanzamiento (30 oct) quitaron Improved Thorns y Espinas pasó a subir solo un 6 % de tu poder con hechizos. Lo comprobamos el 9 dic con los datos del juego y con el simulador.",
-      "revisado": "2026-12-19"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Cleansed Vilebranch Medallion",
@@ -1167,7 +1167,7 @@
       "confianza": "Confirmado (datos del objeto)",
       "fuente": "https://outof.games/realms/forever/item/270275-cleansed-vilebranch-medallion/",
       "estado": "vigente",
-      "revisado": "2026-12-22"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Defias Enforcer's Garb (conjunto de cuero de Alcaz Prison)",
@@ -1176,7 +1176,7 @@
       "confianza": "Confirmado (wiki de Warcraft)",
       "fuente": "https://warcraft.wiki.gg/wiki/Defias_Enforcer%27s_Garb",
       "estado": "vigente",
-      "revisado": "2026-12-22"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Feralheart (bonus de 4 piezas)",
@@ -1186,7 +1186,7 @@
       "fuente": "https://us.forums.blizzard.com/en/wow/t/2403040/15",
       "estado": "cambiado",
       "parche": "Hasta el hotfix del 23 nov no daba la energía que dice; desde entonces, sí.",
-      "revisado": "2026-12-22"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Consumibles sin salir de forma",
@@ -1195,7 +1195,7 @@
       "confianza": "Confirmado que los consumibles se usan en forma; Thistle Tea en concreto, sin verificar",
       "fuente": "https://www.warcrafttavern.com/forever/guides/druid-forms/",
       "estado": "vigente",
-      "revisado": "2026-12-22"
+      "revisado": "2026-12-26"
     },
     {
       "nombre": "Efectos al golpear, encantamientos de arma y aceites en forma",

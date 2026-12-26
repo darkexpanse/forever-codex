@@ -1,17 +1,39 @@
 {
   "titulo": "Forever Codex",
   "subtitulo": "Guía condensada de WoW: Forever — talentos, builds y trucos de clase, del 1 al 60",
-  "actualizado": "2026-12-25",
-  "version_juego": "1.60.1 (build 71542)",
+  "actualizado": "2026-12-26",
+  "version_juego": "1.60.1 (build 71619)",
   "aviso": {
     "nivel": "info",
-    "titulo": "ACTIVO DESDE EL 22-23 DIC: SUBEN MAGO ARCANO Y FUEGO",
-    "texto": "Las subidas de mago anunciadas el 21 dic ya están en los datos del cliente (build 71542) y el simulador las recoge desde la v1.0.125. Medido con la v1.0.139, la build de banda de Arcano pasa de 934 a 979 dps y la de Fuego de 958 a 1001; ningún reparto cambia. Siguen vigentes los hotfixes del 15 al 18 dic (Iron Will ya funciona, Arcane Wrath con Arcane Subtlety, Rain of Fire sin celeridad y bandas más fáciles).",
+    "titulo": "CLIENTE NUEVO 71619: AJUSTES PEQUEÑOS, NINGUNA BUILD CAMBIA",
+    "texto": "El cliente del 22 dic (build 71619) trae cambios vistos en los datos del juego, sin nota de Blizzard: las mascotas y los demonios heredan los bonus contra tipos de criatura, los rangos de Sniper Shot comparten reutilización, las bebidas y comidas de maná dan un 25 % más y los aceites y el chile hacen daño fijo. Siguen vigentes las subidas de mago Arcano y Fuego del 22-23 dic. Blizzard dice que habrá más cambios de clase en enero.",
     "afecta": [
-      "mago"
+      "cazador",
+      "brujo"
     ]
   },
   "hotfixes": [
+    {
+      "fecha": "2026-12-23",
+      "clase": "Cazador y Brujo",
+      "cambio": "Visto en los datos del juego, sin nota de Blizzard (hotfix sobre el cliente 71619 del 22 dic): la mascota del cazador, los halcones de Summon Hawk y los demonios del brujo heredan ahora el poder de ataque (y, los demonios, el daño con hechizos) que el dueño tenga contra un tipo de criatura. Las cifras no se ven en los datos.",
+      "impacto": "Sigue al arreglo del 18 dic: el poder de ataque contra un tipo de criatura (por ejemplo, contra no-muertos o demonios) también alcanza a la mascota. Ganancia pequeña y sin medir en el juego. Ninguna build cambia.",
+      "fuente": "https://foreverchanges.pro/patch-notes"
+    },
+    {
+      "fecha": "2026-12-22",
+      "clase": "Cazador",
+      "cambio": "Visto en los datos del juego, sin nota de Blizzard: los tres rangos de Sniper Shot comparten ahora una sola reutilización de 15 s (antes cada rango tenía la suya y se podían encadenar). Sin confirmar (una sola fuente): Volley, y también Blizzard del mago, solo dañan a enemigos en línea de visión del centro del área.",
+      "impacto": "Arregla un abuso de rangos que la guía no recomendaba: ninguna build ni prioridad cambia.",
+      "fuente": "https://warcraftmaps.com/patch-notes/hunter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "clase": "Todas (consumibles y objetos)",
+      "cambio": "Visto en los datos del juego, sin nota de Blizzard: muchas bebidas y comidas de maná devuelven un 25 % más (por ejemplo, Bottled Alterac Spring Water y Enriched Manna Biscuit 919 en 30 s, antes 735). Dragonbreath Chili, Shadow Oil, Frost Oil, Arcane Infused Gem, Venomhide Poison y algunos efectos de objeto ya no suben con el poder con hechizos (mismo daño base). Arcanum of Rapidity da 1 % de celeridad, que también acelera los hechizos.",
+      "impacto": "Las clases de maná beben menos al subir de nivel y en mazmorras. Los aceites y el chile hacen daño fijo. Ningún consumible recomendado por la guía cambia.",
+      "fuente": "https://maxdps.com/forever/patch-notes/2026-12-22"
+    },
     {
       "fecha": "2026-12-22",
       "clase": "Mago",
