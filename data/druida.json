@@ -2625,7 +2625,7 @@
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,21 % más de daño a un objetivo (1007 → 1020 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.139"
+            "fuente": "Codex IA · simulación con wowsims v1.0.156"
           }
         ],
         "bg": [

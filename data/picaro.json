@@ -1248,10 +1248,19 @@
               }
             ],
             "prioridad": [
-              "Abre desde sigilo, Sinister Strike o Backstab y remata con Eviscerate.",
-              "Mutilate llega tarde (56): hasta entonces Combate sube más rápido."
+              "1-19: abre desde sigilo con Garrote (Cheap Shot desde el 26 si el enemigo se puede aturdir), Sinister Strike para sumar puntos y Eviscerate a 5. Con Remorseless Attacks 2/2 (11), el golpe siguiente a una muerte tiene un 40 % más de crítico: encadena enemigos. Desde el 19, con daga detrás del enemigo, Backstab: Puncturing Wounds 3/3 le da +30 % de crítico y un 45 % de dar un punto más.",
+              "Desde el 20: venenos (misión de clase). Instant Poison en las dos armas; Crippling Poison contra los que huyen.",
+              "Desde el 28, con Improved Slice and Dice 3/3 (dura un 45 % más): Slice and Dice si el enemigo va a durar; si no, Eviscerate a 5 puntos.",
+              "Desde el 36: Cold Blood (3 min) antes de un Eviscerate de 5 puntos, no en un generador.",
+              "47-54, Relentless Strikes y Seal Fate: rematas siempre a 5 puntos (más probabilidad de recuperar 25 de energía) y los críticos de Sinister Strike o Backstab dan un punto extra.",
+              "Desde el 56: Mutilate con dos dagas (2 puntos, +50 % contra enemigos envenenados) sustituye a los demás generadores. Hasta entonces, Combate sube más rápido."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Icy Veins (Sellin, 30 nov)",
+            "area": [
+              "El pícaro no tiene área: con varios encima, Evasion y mata de uno en uno; Gouge o Blind para apartar a uno, y sigilo o Distract para no meterte en peleas que no quieres.",
+              "En mazmorras, el mismo juego sobre el objetivo del tanque; Evasion si te quitan la amenaza."
+            ],
+            "nota": "Stats al subir (no son las de 60): daño de arma (dos dagas, para Backstab y luego Mutilate) > golpe y pericia > Agilidad > crítico > Fuerza > Aguante. Blade of Cunning (misión de clase a 10) es la primera gran mejora; Masons Fraternity Ring (Zul'Farrak) y Oathbound Bracers (golpe) más adelante. Primeros auxilios: las vendas recuperan más rápido que comer, y Blind da tiempo a vendarte. Juego: Icy Veins (Sellin, 30 nov); efectos comprobados en los datos del juego."
           }
         ],
         "leveo_pvp": [
@@ -1692,11 +1701,19 @@
             "titulo": "Leveo",
             "ruta": "pve",
             "prioridad": [
-              "Sinister Strike, Slice and Dice y Eviscerate.",
-              "Riposte al parar un golpe.",
-              "Blade Flurry con dos enemigos."
+              "1-19: abre desde sigilo con Garrote (Cheap Shot desde el 26), Sinister Strike y Eviscerate a 5 puntos. Efficient Strikes 2/2 (13) abarata Sinister Strike en 5 de energía y Coup de Grace 3/3 (16) sube Eviscerate un 20 %.",
+              "Desde el 20: Instant Poison en las dos armas (misión de clase); Crippling Poison contra los que huyen.",
+              "Desde el 22, Riposte: el mayor salto del leveo. Púlsala cada vez que se active al parar un golpe (150 % del arma y desarma). Flawless Execution (27) quita 15 de energía a Eviscerate.",
+              "Desde el 32, Blade Flurry (2 min): con dos enemigos, siempre; junto a Evasion aguantas a los dos.",
+              "Desde el 42, Adrenaline Rush (5 min, el doble de energía 15 s): en peleas duras o con Blade Flurry contra varios.",
+              "Desde el 48, con Improved Slice and Dice 3/3: Slice and Dice si el enemigo va a durar; si no, Eviscerate a 5. Desde el 56, Cold Blood antes del Eviscerate."
             ],
-            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: Icy Veins (Sellin, 30 nov)",
+            "area": [
+              "No hay área de verdad: Blade Flurry pega a un segundo enemigo; úsala en cuanto haya dos, con Evasion. Con tres o más, Gouge o Blind a uno y mata al resto de uno en uno.",
+              "En mazmorras, Blade Flurry y Adrenaline Rush en los grupos grandes, sobre el objetivo del tanque."
+            ],
+            "nota": "Stats al subir (no son las de 60): arma principal lenta y de mucho daño (Riposte y Sinister Strike dependen de ella) > golpe y pericia > Agilidad > crítico > Fuerza > Aguante. Hack and Slash da ataques extra con espadas y hachas, crítico con dagas y puños. Blade of Cunning (misión de clase a 10); por golpe, Cleansed Vilebranch Medallion (Alianza) o Rune of the Guard Captain (Horda) en Tierras del Interior. Juego: Icy Veins (Sellin, 30 nov); efectos comprobados en los datos del juego."
           }
         ],
         "leveo_pvp": [
@@ -2196,11 +2213,19 @@
             "titulo": "Leveo PvE",
             "ruta": "pvp",
             "prioridad": [
-              "Ambush o Cheap Shot, Hemorrhage y Eviscerate.",
-              "Sap al segundo enemigo antes de abrir."
+              "1-13: el sigilo vale poco hasta tener Garrote; abre con Sinister Strike y usa Slice and Dice de rematador salvo que el enemigo esté casi muerto (entonces Eviscerate).",
+              "14-21: Garrote desde sigilo para abrir; Opportunity 5/5 (18) la sube un 10 %. Ambush pide daga en la mano principal: con Improved Ambush 3/3 (21) tiene +45 % de crítico, pero Icy Veins prefiere Garrote.",
+              "Desde el 20: Instant Poison en las dos armas. Desde el 26, con Initiative 3/3: Ambush, Garrote o Cheap Shot dan siempre un punto más; con Premeditation (27, 2 min, +2 puntos) abres con 4 o 5 y rematas en seguida.",
+              "Desde el 29, Ghostly Strike (20 s): +15 % de esquivar 7 s y deja usar Ambush o Garrote sin sigilo. Úsalo cada vez o guárdalo para cuando llegue otro enemigo.",
+              "Desde el 34, Hemorrhage: el único generador. Vale con cualquier arma, sin ponerte detrás, y sube un 40 % el daño de tu Rupture y Garrote.",
+              "Sap al segundo enemigo antes de abrir. Desde el 44, Riposte cuando se active."
             ],
-            "fuente": "Ruta: Method vía Timesaver · Prioridad: criterio de Codex",
-            "nota": "No hay otra ruta publicada para esta especialización: es la misma que la de PvP."
+            "fuente": "Ruta: Method vía Timesaver · Prioridad: Icy Veins (Seliathan, 4 nov)",
+            "nota": "No hay otra ruta publicada para esta especialización: es la misma que la de PvP. Stats al subir (no son las de 60): arma lenta > golpe y pericia > Agilidad > poder de ataque (si es más del doble de la Agilidad o Fuerza de la pieza) > crítico > Fuerza. Armas baratas de subasta: Claw of the Shadowmancer y Stalvan's Reaper; Blade of Cunning con la misión de clase a 10. La Camp Tent de peletería da un 5 % de experiencia descansada. Juego: Icy Veins (Seliathan, 4 nov); efectos comprobados en los datos del juego.",
+            "area": [
+              "Sin área: Sap a uno y mata al otro, Evasion si te pegan varios y Vanish para quitarte la amenaza. Ghostly Strike guardado para el que llegue por sorpresa.",
+              "En mazmorras: el objetivo más peligroso primero. Algunos enemigos no sangran (Garrote y Rupture)."
+            ]
           }
         ],
         "leveo_pvp": [

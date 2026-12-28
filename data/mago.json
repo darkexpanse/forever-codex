@@ -2343,10 +2343,19 @@
             "titulo": "Leveo PvE",
             "ruta": "pve",
             "prioridad": [
-              "Frostbolt de lejos, Frost Nova si llega, paso atrás e Ice Lance.",
-              "Con varios: Blizzard y Cone of Cold."
+              "1-16: Frostbolt desde lejos y varita (Shoot) entre medias para beber menos; Fire Blast para rematar. Improved Frostbolt 5/5 (14) acorta Frostbolt 0,5 s.",
+              "17-24, con Frostbite (Chill congela: 15 % a 3/3) e Ice Lance (20): Frostbolt y, cuando el enemigo quede congelado (Frostbite o Frost Nova), Ice Lance justo detrás: hace un 300 % más a congelados.",
+              "25-29, con Ice Shards y Shatter 3/3 (27: +50 % de crítico contra congelados): Frost Nova, paso atrás y Frostbolt o Ice Lance al congelado. Ice Block (29) si se tuerce.",
+              "Desde el 30-31, Fingers of Frost 2/2: los Chill pueden darte 2 hechizos como si el enemigo estuviera congelado; gasta la carga con Ice Lance y Frostbolt.",
+              "Desde el 34, Cold Snap (10 min): reinicia Frost Nova, Cone of Cold e Ice Block en un apuro o para tirar dos veces el área. Desde el 40, Ice Barrier antes de cada tirada.",
+              "Sin maná: varita. Evocation y gemas de maná (28) para emergencias; agua y comida conjuradas al empezar la sesión."
             ],
-            "fuente": "Ruta: <Progress> (Mobalytics) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: <Progress> (Mobalytics) · Prioridad: Icy Veins (Teloril, 17 nov)",
+            "area": [
+              "Con 3 o más: Frost Nova para congelarlos y Cone of Cold (26) encima, que se beneficia de Shatter; Ice Lance con las cargas y Blizzard entre medias. Arcane Explosion si te pegan y no puedes canalizar.",
+              "Solo con muchos: Ice Barrier (40) y Mana Shield, junta con la varita, Cone of Cold, Frost Nova, Blink atrás, Blizzard de lejos y otro Cone of Cold cuando lleguen. Necesitas estar por encima del nivel de los enemigos o tener tanque, y bebes mucho. Desde el 35, Frost Channeling 3/3 abarata un 15 % los hechizos de Escarcha."
+            ],
+            "nota": "Stats al subir (no son las de 60): golpe (Precision) > daño con hechizos y de Escarcha > crítico (Ice Shards dobla el daño del crítico) > Espíritu > Intelecto > Aguante. Varitas: Lesser Magic Wand (5) y Greater Magic Wand (13) de encantamiento o subasta, Icefury Wand (misión de mago a 30) y Gravestone Scepter (Cavernas de Brazanegra); Band of the Unicorn es un anillo barato de subasta. Juego: Icy Veins (Teloril, 17 nov); efectos comprobados en los datos del juego."
           }
         ],
         "leveo_pvp": [

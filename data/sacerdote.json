@@ -1450,7 +1450,7 @@
               "Heal sobre objetivos escudados.",
               "Power Infusion al mejor lanzador, cuando vaya a soltar su daño."
             ],
-            "aviso": "Simulador en pruebas y sin datos reales de banda todavía (abrieron el 9 dic). Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
+            "aviso": "Sanador: sin simulación ni registros por talentos (los registros publicados, como Forever Meta del 27 dic, comparan especializaciones, no builds). Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
             "fuente": "wowsims (simulador, 7 dic) · Conquest Capped (Sibop, 1 dic; repasada el 16 dic con el hotfix del 15 dic): 31/20/0"
           }
         ],

@@ -325,8 +325,8 @@
    "id": "sha7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1030 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1167). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-25"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1029 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1164). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-28"
   },
   "chaman/mejora/mundo": {
    "id": "enh-fb",
@@ -336,14 +336,11 @@
    "motivo": "Lleva aguante, esquiva y Maelstrom Weapon completo contra quien se aleja. La otra mezcla talentos de fuego y cura que aquí aportan poco."
   },
   "chaman/mejora/raid": {
-   "id": "sha8",
+   "id": "mejora-preset",
    "tipo": "simulacion",
-   "motivo": "Empate en el simulador: «Un objetivo» 1126 dps, «Preset del simulador» 1140 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. La variante del motor gana un 1,1 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1136 dps a un objetivo, un 1,2 % más que «Un objetivo» (1122). La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "empate": [
-    "mejora-preset"
-   ],
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-28"
   },
   "chaman/restauracion/bg": {
    "id": "sha14",
@@ -559,8 +556,8 @@
    "id": "war2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 633 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 637 dps.",
+   "fecha": "2026-12-28"
   },
   "guerrero/armas/mundo": {
    "id": "war5",
@@ -601,8 +598,8 @@
    "id": "war7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 732 dps.",
-   "fecha": "2026-12-25"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 735 dps.",
+   "fecha": "2026-12-28"
   },
   "guerrero/furia/mundo": {
    "id": "war10",
@@ -2080,21 +2077,25 @@
   },
   "druida/eq-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "buena",
-   "resumen": "Orden razonable para un lanzador: primero lanzar más rápido y más barato.",
+   "resumen": "Orden de daño primero: lanzas más rápido y más barato antes del 20, pero la protección contra interrupciones y las raíces mejoradas llegan muy tarde.",
    "notas": {
     "ritmo": [
-     "correcta",
-     "Starlight Wrath a 14; Vengeance y Moonkin Form no llegan hasta 35-40."
+     "fuerte",
+     "Starlight Wrath 5/5 a 14 (Wrath y Starfire 0,5 s más rápidos y Wrath a mitad de maná), Vengeance 5/5 a 30 (el crítico de Arcano y Naturaleza pega el doble) y Eclipse a 33."
     ],
     "paradas": [
      "correcta",
-     "Moonglow a 20-22 abarata los hechizos; aun así bebes más que un feral."
+     "Moonglow 3/3 a 17 abarata un 25 % los hechizos de daño; Reflection no llega hasta 46-48, así que sigues bebiendo más que un feral."
+    ],
+    "pronto": [
+     "fuerte",
+     "Los dos talentos que más se notan (Starlight Wrath y Moonglow) están puestos antes del 18."
     ],
     "seguridad": [
-     "fuerte",
-     "Improved Entangling Roots a 32-34: las raíces aguantan tu propio daño."
+     "floja",
+     "Nature's Focus (no perder tiempo de lanzamiento al recibir daño, 70 % a 5/5) no empieza hasta el 41 e Improved Entangling Roots hasta el 54: antes, un enemigo encima te corta los lanzamientos y las raíces se rompen con tu propio daño."
     ]
    },
    "talentos": [
@@ -2103,15 +2104,27 @@
      "por": "Wrath y Starfire más rápidos y Wrath a mitad de maná: se nota desde el primer punto."
     },
     {
+     "n": "Moonglow",
+     "por": "un 25 % menos de maná en los hechizos de daño a 3/3: menos paradas a beber."
+    },
+    {
+     "n": "Vengeance",
+     "por": "el crítico de Arcano y Naturaleza hace el doble de daño extra a 5/5."
+    },
+    {
+     "n": "Nature's Focus",
+     "por": "70 % de no perder tiempo de lanzamiento al recibir golpes; aquí llega a 41-45."
+    },
+    {
      "n": "Improved Entangling Roots",
-     "por": "enraizar y pegar sin romper la raíz: tu forma de no recibir golpes."
+     "por": "las raíces aguantan un 75 % más de daño sin romperse; aquí llega a 54-56."
     }
    ],
-   "orden": "A 20: lanzas más rápido. A 30: Insect Swarm y maná. A 40: Vengeance y Moonkin Form. Feral sube más cómodo; si quieres Equilibrio, este orden vale."
+   "orden": "A 20: lanzas más rápido y más barato. A 30: Insect Swarm (25) y Vengeance 5/5. A 40: Eclipse, Nature's Grace y Moonkin Form. Feral sube más cómodo; si quieres Equilibrio, este orden mata rápido, pero aprende a abrir de lejos y a no dejar que te lleguen hasta el 41."
   },
   "druida/eq-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "buena",
    "resumen": "Lechúcico de daño con una cura de emergencia.",
    "notas": {
@@ -2121,7 +2134,7 @@
     ],
     "supervivencia": [
      "correcta",
-     "Armadura de Moonkin Form, Nature's Focus 5/5 y Swiftmend."
+     "Armadura de Moonkin Form, Nature's Focus 5/5 (70 % de no perder tiempo de lanzamiento al recibir daño) y Swiftmend, que necesita un Rejuvenation o Regrowth puesto."
     ],
     "remate": [
      "fuerte",
@@ -2135,17 +2148,17 @@
    "talentos": [
     {
      "n": "Improved Starfire",
-     "por": "Starfire puede aturdir 3 s."
+     "por": "Starfire tiene un 15 % de aturdir 3 s a 2/2."
     },
     {
      "n": "Swiftmend",
-     "por": "la cura instantánea que te da tiempo a salir."
+     "por": "cura instantánea si ya tienes Rejuvenation o Regrowth puesto: pon el periódico antes de que te alcancen."
     }
    ]
   },
   "druida/eq-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "mejorable",
    "resumen": "Buena build de Skill Capped, pero lleva 5 puntos que jugando solo no hacen nada.",
    "notas": {
@@ -2176,7 +2189,7 @@
   },
   "druida/resto-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "buena",
    "resumen": "Es una ruta para subir sanando mazmorras, y para eso está bien ordenada.",
    "notas": {
@@ -2207,7 +2220,7 @@
   },
   "druida/resto-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "buena",
    "resumen": "Sanador de grupo con alcance y curas instantáneas.",
    "notas": {
@@ -2221,7 +2234,7 @@
     ],
     "control": [
      "floja",
-     "No disipas magia y solo aportas Entangling Roots."
+     "No disipas magia (solo maldiciones y venenos) y solo aportas Entangling Roots."
     ]
    },
    "talentos": [
@@ -2237,7 +2250,7 @@
   },
   "druida/resto-fc": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-28",
    "veredicto": "buena",
    "resumen": "La misma de portador que Feral: aguantar y correr.",
    "notas": {
@@ -2257,7 +2270,7 @@
    "talentos": [
     {
      "n": "Natural Reaction",
-     "por": "más esquiva con la bandera encima."
+     "por": "+10 % de esquivar a 5/5 (en cualquier forma) y ira al esquivar en oso: más esquiva con la bandera encima."
     }
    ]
   },
@@ -5755,6 +5768,14 @@
    "despues": "sha8",
    "tipo": "simulacion",
    "motivo": "Medida en el simulador: 1159 dps a un objetivo. La variante del motor gana un 0,6 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa."
+  },
+  {
+   "fecha": "2026-12-28",
+   "donde": "chaman/mejora/raid",
+   "antes": "sha8",
+   "despues": "mejora-preset",
+   "tipo": "simulacion",
+   "motivo": "Es la que más daño hace en el simulador: 1136 dps a un objetivo, un 1,2 % más que «Un objetivo» (1122). La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa."
   }
  ]
 }

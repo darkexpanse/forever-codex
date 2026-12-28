@@ -3435,6 +3435,26 @@
    "en": "Shadow Oil",
    "es": "Aceite de las Sombras",
    "verificado": false
+  },
+  {
+   "en": "Distract",
+   "es": "Distracción",
+   "verificado": false
+  },
+  {
+   "en": "Instant Poison",
+   "es": "Veneno instantáneo",
+   "verificado": false
+  },
+  {
+   "en": "Crippling Poison",
+   "es": "Veneno entorpecedor",
+   "verificado": false
+  },
+  {
+   "en": "Shoot",
+   "es": "Disparar",
+   "verificado": false
   }
  ]
 }
