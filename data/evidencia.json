@@ -790,7 +790,7 @@
      "codigo": "25500020135201351-0050203001-05",
      "dps": {
       "aff_wrack": [
-       1126.9,
+       1127.5,
        0.3
       ]
      },
@@ -821,7 +821,7 @@
        {
         "clase": true,
         "n": "Wrack",
-        "pct": 36.6,
+        "pct": 36.5,
         "pm": 8.8
        },
        {
@@ -849,16 +849,16 @@
         "pm": 2.8
        },
        {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
         "clase": true,
         "n": "Life Tap",
         "pct": 0.0,
         "pm": 0.8
-       },
-       {
-        "clase": true,
-        "n": "Amplify Curse",
-        "pct": 0.0,
-        "pm": 0.3
        },
        {
         "clase": true,
@@ -867,10 +867,10 @@
         "pm": 0.4
        },
        {
-        "clase": false,
-        "n": "Blood Fury",
+        "clase": true,
+        "n": "Amplify Curse",
         "pct": 0.0,
-        "pm": 0.7
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -924,7 +924,7 @@
        {
         "clase": true,
         "n": "Siphon Life",
-        "pct": 10.5,
+        "pct": 10.6,
         "pm": 2.2
        },
        {
@@ -960,15 +960,15 @@
        },
        {
         "clase": true,
-        "n": "Amplify Curse",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
         "n": "Curse of the Elements",
         "pct": 0.0,
         "pm": 0.4
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -994,13 +994,13 @@
      "preset": "warlock/dps/builds/aff_wrack.build.json"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "d7e2a518a5b2c8a2",
+   "fecha": "2026-12-31",
+   "huella": "2541514d3c239e4d",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "1c1593a1dc3c9fc8",
+    "fecha": "2026-12-31",
+    "huella": "c397edefbdd07a35",
     "rotaciones": {
      "aff_wrack": {
       "area": [
@@ -1082,19 +1082,19 @@
      {
       "modelado": true,
       "n": "Wrack",
-      "pct": -66.45,
+      "pct": -66.43,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Pandemic",
-      "pct": -9.68,
+      "pct": -9.66,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Soul Siphon",
-      "pct": -9.46,
+      "pct": -9.44,
       "r": 3
      },
      {
@@ -1112,61 +1112,61 @@
      {
       "modelado": true,
       "n": "Siphon Life",
-      "pct": -5.41,
+      "pct": -5.51,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Malevolence",
-      "pct": -4.26,
+      "pct": -4.25,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Corruption",
-      "pct": -3.82,
+      "pct": -3.87,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Suppression",
-      "pct": -2.96,
+      "pct": -2.98,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Shadow Bolt",
-      "pct": -2.41,
+      "pct": -2.49,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Bane of Agony",
-      "pct": -2.33,
+      "pct": -2.34,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Amplify Curse",
-      "pct": -1.89,
+      "pct": -1.9,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Nightfall",
-      "pct": -1.04,
+      "pct": -1.09,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Fel Vitality",
-      "pct": -0.81,
+      "pct": -0.77,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Improved Life Tap",
-      "pct": -0.21,
+      "pct": -0.27,
       "r": 2
      },
      {
@@ -1191,11 +1191,11 @@
      "codigo": "011-0005003231220301351-0550005003",
      "dps": {
       "demo_fuego": [
-       1053.9,
+       1054.3,
        0.3
       ],
       "demo_sombra": [
-       1124.7,
+       1125.2,
        0.5
       ]
      },
@@ -1265,16 +1265,16 @@
         "pm": 5.1
        },
        {
-        "clase": true,
-        "n": "Life Tap",
-        "pct": 0.0,
-        "pm": 4.3
-       },
-       {
         "clase": false,
         "n": "Blood Fury",
         "pct": 0.0,
         "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.3
        },
        {
         "clase": true,
@@ -1300,11 +1300,11 @@
      "codigo": "011-0305003201220301351-0050055003",
      "dps": {
       "demo_fuego": [
-       1100.8,
+       1101.1,
        0.3
       ],
       "demo_sombra": [
-       1049.8,
+       1050.2,
        0.4
       ]
      },
@@ -1344,7 +1344,7 @@
        {
         "clase": true,
         "n": "Searing Pain",
-        "pct": 41.0,
+        "pct": 40.9,
         "pm": 25.9
        },
        {
@@ -1386,12 +1386,6 @@
        },
        {
         "clase": true,
-        "n": "Curse of the Elements",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
         "n": "Life Tap",
         "pct": 0.0,
         "pm": 2.9
@@ -1401,6 +1395,12 @@
         "n": "Blood Fury",
         "pct": 0.0,
         "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Curse of the Elements",
+        "pct": 0.0,
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -1432,9 +1432,9 @@
      "preset": "warlock/dps/builds/demo_fire_brand.build.json"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "1345482e777a5ea8",
-   "iter_cribado": 2367,
+   "fecha": "2026-12-31",
+   "huella": "cdc33b2d7f11b58d",
+   "iter_cribado": 2273,
    "mazmorra": {
     "builds": [
      {
@@ -1458,8 +1458,8 @@
       "escenario": "demo_sombra"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "a35f6ef3fdedca4c",
+    "fecha": "2026-12-31",
+    "huella": "fc1dd2a85eb85f51",
     "rotaciones": {
      "demo_fuego": {
       "area": [
@@ -1551,13 +1551,13 @@
      {
       "modelado": true,
       "n": "Demonic Pact",
-      "pct": -30.0,
+      "pct": -29.82,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Demonic Brand",
-      "pct": -18.72,
+      "pct": -18.84,
       "r": 3
      },
      {
@@ -1575,13 +1575,13 @@
      {
       "modelado": true,
       "n": "Bane",
-      "pct": -7.81,
+      "pct": -7.82,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Shadow Bolt",
-      "pct": -6.21,
+      "pct": -6.24,
       "r": 5
      },
      {
@@ -1599,7 +1599,7 @@
      {
       "modelado": true,
       "n": "Ruin",
-      "pct": -4.76,
+      "pct": -4.78,
       "r": 5
      },
      {
@@ -1617,7 +1617,7 @@
      {
       "modelado": true,
       "n": "Improved Corruption",
-      "pct": -1.76,
+      "pct": -1.91,
       "r": 1
      },
      {
@@ -1628,15 +1628,15 @@
      },
      {
       "modelado": true,
-      "n": "Suppression",
-      "pct": -0.99,
-      "r": 1
+      "n": "Fel Vitality",
+      "pct": -1.02,
+      "r": 3
      },
      {
       "modelado": true,
-      "n": "Fel Vitality",
-      "pct": -0.96,
-      "r": 3
+      "n": "Suppression",
+      "pct": -0.99,
+      "r": 1
      },
      {
       "modelado": true,
@@ -1666,8 +1666,8 @@
      "codigo": "2550002013--0050355103101351",
      "dps": {
       "destro": [
-       1047.3,
-       0.4
+       1047.5,
+       0.3
       ]
      },
      "escenario": "destro",
@@ -1719,7 +1719,7 @@
        {
         "clase": true,
         "n": "Bane of Doom",
-        "pct": 8.6,
+        "pct": 8.5,
         "pm": 0.7
        },
        {
@@ -1754,6 +1754,12 @@
         "pm": 4.7
        },
        {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
         "clase": true,
         "n": "Amplify Curse",
         "pct": 0.0,
@@ -1764,12 +1770,6 @@
         "n": "Curse of the Elements",
         "pct": 0.0,
         "pm": 0.3
-       },
-       {
-        "clase": false,
-        "n": "Blood Fury",
-        "pct": 0.0,
-        "pm": 0.7
        }
       ],
       "usadas": [
@@ -1794,8 +1794,8 @@
      "codigo": "2530000013-0004-0050355103101351",
      "dps": {
       "destro": [
-       1042.7,
-       0.4
+       1043.0,
+       0.3
       ]
      },
      "escenario": "destro",
@@ -1823,7 +1823,7 @@
        {
         "clase": true,
         "n": "Incinerate",
-        "pct": 38.4,
+        "pct": 38.3,
         "pm": 13.5
        },
        {
@@ -1841,13 +1841,13 @@
        {
         "clase": true,
         "n": "Corruption",
-        "pct": 9.8,
+        "pct": 9.7,
         "pm": 2.8
        },
        {
         "clase": true,
         "n": "Bane of Doom",
-        "pct": 8.6,
+        "pct": 8.7,
         "pm": 0.7
        },
        {
@@ -1882,6 +1882,12 @@
         "pm": 0.3
        },
        {
+        "clase": false,
+        "n": "Blood Fury",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
         "clase": true,
         "n": "Life Tap",
         "pct": 0.0,
@@ -1892,12 +1898,6 @@
         "n": "Curse of the Elements",
         "pct": 0.0,
         "pm": 0.3
-       },
-       {
-        "clase": false,
-        "n": "Blood Fury",
-        "pct": 0.0,
-        "pm": 0.7
        }
       ],
       "usadas": [
@@ -1922,7 +1922,7 @@
      "codigo": "2350000013-0004-0050355103101351",
      "dps": {
       "destro": [
-       1033.1,
+       1033.2,
        0.4
       ]
      },
@@ -2005,27 +2005,27 @@
        },
        {
         "clase": true,
-        "n": "Life Tap",
-        "pct": 0.0,
-        "pm": 4.7
-       },
-       {
-        "clase": true,
-        "n": "Amplify Curse",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
         "n": "Curse of the Elements",
         "pct": 0.0,
         "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Life Tap",
+        "pct": 0.0,
+        "pm": 4.7
        },
        {
         "clase": false,
         "n": "Blood Fury",
         "pct": 0.0,
         "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Amplify Curse",
+        "pct": 0.0,
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -2055,9 +2055,9 @@
      "preset": "warlock/dps/builds/destro.build.json"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "17250a99f41f90dd",
-   "iter_cribado": 1284,
+   "fecha": "2026-12-31",
+   "huella": "e9404d9491a60ed2",
+   "iter_cribado": 1091,
    "mazmorra": {
     "builds": [
      {
@@ -2091,8 +2091,8 @@
       "escenario": "destro"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "b8d46f1d12857370",
+    "fecha": "2026-12-31",
+    "huella": "05dd3a9507c2fcfe",
     "rotaciones": {
      "destro": {
       "area": [
@@ -2175,55 +2175,55 @@
      {
       "modelado": true,
       "n": "Shadow and Flame",
-      "pct": -19.49,
+      "pct": -19.41,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Incinerate",
-      "pct": -12.42,
+      "pct": -12.36,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Shadowburn",
-      "pct": -9.86,
+      "pct": -9.76,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Bane",
-      "pct": -8.33,
+      "pct": -8.43,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Ruin",
-      "pct": -6.96,
+      "pct": -6.94,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Agonizing Flames",
-      "pct": -6.37,
+      "pct": -6.36,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Conflagrate",
-      "pct": -5.82,
+      "pct": -5.64,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Suppression",
-      "pct": -4.65,
+      "pct": -4.64,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Corruption",
-      "pct": -2.89,
+      "pct": -2.8,
       "r": 5
      },
      {
@@ -2235,13 +2235,13 @@
      {
       "modelado": true,
       "n": "Cataclysm",
-      "pct": -2.05,
+      "pct": -1.91,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Fire and Brimstone",
-      "pct": -1.89,
+      "pct": -1.87,
       "r": 3
      },
      {
@@ -2253,19 +2253,19 @@
      {
       "modelado": true,
       "n": "Improved Life Tap",
-      "pct": -1.45,
+      "pct": -1.34,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Amplify Curse",
-      "pct": -0.83,
+      "pct": -0.84,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Improved Bane of Agony",
-      "pct": -0.38,
+      "pct": -0.39,
       "r": 2
      },
      {
@@ -2275,7 +2275,7 @@
       "r": 1
      }
     ],
-    "ruido_pct": 0.13
+    "ruido_pct": 0.14
    }
   },
   "cazador/bestias": {
@@ -2284,7 +2284,7 @@
      "codigo": "5320001505101251-00530502014",
      "dps": {
       "bm": [
-       952.0,
+       952.3,
        0.3
       ]
      },
@@ -2326,7 +2326,7 @@
        {
         "clase": true,
         "n": "Serpent Sting",
-        "pct": 11.9,
+        "pct": 11.8,
         "pm": 4.0
        },
        {
@@ -2362,10 +2362,10 @@
         "pm": 0.3
        },
        {
-        "clase": true,
-        "n": "Track Dragonkin",
+        "clase": false,
+        "n": "Blood Fury",
         "pct": 0.0,
-        "pm": 0.3
+        "pm": 0.7
        },
        {
         "clase": true,
@@ -2375,7 +2375,7 @@
        },
        {
         "clase": true,
-        "n": "Rapid Fire",
+        "n": "Track Dragonkin",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -2386,10 +2386,10 @@
         "pm": 0.7
        },
        {
-        "clase": false,
-        "n": "Blood Fury",
+        "clase": true,
+        "n": "Rapid Fire",
         "pct": 0.0,
-        "pm": 0.7
+        "pm": 0.3
        },
        {
         "clase": true,
@@ -2425,8 +2425,8 @@
      "preset": "hunter/dps/builds/bm.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "dc382dfbf175b4e3",
+   "fecha": "2026-12-31",
+   "huella": "bd5f857c5ac8ace3",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [
@@ -2441,8 +2441,8 @@
       "escenario": "bm"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "f18a7764ffbeb6c4",
+    "fecha": "2026-12-31",
+    "huella": "47dd5c46b1f27eb1",
     "rotaciones": {
      "bm": {
       "area": [
@@ -2523,7 +2523,7 @@
      {
       "modelado": true,
       "n": "Deadly Aspects",
-      "pct": -4.71,
+      "pct": -4.92,
       "r": 5
      },
      {
@@ -2547,32 +2547,38 @@
      {
       "modelado": true,
       "n": "Frenzy",
-      "pct": -4.15,
+      "pct": -4.29,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Ferocity",
-      "pct": -3.21,
+      "pct": -3.36,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Summon Hawk",
-      "pct": -3.06,
+      "pct": -3.21,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Mortal Shots",
-      "pct": -2.85,
+      "pct": -2.86,
       "r": 4
      },
      {
       "modelado": true,
       "n": "Bestial Wrath",
-      "pct": -2.5,
+      "pct": -2.63,
       "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Bestial Discipline",
+      "pct": -2.12,
+      "r": 2
      },
      {
       "modelado": true,
@@ -2583,14 +2589,8 @@
      {
       "modelado": true,
       "n": "Improved Stings",
-      "pct": -2.0,
+      "pct": -1.99,
       "r": 3
-     },
-     {
-      "modelado": true,
-      "n": "Bestial Discipline",
-      "pct": -1.96,
-      "r": 2
      },
      {
       "modelado": true,
@@ -2601,7 +2601,7 @@
      {
       "modelado": true,
       "n": "Improved Arcane Shot",
-      "pct": -0.13,
+      "pct": -0.24,
       "r": 2
      },
      {
@@ -2688,7 +2688,7 @@
        {
         "clase": true,
         "n": "Serpent Sting",
-        "pct": 12.7,
+        "pct": 12.6,
         "pm": 3.9
        },
        {
@@ -2713,9 +2713,15 @@
        },
        {
         "clase": true,
-        "n": "Hunter's Mark",
+        "n": "Rapid Fire",
         "pct": 0.0,
-        "pm": 0.7
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
        },
        {
         "clase": false,
@@ -2725,21 +2731,15 @@
        },
        {
         "clase": true,
-        "n": "Aspect of the Hawk",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
         "n": "Track Dragonkin",
         "pct": 0.0,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Rapid Fire",
+        "n": "Hunter's Mark",
         "pct": 0.0,
-        "pm": 0.3
+        "pm": 0.7
        },
        {
         "clase": true,
@@ -2774,8 +2774,8 @@
      "preset": "hunter/dps/builds/mm.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "625d5a8578ec6a10",
+   "fecha": "2026-12-31",
+   "huella": "f7bf0eed5fdd663c",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [
@@ -2790,8 +2790,8 @@
       "escenario": "mm"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "86d774cb5257398d",
+    "fecha": "2026-12-31",
+    "huella": "779a18ed604d1d73",
     "rotaciones": {
      "mm": {
       "area": [
@@ -2872,19 +2872,19 @@
      {
       "modelado": true,
       "n": "Sniper Shot",
-      "pct": -6.34,
+      "pct": -6.29,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Careful Aim",
-      "pct": -5.06,
+      "pct": -5.05,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Lethal Attacks",
-      "pct": -4.82,
+      "pct": -4.84,
       "r": 5
      },
      {
@@ -2896,7 +2896,7 @@
      {
       "modelado": true,
       "n": "Deadly Aspects",
-      "pct": -4.39,
+      "pct": -4.41,
       "r": 5
      },
      {
@@ -2919,6 +2919,12 @@
      },
      {
       "modelado": true,
+      "n": "Efficiency",
+      "pct": -2.23,
+      "r": 5
+     },
+     {
+      "modelado": true,
       "n": "Trueshot Aura",
       "pct": -2.21,
       "r": 1
@@ -2931,12 +2937,6 @@
      },
      {
       "modelado": true,
-      "n": "Efficiency",
-      "pct": -2.12,
-      "r": 5
-     },
-     {
-      "modelado": true,
       "n": "Focused Fire",
       "pct": -1.94,
       "r": 2
@@ -2944,7 +2944,7 @@
      {
       "modelado": true,
       "n": "Rapid Recuperation",
-      "pct": -1.63,
+      "pct": -1.66,
       "r": 2
      },
      {
@@ -2963,7 +2963,7 @@
      "codigo": "-00530501114-500230230050221051",
      "dps": {
       "sv": [
-       807.8,
+       808.2,
        0.3
       ],
       "sv_melee": [
@@ -2971,7 +2971,7 @@
        0.3
       ],
       "sv_weave": [
-       1056.5,
+       1057.0,
        0.4
       ]
      },
@@ -3026,7 +3026,7 @@
        {
         "clase": true,
         "n": "Arcane Shot",
-        "pct": 10.3,
+        "pct": 10.2,
         "pm": 8.5
        },
        {
@@ -3091,15 +3091,15 @@
        },
        {
         "clase": true,
-        "n": "Hunter's Mark",
-        "pct": 0.0,
-        "pm": 0.7
-       },
-       {
-        "clase": true,
         "n": "Rapid Fire",
         "pct": 0.0,
         "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
        }
       ],
       "usadas": [
@@ -3125,15 +3125,15 @@
      "codigo": "53200005001-005005-5002302300500221",
      "dps": {
       "sv": [
-       617.0,
+       616.9,
        0.2
       ],
       "sv_melee": [
-       1012.4,
+       1012.8,
        0.4
       ],
       "sv_weave": [
-       783.2,
+       783.9,
        0.4
       ]
      },
@@ -3176,7 +3176,7 @@
        {
         "clase": true,
         "n": "Raptor Strike",
-        "pct": 9.2,
+        "pct": 9.1,
         "pm": 8.1
        },
        {
@@ -3200,7 +3200,7 @@
        {
         "clase": true,
         "n": "Mongoose Bite",
-        "pct": 6.3,
+        "pct": 6.4,
         "pm": 6.9
        },
        {
@@ -3243,19 +3243,7 @@
        },
        {
         "clase": true,
-        "n": "Hunter's Mark",
-        "pct": 0.0,
-        "pm": 0.7
-       },
-       {
-        "clase": true,
         "n": "Aspect of the Beast",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
-        "n": "Rapid Fire",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -3264,6 +3252,18 @@
         "n": "Blood Fury",
         "pct": 0.0,
         "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Hunter's Mark",
+        "pct": 0.0,
+        "pm": 0.7
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
+        "pct": 0.0,
+        "pm": 0.3
        },
        {
         "clase": true,
@@ -3297,7 +3297,7 @@
      "codigo": "3-00510503113-52225303000021004",
      "dps": {
       "sv": [
-       816.4,
+       816.3,
        0.3
       ],
       "sv_melee": [
@@ -3365,7 +3365,13 @@
        },
        {
         "clase": true,
-        "n": "Aspect of the Hawk",
+        "n": "Track Dragonkin",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Rapid Fire",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -3376,22 +3382,16 @@
         "pm": 0.7
        },
        {
+        "clase": true,
+        "n": "Aspect of the Hawk",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
         "clase": false,
         "n": "Blood Fury",
         "pct": 0.0,
         "pm": 0.7
-       },
-       {
-        "clase": true,
-        "n": "Track Dragonkin",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
-        "n": "Rapid Fire",
-        "pct": 0.0,
-        "pm": 0.3
        }
       ],
       "usadas": [
@@ -3425,9 +3425,9 @@
      "preset": "hunter/dps/builds/sv_melee.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "66eb10aea77870f6",
-   "iter_cribado": 1601,
+   "fecha": "2026-12-31",
+   "huella": "a2224f7c501b2938",
+   "iter_cribado": 1595,
    "mazmorra": {
     "builds": [
      {
@@ -3461,8 +3461,8 @@
       "escenario": "sv_melee"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "91ccb0d2b4cb24ee",
+    "fecha": "2026-12-31",
+    "huella": "b35be5addfc78cb9",
     "rotaciones": {
      "sv": {
       "area": [
@@ -3570,13 +3570,13 @@
      {
       "modelado": true,
       "n": "Resourcefulness",
-      "pct": -9.3,
+      "pct": -9.24,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Expose Prey",
-      "pct": -6.73,
+      "pct": -6.58,
       "r": 2
      },
      {
@@ -3600,25 +3600,25 @@
      {
       "modelado": true,
       "n": "Lethal Attacks",
-      "pct": -4.59,
+      "pct": -4.54,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Mortal Shots",
-      "pct": -2.81,
+      "pct": -2.8,
       "r": 4
      },
      {
       "modelado": true,
       "n": "Surefooted",
-      "pct": -2.62,
+      "pct": -2.65,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Predator's Edge",
-      "pct": -2.45,
+      "pct": -2.43,
       "r": 5
      },
      {
@@ -3630,7 +3630,7 @@
      {
       "modelado": true,
       "n": "Lacerating Strikes",
-      "pct": -1.94,
+      "pct": -1.78,
       "r": 1
      },
      {
@@ -3642,7 +3642,7 @@
      {
       "modelado": true,
       "n": "Clever Traps",
-      "pct": -1.24,
+      "pct": -1.23,
       "r": 2
      },
      {
@@ -3654,13 +3654,13 @@
      {
       "modelado": true,
       "n": "Survivalist's Discipline",
-      "pct": -0.83,
+      "pct": -0.82,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Improved Arcane Shot",
-      "pct": -0.39,
+      "pct": -0.4,
       "r": 1
      },
      {
@@ -3679,7 +3679,7 @@
      "codigo": "5500331023001351-05500001-053",
      "dps": {
       "elemental": [
-       1032.2,
+       1032.3,
        0.4
       ]
      },
@@ -3744,13 +3744,13 @@
        },
        {
         "clase": true,
-        "n": "Windfury Totem",
+        "n": "Strength of Earth Totem",
         "pct": 0.0,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Strength of Earth Totem",
+        "n": "Windfury Totem",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -3783,7 +3783,7 @@
      "codigo": "5500331013001351-04-053150001001",
      "dps": {
       "elemental": [
-       1021.3,
+       1021.1,
        0.4
       ]
      },
@@ -3808,7 +3808,7 @@
        },
        {
         "n": "Searing Totem",
-        "pct": 98
+        "pct": 97
        },
        {
         "n": "Lightning Mastery",
@@ -3847,6 +3847,12 @@
        },
        {
         "clase": true,
+        "n": "Windfury Totem",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
         "n": "Mana Spring Totem",
         "pct": 0.0,
         "pm": 0.3
@@ -3860,12 +3866,6 @@
        {
         "clase": true,
         "n": "Strength of Earth Totem",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
-        "n": "Windfury Totem",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -3957,6 +3957,18 @@
        },
        {
         "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.4
+       },
+       {
+        "clase": false,
+        "n": "Water Shield",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
         "n": "Windfury Totem",
         "pct": 0.0,
         "pm": 0.3
@@ -3972,18 +3984,6 @@
         "n": "Lightning Mastery",
         "pct": 0.0,
         "pm": 0.7
-       },
-       {
-        "clase": true,
-        "n": "Mana Spring Totem",
-        "pct": 0.0,
-        "pm": 0.4
-       },
-       {
-        "clase": false,
-        "n": "Water Shield",
-        "pct": 0.0,
-        "pm": 0.3
        }
       ],
       "usadas": [
@@ -4008,8 +4008,8 @@
      "preset": "shaman/elemental/defaults.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "116a9300628c999c",
+   "fecha": "2026-12-31",
+   "huella": "835a043fdc1e2efd",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [
@@ -4017,7 +4017,7 @@
       "codigo": "5500331023001351-05500001-053",
       "dps": {
        "elemental": [
-        1537.8,
+        1538.0,
         1.4
        ]
       },
@@ -4027,7 +4027,7 @@
       "codigo": "3500331023101351-04-053150001001",
       "dps": {
        "elemental": [
-        1503.5,
+        1503.8,
         1.4
        ]
       },
@@ -4037,15 +4037,15 @@
       "codigo": "5500331013001351-04-053150001001",
       "dps": {
        "elemental": [
-        1458.8,
+        1458.6,
         1.4
        ]
       },
       "escenario": "elemental"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "3794697279fe1ce1",
+    "fecha": "2026-12-31",
+    "huella": "996abd952a9e3295",
     "rotaciones": {
      "elemental": {
       "area": [
@@ -4056,7 +4056,7 @@
       "fuera_pct": 58,
       "uno": 756,
       "vale": true,
-      "varios": 1503
+      "varios": 1504
      }
     }
    },
@@ -4126,7 +4126,7 @@
      {
       "modelado": true,
       "n": "Elemental Alacrity",
-      "pct": -17.86,
+      "pct": -17.82,
       "r": 3
      },
      {
@@ -4138,25 +4138,25 @@
      {
       "modelado": true,
       "n": "Elemental Fury",
-      "pct": -12.14,
+      "pct": -12.15,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Lightning Overload",
-      "pct": -9.91,
+      "pct": -9.92,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Tidal Focus",
-      "pct": -5.56,
+      "pct": -5.55,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Lightning Mastery",
-      "pct": -5.38,
+      "pct": -5.35,
       "r": 1
      },
      {
@@ -4168,31 +4168,31 @@
      {
       "modelado": true,
       "n": "Call of Flame",
-      "pct": -4.09,
+      "pct": -4.11,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Thundering Strikes",
-      "pct": -3.31,
+      "pct": -3.3,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Ancestral Knowledge",
-      "pct": -0.26,
+      "pct": -0.25,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Elemental Focus",
-      "pct": -0.16,
+      "pct": -0.11,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Convection",
-      "pct": -0.08,
+      "pct": -0.09,
       "r": 5
      },
      {
@@ -4229,8 +4229,8 @@
      "codigo": "053303102-055030110051212151-01",
      "dps": {
       "mejora": [
-       1135.8,
-       0.6
+       1153.4,
+       0.7
       ]
      },
      "escenario": "mejora",
@@ -4268,23 +4268,23 @@
        },
        {
         "n": "Flurry",
-        "pct": 83
+        "pct": 86
        },
        {
         "n": "Maelstrom Weapon",
-        "pct": 81
+        "pct": 80
        },
        {
         "n": "Improved Stormstrike",
-        "pct": 72
+        "pct": 71
        },
        {
         "n": "Elemental Devastation",
-        "pct": 49
+        "pct": 50
        },
        {
         "n": "Rage of the Farseer",
-        "pct": 15
+        "pct": 14
        },
        {
         "n": "Clearcasting",
@@ -4296,43 +4296,43 @@
        {
         "clase": true,
         "n": "Lightning Bolt",
-        "pct": 12.8,
-        "pm": 4.7
+        "pct": 11.9,
+        "pm": 4.6
        },
        {
         "clase": true,
         "n": "Earth Shock",
-        "pct": 11.7,
+        "pct": 11.0,
         "pm": 7.6
        },
        {
         "clase": true,
         "n": "Stormstrike",
-        "pct": 7.8,
+        "pct": 8.2,
         "pm": 7.8
        },
        {
         "clase": true,
         "n": "Windfury Totem",
-        "pct": 6.9,
+        "pct": 7.3,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Flame Shock",
-        "pct": 6.2,
-        "pm": 2.7
-       },
-       {
-        "clase": true,
         "n": "Fire Nova",
-        "pct": 6.0,
+        "pct": 5.7,
         "pm": 7.6
        },
        {
         "clase": true,
+        "n": "Flame Shock",
+        "pct": 5.6,
+        "pm": 2.7
+       },
+       {
+        "clase": true,
         "n": "Magma Totem",
-        "pct": 5.5,
+        "pct": 5.3,
         "pm": 1.7
        },
        {
@@ -4373,8 +4373,8 @@
      "codigo": "053303102-053030310051212251",
      "dps": {
       "mejora": [
-       1121.8,
-       0.6
+       1137.9,
+       0.7
       ]
      },
      "escenario": "mejora",
@@ -4414,11 +4414,11 @@
        },
        {
         "n": "Flurry",
-        "pct": 83
+        "pct": 86
        },
        {
         "n": "Maelstrom Weapon",
-        "pct": 81
+        "pct": 80
        },
        {
         "n": "Elemental Devastation",
@@ -4430,7 +4430,7 @@
        },
        {
         "n": "Clearcasting",
-        "pct": 11
+        "pct": 12
        }
       ],
       "escenario": "mejora",
@@ -4438,50 +4438,44 @@
        {
         "clase": true,
         "n": "Lightning Bolt",
-        "pct": 12.7,
+        "pct": 11.7,
         "pm": 4.6
        },
        {
         "clase": true,
         "n": "Earth Shock",
-        "pct": 11.8,
+        "pct": 11.0,
         "pm": 7.6
        },
        {
         "clase": true,
         "n": "Stormstrike",
-        "pct": 7.8,
+        "pct": 8.2,
         "pm": 7.8
        },
        {
         "clase": true,
         "n": "Windfury Totem",
-        "pct": 6.8,
+        "pct": 7.2,
         "pm": 0.3
-       },
-       {
-        "clase": true,
-        "n": "Flame Shock",
-        "pct": 6.3,
-        "pm": 2.7
        },
        {
         "clase": true,
         "n": "Fire Nova",
-        "pct": 6.0,
+        "pct": 5.7,
         "pm": 7.7
        },
        {
         "clase": true,
-        "n": "Magma Totem",
-        "pct": 5.6,
-        "pm": 1.7
+        "n": "Flame Shock",
+        "pct": 5.7,
+        "pm": 2.7
        },
        {
         "clase": true,
-        "n": "Mana Spring Totem",
-        "pct": 0.0,
-        "pm": 0.3
+        "n": "Magma Totem",
+        "pct": 5.3,
+        "pm": 1.7
        },
        {
         "clase": true,
@@ -4494,6 +4488,12 @@
         "n": "Rage of the Farseer",
         "pct": 0.0,
         "pm": 0.5
+       },
+       {
+        "clase": true,
+        "n": "Mana Spring Totem",
+        "pct": 0.0,
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -4515,8 +4515,8 @@
      "codigo": "053303102-05303031002121221-053",
      "dps": {
       "mejora": [
-       958.6,
-       0.5
+       973.9,
+       0.6
       ]
      },
      "escenario": "mejora",
@@ -4556,15 +4556,15 @@
        },
        {
         "n": "Flurry",
-        "pct": 85
+        "pct": 88
        },
        {
         "n": "Maelstrom Weapon",
-        "pct": 80
+        "pct": 79
        },
        {
         "n": "Elemental Devastation",
-        "pct": 42
+        "pct": 43
        },
        {
         "n": "Clearcasting",
@@ -4576,54 +4576,54 @@
        {
         "clase": true,
         "n": "Earth Shock",
-        "pct": 13.7,
+        "pct": 12.9,
         "pm": 7.6
        },
        {
         "clase": true,
         "n": "Stormstrike",
-        "pct": 9.1,
+        "pct": 9.6,
         "pm": 7.8
        },
        {
         "clase": true,
-        "n": "Flame Shock",
-        "pct": 7.3,
-        "pm": 2.8
-       },
-       {
-        "clase": true,
         "n": "Windfury Totem",
-        "pct": 7.1,
+        "pct": 7.6,
         "pm": 0.3
        },
        {
         "clase": true,
+        "n": "Flame Shock",
+        "pct": 6.6,
+        "pm": 2.8
+       },
+       {
+        "clase": true,
         "n": "Fire Nova",
-        "pct": 6.9,
+        "pct": 6.5,
         "pm": 7.7
        },
        {
         "clase": true,
         "n": "Magma Totem",
-        "pct": 6.3,
+        "pct": 6.0,
         "pm": 1.7
        },
        {
         "clase": true,
         "n": "Lightning Bolt",
-        "pct": 5.2,
+        "pct": 4.8,
         "pm": 2.5
        },
        {
         "clase": true,
-        "n": "Strength of Earth Totem",
+        "n": "Mana Spring Totem",
         "pct": 0.0,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Mana Spring Totem",
+        "n": "Strength of Earth Totem",
         "pct": 0.0,
         "pm": 0.3
        }
@@ -4651,17 +4651,17 @@
      "preset": "shaman/enhancement/defaults.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "f093296d637515fb",
-   "iter_cribado": 3162,
+   "fecha": "2026-12-31",
+   "huella": "eac51bc1edc8b9dc",
+   "iter_cribado": 3322,
    "mazmorra": {
     "builds": [
      {
       "codigo": "053303102-053030310051212251",
       "dps": {
        "mejora": [
-        1164.1,
-        1.2
+        1131.7,
+        1.3
        ]
       },
       "escenario": "mejora"
@@ -4670,8 +4670,8 @@
       "codigo": "053303102-055030110051212151-01",
       "dps": {
        "mejora": [
-        1163.6,
-        1.2
+        1131.0,
+        1.3
        ]
       },
       "escenario": "mejora"
@@ -4680,15 +4680,15 @@
       "codigo": "053303102-05303031002121221-053",
       "dps": {
        "mejora": [
-        1029.3,
-        0.9
+        1002.9,
+        1.0
        ]
       },
       "escenario": "mejora"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "69d5bb0643b76c6e",
+    "fecha": "2026-12-31",
+    "huella": "211a793848970975",
     "rotaciones": {
      "mejora": {
       "area": [
@@ -4696,10 +4696,10 @@
        "Magma Totem",
        "Flame Shock"
       ],
-      "fuera_pct": 40,
-      "uno": 772,
+      "fuera_pct": 39,
+      "uno": 768,
       "vale": true,
-      "varios": 1164
+      "varios": 1131
      }
     }
    },
@@ -4769,32 +4769,26 @@
      {
       "modelado": true,
       "n": "Stormstrike",
-      "pct": -18.95,
+      "pct": -19.62,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Maelstrom Weapon",
-      "pct": -15.97,
+      "pct": -14.9,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Flurry",
-      "pct": -10.03,
+      "pct": -11.04,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Mental Dexterity",
-      "pct": -6.4,
+      "pct": -6.24,
       "r": 3
-     },
-     {
-      "modelado": true,
-      "n": "Shamanistic Focus",
-      "pct": -4.51,
-      "r": 1
      },
      {
       "modelado": true,
@@ -4804,74 +4798,80 @@
      },
      {
       "modelado": true,
+      "n": "Shamanistic Focus",
+      "pct": -4.25,
+      "r": 1
+     },
+     {
+      "modelado": true,
       "n": "Call of Flame",
-      "pct": -3.83,
+      "pct": -3.48,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Trial by Fire",
-      "pct": -3.68,
+      "pct": -3.27,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Mental Quickness",
-      "pct": -2.81,
+      "pct": -2.63,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Elemental Devastation",
-      "pct": -2.41,
+      "pct": -2.43,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Rage of the Farseer",
-      "pct": -2.0,
+      "pct": -2.14,
+      "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Tidal Focus",
+      "pct": -1.64,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Reverberation",
-      "pct": -1.68,
+      "pct": -1.49,
       "r": 3
      },
      {
       "modelado": true,
-      "n": "Tidal Focus",
-      "pct": -1.62,
-      "r": 1
-     },
-     {
-      "modelado": true,
       "n": "Concussion",
-      "pct": -1.18,
+      "pct": -1.1,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Ancestral Knowledge",
-      "pct": -1.11,
+      "pct": -1.05,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Stormstrike",
-      "pct": -0.86,
+      "pct": -1.02,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Elemental Focus",
-      "pct": -0.7,
+      "pct": -0.93,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Elemental Weapons",
-      "pct": -0.23,
+      "pct": -0.24,
       "r": 1
      },
      {
@@ -4893,16 +4893,16 @@
     "codigo": "053503102-055030110051102151-01",
     "desde": "053303102-055030110051212151-01",
     "dps_antes": [
-     1135.9,
-     0.29
+     1153.1,
+     0.3
     ],
     "dps_despues": [
-     1149.8,
-     0.29
+     1166.7,
+     0.3
     ],
     "escenario": "mejora",
     "estado": "alternativa",
-    "gana_pct": 1.22,
+    "gana_pct": 1.17,
     "iteraciones": 50000,
     "no_medidos": [
      "Improved Ghost Wolf",
@@ -4910,13 +4910,13 @@
     ],
     "pasos": [
      {
-      "gana": 5.7,
+      "gana": 7.9,
       "pon": "Reverberation",
       "quita": "Spirit Weapons",
       "utilidad": true
      },
      {
-      "gana": 8.7,
+      "gana": 6.6,
       "pon": "Reverberation",
       "quita": "Improved Ghost Wolf",
       "utilidad": true
@@ -4937,10 +4937,6 @@
        "pct": 100
       },
       {
-       "n": "Magma Totem",
-       "pct": 100
-      },
-      {
        "n": "Mana Spring",
        "pct": 100
       },
@@ -4949,12 +4945,16 @@
        "pct": 100
       },
       {
+       "n": "Magma Totem",
+       "pct": 99
+      },
+      {
        "n": "Flurry",
-       "pct": 84
+       "pct": 87
       },
       {
        "n": "Maelstrom Weapon",
-       "pct": 82
+       "pct": 80
       },
       {
        "n": "Improved Stormstrike",
@@ -4977,57 +4977,57 @@
      "habilidades": [
       {
        "clase": true,
-       "n": "Lightning Bolt",
-       "pct": 12.7,
-       "pm": 4.6
-      },
-      {
-       "clase": true,
        "n": "Earth Shock",
-       "pct": 12.6,
+       "pct": 11.9,
        "pm": 8.3
       },
       {
        "clase": true,
+       "n": "Lightning Bolt",
+       "pct": 11.7,
+       "pm": 4.6
+      },
+      {
+       "clase": true,
        "n": "Stormstrike",
-       "pct": 7.7,
+       "pct": 8.2,
        "pm": 7.8
       },
       {
        "clase": true,
        "n": "Windfury Totem",
-       "pct": 6.7,
+       "pct": 7.3,
        "pm": 0.3
-      },
-      {
-       "clase": true,
-       "n": "Flame Shock",
-       "pct": 6.1,
-       "pm": 2.7
       },
       {
        "clase": true,
        "n": "Fire Nova",
-       "pct": 5.9,
+       "pct": 5.6,
        "pm": 7.6
       },
       {
        "clase": true,
-       "n": "Magma Totem",
-       "pct": 5.5,
-       "pm": 1.7
+       "n": "Flame Shock",
+       "pct": 5.6,
+       "pm": 2.7
       },
       {
        "clase": true,
-       "n": "Strength of Earth Totem",
-       "pct": 0.0,
-       "pm": 0.3
+       "n": "Magma Totem",
+       "pct": 5.2,
+       "pm": 1.7
       },
       {
        "clase": true,
        "n": "Rage of the Farseer",
        "pct": 0.0,
        "pm": 0.5
+      },
+      {
+       "clase": true,
+       "n": "Strength of Earth Totem",
+       "pct": 0.0,
+       "pm": 0.3
       },
       {
        "clase": true,
@@ -5050,7 +5050,7 @@
       "Windfury Totem"
      ]
     },
-    "z": 34.2
+    "z": 31.9
    }
   },
   "druida/equilibrio": {
@@ -5059,7 +5059,7 @@
      "codigo": "5532220115001321--5553",
      "dps": {
       "equilibrio": [
-       1032.8,
+       1033.4,
        0.4
       ]
      },
@@ -5094,7 +5094,7 @@
        },
        {
         "n": "Clearcasting",
-        "pct": 16
+        "pct": 15
        }
       ],
       "escenario": "equilibrio",
@@ -5114,8 +5114,8 @@
        {
         "clase": true,
         "n": "Moonfire",
-        "pct": 13.4,
-        "pm": 4.3
+        "pct": 13.3,
+        "pm": 4.2
        },
        {
         "clase": true,
@@ -5137,7 +5137,7 @@
      "codigo": "5532223115221301--5053",
      "dps": {
       "equilibrio": [
-       1026.8,
+       1027.1,
        0.4
       ]
      },
@@ -5178,20 +5178,20 @@
        {
         "clase": true,
         "n": "Starfire",
-        "pct": 55.6,
-        "pm": 16.7
+        "pct": 55.5,
+        "pm": 16.6
        },
        {
         "clase": true,
         "n": "Wrath",
-        "pct": 14.9,
+        "pct": 15.0,
         "pm": 8.8
        },
        {
         "clase": true,
         "n": "Moonfire",
         "pct": 13.4,
-        "pm": 4.2
+        "pm": 4.3
        },
        {
         "clase": true,
@@ -5218,8 +5218,8 @@
      "preset": "druid/balance/defaults.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "4110addca8f0e2b9",
+   "fecha": "2026-12-31",
+   "huella": "2179a27a0510224d",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [
@@ -5227,7 +5227,7 @@
       "codigo": "5532220115001321--5553",
       "dps": {
        "equilibrio": [
-        955.3,
+        955.4,
         0.6
        ]
       },
@@ -5237,15 +5237,15 @@
       "codigo": "5532223115221301--5053",
       "dps": {
        "equilibrio": [
-        948.4,
+        948.5,
         0.5
        ]
       },
       "escenario": "equilibrio"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "9ed40c1d8e745c54",
+    "fecha": "2026-12-31",
+    "huella": "355b13fe0433e19e",
     "rotaciones": {
      "equilibrio": {
       "area": [
@@ -5254,7 +5254,7 @@
        "Insect Swarm"
       ],
       "fuera_pct": 61,
-      "uno": 744,
+      "uno": 745,
       "vale": true,
       "varios": 955
      }
@@ -5328,19 +5328,19 @@
      {
       "modelado": true,
       "n": "Starlight Wrath",
-      "pct": -14.22,
+      "pct": -14.15,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Moonkin Form",
-      "pct": -11.51,
+      "pct": -11.69,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Vengeance",
-      "pct": -10.97,
+      "pct": -11.01,
       "r": 5
      },
      {
@@ -5364,13 +5364,13 @@
      {
       "modelado": true,
       "n": "Nature's Reach",
-      "pct": -3.76,
+      "pct": -3.85,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Nature's Majesty",
-      "pct": -3.47,
+      "pct": -3.37,
       "r": 2
      },
      {
@@ -5382,37 +5382,37 @@
      {
       "modelado": true,
       "n": "Moon and Stars",
-      "pct": -2.21,
+      "pct": -2.13,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Genesis",
-      "pct": -2.09,
+      "pct": -2.08,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Nature's Splendor",
-      "pct": -1.75,
+      "pct": -1.78,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Heart of the Wild",
-      "pct": -0.58,
+      "pct": -0.75,
       "r": 5
      },
      {
       "modelado": true,
-      "n": "Reflection",
-      "pct": -0.48,
+      "n": "Moonglow",
+      "pct": -0.64,
       "r": 3
      },
      {
       "modelado": true,
-      "n": "Moonglow",
-      "pct": -0.36,
+      "n": "Reflection",
+      "pct": -0.51,
       "r": 3
      },
      {
@@ -5437,11 +5437,11 @@
      "codigo": "050021-53200032123012125001-055",
      "dps": {
       "gato": [
-       1007.8,
+       1007.4,
        0.3
       ],
       "gato_hibrido": [
-       855.5,
+       855.9,
        0.3
       ]
      },
@@ -5501,13 +5501,13 @@
        },
        {
         "clase": true,
-        "n": "Prowl",
+        "n": "Dash",
         "pct": 0.0,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Dash",
+        "n": "Prowl",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -5546,7 +5546,7 @@
        0.3
       ],
       "gato_hibrido": [
-       822.4,
+       822.3,
        0.2
       ]
      },
@@ -5583,19 +5583,19 @@
        {
         "clase": true,
         "n": "Claw",
-        "pct": 21.6,
+        "pct": 21.5,
         "pm": 16.9
        },
        {
         "clase": true,
         "n": "Rake",
         "pct": 14.6,
-        "pm": 6.1
+        "pm": 6.2
        },
        {
         "clase": false,
         "n": "Windfury Totem",
-        "pct": 8.1,
+        "pct": 8.2,
         "pm": 0.0
        },
        {
@@ -5618,12 +5618,6 @@
        },
        {
         "clase": true,
-        "n": "Dash",
-        "pct": 0.0,
-        "pm": 0.3
-       },
-       {
-        "clase": true,
         "n": "Faerie Fire",
         "pct": 0.0,
         "pm": 1.9
@@ -5633,6 +5627,12 @@
         "n": "Shifting Power",
         "pct": 0.0,
         "pm": 7.3
+       },
+       {
+        "clase": true,
+        "n": "Dash",
+        "pct": 0.0,
+        "pm": 0.3
        }
       ],
       "usadas": [
@@ -5664,13 +5664,13 @@
      "preset": "druid/feralcat (Hybrid)"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "b91868c537efeacc",
+   "fecha": "2026-12-31",
+   "huella": "c2ea8405a1b6d303",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "2c2ed71cd9664a68",
+    "fecha": "2026-12-31",
+    "huella": "9d8be6bf405f2cda",
     "rotaciones": {
      "gato": {
       "area": [],
@@ -5756,7 +5756,7 @@
      {
       "modelado": true,
       "n": "Shifting Power",
-      "pct": -14.64,
+      "pct": -14.65,
       "r": 1
      },
      {
@@ -5774,7 +5774,7 @@
      {
       "modelado": true,
       "n": "Sharpened Claws",
-      "pct": -4.95,
+      "pct": -5.01,
       "r": 2
      },
      {
@@ -5792,13 +5792,13 @@
      {
       "modelado": true,
       "n": "Shredding Attacks",
-      "pct": -3.36,
+      "pct": -3.43,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Nature's Majesty",
-      "pct": -3.32,
+      "pct": -3.34,
       "r": 2
      },
      {
@@ -5810,7 +5810,7 @@
      {
       "modelado": true,
       "n": "Leader of the Pack",
-      "pct": -2.49,
+      "pct": -2.47,
       "r": 1
      },
      {
@@ -5828,31 +5828,31 @@
      {
       "modelado": true,
       "n": "Ferocity",
-      "pct": -1.61,
+      "pct": -1.5,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Blood Frenzy",
-      "pct": -1.42,
+      "pct": -1.38,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Nature's Reach",
-      "pct": -1.25,
+      "pct": -1.12,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Predatory Discipline",
-      "pct": -1.01,
+      "pct": -0.93,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Furor",
-      "pct": -0.0,
+      "pct": 0.0,
       "r": 3
      },
      {
@@ -5874,7 +5874,7 @@
     "codigo": "050022-53200032023012125001-055",
     "desde": "050021-53200032123012125001-055",
     "dps_antes": [
-     1007.3,
+     1007.6,
      0.15
     ],
     "dps_despues": [
@@ -5883,14 +5883,14 @@
     ],
     "escenario": "gato",
     "estado": "alternativa",
-    "gana_pct": 1.21,
+    "gana_pct": 1.18,
     "iteraciones": 50000,
     "no_medidos": [
      "Feral Charge"
     ],
     "pasos": [
      {
-      "gana": 13.4,
+      "gana": 13.8,
       "pon": "Nature's Reach",
       "quita": "Feral Charge",
       "utilidad": true
@@ -5916,7 +5916,7 @@
       {
        "clase": true,
        "n": "Shred",
-       "pct": 24.7,
+       "pct": 24.6,
        "pm": 16.3
       },
       {
@@ -5950,10 +5950,10 @@
        "pm": 0.3
       },
       {
-       "clase": false,
-       "n": "Shifting Power",
+       "clase": true,
+       "n": "Faerie Fire",
        "pct": 0.0,
-       "pm": 7.4
+       "pm": 1.9
       },
       {
        "clase": true,
@@ -5962,10 +5962,10 @@
        "pm": 0.3
       },
       {
-       "clase": true,
-       "n": "Faerie Fire",
+       "clase": false,
+       "n": "Shifting Power",
        "pct": 0.0,
-       "pm": 1.9
+       "pm": 7.4
       }
      ],
      "usadas": [
@@ -5981,7 +5981,7 @@
       "Windfury Totem"
      ]
     },
-    "z": 58.1
+    "z": 56.9
    }
   },
   "guerrero/armas": {
@@ -6321,8 +6321,8 @@
       "escenario": "armas"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "e8c9a04db358719b",
+    "fecha": "2026-12-31",
+    "huella": "3fee3fca63c4cabb",
     "rotaciones": {
      "armas": {
       "area": [
@@ -7359,8 +7359,8 @@
       "escenario": "furia_2m"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "e6b184763cd2b9fa",
+    "fecha": "2026-12-31",
+    "huella": "57432ed1cad8f266",
     "rotaciones": {
      "furia": {
       "area": [
@@ -7797,8 +7797,8 @@
    "iter_cribado": 2483,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "9800731b3755e681",
+    "fecha": "2026-12-31",
+    "huella": "51610473c94b508c",
     "rotaciones": {
      "arcano": {
       "area": [],
@@ -8333,8 +8333,8 @@
       "escenario": "escarcha"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "f79dd9c0173a2c1d",
+    "fecha": "2026-12-31",
+    "huella": "5252332ae18913c8",
     "rotaciones": {
      "escarcha": {
       "area": [
@@ -8961,8 +8961,8 @@
    "iter_cribado": 2697,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "fb4f155e9d12494c",
+    "fecha": "2026-12-31",
+    "huella": "6c6be38fe8b773f4",
     "rotaciones": {
      "ffb": {
       "area": [],
@@ -9164,11 +9164,11 @@
      "codigo": "050050002-503-05233011201301351",
      "dps": {
       "ret_hs": [
-       1073.2,
+       1072.9,
        0.6
       ],
       "ret_uw": [
-       1103.4,
+       1102.5,
        0.6
       ]
      },
@@ -9232,7 +9232,7 @@
        {
         "clase": true,
         "n": "Holy Strike",
-        "pct": 10.2,
+        "pct": 10.3,
         "pm": 5.8
        },
        {
@@ -9261,13 +9261,13 @@
        },
        {
         "clase": true,
-        "n": "Seal of the Crusader",
+        "n": "Judgement of the Crusader",
         "pct": 0.0,
         "pm": 0.3
        },
        {
         "clase": true,
-        "n": "Judgement of the Crusader",
+        "n": "Seal of the Crusader",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -9296,11 +9296,11 @@
      "codigo": "05025210221021--0523300121130133",
      "dps": {
       "ret_hs": [
-       1069.6,
+       1069.3,
        0.5
       ],
       "ret_uw": [
-       1051.5,
+       1052.4,
        0.6
       ]
      },
@@ -9385,14 +9385,8 @@
        {
         "clase": true,
         "n": "Hammer of Wrath",
-        "pct": 2.5,
+        "pct": 2.6,
         "pm": 1.1
-       },
-       {
-        "clase": true,
-        "n": "Seal of the Crusader",
-        "pct": 0.0,
-        "pm": 0.3
        },
        {
         "clase": true,
@@ -9403,6 +9397,12 @@
        {
         "clase": true,
         "n": "Retribution Aura",
+        "pct": 0.0,
+        "pm": 0.3
+       },
+       {
+        "clase": true,
+        "n": "Seal of the Crusader",
         "pct": 0.0,
         "pm": 0.3
        },
@@ -9442,9 +9442,9 @@
      "preset": "paladin/retribution/builds/holy_shock.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "fcb592b23efc364e",
-   "iter_cribado": 3061,
+   "fecha": "2026-12-31",
+   "huella": "7efb6dd76dbff7ae",
+   "iter_cribado": 3151,
    "mazmorra": {
     "builds": [
      {
@@ -9468,8 +9468,8 @@
       "escenario": "ret_uw"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "f312ecc3a7af8138",
+    "fecha": "2026-12-31",
+    "huella": "4e8ce9f2a64cfad8",
     "rotaciones": {
      "ret_hs": {
       "area": [
@@ -9558,13 +9558,13 @@
      {
       "modelado": true,
       "n": "Seal of Command",
-      "pct": -25.43,
+      "pct": -25.35,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Unsealed Wrath",
-      "pct": -12.1,
+      "pct": -12.01,
       "r": 1
      },
      {
@@ -9576,7 +9576,7 @@
      {
       "modelado": true,
       "n": "Champion of the Light",
-      "pct": -6.26,
+      "pct": -6.21,
       "r": 5
      },
      {
@@ -9588,13 +9588,13 @@
      {
       "modelado": true,
       "n": "Conviction",
-      "pct": -4.34,
+      "pct": -4.33,
       "r": 3
      },
      {
       "modelado": true,
       "n": "Precision",
-      "pct": -3.82,
+      "pct": -3.64,
       "r": 3
      },
      {
@@ -9606,7 +9606,7 @@
      {
       "modelado": true,
       "n": "Improved Judgement",
-      "pct": -2.75,
+      "pct": -2.6,
       "r": 2
      },
      {
@@ -9618,7 +9618,7 @@
      {
       "modelado": true,
       "n": "Holy Conduit",
-      "pct": -1.47,
+      "pct": -1.46,
       "r": 2
      },
      {
@@ -9629,21 +9629,15 @@
      },
      {
       "modelado": true,
-      "n": "Pursuit of Justice",
-      "pct": -0.23,
-      "r": 2
-     },
-     {
-      "modelado": true,
       "n": "Sanctified Judgement",
-      "pct": -0.18,
+      "pct": -0.2,
       "r": 3
      },
      {
       "modelado": true,
-      "n": "Benediction",
-      "pct": -0.01,
-      "r": 5
+      "n": "Pursuit of Justice",
+      "pct": -0.09,
+      "r": 2
      },
      {
       "modelado": false,
@@ -9662,6 +9656,12 @@
       "n": "Repentance",
       "pct": 0.0,
       "r": 1
+     },
+     {
+      "modelado": true,
+      "n": "Benediction",
+      "pct": 0.1,
+      "r": 5
      }
     ],
     "ruido_pct": 0.14
@@ -9787,8 +9787,8 @@
    "iter_cribado": 2151,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "8d4f09dfff0e5690",
+    "fecha": "2026-12-31",
+    "huella": "70fe4a153a0be300",
     "rotaciones": {
      "mutilar": {
       "area": [],
@@ -10408,8 +10408,8 @@
       "escenario": "combate_ss"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "bf6d0056ffefedf0",
+    "fecha": "2026-12-31",
+    "huella": "c07462bf8074d0e3",
     "rotaciones": {
      "combate_bs": {
       "area": [
@@ -10984,8 +10984,8 @@
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [],
-    "fecha": "2026-12-28",
-    "huella": "3e65d211a4824a5e",
+    "fecha": "2026-12-31",
+    "huella": "762be5ff265f84e7",
     "rotaciones": {
      "hemo": {
       "area": [],
@@ -11211,7 +11211,7 @@
      "codigo": "00530200103-3-50042201251312051",
      "dps": {
       "sombras": [
-       1029.9,
+       1030.2,
        0.3
       ]
      },
@@ -11268,7 +11268,7 @@
        {
         "clase": true,
         "n": "Devouring Plague",
-        "pct": 11.4,
+        "pct": 11.3,
         "pm": 2.6
        },
        {
@@ -11276,12 +11276,6 @@
         "n": "Shadow Word: Death",
         "pct": 7.0,
         "pm": 2.6
-       },
-       {
-        "clase": true,
-        "n": "Shadowform",
-        "pct": 0.0,
-        "pm": 0.3
        },
        {
         "clase": true,
@@ -11296,8 +11290,7 @@
        "Mind Blast",
        "Mind Flay",
        "Shadow Word: Death",
-       "Shadow Word: Pain",
-       "Shadowform"
+       "Shadow Word: Pain"
       ]
      }
     },
@@ -11305,7 +11298,7 @@
      "codigo": "00530200003--50542201251302051",
      "dps": {
       "sombras": [
-       1027.3,
+       1027.6,
        0.3
       ]
      },
@@ -11368,12 +11361,6 @@
         "n": "Shadow Word: Death",
         "pct": 7.0,
         "pm": 2.6
-       },
-       {
-        "clase": true,
-        "n": "Shadowform",
-        "pct": 0.0,
-        "pm": 0.3
        }
       ],
       "usadas": [
@@ -11381,8 +11368,7 @@
        "Mind Blast",
        "Mind Flay",
        "Shadow Word: Death",
-       "Shadow Word: Pain",
-       "Shadowform"
+       "Shadow Word: Pain"
       ]
      }
     }
@@ -11395,8 +11381,8 @@
      "preset": "priest/dps/defaults.siml"
     }
    ],
-   "fecha": "2026-12-28",
-   "huella": "2897ac5218c3870f",
+   "fecha": "2026-12-31",
+   "huella": "ac97963bf3c73544",
    "iter_cribado": 1500,
    "mazmorra": {
     "builds": [
@@ -11404,7 +11390,7 @@
       "codigo": "00530200103-3-50042201251312051",
       "dps": {
        "sombras": [
-        910.1,
+        910.3,
         0.6
        ]
       },
@@ -11414,15 +11400,15 @@
       "codigo": "00530200003--50542201251302051",
       "dps": {
        "sombras": [
-        899.6,
+        899.8,
         0.6
        ]
       },
       "escenario": "sombras"
      }
     ],
-    "fecha": "2026-12-28",
-    "huella": "da6821ea0586974b",
+    "fecha": "2026-12-31",
+    "huella": "7d46c6e3f9f7b800",
     "rotaciones": {
      "sombras": {
       "area": [
@@ -11503,13 +11489,13 @@
      {
       "modelado": true,
       "n": "Mind Flay",
-      "pct": -40.93,
+      "pct": -40.91,
       "r": 1
      },
      {
       "modelado": true,
       "n": "Shadowform",
-      "pct": -29.64,
+      "pct": -29.69,
       "r": 1
      },
      {
@@ -11539,26 +11525,20 @@
      {
       "modelado": true,
       "n": "Shadow Focus",
-      "pct": -3.17,
+      "pct": -3.22,
       "r": 5
      },
      {
       "modelado": true,
       "n": "Improved Shadow Word: Pain",
-      "pct": -2.06,
+      "pct": -2.13,
       "r": 2
      },
      {
       "modelado": true,
       "n": "Improved Mind Blast",
-      "pct": -1.69,
+      "pct": -1.52,
       "r": 4
-     },
-     {
-      "modelado": true,
-      "n": "Inner Focus",
-      "pct": -0.26,
-      "r": 1
      },
      {
       "modelado": true,
@@ -11568,15 +11548,9 @@
      },
      {
       "modelado": true,
-      "n": "Meditation",
-      "pct": -0.06,
-      "r": 3
-     },
-     {
-      "modelado": true,
-      "n": "Devouring Contagion",
-      "pct": -0.03,
-      "r": 2
+      "n": "Inner Focus",
+      "pct": -0.22,
+      "r": 1
      },
      {
       "modelado": true,
@@ -11611,8 +11585,20 @@
      {
       "modelado": true,
       "n": "Dark Inspiration",
-      "pct": 0.01,
+      "pct": 0.03,
       "r": 5
+     },
+     {
+      "modelado": true,
+      "n": "Meditation",
+      "pct": 0.1,
+      "r": 3
+     },
+     {
+      "modelado": true,
+      "n": "Devouring Contagion",
+      "pct": 0.12,
+      "r": 2
      }
     ],
     "ruido_pct": 0.1
@@ -11647,10 +11633,10 @@
   "z_min": 4.0
  },
  "simulador": {
-  "commit": "3081201d8",
-  "fecha": "2026-12-27",
+  "commit": "02312efdf",
+  "fecha": "2026-12-30",
   "nombre": "wowsims/forever",
   "url": "https://github.com/wowsims/forever",
-  "version": "v1.0.156"
+  "version": "v1.0.174"
  }
 }

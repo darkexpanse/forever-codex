@@ -253,7 +253,7 @@ def escenario(clase, eid, talentos=None):
 # encantamiento de los guantes del previo a banda (8207 → 2563), que se lee del .gear.json. Los archivos de Fury 2H
 # (fury_2h.apl.json, prebis_fury_2h.gear.json y el reparto 30303213032-050500350122110231) siguen en el repo: furia_2m
 # se sigue midiendo con ellos, como escenario de Codex para la Furia a dos manos. Furia y Armas no cambian de talentos.
-TS_VISTO = {"mago": "cf55030c2d45", "picaro": "64d327a74ddf", "guerrero": "7cc45daae706", "druida": "b3e84fa2d07b"}
+TS_VISTO = {"mago": "2c5c1e56aa9d", "picaro": "49ee67430af7", "guerrero": "b5903f5b3902", "druida": "0f1ea1474843"}
 
 
 def transcripcion_al_dia(clase):

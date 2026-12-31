@@ -2158,7 +2158,41 @@
             "area": [
               "3 o más enemigos cerca: Hellfire."
             ],
-            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+            "fuente": "Árbol: Timesaver (hasta el 23 dic, cuando pasó a la 7/11/33) · Prioridad: wowsims (simulador, 7 dic)"
+          },
+          {
+            "id": "war14-ts",
+            "titulo": "Grupos (Demonic Sacrifice)",
+            "puntos": "7 / 11 / 33",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Demonic Embrace": 5,
+              "Demonic Aegis": 2,
+              "Fel Vitality": 3,
+              "Demonic Sacrifice": 1,
+              "Bane": 5,
+              "Cataclysm": 3,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Bane of Havoc": 1,
+              "Fire and Brimstone": 3,
+              "Shadow and Flame": 5,
+              "Incinerate": 1
+            },
+            "prioridad": [
+              "Demonic Sacrifice del súcubo antes de tirar: un 15 % más de daño de Fuego mientras no invoques otro demonio.",
+              "Bane of Havoc en el segundo enemigo y pega al primero.",
+              "Immolate, Conflagrate e Incinerate."
+            ],
+            "area": [
+              "3 o más enemigos cerca: Hellfire."
+            ],
+            "fuente": "Timesaver (23 dic)",
+            "nota": "Pasa 7 puntos de Aflicción a Demonología de aguante: Demonic Embrace 5/5 (+15 % de Aguante), Demonic Aegis 2/2 y Fel Vitality 3/3, y sacrifica al demonio. Timesaver la da para mazmorras desde el 23 dic. Sin medir todavía en la tirada de mazmorra."
           }
         ],
         "raid": [
@@ -2197,7 +2231,45 @@
               "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
             ],
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) solo sacó un Destrucción 7/11/33 para un jefe de área (Kathris).",
-            "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)"
+            "fuente": "Árbol: Timesaver (hasta el 23 dic, cuando pasó a la 18/0/33) · Prioridad: wowsims (simulador, 7 dic)"
+          },
+          {
+            "id": "war15-ts",
+            "titulo": "Un objetivo (Corruption mejorada)",
+            "puntos": "18 / 0 / 33",
+            "arbol": {
+              "Improved Life Tap": 2,
+              "Suppression": 5,
+              "Improved Corruption": 5,
+              "Improved Bane of Agony": 2,
+              "Amplify Curse": 1,
+              "Pandemic": 3,
+              "Bane": 5,
+              "Cataclysm": 3,
+              "Aftermath": 5,
+              "Ruin": 5,
+              "Shadowburn": 1,
+              "Agonizing Flames": 3,
+              "Conflagrate": 1,
+              "Bane of Havoc": 1,
+              "Fire and Brimstone": 3,
+              "Shadow and Flame": 5,
+              "Incinerate": 1
+            },
+            "apertura": [
+              "Soul Fire para que impacte al empezar y luego Immolate."
+            ],
+            "prioridad": [
+              "Tu maldición y Bane of Doom si va a durar más de un minuto.",
+              "Immolate y Corruption siempre puestos.",
+              "Conflagrate en cuanto vuelva.",
+              "Shadowburn en cuanto vuelva.",
+              "Incinerate de relleno.",
+              "Life Tap cuando baje el maná: el simulador lo usa más de 4 veces por minuto."
+            ],
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) solo sacó un Destrucción 7/11/33 para un jefe de área (Kathris).",
+            "fuente": "Timesaver (23 dic) · wowsims (preset del simulador): mismo árbol",
+            "nota": "Pone los 4 puntos de Demonología en Aflicción: Improved Corruption 5/5 (Corruption instantánea y un 10 % más) e Improved Bane of Agony 2/2. Es la build de banda de Timesaver desde el 23 dic y el preset de wowsims. Con el simulador v1.0.174 mide 1047 dps frente a 1043 de la 14/4/33: empate (menos del 1 %)."
           }
         ],
         "bg": [

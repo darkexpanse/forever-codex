@@ -1897,11 +1897,18 @@
               }
             ],
             "prioridad": [
-              "Pyroblast o Fireball para abrir, Scorch y Fire Blast para rematar.",
-              "Frost Nova y distancia si se te echan encima."
+              "10-19: Fireball desde lejos, Fire Blast cuando se acerquen o para rematar (Incineration, 10-14, le sube el crítico) y varita (Shoot) a los que se quedan con poca vida para no pasarte de daño. Accelerant (15-19) acorta Fireball.",
+              "20-29: abre con Pyroblast (20) desde lejos y sigue con Fireball; Fire Blast siempre que esté. Desde el 25, Heating Up: cada crítico de Fireball, Fire Blast o Scorch acorta el siguiente Pyroblast (hasta 3 cargas; Fire Blast da una de más al hacer daño): con 3 cargas, Pyroblast. Ignite (21-26) quema detrás de cada crítico de Fuego.",
+              "30-39: Improved Fire Blast (32-33) le baja la reutilización y le da más alcance; Critical Mass y Fire Power (34-39) suben el crítico y el daño de Fuego. Scorch de relleno y contra lo que está a punto de morir.",
+              "Desde el 40: Combustion (40) en élites o grupos grandes. Icy Veins abre con Frostfire Bolt (40) y luego Pyroblast; Accelerant también acorta Frostfire Bolt.",
+              "Desde el 51, con Arcane Blast: 1-2 Arcane Blast hasta que salte Missile Barrage (54-55) y entonces Arcane Missiles, que sale gratis y más rápido; Fireball también puede hacerlo saltar.",
+              "Maná: comida, agua y gema de maná al empezar la sesión; Evocation para recuperar y la gema en emergencias; varita y Scorch contra enemigos flojos. Arcane Meditation (56-58) deja regenerar maná al lanzar."
             ],
-            "nota": "El reparto final es de Maxroll; el orden lo pone Codex, porque la fuente no lo publica. Escarcha sube más cómodo.",
-            "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden y prioridad: criterio de Codex"
+            "nota": "El reparto final es de Maxroll; el orden lo pone Codex, porque la fuente no lo publica. Escarcha sube más cómodo. Stats al subir (no son las de 60): daño con hechizos > crítico > Intelecto > Espíritu > Aguante (solo el que pidan el área y las mazmorras). Varitas: Greater Magic Wand en los 20, Gravestone Scepter (misión Blackfathom Villainy, desde el 18) hasta el 30, Nether Force Wand (misión de mago de nivel 30) y Plaguerot Sprig (Zahúrda Rajacieno) o White Obsidian Wand (Uldaman) hasta los 50; Band of the Unicorn es un anillo barato de subasta. Juego: Icy Veins (Farmerfarms, 19 nov); efectos comprobados en los datos del juego.",
+            "fuente": "Árbol: Maxroll vía Timesaver (dic) · Orden: criterio de Codex · Prioridad: Icy Veins (Farmerfarms, 19 nov)",
+            "area": [
+              "Solo con 3 o más: tira con la varita o un Frostbolt de rango 1, Frost Nova para juntarlos, Flamestrike debajo, Cone of Cold (26) y remata con Arcane Explosion (14). No encadenes dos frenados seguidos: si se acaban a la vez, te alcanzan. Mana Shield solo para no morir."
+            ]
           }
         ],
         "leveo_pvp": [

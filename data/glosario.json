@@ -3455,6 +3455,26 @@
    "en": "Shoot",
    "es": "Disparar",
    "verificado": false
+  },
+  {
+   "en": "Rockbiter Weapon",
+   "es": "Arma Muerdepiedras",
+   "verificado": false
+  },
+  {
+   "en": "Windfury Weapon",
+   "es": "Arma Viento Furioso",
+   "verificado": false
+  },
+  {
+   "en": "Totemic Recall",
+   "es": "Llamada totémica",
+   "verificado": false
+  },
+  {
+   "en": "Stoneclaw Totem",
+   "es": "Tótem Garra de piedra",
+   "verificado": false
   }
  ]
 }

@@ -829,11 +829,18 @@
             "titulo": "Leveo PvE",
             "ruta": "pvp",
             "prioridad": [
-              "Lightning Bolt de lejos, Flame Shock y Earth Shock.",
-              "Earthbind Totem y distancia."
+              "Antes de tirar: Lightning Shield (Water Shield desde el 20: devuelve el 2 % del maná por globo al recibir un golpe o hacer un crítico) y tótems: Mana Spring Totem y uno de fuego.",
+              "10-19: Lightning Bolt desde lejos, Flame Shock al principal y Earth Shock para cortar a los lanzadores o rematar; acaba a cuerpo a cuerpo a los que se queden con poca vida para no gastar maná. Tidal Focus (10-14) da golpe y Mindfulness (15-17) deja regenerar maná al lanzar.",
+              "20-29: Concussion (21-25) sube Lightning Bolt y Earth Shock y Elemental Alacrity (26-28) acorta Lightning Bolt. Earthbind Totem para kitear y Ghost Wolf (20) para moverte.",
+              "30-40: Call of Flame (29-32) sube y alarga Flame Shock y los tótems de fuego; Elemental Focus (31) da lanzamientos gratis; Chain Lightning (32) con 2 o más enemigos. Desde el 39, Earthbound: Earthbind Totem enraíza 5 s al ponerlo.",
+              "41-50: Call of Thunder (41) da un 5 % de crítico a Lightning Bolt y Chain Lightning y les baja el coste, y Lightning Overload (42-44) a veces lanza otro a mitad de daño: Lightning Bolt es casi todo tu daño. Elemental Fury (46-50) dobla el daño de los críticos.",
+              "Desde el 51, Lightning Mastery en élites o grupos grandes: 15 s con Lightning Bolt más rápido y Chain Lightning sin reutilización. Sin maná, bebe entre tiradas; la regeneración se para 5 s después de cada gasto, también al poner tótems."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex",
-            "nota": "No hay otra ruta publicada para esta especialización: es la misma que la de PvP."
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: Icy Veins (Seksixeny, 20 nov)",
+            "nota": "No hay otra ruta publicada para esta especialización: es la misma que la de PvP (Icy Veins juega con otro orden de talentos, pero la misma rotación). Stats al subir (no son las de 60): daño con hechizos > crítico > golpe (pesa más contra enemigos de más nivel) > Intelecto > mp5 > Espíritu > Aguante. Armas: Lightning's Grasp, Kindling Stave o Elderwild Construction Hammer en los dos bandos; anillos de misión Seal of Wrynn (Alianza, 16) y Loop of Sacrifice (Horda, 20). Juego: Icy Veins (Seksixeny, 20 nov); efectos comprobados en los datos del juego.",
+            "area": [
+              "Con 3 o más: Magma Totem y Fire Nova (12, daña alrededor de tu tótem de fuego) más Chain Lightning (32) cuando esté. Earthbind Totem para que no lleguen y Stoneclaw Totem si se añade otro."
+            ]
           }
         ],
         "leveo_pvp": [
@@ -1068,10 +1075,19 @@
             "titulo": "Leveo",
             "ruta": "pve",
             "prioridad": [
-              "Lightning Bolt para abrir, Stormstrike y Earth Shock.",
-              "Lightning Shield puesto."
+              "Antes de cada combate: Lightning Shield puesto (Improved Lightning Shield, 18-19, sube el daño de sus orbes) y Rockbiter Weapon en el arma. Tótems antes de tirar: Strength of Earth Totem (o Stoneskin si te pegan mucho), Searing Totem y Mana Spring Totem; Totemic Recall al cambiar de zona.",
+              "10-24: Lightning Bolt de rango 1 para tirar, Earth Shock cuando esté y auto-ataque con un arma de dos manos lenta. Desde el 23, Shamanistic Focus abarata un 45 % los choques y Lightning Shield.",
+              "25-29, con Stormstrike (25): Stormstrike en cuanto esté y Earth Shock justo detrás, que se lleva el 20 % de más que deja Stormstrike. Flurry (28-29) acelera los golpes tras un crítico cuerpo a cuerpo.",
+              "Desde el 30: Windfury Weapon en el arma en vez de Rockbiter Weapon (Icy Veins deja Rockbiter hasta el 30). Improved Stormstrike 2/2 (30-31) puede reiniciar Stormstrike al esquivar o parar (Spirit Weapons, 34, da parada) y a veces deja regenerar maná al lanzar: pulsa Stormstrike cada vez que se reinicie.",
+              "Desde el 40, Elemental Devastation: un crítico de Earth Shock o Flame Shock sube tu crítico cuerpo a cuerpo 10 s. En grupo, alterna Flame Shock (Call of Flame, 43-45, lo alarga y lo sube) y Earth Shock; Frost Shock si se escapa o si vas sobrado de amenaza.",
+              "Sin maná: auto-ataque y sin tótem de fuego. Tidal Focus (53-57) y Mindfulness (58-60) alivian el maná al final."
             ],
-            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Maxroll vía Timesaver · Prioridad: Icy Veins (Wordup, 7 dic)",
+            "area": [
+              "Con 2-3 enemigos: Magma Totem o Searing Totem puesto y Fire Nova (12), que hace daño alrededor de tu tótem de fuego, solo si te sobra maná (Trial by Fire, 50-51, la sube y acorta su reutilización). Stoneclaw Totem para que se lleve a uno que se añada; Stormstrike y Earth Shock al que más vida tenga.",
+              "Para escapar: Earthbind Totem; desde el 52, Earthbound hace que además enraíce 5 s."
+            ],
+            "nota": "Stats al subir (no son las de 60): DPS del arma (dos manos lenta, de 3,3 a 3,8 de velocidad) > Intelecto (Mental Dexterity 3/3, a 15-17, lo convierte en poder de ataque) > Fuerza > Espíritu > Agilidad > Aguante. Armas: Bigger Rock on Bigger Stick (Eye of Mugg) aguanta hasta el 60; antes, Heavehammer y, en la Alianza, Ironforge Greathammer o, en la Horda, Axe of Orgrimmar. Juego: Icy Veins (Wordup, 7 dic); efectos comprobados en los datos del juego."
           }
         ],
         "leveo_pvp": [
@@ -1383,9 +1399,9 @@
               "Fire Nova en los huecos."
             ],
             "juego_revisado": true,
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1136 dps frente a 1122 de «Un objetivo»).",
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1153 dps frente a 1138 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.156) · Juego: rotación del simulador, resumida por Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.174) · Juego: rotación del simulador, resumida por Codex"
           },
           {
             "id": "mejora-ia",
@@ -1427,9 +1443,9 @@
             ],
             "juego_revisado": true,
             "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,22 % más de daño a un objetivo (1136 → 1150 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,17 % más de daño a un objetivo (1153 → 1167 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.156"
+            "fuente": "Codex IA · simulación con wowsims v1.0.174"
           }
         ],
         "bg": [
@@ -1710,11 +1726,18 @@
               }
             ],
             "prioridad": [
-              "Healing Wave al tanque y Lesser Healing Wave en apuros."
+              "Antes de cada tirada: Lightning Shield y, desde el 20, Water Shield (2 % del maná por globo al recibir un golpe o hacer un crítico). Tótems según el grupo: Mana Spring Totem, Strength of Earth Totem con cuerpo a cuerpo o Stoneskin para el tanque.",
+              "10-29: Healing Wave al tanque como cura principal (Improved Healing Wave, 18-23, la acelera). Si nadie necesita cura, Lightning Bolt; Earth Shock para cortar. Mana Tide Totem (25) en las peleas largas.",
+              "30-39: Nature's Swiftness (31) para una Healing Wave instantánea de emergencia; Healing Way (32-34) sube Healing Wave y Purification (35-39) cura más y acorta Healing Wave y Chain Heal.",
+              "Desde el 40: Riptide (40) al herido que no la tenga y, si hay varios heridos juntos, Chain Heal sobre él: Riptide sube la Chain Heal lanzada directamente a ese objetivo. Healing Wave para uno solo.",
+              "Maná: la regeneración del Espíritu se para 5 s tras cada gasto, también al poner tótems; si el grupo está a salvo, deja de lanzar y bebe entre tiradas."
             ],
-            "nota": "Para subir solo, Mejora.",
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná."
+            "nota": "Para subir solo, Mejora: Icy Veins tampoco recomienda Restauración en solitario. Stats al subir: curación con hechizos > crítico > Intelecto > Espíritu o mp5 > Aguante. Armas: Healer's Staff en los dos bandos, Staff of Westfall (Alianza) o Crescent Staff (Horda). Juego: Icy Veins (Seksixeny, 16 nov); efectos comprobados en los datos del juego.",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Icy Veins (Seksixeny, 16 nov)",
+            "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
+            "area": [
+              "En grupo: Riptide primero y Chain Heal con los heridos juntos. Si no hace falta curar y hay 3 o más enemigos, Magma Totem con Fire Nova o Chain Lightning. Grounding Totem contra lanzadores y Earthbind Totem para escapar."
+            ]
           }
         ],
         "leveo_pvp": [

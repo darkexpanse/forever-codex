@@ -41,9 +41,9 @@
   "brujo/afliccion/raid": {
    "id": "war3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1127 dps a un objetivo. El motor probó 44 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1128 dps a un objetivo. El motor probó 44 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-31"
   },
   "brujo/demonologia/bg": {
    "id": "war11",
@@ -113,10 +113,10 @@
   },
   "brujo/destruccion/mazmorras": {
    "id": "war14",
-   "tipo": "unica",
-   "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1137 dps.",
-   "fecha": "2026-12-25"
+   "tipo": "juicio",
+   "criterios": 1,
+   "fecha": "2026-12-31",
+   "motivo": "La 14/4/33 mide 1137 dps en la tirada de mazmorra (4 enemigos, 35 s; simulador v1.0.174) y la 18/0/33 de banda, 1157 (+1,7 %, por debajo del 3 % con el que avisa la web). La 7/11/33 de Timesaver (23 dic) todavía no está medida: Demonic Sacrifice y el Aguante de Demonic Embrace la hacen más segura en grupo, pero sin cifra no se pone por delante de la medida. Se repasa cuando se mida."
   },
   "brujo/destruccion/mundo": {
    "id": "war17",
@@ -254,9 +254,9 @@
   "cazador/supervivencia/raid": {
    "id": "sv-weave",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1056 dps a un objetivo, un 29,4 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Es la que más daño hace en el simulador: 1057 dps a un objetivo, un 29,5 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-31"
   },
   "chaman/elemental/bg": {
    "id": "ele-fb-bg",
@@ -325,8 +325,8 @@
    "id": "sha7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1029 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1164). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-28"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1003 dps. Ojo: «Un objetivo», de Raid, mide un 13 % más en esa misma tirada (1132). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2026-12-31"
   },
   "chaman/mejora/mundo": {
    "id": "enh-fb",
@@ -338,9 +338,9 @@
   "chaman/mejora/raid": {
    "id": "mejora-preset",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1136 dps a un objetivo, un 1,2 % más que «Un objetivo» (1122). La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Es la que más daño hace en el simulador: 1153 dps a un objetivo, un 1,4 % más que «Un objetivo» (1138). La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-31"
   },
   "chaman/restauracion/bg": {
    "id": "sha14",
@@ -471,7 +471,7 @@
   "druida/feral/raid": {
    "id": "feral-cat",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1008 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Medida en el simulador: 1007 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
    "papeles": [
     {
@@ -480,7 +480,7 @@
      "id": "feral-oso"
     }
    ],
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-31"
   },
   "druida/restauracion/bg": {
    "id": "resto-bg",
@@ -863,9 +863,9 @@
   "paladin/reprension/raid": {
    "id": "pal13",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1103 dps a un objetivo. El motor probó 30 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1102 dps a un objetivo. El motor probó 30 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-31"
   },
   "paladin/sagrado/bg": {
    "id": "holy-fb",
@@ -2276,9 +2276,9 @@
   },
   "druida/resto-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "buena",
-   "resumen": "Un poco de cada árbol: difícil de matar y de alcanzar.",
+   "resumen": "Un poco de cada árbol: difícil de matar y de alcanzar. Repasada el 31 dic con los datos del juego: sin cambios.",
    "notas": {
     "huida": [
      "fuerte",
@@ -2305,14 +2305,22 @@
     {
      "n": "Brutal Impact",
      "por": "Bash más largo y más a menudo."
+    },
+    {
+     "n": "Feral Swiftness",
+     "por": "30 % más rápido en felino y algo más de esquivar: la huida de la build."
+    },
+    {
+     "n": "Bloom",
+     "por": "cura al acabar Rejuvenation o Regrowth según tu Espíritu, que Living Spirit sube."
     }
    ]
   },
   "sacerdote/som-lv-ia": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "buena",
-   "resumen": "La ruta de fuente con la regeneración y la varita adelantadas.",
+   "resumen": "La ruta de fuente con la regeneración y la varita adelantadas. Repasada el 31 dic: Spirit Tap 5/5 a 14 y Wand Specialization a 15-16, contra 17 y 41-42 en la ruta de fuente.",
    "notas": {
     "paradas": [
      "fuerte",
@@ -2340,7 +2348,7 @@
   },
   "sacerdote/disc-mundo-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "buena",
    "resumen": "Orden rehecho por juicio: primero la mitad de Sombras, que es la que mata y controla.",
    "notas": {
@@ -2373,13 +2381,17 @@
     {
      "n": "Penance",
      "por": "pasa del 30 al 57: subiendo solo se echa menos de menos que Mind Flay."
+    },
+    {
+     "n": "Blackout",
+     "por": "lo primero (10-14): tus hechizos de Sombras pueden aturdir 3 s."
     }
    ],
    "orden": "A 20: Blackout, golpe y Mind Flay. A 30: Shadow Weaving y Vampiric Embrace. A 40: Silence y Twin Disciplines. Del 43 al 57, Disciplina. El orden anterior lo ponía una regla fija y empezaba por Disciplina."
   },
   "sacerdote/sag-mundo-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "dudosa",
    "resumen": "Orden rehecho por juicio, pero la build no tiene ni un talento de daño: sirve si subes acompañado.",
    "notas": {
@@ -2408,19 +2420,23 @@
     {
      "n": "Soul Warding",
      "por": "el escudo vuelve 4 s antes y cuesta menos."
+    },
+    {
+     "n": "Holy Binding",
+     "por": "a 48: cada Flash Heal a tu compañero te cura a ti la mitad, útil si subís en pareja."
     }
    ],
    "orden": "A 20: Twin Disciplines y Mental Strength. A 30: escudo, Meditation y Soul Warding. Del 29 al 60, Sagrado. Para subir solo en un servidor PvP, usa la ruta de Sombras."
   },
   "sacerdote/som-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "mejorable",
    "resumen": "Buena ruta, pero deja para el 41 el talento que más ayuda a un sacerdote de nivel bajo.",
    "notas": {
     "ritmo": [
      "correcta",
-     "Mind Flay a 20 y Shadowform a 40. Hasta entonces buena parte del daño sale de la varita, y Wand Specialization no llega hasta 41-42."
+     "Mind Flay a 20 y Shadowform a 40. Hasta entonces buena parte del daño sale de la varita, y Wand Specialization no llega hasta 41-42. Devouring Contagion 2/2 a 32."
     ],
     "paradas": [
      "correcta",
@@ -2449,13 +2465,13 @@
   },
   "sacerdote/som-lvp": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "veredicto": "buena",
-   "resumen": "La ruta de Sombras con Blackout delante: control desde el nivel 10.",
+   "resumen": "La ruta de Sombras con la varita y Spirit Tap delante y Blackout justo después: control desde el 17.",
    "notas": {
     "control": [
      "fuerte",
-     "Blackout 5/5 a 14: tus hechizos de Sombras pueden aturdir 3 s. Mind Flay (frena un 50 %) a 20 y Silence a 34."
+     "Blackout 5/5 a 21 (empieza a 17): tus hechizos de Sombras pueden aturdir 3 s. Mind Flay (frena un 50 %) a 22 y Silence a 36."
     ],
     "huida": [
      "correcta",
@@ -2466,8 +2482,8 @@
      "Como la de PvE, sin el golpe de Shadow Focus hasta el final."
     ],
     "pronto": [
-     "fuerte",
-     "Lo más útil en PvP es lo primero que coges."
+     "correcta",
+     "Lo primero es para no parar (varita y Spirit Tap, 10-16); el control de PvP llega del 17 al 22."
     ]
    },
    "talentos": [
@@ -2480,7 +2496,7 @@
      "por": "5 s sin lanzar: contra lanzadores decide la pelea, y llega a 34."
     }
    ],
-   "orden": "A 20: Blackout, Spirit Tap y Mind Flay. A 30: Shadow Weaving. A 40: Silence, Darkness y Shadowform. No la cambio."
+   "orden": "A 20: Wand Specialization, Spirit Tap y Blackout 3/5. A 30: Blackout 5/5, Mind Flay, Vampiric Embrace y Shadow Weaving. A 40: Silence y Darkness; Shadowform a 42. Corregido el 31 dic: el juicio anterior era de una versión de la ruta con Blackout delante; la de ahora pone antes la varita, como casi todas las guías de leveo."
   },
   "sacerdote/som-bg": {
    "criterios": 1,
