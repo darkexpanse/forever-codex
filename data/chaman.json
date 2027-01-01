@@ -1401,7 +1401,7 @@
             "juego_revisado": true,
             "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Mejora» y mide más que las builds que había en la guía (1153 dps frente a 1138 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.174) · Juego: rotación del simulador, resumida por Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.182) · Juego: rotación del simulador, resumida por Codex"
           },
           {
             "id": "mejora-ia",
@@ -1445,7 +1445,7 @@
             "nota": "Sale de «Preset del simulador» y el simulador la juega con la misma rotación.",
             "evidencia": "Sale de «Preset del simulador» moviendo 1 punto de Spirit Weapons a Reverberation; 1 punto de Improved Ghost Wolf a Reverberation. En el simulador hace un 1,17 % más de daño a un objetivo (1153 → 1167 dps, con 50.000 combates por build). Quita puntos de Improved Ghost Wolf, Spirit Weapons, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.174"
+            "fuente": "Codex IA · simulación con wowsims v1.0.182"
           }
         ],
         "bg": [
@@ -1736,7 +1736,7 @@
             "fuente": "Ruta: Timesaver (dic) · Prioridad: Icy Veins (Seksixeny, 16 nov)",
             "aviso": "Activo desde el 15 dic: Riptide baja a 8 s (antes 12), cura al ponerse, saca un 20 % del poder con hechizos por tick (antes 10 %) y su extra a Chain Heal sube al 50 % (antes 25 %); Purification acorta Healing Wave y Chain Heal 0,1-0,5 s; Tidal Focus ahorra 2-10 % de maná en curas (antes 1-5 %); Mana Tide Totem da un 25 % más de maná.",
             "area": [
-              "En grupo: Riptide primero y Chain Heal con los heridos juntos. Si no hace falta curar y hay 3 o más enemigos, Magma Totem con Fire Nova o Chain Lightning. Grounding Totem contra lanzadores y Earthbind Totem para escapar."
+              "En grupo: Healing Wave al más herido hasta el 40; desde el 40, Riptide primero y Chain Heal con los heridos juntos. Si no hace falta curar y hay 3 o más enemigos, Magma Totem con Fire Nova o Chain Lightning. Grounding Totem contra lanzadores y Earthbind Totem para escapar."
             ]
           }
         ],

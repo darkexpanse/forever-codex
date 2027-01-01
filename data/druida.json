@@ -2623,9 +2623,9 @@
             ],
             "juego_revisado": true,
             "nota": "Sale de «Gato» y el simulador la juega con la misma rotación.",
-            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,18 % más de daño a un objetivo (1008 → 1020 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
+            "evidencia": "Sale de «Gato» moviendo 1 punto de Feral Charge a Nature's Reach. En el simulador hace un 1,23 % más de daño a un objetivo (1023 → 1036 dps, con 50.000 combates por build). Quita puntos de Feral Charge, que no cambian el daño medido: el simulador no sabe lo que pierdes fuera de esa cifra.",
             "aviso": "Hecha por la IA de Codex con el simulador: ninguna fuente la publica y nadie la ha probado en banda.",
-            "fuente": "Codex IA · simulación con wowsims v1.0.174"
+            "fuente": "Codex IA · simulación con wowsims v1.0.182"
           }
         ],
         "bg": [
@@ -2998,8 +2998,8 @@
             "prioridad": [
               "Moonfire (abre con él si hay más gente por la zona) y, desde el 25, Insect Swarm puestos en el objetivo.",
               "Wrath de relleno. Hacia el 10, Moonfire y golpes cuerpo a cuerpo pueden rendir más que Wrath.",
-              "Con Eclipse 3/3: un Wrath y dos Starfire; quita Starfire si vas justo de maná.",
-              "Entangling Roots o Nature's Grasp para separar enemigos; con Improved Entangling Roots y Overgrowth, hasta tres atrapados.",
+              "Desde el 33 (Eclipse 3/3): un Wrath y dos Starfire, que salen más rápido tras el Wrath; quita Starfire si vas justo de maná.",
+              "Entangling Roots o Nature's Grasp para separar enemigos. Desde el 54, Improved Entangling Roots aguanta más daño sin soltar y, desde el 58 (Overgrowth 2/2), atrapas hasta tres a la vez.",
               "Bebe cada pocos enemigos: Equilibrio gasta mucho maná hasta el final del leveo."
             ],
             "nota": "Stats al subir: poder con hechizos, luego Intelecto, crítico y Espíritu. Juego: Icy Veins (oct). El orden ya es de fuente (Wowhead); Feral sigue subiendo más cómodo.",

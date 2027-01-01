@@ -70,8 +70,8 @@
    "id": "war8",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1339 dps.",
-   "fecha": "2026-12-25"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 1318 dps.",
+   "fecha": "2027-01-01"
   },
   "brujo/demonologia/mundo": {
    "id": "war12",
@@ -157,8 +157,8 @@
    "id": "bm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 879 dps.",
-   "fecha": "2026-12-22"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 876 dps.",
+   "fecha": "2027-01-01"
   },
   "cazador/bestias/mundo": {
    "id": "bm-mundo-ia",
@@ -170,9 +170,9 @@
   "cazador/bestias/raid": {
    "id": "bm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 952 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 949 dps a un objetivo. El motor probó 34 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-13"
+   "fecha": "2027-01-01"
   },
   "cazador/punteria/bg": {
    "id": "mm-bg",
@@ -199,8 +199,8 @@
    "id": "mm-maz",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 912 dps.",
-   "fecha": "2026-12-13"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 900 dps.",
+   "fecha": "2027-01-01"
   },
   "cazador/punteria/mundo": {
    "id": "mm-mundo",
@@ -212,9 +212,9 @@
   "cazador/punteria/raid": {
    "id": "mm-raid",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 973 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 970 dps a un objetivo. La variante del motor gana un 0,3 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
-   "fecha": "2026-12-22"
+   "fecha": "2027-01-01"
   },
   "cazador/supervivencia/bg": {
    "id": "sv-bg",
@@ -241,8 +241,8 @@
    "id": "sv-melee",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 737 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 28 % más en esa misma tirada (946). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
-   "fecha": "2026-12-25"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 722 dps. Ojo: «Alternando disparos y golpes, sin mascota», de Raid, mide un 30 % más en esa misma tirada (939). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2027-01-01"
   },
   "cazador/supervivencia/mundo": {
    "id": "sv-mundo",
@@ -254,9 +254,9 @@
   "cazador/supervivencia/raid": {
    "id": "sv-weave",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1057 dps a un objetivo, un 29,5 % más que «Solo a distancia, sin mascota» (816). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Es la que más daño hace en el simulador: 1052 dps a un objetivo, un 29,4 % más que «Solo a distancia, sin mascota» (813). El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-31"
+   "fecha": "2027-01-01"
   },
   "chaman/elemental/bg": {
    "id": "ele-fb-bg",
@@ -296,9 +296,9 @@
   "chaman/elemental/raid": {
    "id": "sha3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1032 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1040 dps a un objetivo. El motor probó 39 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2027-01-01"
   },
   "chaman/mejora/bg": {
    "id": "sha9",
@@ -471,7 +471,7 @@
   "druida/feral/raid": {
    "id": "feral-cat",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1007 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
+   "motivo": "Medida en el simulador: 1023 dps a un objetivo. La variante del motor gana un 1,2 %: poco o a costa de talentos que el simulador no mide, así que queda como alternativa.",
    "auto": true,
    "papeles": [
     {
@@ -480,7 +480,7 @@
      "id": "feral-oso"
     }
    ],
-   "fecha": "2026-12-31"
+   "fecha": "2027-01-01"
   },
   "druida/restauracion/bg": {
    "id": "resto-bg",
@@ -556,8 +556,8 @@
    "id": "war2",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 637 dps.",
-   "fecha": "2026-12-28"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 638 dps.",
+   "fecha": "2027-01-01"
   },
   "guerrero/armas/mundo": {
    "id": "war5",
@@ -569,9 +569,9 @@
   "guerrero/armas/raid": {
    "id": "war3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 920 dps a un objetivo. El motor probó 35 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1072 dps a un objetivo. El motor probó 36 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2027-01-01"
   },
   "guerrero/furia/bg": {
    "id": "fury-fb",
@@ -598,8 +598,8 @@
    "id": "war7",
    "tipo": "unica",
    "auto": true,
-   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 735 dps.",
-   "fecha": "2026-12-28"
+   "motivo": "Medida en una tirada de mazmorra (4 enemigos de nivel 60, 35 s, sin bufos de banda): 735 dps. Ojo: «Preset del simulador», de Raid, mide un 3 % más en esa misma tirada (760). La medida es de una tirada suelta: no cuenta el maná entre tiradas, el control ni lo que aguantas.",
+   "fecha": "2027-01-01"
   },
   "guerrero/furia/mundo": {
    "id": "war10",
@@ -611,9 +611,12 @@
   "guerrero/furia/raid": {
    "id": "war8",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 974 dps a un objetivo. El motor probó 37 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Empate en el simulador: «Un objetivo» 1022 dps, «Preset del simulador» 1042 dps. La diferencia es menor que lo que cambia el equipo o el margen de la medida: elige por el equipo que tengas. El motor probó 37 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "empate": [
+    "furia-preset"
+   ],
+   "fecha": "2027-01-01"
   },
   "guerrero/proteccion/bg": {
    "id": "prot-fb-bg",
@@ -695,9 +698,9 @@
   "mago/arcano/raid": {
    "id": "mag3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 979 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 975 dps a un objetivo. El motor probó 40 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2027-01-01"
   },
   "mago/escarcha/bg": {
    "id": "mag14",
@@ -779,9 +782,9 @@
   "mago/fuego/raid": {
    "id": "mag8",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1001 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 992 dps a un objetivo. El motor probó 42 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-25"
+   "fecha": "2027-01-01"
   },
   "paladin/proteccion/bg": {
    "id": "pal9-ia",
@@ -947,9 +950,9 @@
   "picaro/asesinato/raid": {
    "id": "rog3",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1042 dps a un objetivo. El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1085 dps a un objetivo. El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2027-01-01"
   },
   "picaro/combate/bg": {
    "id": "rog9-ia",
@@ -989,9 +992,9 @@
   "picaro/combate/raid": {
    "id": "combate-preset",
    "tipo": "simulacion",
-   "motivo": "Es la que más daño hace en el simulador: 1031 dps a un objetivo, un 3,0 % más que «Un objetivo» (1000). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Es la que más daño hace en el simulador: 1051 dps a un objetivo, un 1,6 % más que «Un objetivo» (1034). El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2027-01-01"
   },
   "picaro/sutileza/bg": {
    "id": "rog14",
@@ -1031,9 +1034,9 @@
   "picaro/sutileza/raid": {
    "id": "rog13",
    "tipo": "simulacion",
-   "motivo": "Medida en el simulador: 1131 dps a un objetivo. El motor probó 33 cambios de un punto y ninguno pasa el umbral para publicarse.",
+   "motivo": "Medida en el simulador: 1183 dps a un objetivo. El motor probó 32 cambios de un punto y ninguno pasa el umbral para publicarse.",
    "auto": true,
-   "fecha": "2026-12-07"
+   "fecha": "2027-01-01"
   },
   "sacerdote/disciplina/bg": {
    "id": "disc-bg",
@@ -2500,7 +2503,7 @@
   },
   "sacerdote/som-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
    "resumen": "Sombras de presión: daño constante y un silencio.",
    "notas": {
@@ -2514,7 +2517,7 @@
     ],
     "remate": [
      "fuerte",
-     "Improved Mind Blast y Early Demise para rematar con Shadow Word: Death."
+     "Improved Mind Blast 3/5 (Mind Blast vuelve antes) y Early Demise 2/2 (más crítico de Shadow Word: Death por debajo del 20 %)."
     ]
    },
    "talentos": [
@@ -2525,12 +2528,16 @@
     {
      "n": "Early Demise",
      "por": "más crítico de Shadow Word: Death por debajo del 20 % de vida."
+    },
+    {
+     "n": "Blackout",
+     "por": "5/5: cada hechizo de daño de Sombras tiene un 10 % de aturdir 3 s."
     }
    ]
   },
   "sacerdote/som-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
    "resumen": "La misma de campos de batalla; para duelo funciona igual de bien.",
    "notas": {
@@ -2554,23 +2561,26 @@
    "talentos": [
     {
      "n": "Improved Psychic Scream",
-     "por": "el miedo en área vuelve 4 s antes por punto."
+     "por": "2/2: el miedo en área vuelve 4 s antes, según el texto del juego."
     },
     {
      "n": "Vampiric Embrace",
      "por": "te curas con el daño de Sombras que haces."
     }
+   ],
+   "sin_determinar": [
+    "Improved Psychic Scream (si los 4 s del texto son por punto o en total)"
    ]
   },
   "sacerdote/disc-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
-   "resumen": "Ruta para subir sanando o en grupo; sola es lenta.",
+   "resumen": "Ruta para subir sanando o en grupo; sola es lenta, pero el escudo barato desde el 27 la hace segura.",
    "notas": {
     "grupo": [
      "fuerte",
-     "Escudo mejorado a 24-26, Penance a 30 y Divine Aegis a 36-38."
+     "Escudo mejorado a 24-26, Soul Warding a 27 (el escudo cuesta un 60 % menos y vuelve 4 s antes), Penance a 30 y Divine Aegis a 36-38."
     ],
     "ritmo": [
      "floja",
@@ -2589,13 +2599,17 @@
     {
      "n": "Penance",
      "por": "daño o cura a ráfagas desde el 30."
+    },
+    {
+     "n": "Soul Warding",
+     "por": "desde el 15 dic abarata un 60 % Power Word: Shield: a 27, el escudo pasa a ir puesto casi siempre."
     }
    ],
-   "orden": "A 20: varita, Twin Disciplines y Mental Strength. A 30: Meditation, escudo y Penance. Para subir solo, Sombras mata más rápido."
+   "orden": "A 20: varita, Twin Disciplines, Holy Precision, Mental Strength e Inner Focus. A 30: Meditation, escudo mejorado, Soul Warding y Penance. A 40: Renewed Hope, Divine Aegis y Power Infusion. Para subir solo, Sombras mata más rápido."
   },
   "sacerdote/disc-bg": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
    "resumen": "Sanador que aguanta en el centro.",
    "notas": {
@@ -2605,7 +2619,7 @@
     ],
     "supervivencia": [
      "fuerte",
-     "Spell Warding 5/5 contra hechizos, escudo mejorado y Blessed Recovery."
+     "Spell Warding 5/5 (10 % menos de daño de hechizos), escudo mejorado y barato (Soul Warding) y Blessed Recovery tras un golpe crítico o muy grande."
     ],
     "control": [
      "floja",
@@ -2619,13 +2633,13 @@
     },
     {
      "n": "Power Infusion",
-     "por": "20 % de daño o cura a un compañero durante 15 s."
+     "por": "20 % más de daño y cura durante 15 s a un compañero y, desde el 15 dic, también a ti."
     }
    ]
   },
   "sacerdote/disc-mundo": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
    "resumen": "Disciplina con media rama de Sombras: la que mejor se defiende sola.",
    "notas": {
@@ -2639,7 +2653,7 @@
     ],
     "control": [
      "fuerte",
-     "Silence, Blackout 5/5 e Improved Mana Burn 2/2 para dejar sin maná."
+     "Silence (5 s sin lanzar), Blackout 5/5 e Improved Mana Burn 2/2 (Mana Burn 1 s más rápido) para dejar sin maná."
     ],
     "solo": [
      "fuerte",
@@ -2659,13 +2673,13 @@
   },
   "sacerdote/sag-lv": {
    "criterios": 1,
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "veredicto": "buena",
    "resumen": "Ordenada con sentido para lo que es, pero es la forma más lenta de subir un sacerdote.",
    "notas": {
     "ritmo": [
      "floja",
-     "Solo Wand Specialization, Spirit Tap y, más tarde, Searing Light."
+     "Solo Wand Specialization, Spirit Tap y Divine Fury (34-37) aceleran el matar; Holy Nova (38) rinde solo cuando Searing Light (43-44) la deja gratis."
     ],
     "paradas": [
      "fuerte",
@@ -2686,7 +2700,7 @@
      "por": "Smite, Holy Fire y las curas grandes, más rápidos."
     }
    ],
-   "orden": "A 20: varita, Spirit Tap y Twilight Focus. A 30: Mental Strength. A 40: Divine Fury y Holy Nova."
+   "orden": "A 20: varita, Spirit Tap y Twilight Focus. A 30: Improved Renew, Twin Disciplines y Mental Strength. A 40: Meditation, Divine Fury, Holy Nova e Inspiration. Litany of Light a 49-50 devuelve maná al alternar curas."
   },
   "sacerdote/sag-bg": {
    "criterios": 1,

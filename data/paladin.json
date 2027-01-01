@@ -1281,11 +1281,19 @@
               }
             ],
             "prioridad": [
-              "Flash of Light para lo normal, Holy Light para lo gordo."
+              "Siempre: Retribution Aura (Devotion Aura de reserva) y un sello puesto: Seal of Righteousness para pegar, Seal of Light cuando vayas a curar.",
+              "Pegando: Consecration si el maná lo permite, Judgement y Holy Strike cada vez que estén listos; Exorcism solo contra no-muertos y demonios.",
+              "Curando: Flash of Light es la cura de siempre; Holy Light solo para golpes gordos o emergencias. Desde el 20, Divine Favor para la cura que no puede fallar; desde el 25, Oath of Light en el tanque (sube Holy Light, Flash of Light y Holy Shock sobre él).",
+              "Desde el 30 (Holy Shock): cura o daño al instante, pero caro; úsalo para curar moviéndote o salvar a alguien. Con Infusion of Light (27-28), sus críticos y los de Flash of Light acortan 1 s Holy Light durante 15 s.",
+              "Desde el 40 (Light's Vigil): ponlo en un aliado y tu siguiente Holy Shock sobre él cura a todo su grupo. Es tu única cura de grupo y cuesta mucho: ponlo antes del golpe.",
+              "Maná: para de lanzar cuando nadie necesita cura (cinco segundos sin lanzar devuelven maná) y lleva agua; la comida importa menos."
             ],
-            "nota": "Para subir solo, Reprensión.",
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
-            "aviso": "Activo desde el 15 dic: Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná."
+            "nota": "Para subir solo, Reprensión. Stats para subir (Icy Veins; no son las de 60): al principio daño del arma, golpe y crítico; luego poder con hechizos para pegar o poder de curación si solo curas. Para curar: poder de curación > Intelecto > MP5 > crítico > celeridad > Espíritu. Piezas de mazmorra que da la guía: Rhahk'Zor's Hammer (Minas de la Muerte) y Gizlock's Hypertech Buckler (Maraudon).",
+            "fuente": "Ruta: Timesaver (dic) · Cómo se juega: Icy Veins (Mytholxgy, 16 nov)",
+            "aviso": "Activo desde el 15 dic: Holy Shock cura el doble de base; Oath of Light da 600 a Holy Shock (antes 345) y 350 a Flash of Light (antes 175) y deja de costar maná; Infusion of Light pierde las cargas y acorta 1 s Holy Light durante sus 15 s; Illumination devuelve el 70 % del maná base (antes 50 %); Light's Vigil cuesta un 20 % menos de maná.",
+            "area": [
+              "Consecration es tu daño en área, pero caro: solo si los enemigos van a vivir un rato y te sobra maná. En grupo, la única cura en área es Light's Vigil seguido de Holy Shock."
+            ]
           }
         ],
         "leveo_pvp": [
@@ -1862,10 +1870,17 @@
               }
             ],
             "prioridad": [
-              "Righteous Fury, Judgement y Consecration.",
-              "Holy Shield desde el 30."
+              "Siempre: Righteous Fury (más amenaza), Retribution Aura (Devotion Aura si otro paladín ya lleva esa) y Seal of Fury: cada golpe suma daño Sagrado y, con escudo, te da una absorción igual a ese daño.",
+              "Antes del 25: Judgement y Holy Strike cada vez que estén listos; el juicio de Seal of Fury también te pone al enemigo encima 3 s. Exorcism solo contra no-muertos y demonios.",
+              "Desde el 25 (Swift Judgement): un segundo juicio que no gasta el sello ni comparte reutilización con Judgement; guárdalo para provocar cuando Judgement esté en espera.",
+              "Desde el 30 (Holy Shield): ponlo al entrar en cada tirada (más bloqueo y daño Sagrado por cada bloqueo). Desde el 35 (Iron Creed), Holy Strike da más amenaza y, con Righteous Fury, te quita daño 6 s: no lo retrases. Desde el 40 (Shieldsworn), Holy Strike sale 4 s antes y golpea con el escudo, que activa Holy Shield sin gastar cargas.",
+              "Maná: entra en cada tirada con maná, lanza Consecration solo si te alcanza, deja de lanzar cuando el enemigo está casi muerto (cinco segundos sin lanzar devuelven maná) y lleva agua. Desde el 20 (Shield Specialization), los bloqueos devuelven algo de maná."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex"
+            "fuente": "Ruta: Timesaver (dic) · Cómo se juega: Icy Veins (Mytholxgy, 16 nov)",
+            "area": [
+              "Consecration con el grupo junto: es tu daño y tu amenaza en área. Retribution Aura acelera la matanza. Si no necesitas provocar ni absorber, Seal of Righteousness pega más; vuelve a Seal of Fury antes de provocar."
+            ],
+            "nota": "Stats para subir (Icy Veins; no son las de 60): aguante > poder con hechizos > Fuerza > bloqueo > golpe > defensa > armadura > Intelecto > Agilidad. Al principio mandan el daño del arma, el golpe y el crítico; el poder con hechizos vale más en cuanto tienes Retribution Aura y Consecration."
           }
         ],
         "leveo_pvp": [

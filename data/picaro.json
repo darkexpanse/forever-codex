@@ -2034,9 +2034,9 @@
               "Sinister Strike para generar."
             ],
             "juego_revisado": true,
-            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1031 dps frente a 1000 de «Un objetivo»).",
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Combate, Sinister Strike» y mide más que las builds que había en la guía (1051 dps frente a 1034 de «Un objetivo»).",
             "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
-            "fuente": "wowsims (preset del simulador, v1.0.36) · Juego: rotación del simulador, resumida por Codex"
+            "fuente": "wowsims (preset del simulador, v1.0.182) · Juego: rotación del simulador, resumida por Codex"
           }
         ],
         "bg": [

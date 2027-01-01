@@ -1084,11 +1084,12 @@
               "Rend siempre puesto.",
               "Spearing Strike en los huecos.",
               "Execute cuando el jefe esté bajo.",
+              "Heroic Strike para gastar ira cuando pases de 80 y el jefe aún no esté en fase de Execute.",
               "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %).",
             "fuente": "wowsims (simulador, 7 dic) · Rankedboost, Conquest Capped y Timesaver: mismo reparto",
-            "nota": "wowsims (desde v1.0.68, 16 dic) ha cambiado su preset de Armas tras el hotfix del 15 dic: lleva Enrage y Reckless Swings en vez de Booming Voice y los 2 puntos de Improved Bloodrage. La medida de banda de esta build es aún del 7 dic: el motor no ha llegado a medirla con las versiones nuevas del simulador por falta de tiempo y queda para la siguiente pasada. En la tirada de mazmorra del 22 dic (v1.0.118), el preset nuevo mide un 2,5 % más que esta build (660 frente a 643 dps). Esta build sigue siendo la de las guías."
+            "nota": "Medida con el simulador v1.0.182 (1 ene): esta build mide lo mismo que el preset de wowsims (1072 dps las dos; el preset cambia Booming Voice 5/5 y un punto de Improved Bloodrage por Enrage 5/5 y Reckless Swings). Es un empate: sigue la de las guías. Heroic Strike sale en la rotación del simulador con la ira por encima de 80 fuera de la fase de Execute."
           }
         ],
         "bg": [
@@ -1626,9 +1627,52 @@
               "Pasa a Battle Stance para Overpower y Rend, y vuelve a Berserker Stance: el simulador cambia unas 6 veces por minuto.",
               "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
-            "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Desde el 15 dic Spearing Strike da ira, y wowsims (v1.0.68, 16 dic) ya pasa un punto de Enrage a Spearing Strike en su Furia por defecto, contra cualquier objetivo (antes solo contra gigantes y dragones). El motor de Codex lo medirá en la próxima revisión; hasta entonces, si quieres seguir al simulador, haz ese cambio.",
+            "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Desde el 15 dic Spearing Strike da ira, y wowsims (desde v1.0.68) pasa un punto de Enrage a Spearing Strike en su Furia por defecto: es «Preset del simulador», medida el 1 ene (v1.0.182) un 2 % por encima de esta (empate según las reglas del motor).",
             "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Furia 17/34/0 con Impale, el mismo reparto.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
+          },
+          {
+            "id": "furia-preset",
+            "titulo": "Preset del simulador",
+            "puesta_por": "motor",
+            "puntos": "18 / 33 / 0",
+            "arbol": {
+              "Improved Heroic Strike": 3,
+              "Improved Rend": 3,
+              "Improved Tactical Mastery": 3,
+              "Improved Overpower": 2,
+              "Anger Management": 1,
+              "Deep Wounds": 3,
+              "Spearing Strike": 1,
+              "Impale": 2,
+              "Cruelty": 5,
+              "Unbridled Wrath": 5,
+              "Furious Precision": 3,
+              "Enrage": 3,
+              "Dual Wield Specialization": 5,
+              "Reckless Swings": 1,
+              "Improved Execute": 2,
+              "Improved Berserker Rage": 2,
+              "Death Wish": 1,
+              "Improved Whirlwind": 2,
+              "Flurry": 3,
+              "Bloodthirst": 1
+            },
+            "apertura": [
+              "Berserker Rage, Bloodrage y Battle Shout antes de entrar. Death Wish al empezar y cada vez que vuelva."
+            ],
+            "prioridad": [
+              "Execute cuando el jefe esté por debajo del 20 %.",
+              "Bloodthirst y Whirlwind en cuanto vuelvan.",
+              "Spearing Strike en cuanto vuelva (desde el 15 dic da ira): pasa a Battle Stance para lanzarla, aprovecha para Overpower y Rend, y vuelve a Berserker Stance. El simulador cambia de actitud unas 5 veces por minuto.",
+              "Reckless Swings en cuanto vuelva, fuera de la fase de Execute.",
+              "Heroic Strike con 35 o más de ira fuera de la fase de Execute.",
+              "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
+            ],
+            "juego_revisado": true,
+            "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Furia, dos armas» y mide más que las builds que había en la guía (1042 dps frente a 1022 de «Un objetivo»).",
+            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
+            "fuente": "wowsims (preset del simulador, v1.0.182) · Juego: rotación del simulador, resumida por Codex"
           }
         ],
         "bg": [

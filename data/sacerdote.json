@@ -986,12 +986,13 @@
             "id": "disc-lv",
             "titulo": "Leveo",
             "prioridad": [
-              "Escudo puesto si el maná lo permite.",
-              "Abre con Smite y pon Shadow Word: Pain.",
-              "Penance en cuanto la tengas, para pegar o para curarte.",
-              "Remata con la varita."
+              "Antes de cada tirada: Power Word: Fortitude, Inner Fire y Power Word: Shield (en ti o en el tanque) si el maná lo permite. Desde el 27 (Soul Warding) el escudo cuesta un 60 % menos y se recarga 4 s antes: llévalo casi siempre.",
+              "Abre con Holy Fire desde lejos (desde el 20) o Smite, y sigue con Mind Blast y Shadow Word: Pain; remata con la varita, que no gasta maná (Wand Specialization, 10-11).",
+              "Desde el 30 (Penance): sobre el enemigo con tu Holy Fire para pegar, o sobre ti para curarte. Renewed Hope (31-35) da más crítico a tus curas sobre quien tiene Weakened Soul, es decir, justo después del escudo. Desde el 54 (Power in Light), Smite y Penance pegan más si el enemigo tiene tu Holy Fire o tu Shadow Word: Pain: ponlos antes.",
+              "Desde el 20 (Inner Focus): el siguiente hechizo sale gratis y con más crítico; guárdalo para una cura grande. Desde el 40 (Power Infusion): para ti, o en grupo para quien más daño haga (te lo aplicas también a ti).",
+              "Flash Heal solo para emergencias: es la cura más cara."
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: Warcraft Tavern",
+            "fuente": "Ruta: Timesaver (dic) · Prioridad: Warcraft Tavern y Icy Veins (Rainy, 16 nov)",
             "puntos": "36 / 15 / 0",
             "tramos": [
               {
@@ -1161,8 +1162,11 @@
                 "nota": ""
               }
             ],
-            "nota": "Pensada para sanar y pegar en grupo. Para subir solo, Sombras mata más rápido.",
-            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield."
+            "nota": "Pensada para sanar y pegar en grupo; para subir solo, Sombras mata más rápido (Icy Veins también aconseja Sombras para ir solo y Disciplina en grupo). Stats para subir: poder de curación > MP5 > Intelecto > Espíritu > crítico. Varitas baratas: Lesser Magic Wand (5) y Lesser Mystic Wand (26), de Encantamiento o del vendedor de varitas; con Sastrería, piezas propias desde el 10 (Novice Ardent's Sash, Pristine Gloves, Pristine Circlet).",
+            "aviso": "Activo desde el 15 dic: Soul Warding abarata Power Word: Shield un 60 % (antes 15 %); Penance cura el doble de base; Power Infusion se aplica siempre también al sacerdote y potencia Power Word: Shield.",
+            "area": [
+              "Disciplina no tiene daño en área rentable en esta ruta. Como mucho, Shadow Word: Pain en dos o tres enemigos y luego de uno en uno. Psychic Scream para escapar, con cuidado de no traer más enemigos."
+            ]
           }
         ],
         "leveo_pvp": [
@@ -1743,12 +1747,18 @@
                 "nota": ""
               }
             ],
-            "fuente": "Ruta: Timesaver (dic) · Prioridad: criterio de Codex",
+            "fuente": "Ruta: Timesaver (dic) · Cómo se juega: Icy Veins (Rainy, 16 nov)",
             "prioridad": [
-              "Smite y Shadow Word: Pain, y remata con la varita.",
-              "En mazmorras: Renew y Heal al tanque."
+              "Antes de cada tirada: Power Word: Fortitude, Inner Fire y Power Word: Shield, que evita que te retrasen los hechizos.",
+              "Holy Fire desde lejos (desde el 20), Smite, Mind Blast y Shadow Word: Pain; remata con la varita, que no gasta maná (Wand Specialization, 10-11). Con Spirit Tap (12-16) recuperas maná tras cada muerte: encadena enemigos.",
+              "Desde el 34 (Divine Fury): Smite, Holy Fire y Heal salen antes; Smite pasa a ser un buen relleno.",
+              "Desde el 38 (Holy Nova) y el 43 (Searing Light): Holy Nova solo cuando Searing Light la deja gratis (puede saltar en cada golpe periódico de Holy Fire); si no, no compensa su maná.",
+              "En mazmorras: Renew en el tanque, Heal para lo normal y Flash Heal solo en emergencias (es la más cara). Desde el 49 (Litany of Light), alternar curas distintas devuelve maná."
             ],
-            "nota": "Es la opción más lenta para subir solo."
+            "nota": "Es la opción más lenta para subir solo; Icy Veins aconseja talentos de Sombras para ir solo y Sagrado para grupos. Stats para subir: poder de curación > MP5 > Espíritu > Intelecto > crítico. Varitas baratas: Lesser Magic Wand (5) y Lesser Mystic Wand (26), de Encantamiento o del vendedor de varitas; con Sastrería, piezas propias desde el 10 (Novice Ardent's Sash, Pristine Gloves, Pristine Circlet).",
+            "area": [
+              "Desde el 38, Holy Nova es tu único daño en área y solo merece la pena cuando sale gratis con Searing Light. Shadow Word: Pain se puede repartir, pero suele ir mejor matar de uno en uno. Psychic Scream para escapar, aunque en zonas llenas puede traer más enemigos."
+            ]
           }
         ],
         "leveo_pvp": [

@@ -116,12 +116,12 @@ def _guerrero(equipo, apl, talentos, dos_manos):
                    otros={"profession1": "Engineering", "profession2": "Blacksmithing", "distanceFromTarget": 25})
 
 
-def _gato(equipo, talentos):
+def _gato(equipo, talentos, carpeta="feralcat"):
     cons = {"flaskId": C("FlaskOfNaturalAggression"), "foodId": C("SwiftstrikeSteak"), "conjuredId": C("DemonicRune"), "explosiveId": C("EZThroDarkBomb"), "mhImbueId": C("DenseWeightstone"),
             "extraIds": [C("JujuMight"), C("GroundScorpokAssay"), C("GoblinSapperCharge"), C("JujuPower"), C("RumseyRumBlackLabel"), C("DragonbreathChili")],
             "elixirIds": [C("ElixirOfTheMongoose"), C("ElixirOfThePhalanx"), C("GreaterMagebloodElixir"), C("GiftOfArthas"), C("ElixirOfMinorForce"), C("GreaterArcaneElixir"), C("ElixirOfFirePower")],
             "swapMhImbueId": C("DenseWeightstone"), "resourcePotId": C("MajorManaPotion"), "offensivePotId": C("MightyRagePotion")}
-    return _manual("ClassDruid", "feralCatDruid", {"assumeBleedActive": True}, "RaceTauren", sim.leer_siml(S + f"druid/feralcat/gear_sets/{equipo}.gear.siml"),
+    return _manual("ClassDruid", "feralCatDruid", {"assumeBleedActive": True}, "RaceNightElf", sim.leer_siml(S + f"druid/{carpeta}/gear_sets/{equipo}.gear.siml"),
                    sim.leer_siml(S + "druid/feralcat/apls/adaptive.apl.siml"), talentos, cons,
                    {"arcaneIntellect": True, "prayerOfSpirit": True, "markOfTheWild": True, "powerWordFortitude": True, "strengthOfEarthTotem": 1, "graceOfAirTotem": 1, "windfuryTotem": True, "battleShout": 1},
                    {"greaterBlessingOfKings": True, "greaterBlessingOfMight": 1}, {"judgementOfWisdom": True, "sunderArmor": True, "giftOfArthas": True, "vindication": True},
@@ -178,7 +178,7 @@ ESCENARIOS = {
     ],
     "druida": [
         dict(id="gato", nombre="Felino", para=["feral"], preset="druid/feralcat (Cat)", f=lambda: _gato("cat", "050021-53200032123012125001-055")),
-        dict(id="gato_hibrido", nombre="Felino con equipo híbrido", para=["feral"], preset="druid/feralcat (Hybrid)", f=lambda: _gato("hybrid", "050012-50230302123110125011-055")),
+        dict(id="gato_hibrido", nombre="Felino con equipo híbrido", para=["feral"], preset="druid/feralcat (Hybrid)", f=lambda: _gato("hybrid", "050012-50230302123110125011-055", "feralbear")),
         dict(id="equilibrio", nombre="Equilibrio", para=["equilibrio"], preset="druid/balance/defaults.siml", f=lambda: _siml("druid/balance/defaults.siml")),
     ],
     "sacerdote": [dict(id="sombras", nombre="Sombras", para=["sombras"], preset="priest/dps/defaults.siml", f=lambda: _siml("priest/dps/defaults.siml"))],
@@ -253,7 +253,12 @@ def escenario(clase, eid, talentos=None):
 # encantamiento de los guantes del previo a banda (8207 → 2563), que se lee del .gear.json. Los archivos de Fury 2H
 # (fury_2h.apl.json, prebis_fury_2h.gear.json y el reparto 30303213032-050500350122110231) siguen en el repo: furia_2m
 # se sigue midiendo con ellos, como escenario de Codex para la Furia a dos manos. Furia y Armas no cambian de talentos.
-TS_VISTO = {"mago": "2c5c1e56aa9d", "picaro": "49ee67430af7", "guerrero": "b5903f5b3902", "druida": "0f1ea1474843"}
+# v1.0.182 (1 ene 2027): el felino pasa a Night Elf (OtherDefaults.race), su equipo por defecto es «Phase 1» (de banda; aquí
+# se sigue midiendo con el previo a banda, cat.gear.siml) y el equipo híbrido se muda a druid/feralbear/gear_sets/hybrid.gear.siml
+# (lo usa el preset de oso; el reparto «Hybrid» sigue en presets.ts del felino): gato_hibrido lo lee de ahí. El combate nuevo
+# del felino (140 s ± 70, humanoide, zona encantada) no se copia: todas las especializaciones se miden con el combate común.
+# Mago (FrostSettings a 28 m, que ninguna build usa) y pícaro (pesos de estadísticas nuevos) no cambian nada de lo transcrito.
+TS_VISTO = {"mago": "88e1b19a1863", "picaro": "2a9baa6dab82", "guerrero": "b5903f5b3902", "druida": "6e74f1ecf9e3"}
 
 
 def transcripcion_al_dia(clase):
