@@ -4,12 +4,12 @@
   "color": "#c69b6d",
   "resumen": "Armas es el leveo y el PvP: Mortal Strike (a 40) corta la curación del rival. Furia, el DPS de banda a dos armas. Protección, el tanque de escudo. Su punto débil en PvP: depende mucho de tener sanador detrás y sufre contra raíces y frenos.",
   "revision": {
-    "guia": "2026-12-26",
-    "enfrentamientos": "2026-12-26",
-    "macros": "2026-12-26",
-    "instructor": "2026-12-26",
-    "exoticos": "2026-12-26",
-    "razas": "2026-12-26"
+    "guia": "2027-01-01",
+    "enfrentamientos": "2027-01-01",
+    "macros": "2027-01-01",
+    "instructor": "2027-01-01",
+    "exoticos": "2027-01-01",
+    "razas": "2027-01-01"
   },
   "nombres_talentos": "Árboles en orden Armas / Furia / Protección. Talentos con su nombre en inglés, que es como los publican las guías.",
   "leveo": {
@@ -440,7 +440,7 @@
         "Reckless Swings": 1
       },
       "arbol_de": "Rankedboost (21 nov)",
-      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); el simulador ya lo recoge y la build no cambia."
     },
     {
       "spec": "Armas",
@@ -472,7 +472,7 @@
         "Reckless Swings": 1
       },
       "arbol_de": "Rankedboost (21 nov)",
-      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+      "aviso": "Activo desde el 15 dic: Spearing Strike genera 15 de ira en vez de costarla, con 15 s de reutilización (antes 20), y hace su daño extra también contra escudos que absorben daño físico; Mortal Strike pasa al 150 % de daño de arma (antes 100 %); Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); el simulador ya lo recoge y la build no cambia."
     },
     {
       "spec": "Protección",
@@ -607,7 +607,7 @@
           "Flurry": 3,
           "Bloodthirst": 1
         },
-        "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+        "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); la build no cambia."
       }
     ],
     "tiers": "Leprestore (beta 30): C en duelos y premades; dependía de Mortal Strike, que llega a 40. Debilidades: sin Spell Reflection ni Intervene, muy dependiente del apoyo y del posicionamiento. A 60, las fuentes no coinciden con el orden de Kargoz: Conquest Capped (5 dic, BG en solitario) pone Protección B, Furia C y Armas D, aunque Armas es muy peligrosa con uno o dos sanadores detrás; Timesaver (5 dic) da Armas B y Furia C."
@@ -1552,7 +1552,7 @@
             ],
             "nota": "Sube directo hacia la build de PvP de mundo. Nadie publica el orden: lo calcula Codex con una regla fija (primero los talentos de un punto en cuanto se abren y luego fila a fila).",
             "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex · Orden: regla de Codex",
-            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); la build no cambia."
           }
         ],
         "mazmorras": [
@@ -1587,7 +1587,7 @@
               "Bloodthirst."
             ],
             "fuente": "Árbol: Timesaver (dic) · Prioridad: wowsims (simulador, 7 dic)",
-            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); el simulador ya lo recoge y la build no cambia."
           }
         ],
         "raid": [
@@ -1628,7 +1628,7 @@
               "Hamstring para gastar ira sobrante si hay Windfury Totem en tu grupo: cada golpe puede darte un ataque extra."
             ],
             "nota": "El simulador no usa Recklessness: guárdala para cuando la pida la banda. Desde el 15 dic Spearing Strike da ira, y wowsims (desde v1.0.68) pasa un punto de Enrage a Spearing Strike en su Furia por defecto: es «Preset del simulador», medida el 1 ene (v1.0.182) un 2 % por encima de esta (empate según las reglas del motor).",
-            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Furia 17/34/0 con Impale, el mismo reparto.",
+            "aviso": "Simulación o teoría: las bandas abrieron el 9 dic y los registros publicados (Timesaver, 15 dic) comparan especializaciones, no builds: la build sigue saliendo de simulación o guías. Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Registro real: el primer gremio del mundo en Hyjal (Warcraft Tavern, 11 dic, solo reparto por árbol) llevó Furia 17/34/0 con Impale, el mismo reparto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); el simulador ya lo recoge y la build no cambia.",
             "fuente": "wowsims (simulador, 7 dic) · Timesaver: mismo árbol"
           },
           {
@@ -1671,7 +1671,7 @@
             ],
             "juego_revisado": true,
             "nota": "La añade el motor de Codex: es el reparto que trae wowsims para «Furia, dos armas» y mide más que las builds que había en la guía (1042 dps frente a 1022 de «Un objetivo»).",
-            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds.",
+            "aviso": "Sale de un simulador, no de partidas: los primeros registros de banda (Timesaver, 12 dic) comparan especializaciones, no builds. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); el simulador ya lo recoge y la build no cambia.",
             "fuente": "wowsims (preset del simulador, v1.0.182) · Juego: rotación del simulador, resumida por Codex"
           }
         ],
@@ -1743,7 +1743,7 @@
             ],
             "nota": "La lleva el 52 % de los 100 mejores Furia en BG.",
             "fuente": "Timesaver (dic) · Juego: criterio de Codex",
-            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); la build no cambia."
           }
         ],
         "mundo": [
@@ -1776,7 +1776,7 @@
               "Piercing Howl y Hamstring para no soltar al objetivo."
             ],
             "fuente": "Árbol: Timesaver (dic), Fury/Prot · Juego: criterio de Codex",
-            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto."
+            "aviso": "Activo desde el 15 dic: Enrage se rehace (al recibir un golpe, 30 % de opción de hacer un 2-10 % más de daño físico, y tras recibir un crítico, siempre un 5-25 % más, durante 12 s). El 16 dic se arregla que la parte tras recibir un crítico no diera el aumento correcto. Desde el 22 dic (datos del juego, sin nota de Blizzard) Reckless Swings activa la recarga global completa de 1,5 s (antes 1 s); la build no cambia."
           }
         ]
       }
